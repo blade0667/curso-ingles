@@ -1,0 +1,501 @@
+{
+  "id": 28,
+  "slug": "aula-28",
+  "moduleId": 5,
+  "moduleTitle": "Present Perfect, Conexão Passado–Presente e Modais",
+  "cefr": "B1",
+  "title": "Present Perfect Continuous: Duração e Ações Recentes",
+  "summary": "Nesta aula, você vai aprender a usar o Present Perfect Continuous (have/has been + verbo-ing) para destacar a duração de uma atividade que começou no passado e continua até agora, ou que acabou de parar deixando um sinal visível no presente.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "lately",
+      "ipa": "/ˈleɪtli/",
+      "pt": "ultimamente"
+    },
+    {
+      "en": "all morning",
+      "ipa": "/ɔːl ˈmɔːrnɪŋ/",
+      "pt": "a manhã inteira"
+    },
+    {
+      "en": "non-stop",
+      "ipa": "/ˌnɑːnˈstɑːp/",
+      "pt": "sem parar"
+    },
+    {
+      "en": "exhausted",
+      "ipa": "/ɪɡˈzɔːstɪd/",
+      "pt": "exausto"
+    },
+    {
+      "en": "work out",
+      "ipa": "/wɜːrk aʊt/",
+      "pt": "treinar, malhar"
+    },
+    {
+      "en": "make progress",
+      "ipa": "/meɪk ˈprɑːɡrɛs/",
+      "pt": "fazer progresso"
+    },
+    {
+      "en": "keep up with",
+      "ipa": "/kiːp ʌp wɪð/",
+      "pt": "acompanhar, manter o ritmo"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l28-abertura",
+      "kind": "abertura",
+      "title": "Aula 28: Present Perfect Continuous: Duração e Ações Recentes",
+      "lead": "Nesta aula, você vai aprender a usar o Present Perfect Continuous (have/has been + verbo-ing) para destacar a duração de uma atividade que começou no passado e continua até agora, ou que acabou de parar deixando um sinal visível no presente.",
+      "previewItems": [
+        {
+          "en": "lately",
+          "ipa": "/ˈleɪtli/",
+          "pt": "ultimamente"
+        },
+        {
+          "en": "all morning",
+          "ipa": "/ɔːl ˈmɔːrnɪŋ/",
+          "pt": "a manhã inteira"
+        },
+        {
+          "en": "non-stop",
+          "ipa": "/ˌnɑːnˈstɑːp/",
+          "pt": "sem parar"
+        },
+        {
+          "en": "exhausted",
+          "ipa": "/ɪɡˈzɔːstɪd/",
+          "pt": "exausto"
+        },
+        {
+          "en": "work out",
+          "ipa": "/wɜːrk aʊt/",
+          "pt": "treinar, malhar"
+        },
+        {
+          "en": "make progress",
+          "ipa": "/meɪk ˈprɑːɡrɛs/",
+          "pt": "fazer progresso"
+        }
+      ]
+    },
+    {
+      "id": "l28-sec-1",
+      "kind": "tabela",
+      "title": "Enfatizando o Processo e a Continuidade",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Enquanto o Present Perfect simples foca no resultado ou na quantidade concluída (\"I've written three emails\"), o Present Perfect Continuous foca no esforço, na continuidade e no tempo gasto na atividade (\"I've been writing emails all morning\"). Para brasileiros, ele corresponde muitas vezes ao nosso \"tenho estudado\", \"estou esperando há...\" ou \"estive trabalhando\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "How long have you been waiting?",
+              "/haʊ lɔːŋ hæv juː bɪn ˈweɪtɪŋ/",
+              "Há quanto tempo você está esperando? (duração até o presente)"
+            ],
+            [
+              "I've been studying English for two years.",
+              "/aɪv bɪn ˈstʌdiɪŋ ˈɪŋɡlɪʃ fɔːr tuː jɪərz/",
+              "Venho estudando inglês há dois anos. (ação em andamento)"
+            ],
+            [
+              "It has been raining all day.",
+              "/ɪt hæz bɪn ˈreɪnɪŋ ɔːl deɪ/",
+              "Está chovendo o dia todo. (processo contínuo)"
+            ],
+            [
+              "She's been working out lately.",
+              "/ʃiːz bɪn ˈwɜːrkɪŋ aʊt ˈleɪtli/",
+              "Ela tem malhado ultimamente. (hábito recente)"
+            ],
+            [
+              "You look tired. Have you been running?",
+              "/juː lʊk ˈtaɪərd hæv juː bɪn ˈrʌnɪŋ/",
+              "Você parece cansado. Estava correndo? (evidência visível agora)"
+            ],
+            [
+              "We haven't been sleeping well.",
+              "/wiː ˈhævənt bɪn ˈsliːpɪŋ wɛl/",
+              "Não temos dormido bem. (situação recente negativa)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: verbos que descrevem estados e não ações — como know (conhecer/saber), like (gostar), have (possuir) e believe (acreditar) — normalmente não vão para a forma -ing. Diga I've known her for years, e nunca I've been knowing her."
+        }
+      ]
+    },
+    {
+      "id": "l28-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "lately",
+          "ipa": "/ˈleɪtli/",
+          "pt": "ultimamente"
+        },
+        {
+          "en": "all morning",
+          "ipa": "/ɔːl ˈmɔːrnɪŋ/",
+          "pt": "a manhã inteira"
+        },
+        {
+          "en": "non-stop",
+          "ipa": "/ˌnɑːnˈstɑːp/",
+          "pt": "sem parar"
+        },
+        {
+          "en": "exhausted",
+          "ipa": "/ɪɡˈzɔːstɪd/",
+          "pt": "exausto"
+        },
+        {
+          "en": "work out",
+          "ipa": "/wɜːrk aʊt/",
+          "pt": "treinar, malhar"
+        },
+        {
+          "en": "make progress",
+          "ipa": "/meɪk ˈprɑːɡrɛs/",
+          "pt": "fazer progresso"
+        },
+        {
+          "en": "keep up with",
+          "ipa": "/kiːp ʌp wɪð/",
+          "pt": "acompanhar, manter o ritmo"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "lately (/ˈleɪtli/) = ultimamente",
+            "all morning (/ɔːl ˈmɔːrnɪŋ/) = a manhã inteira",
+            "non-stop (/ˌnɑːnˈstɑːp/) = sem parar",
+            "exhausted (/ɪɡˈzɔːstɪd/) = exausto",
+            "work out (/wɜːrk aʊt/) = treinar, malhar",
+            "make progress (/meɪk ˈprɑːɡrɛs/) = fazer progresso",
+            "keep up with (/kiːp ʌp wɪð/) = acompanhar, manter o ritmo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l28-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Duração de atividade em curso",
+          "en": "We've been waiting for the bus for twenty minutes.",
+          "ipa": "/wiːv bɪn ˈweɪtɪŋ fɔːr ðə bʌs fɔːr ˈtwɛnti ˈmɪnɪts/",
+          "pt": "Estamos esperando o ônibus há vinte minutos.",
+          "tokens": [
+            "We've been",
+            "waiting",
+            "for the bus",
+            "for",
+            "twenty minutes."
+          ]
+        },
+        {
+          "context": "Hábito recente",
+          "en": "He's been learning to play the guitar lately.",
+          "ipa": "/hiːz bɪn ˈlɜːrnɪŋ tuː pleɪ ðə ɡɪˈtɑːr ˈleɪtli/",
+          "pt": "Ele tem aprendido a tocar violão ultimamente.",
+          "tokens": [
+            "He's been",
+            "learning to",
+            "play",
+            "the guitar",
+            "lately."
+          ]
+        },
+        {
+          "context": "Evidência visível no presente",
+          "en": "Your hands are dirty; have you been gardening?",
+          "ipa": "/jʊər hændz ɑːr ˈdɜːrti hæv juː bɪn ˈɡɑːrdənɪŋ/",
+          "pt": "Suas mãos estão sujas; você estava mexendo no jardim?",
+          "tokens": [
+            "Your hands",
+            "are dirty;",
+            "have you",
+            "been",
+            "gardening?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l28-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Reencontro de amigos em uma cafeteria",
+        "lines": [
+          {
+            "speaker": "Hannah",
+            "en": "Hey! Long time no see. What have you been up to?",
+            "ipa": "/heɪ lɔːŋ taɪm noʊ siː wʌt hæv juː bɪn ʌp tuː/",
+            "pt": "Oi! Quanto tempo! O que você anda fazendo?"
+          },
+          {
+            "speaker": "Bruno",
+            "en": "I've been working non-stop on a new mobile app since March.",
+            "ipa": "/aɪv bɪn ˈwɜːrkɪŋ ˌnɑːnˈstɑːp ɑːn ə nuː ˈmoʊbəl æp sɪns mɑːrtʃ/",
+            "pt": "Tenho trabalhado sem parar em um novo aplicativo desde março."
+          },
+          {
+            "speaker": "Hannah",
+            "en": "No wonder you look exhausted! Have you been getting enough sleep?",
+            "ipa": "/noʊ ˈwʌndər juː lʊk ɪɡˈzɔːstɪd hæv juː bɪn ˈɡɛtɪŋ ɪˈnʌf sliːp/",
+            "pt": "Não admira que você pareça exausto! Você tem dormido o suficiente?"
+          },
+          {
+            "speaker": "Bruno",
+            "en": "Honestly, not really, but we're finally making great progress.",
+            "ipa": "/ˈɑːnɪstli nɑːt ˈrɪəli bʌt wɪər ˈfaɪnəli ˈmeɪkɪŋ ɡreɪt ˈprɑːɡrɛs/",
+            "pt": "Sinceramente, não muito, mas finalmente estamos fazendo um ótimo progresso."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l28-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: O \"What have you been up to?\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando amigos que não se veem há algum tempo se encontram em países de língua inglesa, a pergunta clássica não é \"What did you do?\", mas sim \"What have you been up to?\" (O que você anda aprontando / fazendo ultimamente?). Responder usando Present Perfect Continuous (\"I've been working on a new project\", \"I've been traveling a lot\") soa imediata e genuinamente natural."
+        }
+      ]
+    },
+    {
+      "id": "l28-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l28-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "lately",
+        "promptIpa": "/ˈleɪtli/",
+        "options": [
+          "ultimamente",
+          "fazer progresso",
+          "sem parar",
+          "treinar, malhar"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “lately” (/ˈleɪtli/) significa “ultimamente”.",
+        "feedbackWrong": "A resposta correta é “ultimamente”. Revise “lately” (/ˈleɪtli/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l28-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l28-q2",
+        "mode": "choice",
+        "question": "Como dizer “a manhã inteira” em inglês?",
+        "options": [
+          "exhausted",
+          "all morning",
+          "lately",
+          "make progress"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Exato! “all morning” (/ɔːl ˈmɔːrnɪŋ/) é a forma natural para “a manhã inteira”.",
+        "feedbackWrong": "A forma correta é “all morning” (/ɔːl ˈmɔːrnɪŋ/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l28-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l28-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "We've been waiting for the bus for twenty minutes.",
+        "promptIpa": "/wiːv bɪn ˈweɪtɪŋ fɔːr ðə bʌs fɔːr ˈtwɛnti ˈmɪnɪts/",
+        "options": [
+          "fazer progresso",
+          "treinar, malhar",
+          "Estamos esperando o ônibus há vinte minutos.",
+          "Suas mãos estão sujas; você estava mexendo no jardim?"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “We've been waiting for the bus for twenty minutes.” — “Estamos esperando o ônibus há vinte minutos.”.",
+        "feedbackWrong": "O áudio disse “We've been waiting for the bus for twenty minutes.”, que significa “Estamos esperando o ônibus há vinte minutos.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l28-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l28-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "We've been waiting for the bus for twenty minutes.",
+        "promptIpa": "/wiːv bɪn ˈweɪtɪŋ fɔːr ðə bʌs fɔːr ˈtwɛnti ˈmɪnɪts/",
+        "promptPt": "Estamos esperando o ônibus há vinte minutos.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "We've been",
+          "waiting",
+          "for the bus",
+          "for",
+          "twenty minutes."
+        ],
+        "builderShuffled": [
+          "for the bus",
+          "twenty minutes.",
+          "We've been",
+          "waiting",
+          "for"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “We've been waiting for the bus for twenty minutes.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “We've been waiting for the bus for twenty minutes.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l28-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "lately",
+          "ipa": "/ˈleɪtli/",
+          "pt": "ultimamente"
+        },
+        {
+          "en": "all morning",
+          "ipa": "/ɔːl ˈmɔːrnɪŋ/",
+          "pt": "a manhã inteira"
+        },
+        {
+          "en": "non-stop",
+          "ipa": "/ˌnɑːnˈstɑːp/",
+          "pt": "sem parar"
+        },
+        {
+          "en": "exhausted",
+          "ipa": "/ɪɡˈzɔːstɪd/",
+          "pt": "exausto"
+        },
+        {
+          "en": "work out",
+          "ipa": "/wɜːrk aʊt/",
+          "pt": "treinar, malhar"
+        },
+        {
+          "en": "make progress",
+          "ipa": "/meɪk ˈprɑːɡrɛs/",
+          "pt": "fazer progresso"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Enfatizando o Processo e a Continuidade",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Enquanto o Present Perfect simples foca no resultado ou na quantidade concluída (\"I've written three emails\"), o Present Perfect Continuous foca no esforço, na continuidade e no tempo gasto na atividade (\"I've been writing emails all morning\"). Para brasileiros, ele corresponde muitas vezes ao nosso \"tenho estudado\", \"estou esperando há...\" ou \"estive trabalhando\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "How long have you been waiting?",
+              "/haʊ lɔːŋ hæv juː bɪn ˈweɪtɪŋ/",
+              "Há quanto tempo você está esperando? (duração até o presente)"
+            ],
+            [
+              "I've been studying English for two years.",
+              "/aɪv bɪn ˈstʌdiɪŋ ˈɪŋɡlɪʃ fɔːr tuː jɪərz/",
+              "Venho estudando inglês há dois anos. (ação em andamento)"
+            ],
+            [
+              "It has been raining all day.",
+              "/ɪt hæz bɪn ˈreɪnɪŋ ɔːl deɪ/",
+              "Está chovendo o dia todo. (processo contínuo)"
+            ],
+            [
+              "She's been working out lately.",
+              "/ʃiːz bɪn ˈwɜːrkɪŋ aʊt ˈleɪtli/",
+              "Ela tem malhado ultimamente. (hábito recente)"
+            ],
+            [
+              "You look tired. Have you been running?",
+              "/juː lʊk ˈtaɪərd hæv juː bɪn ˈrʌnɪŋ/",
+              "Você parece cansado. Estava correndo? (evidência visível agora)"
+            ],
+            [
+              "We haven't been sleeping well.",
+              "/wiː ˈhævənt bɪn ˈsliːpɪŋ wɛl/",
+              "Não temos dormido bem. (situação recente negativa)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: verbos que descrevem estados e não ações — como know (conhecer/saber), like (gostar), have (possuir) e believe (acreditar) — normalmente não vão para a forma -ing. Diga I've known her for years, e nunca I've been knowing her."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "lately (/ˈleɪtli/) = ultimamente",
+            "all morning (/ɔːl ˈmɔːrnɪŋ/) = a manhã inteira",
+            "non-stop (/ˌnɑːnˈstɑːp/) = sem parar",
+            "exhausted (/ɪɡˈzɔːstɪd/) = exausto",
+            "work out (/wɜːrk aʊt/) = treinar, malhar",
+            "make progress (/meɪk ˈprɑːɡrɛs/) = fazer progresso",
+            "keep up with (/kiːp ʌp wɪð/) = acompanhar, manter o ritmo"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: O \"What have you been up to?\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando amigos que não se veem há algum tempo se encontram em países de língua inglesa, a pergunta clássica não é \"What did you do?\", mas sim \"What have you been up to?\" (O que você anda aprontando / fazendo ultimamente?). Responder usando Present Perfect Continuous (\"I've been working on a new project\", \"I've been traveling a lot\") soa imediata e genuinamente natural."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "id": 49,
+  "slug": "aula-49",
+  "moduleId": 9,
+  "moduleTitle": "Nuances, Inversões e Conectores Avançados",
+  "cefr": "C1",
+  "title": "Mixed Conditionals: Passado que Afeta o Presente",
+  "summary": "Nesta aula, você vai dominar as condicionais mistas para conectar escolhas passadas a resultados no presente — e estados presentes a situações hipotéticas no passado. É uma estrutura essencial no nível C1 para argumentar, refletir sobre decisões de carreira e expressar arrependimentos com precisão.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "hindsight",
+      "ipa": "/ˈhaɪndsaɪt/",
+      "pt": "visão retrospectiva, \"depois que já aconteceu\""
+    },
+    {
+      "en": "turning point",
+      "ipa": "/ˈtɜːrnɪŋ pɔɪnt/",
+      "pt": "ponto de virada"
+    },
+    {
+      "en": "ripple effect",
+      "ipa": "/ˈrɪpəl ɪˈfɛkt/",
+      "pt": "efeito cascata, repercussão em cadeia"
+    },
+    {
+      "en": "long-term consequence",
+      "ipa": "/lɔːŋ tɜːrm ˈkɑːnsəkwɛns/",
+      "pt": "consequência de longo prazo"
+    },
+    {
+      "en": "missed opportunity",
+      "ipa": "/mɪst ˌɑːpərˈtuːnəti/",
+      "pt": "oportunidade perdida"
+    },
+    {
+      "en": "in retrospect",
+      "ipa": "/ɪn ˈrɛtrəspɛkt/",
+      "pt": "em retrospecto, olhando para trás"
+    },
+    {
+      "en": "otherwise",
+      "ipa": "/ˈʌðərwaɪz/",
+      "pt": "caso contrário, do contrário"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l49-abertura",
+      "kind": "abertura",
+      "title": "Aula 49: Mixed Conditionals: Passado que Afeta o Presente",
+      "lead": "Nesta aula, você vai dominar as condicionais mistas para conectar escolhas passadas a resultados no presente — e estados presentes a situações hipotéticas no passado. É uma estrutura essencial no nível C1 para argumentar, refletir sobre decisões de carreira e expressar arrependimentos com precisão.",
+      "previewItems": [
+        {
+          "en": "hindsight",
+          "ipa": "/ˈhaɪndsaɪt/",
+          "pt": "visão retrospectiva, \"depois que já aconteceu\""
+        },
+        {
+          "en": "turning point",
+          "ipa": "/ˈtɜːrnɪŋ pɔɪnt/",
+          "pt": "ponto de virada"
+        },
+        {
+          "en": "ripple effect",
+          "ipa": "/ˈrɪpəl ɪˈfɛkt/",
+          "pt": "efeito cascata, repercussão em cadeia"
+        },
+        {
+          "en": "long-term consequence",
+          "ipa": "/lɔːŋ tɜːrm ˈkɑːnsəkwɛns/",
+          "pt": "consequência de longo prazo"
+        },
+        {
+          "en": "missed opportunity",
+          "ipa": "/mɪst ˌɑːpərˈtuːnəti/",
+          "pt": "oportunidade perdida"
+        },
+        {
+          "en": "in retrospect",
+          "ipa": "/ɪn ˈrɛtrəspɛkt/",
+          "pt": "em retrospecto, olhando para trás"
+        }
+      ]
+    },
+    {
+      "id": "l49-sec-1",
+      "kind": "tabela",
+      "title": "Combinando Tempos nas Condicionais Mistas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Condicionais mistas juntam partes da segunda condicional (presente irreal) e da terceira condicional (passado irreal). O padrão mais útil para brasileiros é \"If + Past Perfect, would + verbo base\", que liga um fato que não aconteceu no passado a uma consequência visível agora. Diferente do português, onde muitas vezes usamos \"se eu tivesse..., eu teria...\" até para o presente, o inglês separa claramente o tempo da consequência usando \"would + infinitivo\" sem \"have\" quando o resultado é atual."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "If I had taken that job, I would live in London now.",
+              "/ɪf aɪ hæd ˈteɪkən ðæt dʒɑːb, aɪ wʊd lɪv ɪn ˈlʌndən naʊ/",
+              "Passado irreal com efeito no presente (eu moraria em Londres agora)"
+            ],
+            [
+              "If she hadn't missed the flight, she would be here.",
+              "/ɪf ʃi ˈhædənt mɪst ðə flaɪt, ʃi wʊd bi hɪr/",
+              "Ação passada que explica uma ausência atual"
+            ],
+            [
+              "If we were more organized, we wouldn't have missed the deadline.",
+              "/ɪf wi wɜːr mɔːr ˈɔːrɡənaɪzd, wi ˈwʊdənt hæv mɪst ðə ˈdɛdlaɪn/",
+              "Traço permanente no presente que causou um erro no passado"
+            ],
+            [
+              "If he spoke fluent French, he would have gotten the promotion.",
+              "/ɪf hi spoʊk ˈfluːənt frɛntʃ, hi wʊd hæv ˈɡɑːtən ðə prəˈmoʊʃən/",
+              "Habilidade ausente no presente explicando resultado passado"
+            ],
+            [
+              "Had I known earlier, I would be much calmer today.",
+              "/hæd aɪ noʊn ˈɜːrliər, aɪ wʊd bi mʌtʃ ˈkɑːmər təˈdeɪ/",
+              "Forma formal com inversão (omite \"if\" em contextos executivos)"
+            ],
+            [
+              "If they had invested back then, they wouldn't be struggling now.",
+              "/ɪf ðeɪ hæd ɪnˈvɛstɪd bæk ðɛn, ðeɪ ˈwʊdənt bi ˈstrʌɡlɪŋ naʊ/",
+              "Consequência contínua no presente (would + be + -ing)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: sempre verifique o advérbio de tempo na segunda parte da frase. Se houver \"now\", \"today\" ou \"still\", o resultado pertence ao presente e dispensa o \"have\"."
+        }
+      ]
+    },
+    {
+      "id": "l49-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "hindsight",
+          "ipa": "/ˈhaɪndsaɪt/",
+          "pt": "visão retrospectiva, \"depois que já aconteceu\""
+        },
+        {
+          "en": "turning point",
+          "ipa": "/ˈtɜːrnɪŋ pɔɪnt/",
+          "pt": "ponto de virada"
+        },
+        {
+          "en": "ripple effect",
+          "ipa": "/ˈrɪpəl ɪˈfɛkt/",
+          "pt": "efeito cascata, repercussão em cadeia"
+        },
+        {
+          "en": "long-term consequence",
+          "ipa": "/lɔːŋ tɜːrm ˈkɑːnsəkwɛns/",
+          "pt": "consequência de longo prazo"
+        },
+        {
+          "en": "missed opportunity",
+          "ipa": "/mɪst ˌɑːpərˈtuːnəti/",
+          "pt": "oportunidade perdida"
+        },
+        {
+          "en": "in retrospect",
+          "ipa": "/ɪn ˈrɛtrəspɛkt/",
+          "pt": "em retrospecto, olhando para trás"
+        },
+        {
+          "en": "otherwise",
+          "ipa": "/ˈʌðərwaɪz/",
+          "pt": "caso contrário, do contrário"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "hindsight (/ˈhaɪndsaɪt/) = visão retrospectiva, \"depois que já aconteceu\"",
+            "turning point (/ˈtɜːrnɪŋ pɔɪnt/) = ponto de virada",
+            "ripple effect (/ˈrɪpəl ɪˈfɛkt/) = efeito cascata, repercussão em cadeia",
+            "long-term consequence (/lɔːŋ tɜːrm ˈkɑːnsəkwɛns/) = consequência de longo prazo",
+            "missed opportunity (/mɪst ˌɑːpərˈtuːnəti/) = oportunidade perdida",
+            "in retrospect (/ɪn ˈrɛtrəspɛkt/) = em retrospecto, olhando para trás",
+            "otherwise (/ˈʌðərwaɪz/) = caso contrário, do contrário"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l49-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Carreira e mudança de país",
+          "en": "If I had accepted that role, I would live in Berlin now.",
+          "ipa": "/ɪf aɪ hæd əkˈsɛptɪd ðæt roʊl, aɪ wʊd lɪv ɪn bɜːrˈlɪn naʊ/",
+          "pt": "Se eu tivesse aceito aquela vaga, eu moraria em Berlim agora.",
+          "tokens": [
+            "If I had accepted",
+            "that role,",
+            "I would live",
+            "in Berlin",
+            "now."
+          ]
+        },
+        {
+          "context": "Reflexão sobre organização",
+          "en": "If we were more disciplined, we wouldn't have missed the deadline.",
+          "ipa": "/ɪf wi wɜːr mɔːr ˈdɪsəplɪnd, wi ˈwʊdənt hæv mɪst ðə ˈdɛdlaɪn/",
+          "pt": "Se fôssemos mais disciplinados, não teríamos perdido o prazo.",
+          "tokens": [
+            "If we were",
+            "more disciplined,",
+            "we wouldn't have missed",
+            "the deadline."
+          ]
+        },
+        {
+          "context": "Tom formal em reunião",
+          "en": "Had we spotted the bug earlier, the launch would be on track today.",
+          "ipa": "/hæd wi ˈspɑːɾɪd ðə bʌɡ ˈɜːrliər, ðə lɔːntʃ wʊd bi ɑːn træk təˈdeɪ/",
+          "pt": "Se tivéssemos identificado o erro antes, o lançamento estaria no prazo hoje.",
+          "tokens": [
+            "Had we spotted",
+            "the bug earlier,",
+            "the launch",
+            "would be on track",
+            "today."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l49-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Dois colegas refletem após o atraso de um projeto de software.",
+        "lines": [
+          {
+            "speaker": "Ana",
+            "en": "In retrospect, if we had run a pilot test, we wouldn't be fixing these issues now.",
+            "ipa": "/ɪn ˈrɛtrəspɛkt, ɪf wi hæd rʌn ə ˈpaɪlət tɛst, wi ˈwʊdənt bi ˈfɪksɪŋ ðiːz ˈɪʃuːz naʊ/",
+            "pt": "Em retrospecto, se tivéssemos feito um teste piloto, não estaríamos corrigindo esses problemas agora."
+          },
+          {
+            "speaker": "Mark",
+            "en": "True. Then again, if our team were larger, we would have had time to test properly.",
+            "ipa": "/truː. ðɛn əˈɡɛn, ɪf aʊər tiːm wɜːr ˈlɑːrdʒər, wi wʊd hæv hæd taɪm tə tɛst ˈprɑːpərli/",
+            "pt": "Verdade. Por outro lado, se nossa equipe fosse maior, teríamos tido tempo para testar direito."
+          },
+          {
+            "speaker": "Ana",
+            "en": "Fair point. At least we know what to change before the next release.",
+            "ipa": "/fɛr pɔɪnt. æt liːst wi noʊ wʌt tə tʃeɪndʒ bɪˈfɔːr ðə nɛkst rɪˈliːs/",
+            "pt": "Bom ponto. Pelo menos sabemos o que mudar antes da próxima versão."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l49-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Post-Mortems Sem Culpa no Ambiente Corporativo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em empresas de língua inglesa, especialmente no setor de tecnologia nos EUA e no Reino Unido, reuniões de revisão de falhas (chamadas de \"blameless post-mortems\") evitam apontar culpados individuais. Ao usar condicionais mistas nesses contextos, prefira sujeitos coletivos ou focados no processo (\"If the system had flagged this...\" em vez de \"If you hadn't forgotten...\"). Essa escolha mantém o tom construtivo e profissional sem soar acusatório."
+        }
+      ]
+    },
+    {
+      "id": "l49-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l49-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "hindsight",
+        "promptIpa": "/ˈhaɪndsaɪt/",
+        "options": [
+          "consequência de longo prazo",
+          "em retrospecto, olhando para trás",
+          "efeito cascata, repercussão em cadeia",
+          "visão retrospectiva, \"depois que já aconteceu\""
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “hindsight” (/ˈhaɪndsaɪt/) significa “visão retrospectiva, \"depois que já aconteceu\"”.",
+        "feedbackWrong": "A resposta correta é “visão retrospectiva, \"depois que já aconteceu\"”. Revise “hindsight” (/ˈhaɪndsaɪt/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l49-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l49-q2",
+        "mode": "choice",
+        "question": "Como dizer “ponto de virada” em inglês?",
+        "options": [
+          "missed opportunity",
+          "hindsight",
+          "turning point",
+          "ripple effect"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “turning point” (/ˈtɜːrnɪŋ pɔɪnt/) é a forma natural para “ponto de virada”.",
+        "feedbackWrong": "A forma correta é “turning point” (/ˈtɜːrnɪŋ pɔɪnt/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l49-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l49-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "If I had accepted that role, I would live in Berlin now.",
+        "promptIpa": "/ɪf aɪ hæd əkˈsɛptɪd ðæt roʊl, aɪ wʊd lɪv ɪn bɜːrˈlɪn naʊ/",
+        "options": [
+          "visão retrospectiva, \"depois que já aconteceu\"",
+          "Se fôssemos mais disciplinados, não teríamos perdido o prazo.",
+          "Se eu tivesse aceito aquela vaga, eu moraria em Berlim agora.",
+          "oportunidade perdida"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “If I had accepted that role, I would live in Berlin now.” — “Se eu tivesse aceito aquela vaga, eu moraria em Berlim agora.”.",
+        "feedbackWrong": "O áudio disse “If I had accepted that role, I would live in Berlin now.”, que significa “Se eu tivesse aceito aquela vaga, eu moraria em Berlim agora.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l49-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l49-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "If I had accepted that role, I would live in Berlin now.",
+        "promptIpa": "/ɪf aɪ hæd əkˈsɛptɪd ðæt roʊl, aɪ wʊd lɪv ɪn bɜːrˈlɪn naʊ/",
+        "promptPt": "Se eu tivesse aceito aquela vaga, eu moraria em Berlim agora.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "If I had accepted",
+          "that role,",
+          "I would live",
+          "in Berlin",
+          "now."
+        ],
+        "builderShuffled": [
+          "I would live",
+          "in Berlin",
+          "now.",
+          "If I had accepted",
+          "that role,"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “If I had accepted that role, I would live in Berlin now.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “If I had accepted that role, I would live in Berlin now.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l49-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "hindsight",
+          "ipa": "/ˈhaɪndsaɪt/",
+          "pt": "visão retrospectiva, \"depois que já aconteceu\""
+        },
+        {
+          "en": "turning point",
+          "ipa": "/ˈtɜːrnɪŋ pɔɪnt/",
+          "pt": "ponto de virada"
+        },
+        {
+          "en": "ripple effect",
+          "ipa": "/ˈrɪpəl ɪˈfɛkt/",
+          "pt": "efeito cascata, repercussão em cadeia"
+        },
+        {
+          "en": "long-term consequence",
+          "ipa": "/lɔːŋ tɜːrm ˈkɑːnsəkwɛns/",
+          "pt": "consequência de longo prazo"
+        },
+        {
+          "en": "missed opportunity",
+          "ipa": "/mɪst ˌɑːpərˈtuːnəti/",
+          "pt": "oportunidade perdida"
+        },
+        {
+          "en": "in retrospect",
+          "ipa": "/ɪn ˈrɛtrəspɛkt/",
+          "pt": "em retrospecto, olhando para trás"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Combinando Tempos nas Condicionais Mistas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Condicionais mistas juntam partes da segunda condicional (presente irreal) e da terceira condicional (passado irreal). O padrão mais útil para brasileiros é \"If + Past Perfect, would + verbo base\", que liga um fato que não aconteceu no passado a uma consequência visível agora. Diferente do português, onde muitas vezes usamos \"se eu tivesse..., eu teria...\" até para o presente, o inglês separa claramente o tempo da consequência usando \"would + infinitivo\" sem \"have\" quando o resultado é atual."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "If I had taken that job, I would live in London now.",
+              "/ɪf aɪ hæd ˈteɪkən ðæt dʒɑːb, aɪ wʊd lɪv ɪn ˈlʌndən naʊ/",
+              "Passado irreal com efeito no presente (eu moraria em Londres agora)"
+            ],
+            [
+              "If she hadn't missed the flight, she would be here.",
+              "/ɪf ʃi ˈhædənt mɪst ðə flaɪt, ʃi wʊd bi hɪr/",
+              "Ação passada que explica uma ausência atual"
+            ],
+            [
+              "If we were more organized, we wouldn't have missed the deadline.",
+              "/ɪf wi wɜːr mɔːr ˈɔːrɡənaɪzd, wi ˈwʊdənt hæv mɪst ðə ˈdɛdlaɪn/",
+              "Traço permanente no presente que causou um erro no passado"
+            ],
+            [
+              "If he spoke fluent French, he would have gotten the promotion.",
+              "/ɪf hi spoʊk ˈfluːənt frɛntʃ, hi wʊd hæv ˈɡɑːtən ðə prəˈmoʊʃən/",
+              "Habilidade ausente no presente explicando resultado passado"
+            ],
+            [
+              "Had I known earlier, I would be much calmer today.",
+              "/hæd aɪ noʊn ˈɜːrliər, aɪ wʊd bi mʌtʃ ˈkɑːmər təˈdeɪ/",
+              "Forma formal com inversão (omite \"if\" em contextos executivos)"
+            ],
+            [
+              "If they had invested back then, they wouldn't be struggling now.",
+              "/ɪf ðeɪ hæd ɪnˈvɛstɪd bæk ðɛn, ðeɪ ˈwʊdənt bi ˈstrʌɡlɪŋ naʊ/",
+              "Consequência contínua no presente (would + be + -ing)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: sempre verifique o advérbio de tempo na segunda parte da frase. Se houver \"now\", \"today\" ou \"still\", o resultado pertence ao presente e dispensa o \"have\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "hindsight (/ˈhaɪndsaɪt/) = visão retrospectiva, \"depois que já aconteceu\"",
+            "turning point (/ˈtɜːrnɪŋ pɔɪnt/) = ponto de virada",
+            "ripple effect (/ˈrɪpəl ɪˈfɛkt/) = efeito cascata, repercussão em cadeia",
+            "long-term consequence (/lɔːŋ tɜːrm ˈkɑːnsəkwɛns/) = consequência de longo prazo",
+            "missed opportunity (/mɪst ˌɑːpərˈtuːnəti/) = oportunidade perdida",
+            "in retrospect (/ɪn ˈrɛtrəspɛkt/) = em retrospecto, olhando para trás",
+            "otherwise (/ˈʌðərwaɪz/) = caso contrário, do contrário"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Post-Mortems Sem Culpa no Ambiente Corporativo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em empresas de língua inglesa, especialmente no setor de tecnologia nos EUA e no Reino Unido, reuniões de revisão de falhas (chamadas de \"blameless post-mortems\") evitam apontar culpados individuais. Ao usar condicionais mistas nesses contextos, prefira sujeitos coletivos ou focados no processo (\"If the system had flagged this...\" em vez de \"If you hadn't forgotten...\"). Essa escolha mantém o tom construtivo e profissional sem soar acusatório."
+        }
+      ]
+    }
+  ]
+}

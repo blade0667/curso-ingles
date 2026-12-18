@@ -1,0 +1,507 @@
+{
+  "id": 45,
+  "slug": "aula-45",
+  "moduleId": 8,
+  "moduleTitle": "Inglês Profissional, Reuniões e Negociação",
+  "cefr": "B2",
+  "title": "Apresentações, Dados e Gráficos com Confiança",
+  "summary": "Nesta aula, você vai aprender a conduzir apresentações em inglês, guiar a atenção da plateia entre slides e descrever tendências, números e gráficos com vocabulário preciso. Com esses conectores, seus dados contam uma história clara e convincente.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "peak",
+      "ipa": "/piːk/",
+      "pt": "atingir o ponto máximo, pico"
+    },
+    {
+      "en": "plummet",
+      "ipa": "/ˈplʌmɪt/",
+      "pt": "despencar, cair bruscamente"
+    },
+    {
+      "en": "fluctuate",
+      "ipa": "/ˈflʌktʃueɪt/",
+      "pt": "oscilar, variar"
+    },
+    {
+      "en": "steady",
+      "ipa": "/ˈstɛdi/",
+      "pt": "constante, estável"
+    },
+    {
+      "en": "breakdown",
+      "ipa": "/ˈbreɪkdaʊn/",
+      "pt": "detalhamento, divisão por categorias"
+    },
+    {
+      "en": "forecast",
+      "ipa": "/ˈfɔːrkæst/",
+      "pt": "previsão, projeção"
+    },
+    {
+      "en": "benchmark",
+      "ipa": "/ˈbɛntʃmɑːrk/",
+      "pt": "referência de comparação no mercado"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l45-abertura",
+      "kind": "abertura",
+      "title": "Aula 45: Apresentações, Dados e Gráficos com Confiança",
+      "lead": "Nesta aula, você vai aprender a conduzir apresentações em inglês, guiar a atenção da plateia entre slides e descrever tendências, números e gráficos com vocabulário preciso. Com esses conectores, seus dados contam uma história clara e convincente.",
+      "previewItems": [
+        {
+          "en": "peak",
+          "ipa": "/piːk/",
+          "pt": "atingir o ponto máximo, pico"
+        },
+        {
+          "en": "plummet",
+          "ipa": "/ˈplʌmɪt/",
+          "pt": "despencar, cair bruscamente"
+        },
+        {
+          "en": "fluctuate",
+          "ipa": "/ˈflʌktʃueɪt/",
+          "pt": "oscilar, variar"
+        },
+        {
+          "en": "steady",
+          "ipa": "/ˈstɛdi/",
+          "pt": "constante, estável"
+        },
+        {
+          "en": "breakdown",
+          "ipa": "/ˈbreɪkdaʊn/",
+          "pt": "detalhamento, divisão por categorias"
+        },
+        {
+          "en": "forecast",
+          "ipa": "/ˈfɔːrkæst/",
+          "pt": "previsão, projeção"
+        }
+      ]
+    },
+    {
+      "id": "l45-sec-1",
+      "kind": "tabela",
+      "title": "Sinalizando Slides e Descrevendo Tendências",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, guiar o público durante uma apresentação se chama \"signposting\" — usar frases curtas que anunciam o que vem a seguir. Ao comentar gráficos, combine um verbo de movimento (rose, fell, remained steady) com um advérbio de intensidade (sharply, slightly, steadily) e use as preposições corretas: \"by\" indica a diferença do aumento ou queda (rose by 15%), enquanto \"to\" indica o ponto final (rose to 40%)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Let's take a look at this chart",
+              "/lɛts teɪk ə lʊk æt ðɪs tʃɑːrt/",
+              "Vamos olhar para este gráfico (direcionar atenção)"
+            ],
+            [
+              "Moving on to the next slide",
+              "/ˈmuːvɪŋ ɑːn tuː ðə nɛkst slaɪd/",
+              "Passando para o próximo slide (transição)"
+            ],
+            [
+              "Sales rose sharply by 18%",
+              "/seɪlz roʊz ˈʃɑːrpli baɪ eɪˈtiːn pərˈsɛnt/",
+              "As vendas subiram fortemente em 18%"
+            ],
+            [
+              "Costs dropped slightly",
+              "/kɔːsts drɑːpt ˈslaɪtli/",
+              "Os custos caíram levemente"
+            ],
+            [
+              "Revenue remained steady",
+              "/ˈrɛvənuː rɪˈmeɪnd ˈstɛdi/",
+              "A receita permaneceu estável"
+            ],
+            [
+              "The key takeaway here is",
+              "/ðə kiː ˈteɪkəweɪ hɪr ɪz/",
+              "A principal conclusão aqui é"
+            ],
+            [
+              "I'd be happy to take questions",
+              "/aɪd biː ˈhæpi tuː teɪk ˈkwɛstʃənz/",
+              "Ficarei feliz em responder perguntas (abertura Q&A)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção aos números em inglês: o ponto separa decimais (\"three point five\" = 3.5) e a vírgula separa milhares (\"two thousand\" = 2,000) — exatamente o oposto do formato usado no Brasil."
+        }
+      ]
+    },
+    {
+      "id": "l45-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "peak",
+          "ipa": "/piːk/",
+          "pt": "atingir o ponto máximo, pico"
+        },
+        {
+          "en": "plummet",
+          "ipa": "/ˈplʌmɪt/",
+          "pt": "despencar, cair bruscamente"
+        },
+        {
+          "en": "fluctuate",
+          "ipa": "/ˈflʌktʃueɪt/",
+          "pt": "oscilar, variar"
+        },
+        {
+          "en": "steady",
+          "ipa": "/ˈstɛdi/",
+          "pt": "constante, estável"
+        },
+        {
+          "en": "breakdown",
+          "ipa": "/ˈbreɪkdaʊn/",
+          "pt": "detalhamento, divisão por categorias"
+        },
+        {
+          "en": "forecast",
+          "ipa": "/ˈfɔːrkæst/",
+          "pt": "previsão, projeção"
+        },
+        {
+          "en": "benchmark",
+          "ipa": "/ˈbɛntʃmɑːrk/",
+          "pt": "referência de comparação no mercado"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "peak (/piːk/) = atingir o ponto máximo, pico",
+            "plummet (/ˈplʌmɪt/) = despencar, cair bruscamente",
+            "fluctuate (/ˈflʌktʃueɪt/) = oscilar, variar",
+            "steady (/ˈstɛdi/) = constante, estável",
+            "breakdown (/ˈbreɪkdaʊn/) = detalhamento, divisão por categorias",
+            "forecast (/ˈfɔːrkæst/) = previsão, projeção",
+            "benchmark (/ˈbɛntʃmɑːrk/) = referência de comparação no mercado"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l45-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Apresentando resultados trimestrais",
+          "en": "As you can see, revenue rose sharply by 22%.",
+          "ipa": "/æz juː kæn siː ˈrɛvənuː roʊz ˈʃɑːrpli baɪ ˈtwɛnti tuː pərˈsɛnt/",
+          "pt": "Como vocês podem ver, a receita subiu fortemente em 22%.",
+          "tokens": [
+            "As you can see,",
+            "revenue",
+            "rose sharply",
+            "by 22%."
+          ]
+        },
+        {
+          "context": "Transição entre slides",
+          "en": "Moving on to the next slide, here is the regional breakdown.",
+          "ipa": "/ˈmuːvɪŋ ɑːn tuː ðə nɛkst slaɪd hɪr ɪz ðə ˈriːdʒənəl ˈbreɪkdaʊn/",
+          "pt": "Passando para o próximo slide, aqui está o detalhamento regional.",
+          "tokens": [
+            "Moving on to",
+            "the next slide,",
+            "here is",
+            "the regional",
+            "breakdown."
+          ]
+        },
+        {
+          "context": "Destacando a conclusão",
+          "en": "The key takeaway here is that customer retention remained steady.",
+          "ipa": "/ðə kiː ˈteɪkəweɪ hɪr ɪz ðæt ˈkʌstəmər rɪˈtɛnʃən rɪˈmeɪnd ˈstɛdi/",
+          "pt": "A principal conclusão aqui é que a retenção de clientes permaneceu estável.",
+          "tokens": [
+            "The key takeaway",
+            "here is that",
+            "customer retention",
+            "remained steady."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l45-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Trecho de uma apresentação de resultados para a diretoria.",
+        "lines": [
+          {
+            "speaker": "Juliana",
+            "en": "Let's take a look at this chart comparing Q2 and Q3.",
+            "ipa": "/lɛts teɪk ə lʊk æt ðɪs tʃɑːrt kəmˈpɛrɪŋ kjuː tuː ænd kjuː θriː/",
+            "pt": "Vamos olhar para este gráfico comparando o segundo e o terceiro trimestres."
+          },
+          {
+            "speaker": "Juliana",
+            "en": "Online sales peaked in August, while operating costs dropped slightly.",
+            "ipa": "/ˌɑːnˈlaɪn seɪlz piːkt ɪn ˈɔːɡəst waɪl ˈɑːpəreɪtɪŋ kɔːsts drɑːpt ˈslaɪtli/",
+            "pt": "As vendas online atingiram o pico em agosto, enquanto os custos operacionais caíram levemente."
+          },
+          {
+            "speaker": "Liam",
+            "en": "That's impressive. What is our forecast for the final quarter?",
+            "ipa": "/ðæts ɪmˈprɛsɪv wʌt ɪz ˈaʊər ˈfɔːrkæst fɔːr ðə ˈfaɪnəl ˈkwɔːrtər/",
+            "pt": "Isso é impressionante. Qual é a nossa projeção para o último trimestre?"
+          },
+          {
+            "speaker": "Juliana",
+            "en": "We expect steady growth of around 10%. I'd be happy to take more questions at the end.",
+            "ipa": "/wiː ɪkˈspɛkt ˈstɛdi ɡroʊθ ʌv əˈraʊnd tɛn pərˈsɛnt aɪd biː ˈhæpi tuː teɪk mɔːr ˈkwɛstʃənz æt ði ɛnd/",
+            "pt": "Esperamos um crescimento constante de cerca de 10%. Ficarei feliz em responder mais perguntas no final."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l45-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Regra do \"Bottom Line Up Front\" (BLUF)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em apresentações corporativas nos EUA e em multinacionais, executivos esperam ouvir a conclusão principal logo no início, antes dos detalhes metodológicos — estilo conhecido como BLUF (Bottom Line Up Front). Diferentemente do estilo acadêmico brasileiro, que constrói o contexto aos poucos até revelar o resultado no final, abrir o slide já destacando o impacto ou a recomendação prende a atenção da audiência."
+        }
+      ]
+    },
+    {
+      "id": "l45-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l45-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "peak",
+        "promptIpa": "/piːk/",
+        "options": [
+          "previsão, projeção",
+          "constante, estável",
+          "oscilar, variar",
+          "atingir o ponto máximo, pico"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “peak” (/piːk/) significa “atingir o ponto máximo, pico”.",
+        "feedbackWrong": "A resposta correta é “atingir o ponto máximo, pico”. Revise “peak” (/piːk/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l45-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l45-q2",
+        "mode": "choice",
+        "question": "Como dizer “despencar, cair bruscamente” em inglês?",
+        "options": [
+          "benchmark",
+          "fluctuate",
+          "plummet",
+          "breakdown"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “plummet” (/ˈplʌmɪt/) é a forma natural para “despencar, cair bruscamente”.",
+        "feedbackWrong": "A forma correta é “plummet” (/ˈplʌmɪt/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l45-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l45-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "As you can see, revenue rose sharply by 22%.",
+        "promptIpa": "/æz juː kæn siː ˈrɛvənuː roʊz ˈʃɑːrpli baɪ ˈtwɛnti tuː pərˈsɛnt/",
+        "options": [
+          "detalhamento, divisão por categorias",
+          "Passando para o próximo slide, aqui está o detalhamento regional.",
+          "Como vocês podem ver, a receita subiu fortemente em 22%.",
+          "despencar, cair bruscamente"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “As you can see, revenue rose sharply by 22%.” — “Como vocês podem ver, a receita subiu fortemente em 22%.”.",
+        "feedbackWrong": "O áudio disse “As you can see, revenue rose sharply by 22%.”, que significa “Como vocês podem ver, a receita subiu fortemente em 22%.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l45-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l45-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "As you can see, revenue rose sharply by 22%.",
+        "promptIpa": "/æz juː kæn siː ˈrɛvənuː roʊz ˈʃɑːrpli baɪ ˈtwɛnti tuː pərˈsɛnt/",
+        "promptPt": "Como vocês podem ver, a receita subiu fortemente em 22%.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "As you can see,",
+          "revenue",
+          "rose sharply",
+          "by 22%."
+        ],
+        "builderShuffled": [
+          "rose sharply",
+          "by 22%.",
+          "As you can see,",
+          "revenue"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “As you can see, revenue rose sharply by 22%.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “As you can see, revenue rose sharply by 22%.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l45-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "peak",
+          "ipa": "/piːk/",
+          "pt": "atingir o ponto máximo, pico"
+        },
+        {
+          "en": "plummet",
+          "ipa": "/ˈplʌmɪt/",
+          "pt": "despencar, cair bruscamente"
+        },
+        {
+          "en": "fluctuate",
+          "ipa": "/ˈflʌktʃueɪt/",
+          "pt": "oscilar, variar"
+        },
+        {
+          "en": "steady",
+          "ipa": "/ˈstɛdi/",
+          "pt": "constante, estável"
+        },
+        {
+          "en": "breakdown",
+          "ipa": "/ˈbreɪkdaʊn/",
+          "pt": "detalhamento, divisão por categorias"
+        },
+        {
+          "en": "forecast",
+          "ipa": "/ˈfɔːrkæst/",
+          "pt": "previsão, projeção"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Sinalizando Slides e Descrevendo Tendências",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, guiar o público durante uma apresentação se chama \"signposting\" — usar frases curtas que anunciam o que vem a seguir. Ao comentar gráficos, combine um verbo de movimento (rose, fell, remained steady) com um advérbio de intensidade (sharply, slightly, steadily) e use as preposições corretas: \"by\" indica a diferença do aumento ou queda (rose by 15%), enquanto \"to\" indica o ponto final (rose to 40%)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Let's take a look at this chart",
+              "/lɛts teɪk ə lʊk æt ðɪs tʃɑːrt/",
+              "Vamos olhar para este gráfico (direcionar atenção)"
+            ],
+            [
+              "Moving on to the next slide",
+              "/ˈmuːvɪŋ ɑːn tuː ðə nɛkst slaɪd/",
+              "Passando para o próximo slide (transição)"
+            ],
+            [
+              "Sales rose sharply by 18%",
+              "/seɪlz roʊz ˈʃɑːrpli baɪ eɪˈtiːn pərˈsɛnt/",
+              "As vendas subiram fortemente em 18%"
+            ],
+            [
+              "Costs dropped slightly",
+              "/kɔːsts drɑːpt ˈslaɪtli/",
+              "Os custos caíram levemente"
+            ],
+            [
+              "Revenue remained steady",
+              "/ˈrɛvənuː rɪˈmeɪnd ˈstɛdi/",
+              "A receita permaneceu estável"
+            ],
+            [
+              "The key takeaway here is",
+              "/ðə kiː ˈteɪkəweɪ hɪr ɪz/",
+              "A principal conclusão aqui é"
+            ],
+            [
+              "I'd be happy to take questions",
+              "/aɪd biː ˈhæpi tuː teɪk ˈkwɛstʃənz/",
+              "Ficarei feliz em responder perguntas (abertura Q&A)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção aos números em inglês: o ponto separa decimais (\"three point five\" = 3.5) e a vírgula separa milhares (\"two thousand\" = 2,000) — exatamente o oposto do formato usado no Brasil."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "peak (/piːk/) = atingir o ponto máximo, pico",
+            "plummet (/ˈplʌmɪt/) = despencar, cair bruscamente",
+            "fluctuate (/ˈflʌktʃueɪt/) = oscilar, variar",
+            "steady (/ˈstɛdi/) = constante, estável",
+            "breakdown (/ˈbreɪkdaʊn/) = detalhamento, divisão por categorias",
+            "forecast (/ˈfɔːrkæst/) = previsão, projeção",
+            "benchmark (/ˈbɛntʃmɑːrk/) = referência de comparação no mercado"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Regra do \"Bottom Line Up Front\" (BLUF)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em apresentações corporativas nos EUA e em multinacionais, executivos esperam ouvir a conclusão principal logo no início, antes dos detalhes metodológicos — estilo conhecido como BLUF (Bottom Line Up Front). Diferentemente do estilo acadêmico brasileiro, que constrói o contexto aos poucos até revelar o resultado no final, abrir o slide já destacando o impacto ou a recomendação prende a atenção da audiência."
+        }
+      ]
+    }
+  ]
+}

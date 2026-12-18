@@ -1,0 +1,511 @@
+{
+  "id": 9,
+  "slug": "aula-09",
+  "moduleId": 2,
+  "moduleTitle": "Rotina, Presente Simples e Vida Cotidiana",
+  "cefr": "A1",
+  "title": "Advérbios de Frequência e Expressões de Tempo",
+  "summary": "Falar de rotina fica muito mais rico quando você consegue dizer com que frequência faz algo — sempre, quase nunca, duas vezes por semana ou todo domingo. Nesta aula, você aprende onde encaixar cada palavra na frase sem errar a ordem.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "every day",
+      "ipa": "/ˈevri deɪ/",
+      "pt": "todos os dias"
+    },
+    {
+      "en": "once a month",
+      "ipa": "/wʌns ə mʌnθ/",
+      "pt": "uma vez por mês"
+    },
+    {
+      "en": "twice a week",
+      "ipa": "/twaɪs ə wiːk/",
+      "pt": "duas vezes por semana"
+    },
+    {
+      "en": "on weekdays",
+      "ipa": "/ɑːn ˈwiːkdeɪz/",
+      "pt": "em dias úteis"
+    },
+    {
+      "en": "early",
+      "ipa": "/ˈɜːrli/",
+      "pt": "cedo"
+    },
+    {
+      "en": "late",
+      "ipa": "/leɪt/",
+      "pt": "tarde / atrasado"
+    },
+    {
+      "en": "on time",
+      "ipa": "/ɑːn taɪm/",
+      "pt": "pontualmente / na hora certa"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l09-abertura",
+      "kind": "abertura",
+      "title": "Aula 09: Advérbios de Frequência e Expressões de Tempo",
+      "lead": "Falar de rotina fica muito mais rico quando você consegue dizer com que frequência faz algo — sempre, quase nunca, duas vezes por semana ou todo domingo. Nesta aula, você aprende onde encaixar cada palavra na frase sem errar a ordem.",
+      "previewItems": [
+        {
+          "en": "every day",
+          "ipa": "/ˈevri deɪ/",
+          "pt": "todos os dias"
+        },
+        {
+          "en": "once a month",
+          "ipa": "/wʌns ə mʌnθ/",
+          "pt": "uma vez por mês"
+        },
+        {
+          "en": "twice a week",
+          "ipa": "/twaɪs ə wiːk/",
+          "pt": "duas vezes por semana"
+        },
+        {
+          "en": "on weekdays",
+          "ipa": "/ɑːn ˈwiːkdeɪz/",
+          "pt": "em dias úteis"
+        },
+        {
+          "en": "early",
+          "ipa": "/ˈɜːrli/",
+          "pt": "cedo"
+        },
+        {
+          "en": "late",
+          "ipa": "/leɪt/",
+          "pt": "tarde / atrasado"
+        }
+      ]
+    },
+    {
+      "id": "l09-sec-1",
+      "kind": "tabela",
+      "title": "Escala de Frequência e Posição na Frase",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os advérbios de frequência (always, usually, often, sometimes, rarely, never) têm um lugar bem definido: eles vêm ANTES do verbo principal (\"I always drink water\"), mas DEPOIS do verbo \"to be\" (\"She is always on time\"). Já expressões maiores como \"every day\" ou \"twice a week\" ficam no final da frase."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "always (100%)",
+              "/ˈɔːlweɪz/",
+              "sempre — algo que acontece todas as vezes"
+            ],
+            [
+              "usually (80%)",
+              "/ˈjuːʒuəli/",
+              "geralmente / normalmente — seu padrão habitual"
+            ],
+            [
+              "often (60%)",
+              "/ˈɔːfən/",
+              "frequentemente / muitas vezes — bem regular"
+            ],
+            [
+              "sometimes (40%)",
+              "/ˈsʌmtaɪmz/",
+              "às vezes — também pode vir no início da frase"
+            ],
+            [
+              "rarely / hardly ever (10%)",
+              "/ˈrerli/ /ˈhɑːrdli ˈevər/",
+              "raramente / quase nunca — baixa frequência"
+            ],
+            [
+              "never (0%)",
+              "/ˈnevər/",
+              "nunca — usado com verbo na afirmativa (\"I never smoke\")"
+            ],
+            [
+              "twice a week",
+              "/twaɪs ə wiːk/",
+              "duas vezes por semana — vai no final da frase"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção com \"never\": em inglês não fazemos dupla negativa. Dizemos \"I never eat fast food\", e nunca \"I don't never eat fast food\". Com dias da semana, use a preposição \"on\" (\"on Mondays\", \"on weekends\")."
+        }
+      ]
+    },
+    {
+      "id": "l09-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "every day",
+          "ipa": "/ˈevri deɪ/",
+          "pt": "todos os dias"
+        },
+        {
+          "en": "once a month",
+          "ipa": "/wʌns ə mʌnθ/",
+          "pt": "uma vez por mês"
+        },
+        {
+          "en": "twice a week",
+          "ipa": "/twaɪs ə wiːk/",
+          "pt": "duas vezes por semana"
+        },
+        {
+          "en": "on weekdays",
+          "ipa": "/ɑːn ˈwiːkdeɪz/",
+          "pt": "em dias úteis"
+        },
+        {
+          "en": "early",
+          "ipa": "/ˈɜːrli/",
+          "pt": "cedo"
+        },
+        {
+          "en": "late",
+          "ipa": "/leɪt/",
+          "pt": "tarde / atrasado"
+        },
+        {
+          "en": "on time",
+          "ipa": "/ɑːn taɪm/",
+          "pt": "pontualmente / na hora certa"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "every day (/ˈevri deɪ/) = todos os dias",
+            "once a month (/wʌns ə mʌnθ/) = uma vez por mês",
+            "twice a week (/twaɪs ə wiːk/) = duas vezes por semana",
+            "on weekdays (/ɑːn ˈwiːkdeɪz/) = em dias úteis",
+            "early (/ˈɜːrli/) = cedo",
+            "late (/leɪt/) = tarde / atrasado",
+            "on time (/ɑːn taɪm/) = pontualmente / na hora certa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l09-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Falando sobre pontualidade",
+          "en": "She is always on time for our meetings.",
+          "ipa": "/ʃiː ɪz ˈɔːlweɪz ɑːn taɪm fɔːr aʊər ˈmiːtɪŋz/",
+          "pt": "Ela é sempre pontual para as nossas reuniões.",
+          "tokens": [
+            "She is",
+            "always",
+            "on time",
+            "for",
+            "our meetings."
+          ]
+        },
+        {
+          "context": "Sobre hábitos de exercício",
+          "en": "I usually go running twice a week.",
+          "ipa": "/aɪ ˈjuːʒuəli ɡoʊ ˈrʌnɪŋ twaɪs ə wiːk/",
+          "pt": "Eu geralmente vou correr duas vezes por semana.",
+          "tokens": [
+            "I usually",
+            "go running",
+            "twice",
+            "a",
+            "week."
+          ]
+        },
+        {
+          "context": "Falando de alimentação",
+          "en": "We rarely eat fast food on weekdays.",
+          "ipa": "/wiː ˈrerli iːt fæst fuːd ɑːn ˈwiːkdeɪz/",
+          "pt": "Nós raramente comemos fast food em dias úteis.",
+          "tokens": [
+            "We rarely",
+            "eat",
+            "fast food",
+            "on",
+            "weekdays."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l09-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Conversando sobre hábitos saudáveis",
+        "lines": [
+          {
+            "speaker": "Daniel",
+            "en": "How often do you cook at home during the week?",
+            "ipa": "/haʊ ˈɔːfən duː juː kʊk æt hoʊm ˈdʊrɪŋ ðə wiːk/",
+            "pt": "Com que frequência você cozinha em casa durante a semana?"
+          },
+          {
+            "speaker": "Julia",
+            "en": "I almost always cook on weekdays, and sometimes on Sundays.",
+            "ipa": "/aɪ ˈɔːlmoʊst ˈɔːlweɪz kʊk ɑːn ˈwiːkdeɪz ænd ˈsʌmtaɪmz ɑːn ˈsʌndeɪz/",
+            "pt": "Eu quase sempre cozinho nos dias úteis e às vezes aos domingos."
+          },
+          {
+            "speaker": "Daniel",
+            "en": "Do you ever order pizza late at night?",
+            "ipa": "/duː juː ˈevər ˈɔːrdər ˈpiːtsə leɪt æt naɪt/",
+            "pt": "Você alguma vez pede pizza tarde da noite?"
+          },
+          {
+            "speaker": "Julia",
+            "en": "Hardly ever! Maybe once a month on a Friday.",
+            "ipa": "/ˈhɑːrdli ˈevər ˈmeɪbi wʌns ə mʌnθ ɑːn ə ˈfraɪdeɪ/",
+            "pt": "Quase nunca! Talvez uma vez por mês numa sexta-feira."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l09-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Pontualidade e a Diferença Entre \"On Time\" e \"In Time\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na cultura profissional anglo-saxã, chegar 5 minutos antes é visto como padrão, e atrasos mesmo curtos costumam exigir um aviso prévio (\"Running five minutes late!\"). Na língua, \"on time\" significa exatamente no horário marcado (\"The train left on time\"), enquanto \"in time\" significa a tempo de não perder algo (\"We arrived in time for the movie\")."
+        }
+      ]
+    },
+    {
+      "id": "l09-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l09-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "every day",
+        "promptIpa": "/ˈevri deɪ/",
+        "options": [
+          "tarde / atrasado",
+          "em dias úteis",
+          "uma vez por mês",
+          "todos os dias"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “every day” (/ˈevri deɪ/) significa “todos os dias”.",
+        "feedbackWrong": "A resposta correta é “todos os dias”. Revise “every day” (/ˈevri deɪ/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l09-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l09-q2",
+        "mode": "choice",
+        "question": "Como dizer “uma vez por mês” em inglês?",
+        "options": [
+          "once a month",
+          "on weekdays",
+          "early",
+          "on time"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “once a month” (/wʌns ə mʌnθ/) é a forma natural para “uma vez por mês”.",
+        "feedbackWrong": "A forma correta é “once a month” (/wʌns ə mʌnθ/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l09-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l09-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "She is always on time for our meetings.",
+        "promptIpa": "/ʃiː ɪz ˈɔːlweɪz ɑːn taɪm fɔːr aʊər ˈmiːtɪŋz/",
+        "options": [
+          "cedo",
+          "Ela é sempre pontual para as nossas reuniões.",
+          "pontualmente / na hora certa",
+          "duas vezes por semana"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “She is always on time for our meetings.” — “Ela é sempre pontual para as nossas reuniões.”.",
+        "feedbackWrong": "O áudio disse “She is always on time for our meetings.”, que significa “Ela é sempre pontual para as nossas reuniões.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l09-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l09-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "She is always on time for our meetings.",
+        "promptIpa": "/ʃiː ɪz ˈɔːlweɪz ɑːn taɪm fɔːr aʊər ˈmiːtɪŋz/",
+        "promptPt": "Ela é sempre pontual para as nossas reuniões.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "She is",
+          "always",
+          "on time",
+          "for",
+          "our meetings."
+        ],
+        "builderShuffled": [
+          "on time",
+          "for",
+          "our meetings.",
+          "She is",
+          "always"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “She is always on time for our meetings.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “She is always on time for our meetings.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l09-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "every day",
+          "ipa": "/ˈevri deɪ/",
+          "pt": "todos os dias"
+        },
+        {
+          "en": "once a month",
+          "ipa": "/wʌns ə mʌnθ/",
+          "pt": "uma vez por mês"
+        },
+        {
+          "en": "twice a week",
+          "ipa": "/twaɪs ə wiːk/",
+          "pt": "duas vezes por semana"
+        },
+        {
+          "en": "on weekdays",
+          "ipa": "/ɑːn ˈwiːkdeɪz/",
+          "pt": "em dias úteis"
+        },
+        {
+          "en": "early",
+          "ipa": "/ˈɜːrli/",
+          "pt": "cedo"
+        },
+        {
+          "en": "late",
+          "ipa": "/leɪt/",
+          "pt": "tarde / atrasado"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Escala de Frequência e Posição na Frase",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os advérbios de frequência (always, usually, often, sometimes, rarely, never) têm um lugar bem definido: eles vêm ANTES do verbo principal (\"I always drink water\"), mas DEPOIS do verbo \"to be\" (\"She is always on time\"). Já expressões maiores como \"every day\" ou \"twice a week\" ficam no final da frase."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "always (100%)",
+              "/ˈɔːlweɪz/",
+              "sempre — algo que acontece todas as vezes"
+            ],
+            [
+              "usually (80%)",
+              "/ˈjuːʒuəli/",
+              "geralmente / normalmente — seu padrão habitual"
+            ],
+            [
+              "often (60%)",
+              "/ˈɔːfən/",
+              "frequentemente / muitas vezes — bem regular"
+            ],
+            [
+              "sometimes (40%)",
+              "/ˈsʌmtaɪmz/",
+              "às vezes — também pode vir no início da frase"
+            ],
+            [
+              "rarely / hardly ever (10%)",
+              "/ˈrerli/ /ˈhɑːrdli ˈevər/",
+              "raramente / quase nunca — baixa frequência"
+            ],
+            [
+              "never (0%)",
+              "/ˈnevər/",
+              "nunca — usado com verbo na afirmativa (\"I never smoke\")"
+            ],
+            [
+              "twice a week",
+              "/twaɪs ə wiːk/",
+              "duas vezes por semana — vai no final da frase"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção com \"never\": em inglês não fazemos dupla negativa. Dizemos \"I never eat fast food\", e nunca \"I don't never eat fast food\". Com dias da semana, use a preposição \"on\" (\"on Mondays\", \"on weekends\")."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "every day (/ˈevri deɪ/) = todos os dias",
+            "once a month (/wʌns ə mʌnθ/) = uma vez por mês",
+            "twice a week (/twaɪs ə wiːk/) = duas vezes por semana",
+            "on weekdays (/ɑːn ˈwiːkdeɪz/) = em dias úteis",
+            "early (/ˈɜːrli/) = cedo",
+            "late (/leɪt/) = tarde / atrasado",
+            "on time (/ɑːn taɪm/) = pontualmente / na hora certa"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Pontualidade e a Diferença Entre \"On Time\" e \"In Time\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na cultura profissional anglo-saxã, chegar 5 minutos antes é visto como padrão, e atrasos mesmo curtos costumam exigir um aviso prévio (\"Running five minutes late!\"). Na língua, \"on time\" significa exatamente no horário marcado (\"The train left on time\"), enquanto \"in time\" significa a tempo de não perder algo (\"We arrived in time for the movie\")."
+        }
+      ]
+    }
+  ]
+}

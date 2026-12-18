@@ -1,0 +1,511 @@
+{
+  "id": 3,
+  "slug": "aula-03",
+  "moduleId": 1,
+  "moduleTitle": "Sons do Inglês, Cumprimentos e Sobrevivência",
+  "cefr": "A1",
+  "title": "Artigos (A, An, The) e Plurais no Dia a Dia",
+  "summary": "Os artigos ajudam a deixar claro se você está falando de algo específico ou de qualquer item de um grupo. Nesta aula, você vai aprender quando escolher \"a\", \"an\" ou \"the\" e como formar os plurais mais comuns sem tropeçar.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "umbrella",
+      "ipa": "/ʌmˈbrelə/",
+      "pt": "guarda-chuva"
+    },
+    {
+      "en": "hour",
+      "ipa": "/ˈaʊər/",
+      "pt": "hora"
+    },
+    {
+      "en": "wallet",
+      "ipa": "/ˈwɑːlɪt/",
+      "pt": "carteira"
+    },
+    {
+      "en": "backpack",
+      "ipa": "/ˈbækpæk/",
+      "pt": "mochila"
+    },
+    {
+      "en": "keys",
+      "ipa": "/kiːz/",
+      "pt": "chaves"
+    },
+    {
+      "en": "children",
+      "ipa": "/ˈtʃɪldrən/",
+      "pt": "crianças"
+    },
+    {
+      "en": "people",
+      "ipa": "/ˈpiːpl/",
+      "pt": "pessoas"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l03-abertura",
+      "kind": "abertura",
+      "title": "Aula 03: Artigos (A, An, The) e Plurais no Dia a Dia",
+      "lead": "Os artigos ajudam a deixar claro se você está falando de algo específico ou de qualquer item de um grupo. Nesta aula, você vai aprender quando escolher \"a\", \"an\" ou \"the\" e como formar os plurais mais comuns sem tropeçar.",
+      "previewItems": [
+        {
+          "en": "umbrella",
+          "ipa": "/ʌmˈbrelə/",
+          "pt": "guarda-chuva"
+        },
+        {
+          "en": "hour",
+          "ipa": "/ˈaʊər/",
+          "pt": "hora"
+        },
+        {
+          "en": "wallet",
+          "ipa": "/ˈwɑːlɪt/",
+          "pt": "carteira"
+        },
+        {
+          "en": "backpack",
+          "ipa": "/ˈbækpæk/",
+          "pt": "mochila"
+        },
+        {
+          "en": "keys",
+          "ipa": "/kiːz/",
+          "pt": "chaves"
+        },
+        {
+          "en": "children",
+          "ipa": "/ˈtʃɪldrən/",
+          "pt": "crianças"
+        }
+      ]
+    },
+    {
+      "id": "l03-sec-1",
+      "kind": "tabela",
+      "title": "Artigos Definido e Indefinidos + Plurais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, os artigos não mudam conforme gênero (masculino/feminino) nem número. A escolha entre \"a\" e \"an\" depende do som inicial da palavra seguinte, e não da letra escrita: usamos \"a\" antes de som de consoante e \"an\" antes de som de vogal."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "a book / a university",
+              "/ə bʊk/ /ə ˌjuːnɪˈvɜːrsəti/",
+              "um livro / uma universidade — som de consoante (university começa com som de Y)"
+            ],
+            [
+              "an apple / an hour",
+              "/ən ˈæpl/ /ən ˈaʊər/",
+              "uma maçã / uma hora — som de vogal (o H de hour é mudo)"
+            ],
+            [
+              "the key / the keys",
+              "/ðə kiː/ /ðə kiːz/",
+              "a chave / as chaves — item específico que ambos conhecem"
+            ],
+            [
+              "cup -> cups",
+              "/kʌp/ /kʌps/",
+              "xícara -> xícaras — plural regular com -s"
+            ],
+            [
+              "box -> boxes",
+              "/bɑːks/ /ˈbɑːksɪz/",
+              "caixa -> caixas — palavras em s, x, ch, sh ganham -es"
+            ],
+            [
+              "city -> cities",
+              "/ˈsɪti/ /ˈsɪtiz/",
+              "cidade -> cidades — consoante + y vira -ies"
+            ],
+            [
+              "person -> people",
+              "/ˈpɜːrsən/ /ˈpiːpl/",
+              "pessoa -> pessoas — plural irregular muito usado no cotidiano"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fique atento aos plurais irregulares mais frequentes: child vira children, man vira men, woman vira women e tooth vira teeth. Além disso, em inglês não usamos \"the\" antes de nomes próprios de pessoas nem ao falar de coisas em geral no plural (dizemos \"I like dogs\", e não \"I like the dogs\")."
+        }
+      ]
+    },
+    {
+      "id": "l03-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "umbrella",
+          "ipa": "/ʌmˈbrelə/",
+          "pt": "guarda-chuva"
+        },
+        {
+          "en": "hour",
+          "ipa": "/ˈaʊər/",
+          "pt": "hora"
+        },
+        {
+          "en": "wallet",
+          "ipa": "/ˈwɑːlɪt/",
+          "pt": "carteira"
+        },
+        {
+          "en": "backpack",
+          "ipa": "/ˈbækpæk/",
+          "pt": "mochila"
+        },
+        {
+          "en": "keys",
+          "ipa": "/kiːz/",
+          "pt": "chaves"
+        },
+        {
+          "en": "children",
+          "ipa": "/ˈtʃɪldrən/",
+          "pt": "crianças"
+        },
+        {
+          "en": "people",
+          "ipa": "/ˈpiːpl/",
+          "pt": "pessoas"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "umbrella (/ʌmˈbrelə/) = guarda-chuva",
+            "hour (/ˈaʊər/) = hora",
+            "wallet (/ˈwɑːlɪt/) = carteira",
+            "backpack (/ˈbækpæk/) = mochila",
+            "keys (/kiːz/) = chaves",
+            "children (/ˈtʃɪldrən/) = crianças",
+            "people (/ˈpiːpl/) = pessoas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l03-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Saindo de casa em dia nublado",
+          "en": "Take an umbrella because the sky is dark.",
+          "ipa": "/teɪk ən ʌmˈbrelə bɪˈkɔːz ðə skaɪ ɪz dɑːrk/",
+          "pt": "Leve um guarda-chuva porque o céu está escuro.",
+          "tokens": [
+            "Take",
+            "an umbrella",
+            "because",
+            "the sky",
+            "is dark."
+          ]
+        },
+        {
+          "context": "No aeroporto esperando o embarque",
+          "en": "The flight leaves in about an hour.",
+          "ipa": "/ðə flaɪt liːvz ɪn əˈbaʊt ən ˈaʊər/",
+          "pt": "O voo parte em cerca de uma hora.",
+          "tokens": [
+            "The flight",
+            "leaves",
+            "in",
+            "about",
+            "an hour."
+          ]
+        },
+        {
+          "context": "Organizando a sala de aula",
+          "en": "There are ten people and two boxes here.",
+          "ipa": "/ðer ɑːr ten ˈpiːpl ænd tuː ˈbɑːksɪz hɪr/",
+          "pt": "Há dez pessoas e duas caixas aqui.",
+          "tokens": [
+            "There are",
+            "ten people",
+            "and",
+            "two boxes",
+            "here."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l03-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Procurando coisas antes de sair",
+        "lines": [
+          {
+            "speaker": "Maya",
+            "en": "Did you see my wallet and the house keys?",
+            "ipa": "/dɪd juː siː maɪ ˈwɑːlɪt ænd ðə haʊs kiːz/",
+            "pt": "Você viu minha carteira e as chaves de casa?"
+          },
+          {
+            "speaker": "Leo",
+            "en": "The keys are on the table next to your backpack.",
+            "ipa": "/ðə kiːz ɑːr ɑːn ðə ˈteɪbl nekst tə jʊr ˈbækpæk/",
+            "pt": "As chaves estão na mesa ao lado da sua mochila."
+          },
+          {
+            "speaker": "Maya",
+            "en": "Thanks! Do we have an umbrella in the car?",
+            "ipa": "/θæŋks duː wiː hæv ən ʌmˈbrelə ɪn ðə kɑːr/",
+            "pt": "Obrigada! Nós temos um guarda-chuva no carro?"
+          },
+          {
+            "speaker": "Leo",
+            "en": "Yes, there are two umbrellas in the trunk.",
+            "ipa": "/jes ðer ɑːr tuː ʌmˈbreləz ɪn ðə trʌŋk/",
+            "pt": "Sim, há dois guarda-chuvas no porta-malas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l03-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Pronúncia de \"The\" Muda com o Som Seguinte",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Você já notou que às vezes \"the\" soa como /ðə/ e outras vezes como /ðiː/? Antes de sons de consoante, os nativos dizem /ðə/ (como em \"the car\"), mas antes de sons de vogal eles mudam para /ðiː/ (como em \"the airport\" ou \"the office\") para facilitar a ligação entre as palavras."
+        }
+      ]
+    },
+    {
+      "id": "l03-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l03-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "umbrella",
+        "promptIpa": "/ʌmˈbrelə/",
+        "options": [
+          "hora",
+          "mochila",
+          "guarda-chuva",
+          "pessoas"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! “umbrella” (/ʌmˈbrelə/) significa “guarda-chuva”.",
+        "feedbackWrong": "A resposta correta é “guarda-chuva”. Revise “umbrella” (/ʌmˈbrelə/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l03-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l03-q2",
+        "mode": "choice",
+        "question": "Como dizer “hora” em inglês?",
+        "options": [
+          "hour",
+          "umbrella",
+          "keys",
+          "wallet"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “hour” (/ˈaʊər/) é a forma natural para “hora”.",
+        "feedbackWrong": "A forma correta é “hour” (/ˈaʊər/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l03-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l03-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "Take an umbrella because the sky is dark.",
+        "promptIpa": "/teɪk ən ʌmˈbrelə bɪˈkɔːz ðə skaɪ ɪz dɑːrk/",
+        "options": [
+          "pessoas",
+          "chaves",
+          "guarda-chuva",
+          "Leve um guarda-chuva porque o céu está escuro."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “Take an umbrella because the sky is dark.” — “Leve um guarda-chuva porque o céu está escuro.”.",
+        "feedbackWrong": "O áudio disse “Take an umbrella because the sky is dark.”, que significa “Leve um guarda-chuva porque o céu está escuro.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l03-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l03-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "Take an umbrella because the sky is dark.",
+        "promptIpa": "/teɪk ən ʌmˈbrelə bɪˈkɔːz ðə skaɪ ɪz dɑːrk/",
+        "promptPt": "Leve um guarda-chuva porque o céu está escuro.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "Take",
+          "an umbrella",
+          "because",
+          "the sky",
+          "is dark."
+        ],
+        "builderShuffled": [
+          "an umbrella",
+          "the sky",
+          "Take",
+          "because",
+          "is dark."
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “Take an umbrella because the sky is dark.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “Take an umbrella because the sky is dark.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l03-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "umbrella",
+          "ipa": "/ʌmˈbrelə/",
+          "pt": "guarda-chuva"
+        },
+        {
+          "en": "hour",
+          "ipa": "/ˈaʊər/",
+          "pt": "hora"
+        },
+        {
+          "en": "wallet",
+          "ipa": "/ˈwɑːlɪt/",
+          "pt": "carteira"
+        },
+        {
+          "en": "backpack",
+          "ipa": "/ˈbækpæk/",
+          "pt": "mochila"
+        },
+        {
+          "en": "keys",
+          "ipa": "/kiːz/",
+          "pt": "chaves"
+        },
+        {
+          "en": "children",
+          "ipa": "/ˈtʃɪldrən/",
+          "pt": "crianças"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Artigos Definido e Indefinidos + Plurais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, os artigos não mudam conforme gênero (masculino/feminino) nem número. A escolha entre \"a\" e \"an\" depende do som inicial da palavra seguinte, e não da letra escrita: usamos \"a\" antes de som de consoante e \"an\" antes de som de vogal."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "a book / a university",
+              "/ə bʊk/ /ə ˌjuːnɪˈvɜːrsəti/",
+              "um livro / uma universidade — som de consoante (university começa com som de Y)"
+            ],
+            [
+              "an apple / an hour",
+              "/ən ˈæpl/ /ən ˈaʊər/",
+              "uma maçã / uma hora — som de vogal (o H de hour é mudo)"
+            ],
+            [
+              "the key / the keys",
+              "/ðə kiː/ /ðə kiːz/",
+              "a chave / as chaves — item específico que ambos conhecem"
+            ],
+            [
+              "cup -> cups",
+              "/kʌp/ /kʌps/",
+              "xícara -> xícaras — plural regular com -s"
+            ],
+            [
+              "box -> boxes",
+              "/bɑːks/ /ˈbɑːksɪz/",
+              "caixa -> caixas — palavras em s, x, ch, sh ganham -es"
+            ],
+            [
+              "city -> cities",
+              "/ˈsɪti/ /ˈsɪtiz/",
+              "cidade -> cidades — consoante + y vira -ies"
+            ],
+            [
+              "person -> people",
+              "/ˈpɜːrsən/ /ˈpiːpl/",
+              "pessoa -> pessoas — plural irregular muito usado no cotidiano"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fique atento aos plurais irregulares mais frequentes: child vira children, man vira men, woman vira women e tooth vira teeth. Além disso, em inglês não usamos \"the\" antes de nomes próprios de pessoas nem ao falar de coisas em geral no plural (dizemos \"I like dogs\", e não \"I like the dogs\")."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "umbrella (/ʌmˈbrelə/) = guarda-chuva",
+            "hour (/ˈaʊər/) = hora",
+            "wallet (/ˈwɑːlɪt/) = carteira",
+            "backpack (/ˈbækpæk/) = mochila",
+            "keys (/kiːz/) = chaves",
+            "children (/ˈtʃɪldrən/) = crianças",
+            "people (/ˈpiːpl/) = pessoas"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Pronúncia de \"The\" Muda com o Som Seguinte",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Você já notou que às vezes \"the\" soa como /ðə/ e outras vezes como /ðiː/? Antes de sons de consoante, os nativos dizem /ðə/ (como em \"the car\"), mas antes de sons de vogal eles mudam para /ðiː/ (como em \"the airport\" ou \"the office\") para facilitar a ligação entre as palavras."
+        }
+      ]
+    }
+  ]
+}

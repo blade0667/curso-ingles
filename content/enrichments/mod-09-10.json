@@ -1,0 +1,778 @@
+{
+  "49": {
+    "examples": [
+      {
+        "context": "Carreira e mudança de país",
+        "en": "If I had accepted that role, I would live in Berlin now.",
+        "ipa": "/ɪf aɪ hæd əkˈsɛptɪd ðæt roʊl, aɪ wʊd lɪv ɪn bɜːrˈlɪn naʊ/",
+        "pt": "Se eu tivesse aceito aquela vaga, eu moraria em Berlim agora.",
+        "tokens": [
+          "If I had accepted",
+          "that role,",
+          "I would live",
+          "in Berlin",
+          "now."
+        ]
+      },
+      {
+        "context": "Reflexão sobre organização",
+        "en": "If we were more disciplined, we wouldn't have missed the deadline.",
+        "ipa": "/ɪf wi wɜːr mɔːr ˈdɪsəplɪnd, wi ˈwʊdənt hæv mɪst ðə ˈdɛdlaɪn/",
+        "pt": "Se fôssemos mais disciplinados, não teríamos perdido o prazo.",
+        "tokens": [
+          "If we were",
+          "more disciplined,",
+          "we wouldn't have missed",
+          "the deadline."
+        ]
+      },
+      {
+        "context": "Tom formal em reunião",
+        "en": "Had we spotted the bug earlier, the launch would be on track today.",
+        "ipa": "/hæd wi ˈspɑːɾɪd ðə bʌɡ ˈɜːrliər, ðə lɔːntʃ wʊd bi ɑːn træk təˈdeɪ/",
+        "pt": "Se tivéssemos identificado o erro antes, o lançamento estaria no prazo hoje.",
+        "tokens": [
+          "Had we spotted",
+          "the bug earlier,",
+          "the launch",
+          "would be on track",
+          "today."
+        ]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois colegas refletem após o atraso de um projeto de software.",
+      "lines": [
+        {
+          "speaker": "Ana",
+          "en": "In retrospect, if we had run a pilot test, we wouldn't be fixing these issues now.",
+          "ipa": "/ɪn ˈrɛtrəspɛkt, ɪf wi hæd rʌn ə ˈpaɪlət tɛst, wi ˈwʊdənt bi ˈfɪksɪŋ ðiːz ˈɪʃuːz naʊ/",
+          "pt": "Em retrospecto, se tivéssemos feito um teste piloto, não estaríamos corrigindo esses problemas agora."
+        },
+        {
+          "speaker": "Mark",
+          "en": "True. Then again, if our team were larger, we would have had time to test properly.",
+          "ipa": "/truː. ðɛn əˈɡɛn, ɪf aʊər tiːm wɜːr ˈlɑːrdʒər, wi wʊd hæv hæd taɪm tə tɛst ˈprɑːpərli/",
+          "pt": "Verdade. Por outro lado, se nossa equipe fosse maior, teríamos tido tempo para testar direito."
+        },
+        {
+          "speaker": "Ana",
+          "en": "Fair point. At least we know what to change before the next release.",
+          "ipa": "/fɛr pɔɪnt. æt liːst wi noʊ wʌt tə tʃeɪndʒ bɪˈfɔːr ðə nɛkst rɪˈliːs/",
+          "pt": "Bom ponto. Pelo menos sabemos o que mudar antes da próxima versão."
+        }
+      ]
+    }
+  },
+  "50": {
+    "examples": [
+      {
+        "context": "Elogio enfático em apresentação",
+        "en": "Never have I witnessed such remarkable teamwork under pressure.",
+        "ipa": "/ˈnɛvər hæv aɪ ˈwɪtnɪst sʌtʃ rɪˈmɑːrkəbəl ˈtiːmwɜːrk ˈʌndər ˈprɛʃər/",
+        "pt": "Nunca testemunhei um trabalho em equipe tão notável sob pressão.",
+        "tokens": [
+          "Never have I",
+          "witnessed",
+          "such remarkable teamwork",
+          "under pressure."
+        ]
+      },
+      {
+        "context": "Destaque de dupla conquista",
+        "en": "Not only did they cut costs, but they also doubled customer satisfaction.",
+        "ipa": "/nɑːt ˈoʊnli dɪd ðeɪ kʌt kɔːsts, bʌt ðeɪ ˈɔːlsoʊ ˈdʌbəld ˈkʌstəmər ˌsætɪsˈfækʃən/",
+        "pt": "Eles não só reduziram custos, como também dobraram a satisfação dos clientes.",
+        "tokens": [
+          "Not only did they",
+          "cut costs,",
+          "but they also",
+          "doubled",
+          "customer satisfaction."
+        ]
+      },
+      {
+        "context": "Regra rígida de segurança",
+        "en": "Under no circumstances should confidential data leave the internal network.",
+        "ipa": "/ˈʌndər noʊ ˈsɜːrkəmstænsɪz ʃʊd ˌkɑːnfɪˈdɛnʃəl ˈdeɪɾə liːv ði ɪnˈtɜːrnəl ˈnɛtwɜːrk/",
+        "pt": "Em hipótese alguma dados confidenciais devem sair da rede interna.",
+        "tokens": [
+          "Under no circumstances",
+          "should confidential data",
+          "leave",
+          "the internal network."
+        ]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Uma diretora e um analista comentam os resultados inesperados de uma auditoria.",
+      "lines": [
+        {
+          "speaker": "Claire",
+          "en": "Rarely do we see numbers recover this fast after a restructuring.",
+          "ipa": "/ˈrɛrli duː wi siː ˈnʌmbərz rɪˈkʌvər ðɪs fæst ˈæftər ə ˌriːˈstrʌktʃərɪŋ/",
+          "pt": "Raramente vemos os números se recuperarem tão rápido após uma reestruturação."
+        },
+        {
+          "speaker": "Lucas",
+          "en": "Only after we reviewed the regional data did the pattern become obvious.",
+          "ipa": "/ˈoʊnli ˈæftər wi rɪˈvjuːd ðə ˈriːdʒənəl ˈdeɪɾə dɪd ðə ˈpæɾərn bɪˈkʌm ˈɑːbviəs/",
+          "pt": "Somente depois que revisamos os dados regionais é que o padrão ficou óbvio."
+        },
+        {
+          "speaker": "Claire",
+          "en": "Not only is the report thorough, but it also gives us a clear path forward.",
+          "ipa": "/nɑːt ˈoʊnli ɪz ðə rɪˈpɔːrt ˈθɜːroʊ, bʌt ɪt ˈɔːlsoʊ ɡɪvz ʌs ə klɪr pæθ ˈfɔːrwərd/",
+          "pt": "O relatório não é apenas minucioso, como também nos dá um caminho claro à frente."
+        }
+      ]
+    }
+  },
+  "51": {
+    "examples": [
+      {
+        "context": "Definindo prioridades em projeto",
+        "en": "What we need right now is a realistic schedule.",
+        "ipa": "/wʌt wi niːd raɪt naʊ ɪz ə ˌriːəˈlɪstɪk ˈskɛdʒuːl/",
+        "pt": "O que precisamos agora é de um cronograma realista.",
+        "tokens": [
+          "What we need",
+          "right now",
+          "is",
+          "a realistic schedule."
+        ]
+      },
+      {
+        "context": "Corrigindo um mal-entendido",
+        "en": "It was the shipping delay that caused the complaints, not the product.",
+        "ipa": "/ɪt wʌz ðə ˈʃɪpɪŋ dɪˈleɪ ðæt kɔːzd ðə kəmˈpleɪnts, nɑːt ðə ˈprɑːdʌkt/",
+        "pt": "Foi o atraso na entrega que causou as reclamações, não o produto.",
+        "tokens": [
+          "It was",
+          "the shipping delay",
+          "that caused the complaints,",
+          "not the product."
+        ]
+      },
+      {
+        "context": "Negociação diplomática",
+        "en": "All I'm asking for is transparent feedback before Friday.",
+        "ipa": "/ɔːl aɪm ˈæskɪŋ fɔːr ɪz trænsˈpærənt ˈfiːdbæk bɪˈfɔːr ˈfraɪdeɪ/",
+        "pt": "Tudo o que estou pedindo é um feedback transparente antes de sexta-feira.",
+        "tokens": [
+          "All I'm asking for",
+          "is",
+          "transparent feedback",
+          "before Friday."
+        ]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois gerentes de produto alinham o foco antes de uma apresentação para investidores.",
+      "lines": [
+        {
+          "speaker": "Daniel",
+          "en": "Everyone thinks we need more features, but what customers really want is speed.",
+          "ipa": "/ˈɛvriwʌn θɪŋks wi niːd mɔːr ˈfiːtʃərz, bʌt wʌt ˈkʌstəmərz ˈrɪli wɑːnt ɪz spiːd/",
+          "pt": "Todo mundo acha que precisamos de mais recursos, mas o que os clientes realmente querem é velocidade."
+        },
+        {
+          "speaker": "Priya",
+          "en": "Exactly. It was the slow checkout page that drove away half our users.",
+          "ipa": "/ɪɡˈzæktli. ɪt wʌz ðə sloʊ ˈtʃɛkaʊt peɪdʒ ðæt droʊv əˈweɪ hæf aʊər ˈjuːzərz/",
+          "pt": "Exatamente. Foi a página de checkout lenta que afastou metade dos nossos usuários."
+        },
+        {
+          "speaker": "Daniel",
+          "en": "So what we should do first is simplify the payment flow.",
+          "ipa": "/soʊ wʌt wi ʃʊd duː fɜːrst ɪz ˈsɪmpləfaɪ ðə ˈpeɪmənt floʊ/",
+          "pt": "Então o que devemos fazer primeiro é simplificar o fluxo de pagamento."
+        }
+      ]
+    }
+  },
+  "52": {
+    "examples": [
+      {
+        "context": "Dedução lógica sobre o passado",
+        "en": "She must have forgotten her badge at home this morning.",
+        "ipa": "/ʃi mʌst hæv fərˈɡɑːɾən hɜːr bædʒ æt hoʊm ðɪs ˈmɔːrnɪŋ/",
+        "pt": "Ela com certeza esqueceu o crachá em casa hoje de manhã.",
+        "tokens": [
+          "She must have forgotten",
+          "her badge",
+          "at home",
+          "this morning."
+        ]
+      },
+      {
+        "context": "Impossibilidade lógica",
+        "en": "He can't have written the entire proposal in twenty minutes.",
+        "ipa": "/hi kænt hæv ˈrɪɾən ði ɪnˈtaɪər prəˈpoʊzəl ɪn ˈtwɛnti ˈmɪnɪts/",
+        "pt": "É impossível que ele tenha escrito a proposta inteira em vinte minutos.",
+        "tokens": [
+          "He can't have written",
+          "the entire",
+          "proposal",
+          "in twenty minutes."
+        ]
+      },
+      {
+        "context": "Arrependimento construtivo",
+        "en": "We should have confirmed the venue before sending out the invites.",
+        "ipa": "/wi ʃʊd hæv kənˈfɜːrmd ðə ˈvɛnjuː bɪˈfɔːr ˈsɛndɪŋ aʊt ði ˈɪnvaɪts/",
+        "pt": "Deveríamos ter confirmado o local antes de enviar os convites.",
+        "tokens": [
+          "We should have confirmed",
+          "the venue",
+          "before sending out",
+          "the invites."
+        ]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois colegas investigam por que um cliente importante não apareceu na videochamada.",
+      "lines": [
+        {
+          "speaker": "Sofia",
+          "en": "It's already 10:15. He might have mixed up the time zones.",
+          "ipa": "/ɪts ɔːlˈrɛdi tɛn fɪfˈtiːn. hi maɪt hæv mɪkst ʌp ðə ˈtaɪm zoʊnz/",
+          "pt": "Já são 10h15. Ele pode ter confundido os fusos horários."
+        },
+        {
+          "speaker": "Tom",
+          "en": "He can't have forgotten—he replied to my email an hour ago.",
+          "ipa": "/hi kænt hæv fərˈɡɑːɾən hi rɪˈplaɪd tə maɪ ˈiːmeɪl ən ˈaʊər əˈɡoʊ/",
+          "pt": "Ele não pode ter esquecido — respondeu ao meu e-mail há uma hora."
+        },
+        {
+          "speaker": "Sofia",
+          "en": "Wait, I should have checked the calendar link. I sent the old room by mistake!",
+          "ipa": "/weɪt, aɪ ʃʊd hæv tʃɛkt ðə ˈkæləndər lɪŋk. aɪ sɛnt ði oʊld ruːm baɪ mɪˈsteɪk/",
+          "pt": "Espera, eu deveria ter conferido o link da agenda. Enviei a sala antiga por engano!"
+        },
+        {
+          "speaker": "Tom",
+          "en": "No worries, he must have clicked that one. Let's jump in right now.",
+          "ipa": "/noʊ ˈwɜːriz, hi mʌst hæv klɪkt ðæt wʌn. lɛts dʒʌmp ɪn raɪt naʊ/",
+          "pt": "Sem problemas, ele com certeza clicou naquele. Vamos entrar lá agora mesmo."
+        }
+      ]
+    }
+  },
+  "53": {
+    "examples": [
+      {
+        "context": "Ressalva concisa com albeit",
+        "en": "The new policy improved morale, albeit more slowly than expected.",
+        "ipa": "/ðə nuː ˈpɑːləsi ɪmˈpruːvd məˈræl, ɔːlˈbiːɪt mɔːr ˈsloʊli ðæn ɪkˈspɛktɪd/",
+        "pt": "A nova política melhorou o clima da equipe, embora mais devagar do que o esperado.",
+        "tokens": [
+          "The new policy",
+          "improved morale,",
+          "albeit",
+          "more slowly",
+          "than expected."
+        ]
+      },
+      {
+        "context": "Contraste direto com whereas",
+        "en": "Whereas mobile traffic surged, desktop visits remained completely flat.",
+        "ipa": "/wɛrˈæz ˈmoʊbəl ˈtræfɪk sɜːrdʒd, ˈdɛsktɑːp ˈvɪzɪts rɪˈmeɪnd kəmˈpliːtli flæt/",
+        "pt": "Enquanto o tráfego móvel disparou, as visitas no desktop permaneceram totalmente estáveis.",
+        "tokens": [
+          "Whereas",
+          "mobile traffic surged,",
+          "desktop visits",
+          "remained",
+          "completely flat."
+        ]
+      },
+      {
+        "context": "Concessão com despite",
+        "en": "Despite facing tight margins, the startup refused to compromise on quality.",
+        "ipa": "/dɪˈspaɪt ˈfeɪsɪŋ taɪt ˈmɑːrdʒɪnz, ðə ˈstɑːrtʌp rɪˈfjuːzd tə ˈkɑːmprəmaɪz ɑːn ˈkwɑːləɾi/",
+        "pt": "Apesar de enfrentar margens apertadas, a startup se recusou a abrir mão da qualidade.",
+        "tokens": [
+          "Despite facing",
+          "tight margins,",
+          "the startup refused",
+          "to compromise",
+          "on quality."
+        ]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Reunião trimestral analisando o desempenho de uma campanha internacional.",
+      "lines": [
+        {
+          "speaker": "Helena",
+          "en": "Owing to local holidays, conversions dipped slightly in April.",
+          "ipa": "/ˈoʊɪŋ tə ˈloʊkəl ˈhɑːlədeɪz, kənˈvɜːrʒənz dɪpt ˈslaɪtli ɪn ˈeɪprəl/",
+          "pt": "Devido aos feriados locais, as conversões caíram levemente em abril."
+        },
+        {
+          "speaker": "David",
+          "en": "Nevertheless, overall retention climbed by eight percent, albeit mostly among existing clients.",
+          "ipa": "/ˌnɛvərðəˈlɛs, ˌoʊvərˈɔːl rɪˈtɛnʃən klaɪmd baɪ eɪt pərˈsɛnt, ɔːlˈbiːɪt ˈmoʊstli əˈmʌŋ ɪɡˈzɪstɪŋ ˈklaɪənts/",
+          "pt": "Ainda assim, a retenção geral subiu oito por cento, embora principalmente entre clientes já existentes."
+        },
+        {
+          "speaker": "Helena",
+          "en": "Right. Whereas paid ads slowed down, organic referrals kept us growing.",
+          "ipa": "/raɪt. wɛrˈæz peɪd ædz sloʊd daʊn, ɔːrˈɡænɪk rɪˈfɜːrəlz kɛpt ʌs ˈɡroʊɪŋ/",
+          "pt": "Certo. Ao passo que os anúncios pagos desaceleraram, as indicações orgânicas nos mantiveram crescendo."
+        }
+      ]
+    }
+  },
+  "54": {
+    "examples": [
+      {
+        "context": "Evitando falso cognato (comprehensive)",
+        "en": "The auditors delivered a comprehensive review of our security protocols.",
+        "ipa": "/ði ˈɔːdɪɾərz dɪˈlɪvərd ə ˌkɑːmprɪˈhɛnsɪv rɪˈvjuː əv aʊər sɪˈkjʊrəɾi ˈproʊɾəkɑːlz/",
+        "pt": "Os auditores entregaram uma revisão abrangente dos nossos protocolos de segurança.",
+        "tokens": [
+          "The auditors delivered",
+          "a comprehensive review",
+          "of our",
+          "security protocols."
+        ]
+      },
+      {
+        "context": "Collocation profissional (address an issue)",
+        "en": "We need to address this issue before it poses a serious threat.",
+        "ipa": "/wi niːd tu əˈdrɛs ðɪs ˈɪʃuː bɪˈfɔːr ɪt ˈpoʊzɪz ə ˈsɪriəs θrɛt/",
+        "pt": "Precisamos resolver esse problema antes que ele represente uma ameaça séria.",
+        "tokens": [
+          "We need to",
+          "address this issue",
+          "before it poses",
+          "a serious threat."
+        ]
+      },
+      {
+        "context": "Evitando falso cognato (resume vs. summarize)",
+        "en": "Let's summarize the key points now and resume the discussion after lunch.",
+        "ipa": "/lɛts ˈsʌməraɪz ðə kiː pɔɪnts naʊ ænd rɪˈzuːm ðə dɪˈskʌʃən ˈæftər lʌntʃ/",
+        "pt": "Vamos resumir os pontos-chave agora e retomar a discussão depois do almoço.",
+        "tokens": [
+          "Let's summarize",
+          "the key points now",
+          "and resume",
+          "the discussion",
+          "after lunch."
+        ]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Um consultor brasileiro revisa um e-mail importante com uma colega americana.",
+      "lines": [
+        {
+          "speaker": "Rafael",
+          "en": "I wrote that we intend to meet the deadline, and that we'll eventually expand to Canada.",
+          "ipa": "/aɪ roʊt ðæt wi ɪnˈtɛnd tə miːt ðə ˈdɛdlaɪn, ænd ðæt wiːl ɪˈvɛntʃuəli ɪkˈspænd tə ˈkænədə/",
+          "pt": "Eu escrevi que pretendemos cumprir o prazo e que acabaremos expandindo para o Canadá."
+        },
+        {
+          "speaker": "Megan",
+          "en": "Nice! That's super clear. Just change 'take a conclusion' to 'draw a conclusion' in paragraph two.",
+          "ipa": "/naɪs! ðæts ˈsuːpər klɪr. dʒʌst tʃeɪndʒ teɪk ə kənˈkluːʒən tə drɔː ə kənˈkluːʒən ɪn ˈpærəɡræf tuː/",
+          "pt": "Ótimo! Ficou super claro. Só troque 'take a conclusion' por 'draw a conclusion' no segundo parágrafo."
+        },
+        {
+          "speaker": "Rafael",
+          "en": "Good catch! Thanks for helping me make a compelling case.",
+          "ipa": "/ɡʊd kætʃ! θæŋks fɔːr ˈhɛlpɪŋ mi meɪk ə kəmˈpɛlɪŋ keɪs/",
+          "pt": "Boa observação! Obrigado por me ajudar a construir um argumento convincente."
+        }
+      ]
+    }
+  },
+  "55": {
+    "examples": [
+      {
+        "context": "Linking e flap T na fala cotidiana",
+        "en": "Could you turn it off before you head out?",
+        "ipa": "/ˈkʊdʒə tɜːr nɪɾ ɔːf bɪˈfɔːr ju hɛd aʊt/",
+        "pt": "Você poderia desligar isso antes de sair?",
+        "tokens": [
+          "Could you",
+          "turn it off",
+          "before you",
+          "head out?"
+        ]
+      },
+      {
+        "context": "Elisão do /t/ entre consoantes",
+        "en": "Let's catch up next week over a cup of coffee.",
+        "ipa": "/lɛts kætʃ ʌp nɛks wiːk ˈoʊvər ə ˈkʌp ə ˈkɔːfi/",
+        "pt": "Vamos colocar o papo em dia semana que vem tomando um café.",
+        "tokens": [
+          "Let's catch up",
+          "next week",
+          "over a cup",
+          "of coffee."
+        ]
+      },
+      {
+        "context": "Assimilação e redução do /h/",
+        "en": "Did you ask her what she thought about it?",
+        "ipa": "/ˈdɪdʒə ˈæsk ər wʌt ʃi θɔːt əˈbaʊɾ ɪt/",
+        "pt": "Você perguntou a ela o que ela achou disso?",
+        "tokens": [
+          "Did you",
+          "ask her",
+          "what she thought",
+          "about it?"
+        ]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Conversa rápida entre amigos em um café barulhento em Nova York.",
+      "lines": [
+        {
+          "speaker": "Sam",
+          "en": "What are you getting? I'd love a bottle of water and an espresso.",
+          "ipa": "/ˈwʌɾər ju ˈɡɛɾɪŋ? aɪd lʌv ə ˈbɑːɾəl ə ˈwɔːɾər ən ən ɛˈsprɛsoʊ/",
+          "pt": "O que você vai pedir? Eu adoraria uma garrafa de água e um expresso."
+        },
+        {
+          "speaker": "Julia",
+          "en": "Same here. Did you tell him we're meeting next Friday instead?",
+          "ipa": "/seɪm hɪr. ˈdɪdʒə ˈtɛl ɪm wɪr ˈmiːɾɪŋ nɛks ˈfraɪdeɪ ɪnˈstɛd/",
+          "pt": "O mesmo para mim. Você avisou a ele que vamos nos encontrar na sexta que vem?"
+        },
+        {
+          "speaker": "Sam",
+          "en": "Yeah, I sent him a text a bit earlier and he's totally fine with it.",
+          "ipa": "/jæ, aɪ ˈsɛnɾ ɪm ə tɛkst ə bɪɾ ˈɜːrliər ən hiz ˈtoʊɾəli faɪn wɪð ɪt/",
+          "pt": "Sim, mandei uma mensagem para ele um pouco antes e por ele está tudo ótimo."
+        }
+      ]
+    }
+  },
+  "56": {
+    "examples": [
+      {
+        "context": "Fala casual com gonna",
+        "en": "I'm gonna grab a quick bite before the workshop starts.",
+        "ipa": "/aɪm ˈɡʌnə ɡræb ə kwɪk baɪt bɪˈfɔːr ðə ˈwɜːrkʃɑːp stɑːrts/",
+        "pt": "Vou comer algo rápido antes de o workshop começar.",
+        "tokens": [
+          "I'm gonna",
+          "grab a quick bite",
+          "before",
+          "the workshop starts."
+        ]
+      },
+      {
+        "context": "Fala casual com gotta e wanna",
+        "en": "I gotta head out soon, but do you wanna walk to the station?",
+        "ipa": "/aɪ ˈɡɑːɾə hɛd aʊt suːn, bʌt də ju ˈwɑːnə wɔːk tə ðə ˈsteɪʃən/",
+        "pt": "Preciso sair logo, mas você quer ir andando até a estação?",
+        "tokens": [
+          "I gotta",
+          "head out soon,",
+          "but do you wanna",
+          "walk to the station?"
+        ]
+      },
+      {
+        "context": "Fala casual com shoulda",
+        "en": "You shoulda seen her face when they announced the winner.",
+        "ipa": "/ju ˈʃʊɾə siːn ər feɪs wɛn ðeɪ əˈnaʊnst ðə ˈwɪnər/",
+        "pt": "Você deveria ter visto a cara dela quando anunciaram a vencedora.",
+        "tokens": [
+          "You shoulda",
+          "seen her face",
+          "when they announced",
+          "the winner."
+        ]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois colegas saem de um evento de tecnologia no fim da tarde.",
+      "lines": [
+        {
+          "speaker": "Chris",
+          "en": "That last talk was kinda long, wasn't it? Wanna grab dinner nearby?",
+          "ipa": "/ðæt læst tɔːk wəz ˈkaɪndə lɔːŋ, ˈwʌzənt ɪt? ˈwɑːnə ɡræb ˈdɪnər ˌnɪrˈbaɪ/",
+          "pt": "Aquela última palestra foi meio longa, né? Quer jantar aqui por perto?"
+        },
+        {
+          "speaker": "Bea",
+          "en": "I'd love to, but I gotta catch the seven o'clock train.",
+          "ipa": "/aɪd lʌv tuː, bʌt aɪ ˈɡɑːɾə kætʃ ðə ˈsɛvən əˈklɑːk treɪn/",
+          "pt": "Eu adoraria, mas preciso pegar o trem das sete."
+        },
+        {
+          "speaker": "Chris",
+          "en": "Ah, I shoulda asked earlier! Lemme walk you to the exit at least.",
+          "ipa": "/ɑː, aɪ ˈʃʊɾə æskt ˈɜːrliər! ˈlɛmi wɔːk ju tə ði ˈɛɡzɪt æt liːst/",
+          "pt": "Ah, eu deveria ter perguntado antes! Deixa eu te acompanhar até a saída pelo menos."
+        }
+      ]
+    }
+  },
+  "57": {
+    "examples": [
+      {
+        "context": "Iniciando uma reunião",
+        "en": "Let's get the ball rolling so everyone stays on the same page.",
+        "ipa": "/lɛts ɡɛt ðə bɔːl ˈroʊlɪŋ soʊ ˈɛvriwʌn steɪz ɑːn ðə seɪm peɪdʒ/",
+        "pt": "Vamos dar o pontapé inicial para que todos fiquem alinhados.",
+        "tokens": [
+          "Let's get",
+          "the ball rolling",
+          "so everyone stays",
+          "on the same page."
+        ]
+      },
+      {
+        "context": "Alerta sobre qualidade",
+        "en": "If we cut corners now, we'll end up back at the drawing board.",
+        "ipa": "/ɪf wi kʌt ˈkɔːrnərz naʊ, wiːl ɛnd ʌp bæk æt ðə ˈdrɔːɪŋ bɔːrd/",
+        "pt": "Se pegarmos atalhos agora, vamos acabar voltando à estaca zero.",
+        "tokens": [
+          "If we cut corners",
+          "now,",
+          "we'll end up",
+          "back at the drawing board."
+        ]
+      },
+      {
+        "context": "Enfrentando um tema delicado",
+        "en": "It's time to bite the bullet and address the elephant in the room.",
+        "ipa": "/ɪts taɪm tə baɪt ðə ˈbʊlɪt ænd əˈdrɛs ði ˈɛlɪfənt ɪn ðə ruːm/",
+        "pt": "É hora de encarar o desafio de frente e falar sobre o problema óbvio que ninguém menciona.",
+        "tokens": [
+          "It's time to",
+          "bite the bullet",
+          "and address",
+          "the elephant in the room."
+        ]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Fim de tarde em um estúdio de design após uma revisão difícil com o cliente.",
+      "lines": [
+        {
+          "speaker": "Nina",
+          "en": "In a nutshell, the client liked the concept, but the budget is still up in the air.",
+          "ipa": "/ɪn ə ˈnʌtʃɛl, ðə ˈklaɪənt laɪkt ðə ˈkɑːnsɛpt, bʌt ðə ˈbʌdʒɪt ɪz stɪl ʌp ɪn ði ɛr/",
+          "pt": "Em resumo, o cliente gostou do conceito, mas o orçamento ainda está em aberto."
+        },
+        {
+          "speaker": "Leo",
+          "en": "Well, let's play it by ear until Monday. No point stressing over it tonight.",
+          "ipa": "/wɛl, lɛts pleɪ ɪt baɪ ɪr ʌnˈtɪl ˈmʌndeɪ. noʊ pɔɪnt ˈstrɛsɪŋ ˈoʊvər ɪt təˈnaɪt/",
+          "pt": "Bem, vamos decidir conforme evoluir até segunda. Não adianta se estressar com isso hoje à noite."
+        },
+        {
+          "speaker": "Nina",
+          "en": "Agreed. Let's call it a day and touch base first thing tomorrow.",
+          "ipa": "/əˈɡriːd. lɛts kɔːl ɪt ə deɪ ænd tʌtʃ beɪs fɜːrst θɪŋ təˈmɑːroʊ/",
+          "pt": "Combinado. Vamos encerrar o dia e alinhar logo cedo amanhã."
+        }
+      ]
+    }
+  },
+  "58": {
+    "examples": [
+      {
+        "context": "Understatement britânico clássico",
+        "en": "That presentation wasn't half bad—in fact, the board loved it.",
+        "ipa": "/ðæt ˌprɛzənˈteɪʃən ˈwʌzənt hæf bæd ɪn fækt, ðə bɔːrd lʌvd ɪt/",
+        "pt": "Aquela apresentação não foi nada mal — na verdade, a diretoria adorou.",
+        "tokens": [
+          "That presentation",
+          "wasn't half bad—in fact,",
+          "the board",
+          "loved it."
+        ]
+      },
+      {
+        "context": "Leitura nas entrelinhas em reunião",
+        "en": "When a British colleague says it's a bold idea, read between the lines.",
+        "ipa": "/wɛn ə ˈbrɪɾɪʃ ˈkɑːliːɡ sɛz ɪts ə boʊld aɪˈdiːə, riːd bɪˈtwiːn ðə laɪnz/",
+        "pt": "Quando um colega britânico diz que é uma ideia ousada, leia nas entrelinhas.",
+        "tokens": [
+          "When a British colleague",
+          "says it's a bold idea,",
+          "read",
+          "between the lines."
+        ]
+      },
+      {
+        "context": "Ironia leve e empática",
+        "en": "Another three-hour budget meeting? Tell me about it!",
+        "ipa": "/əˈnʌðər θriː ˈaʊər ˈbʌdʒɪt ˈmiːɾɪŋ? tɛl mi əˈbaʊɾ ɪt/",
+        "pt": "Mais uma reunião de orçamento de três horas? Nem me fale!",
+        "tokens": [
+          "Another",
+          "three-hour budget meeting?",
+          "Tell me",
+          "about it!"
+        ]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Um colega britânico e uma colega americana comentam uma chuva torrencial em Londres.",
+      "lines": [
+        {
+          "speaker": "Oliver",
+          "en": "Bit damp out there today, isn't it? Glad I brought my umbrella.",
+          "ipa": "/bɪt dæmp aʊt ðɛr təˈdeɪ, ˈɪzənt ɪt? ɡlæd aɪ brɔːt maɪ ʌmˈbrɛlə/",
+          "pt": "Meio úmido lá fora hoje, não é? Ainda bem que trouxe meu guarda-chuva."
+        },
+        {
+          "speaker": "Hannah",
+          "en": "A bit damp? It's practically a hurricane! I'm completely soaked.",
+          "ipa": "/ə bɪt dæmp? ɪts ˈpræktɪkli ə ˈhɜːrəkeɪn! aɪm kəmˈpliːtli soʊkt/",
+          "pt": "Meio úmido? Está praticamente um furacão! Estou completamente encharcada."
+        },
+        {
+          "speaker": "Oliver",
+          "en": "Fair enough. Let's grab some tea—not my finest hour leaving the office without a coat either.",
+          "ipa": "/fɛr ɪˈnʌf. lɛts ɡræb sʌm tiː nɑːt maɪ ˈfaɪnɪst ˈaʊər ˈliːvɪŋ ði ˈɔːfɪs wɪˈðaʊt ə koʊt ˈiːðər/",
+          "pt": "Justo. Vamos pegar um chá — também não foi meu momento mais brilhante sair do escritório sem casaco."
+        }
+      ]
+    }
+  },
+  "59": {
+    "examples": [
+      {
+        "context": "Concessão seguida de contra-argumento",
+        "en": "While I appreciate the urgency, rushing this decision could backfire.",
+        "ipa": "/waɪl aɪ əˈpriːʃieɪt ði ˈɜːrdʒənsi, ˈrʌʃɪŋ ðɪs dɪˈsɪʒən kʊd ˈbækfaɪər/",
+        "pt": "Embora eu entenda a urgência, apressar essa decisão pode sair pela culatra.",
+        "tokens": [
+          "While I appreciate",
+          "the urgency,",
+          "rushing this decision",
+          "could backfire."
+        ]
+      },
+      {
+        "context": "Uso de evidências com hedging",
+        "en": "The latest survey strongly suggests that users value privacy over speed.",
+        "ipa": "/ðə ˈleɪɾɪst ˈsɜːrveɪ ˈstrɔːŋli səɡˈdʒɛsts ðæt ˈjuːzərz ˈvæljuː ˈpraɪvəsi ˈoʊvər spiːd/",
+        "pt": "A pesquisa mais recente sugere fortemente que os usuários valorizam privacidade acima de velocidade.",
+        "tokens": [
+          "The latest survey",
+          "strongly suggests",
+          "that users value",
+          "privacy over speed."
+        ]
+      },
+      {
+        "context": "Síntese persuasiva",
+        "en": "All things considered, piloting the program locally is the most viable step.",
+        "ipa": "/ɔːl θɪŋz kənˈsɪdərd, ˈpaɪləɾɪŋ ðə ˈproʊɡræm ˈloʊkəli ɪz ðə moʊst ˈvaɪəbəl stɛp/",
+        "pt": "Considerando tudo, testar o programa localmente é o passo mais viável.",
+        "tokens": [
+          "All things considered,",
+          "piloting the program locally",
+          "is",
+          "the most viable step."
+        ]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Debate estratégico sobre adotar trabalho totalmente remoto ou modelo híbrido.",
+      "lines": [
+        {
+          "speaker": "Victor",
+          "en": "Can I push back gently on that? Going fully remote might hurt mentorship for junior staff.",
+          "ipa": "/kæn aɪ pʊʃ bæk ˈdʒɛntli ɑːn ðæt? ˈɡoʊɪŋ ˈfʊli rɪˈmoʊt maɪt hɜːrt ˈmɛntərʃɪp fɔːr ˈdʒuːnjər stæf/",
+          "pt": "Posso fazer um contraponto respeitoso? Ir para o remoto total pode prejudicar a mentoria dos juniores."
+        },
+        {
+          "speaker": "Laura",
+          "en": "I concede that onboarding takes more intention remotely, yet the data shows higher retention.",
+          "ipa": "/aɪ kənˈsiːd ðæt ˈɑːnbɔːrdɪŋ teɪks mɔːr ɪnˈtɛnʃən rɪˈmoʊtli, jɛt ðə ˈdeɪɾə ʃoʊz ˈhaɪər rɪˈtɛnʃən/",
+          "pt": "Admito que a integração exige mais intenção no remoto, mas os dados mostram maior retenção."
+        },
+        {
+          "speaker": "Victor",
+          "en": "To put it in perspective, we could pair structured quarterly offsites with remote work.",
+          "ipa": "/tə pʊt ɪt ɪn pərˈspɛktɪv, wi kʊd pɛr ˈstrʌktʃərd ˈkwɔːrtərli ˈɔːfsaɪts wɪð rɪˈmoʊt wɜːrk/",
+          "pt": "Para colocar em perspectiva, poderíamos combinar encontros trimestrais estruturados com trabalho remoto."
+        },
+        {
+          "speaker": "Laura",
+          "en": "Now that's a compelling compromise. Let's test it next quarter.",
+          "ipa": "/naʊ ðæts ə kəmˈpɛlɪŋ ˈkɑːmprəmaɪz. lɛts tɛst ɪt nɛkst ˈkwɔːrtər/",
+          "pt": "Aí sim temos um meio-termo convincente. Vamos testar no próximo trimestre."
+        }
+      ]
+    }
+  },
+  "60": {
+    "examples": [
+      {
+        "context": "Superando o platô avançado",
+        "en": "To break through an advanced plateau, immerse yourself in challenging content daily.",
+        "ipa": "/tə breɪk θruː ən ədˈvænst plæˈtoʊ, ɪˈmɜːrs jʊrˈsɛlf ɪn ˈtʃælɪndʒɪŋ ˈkɑːntɛnt ˈdeɪli/",
+        "pt": "Para romper um platô avançado, mergulhe em conteúdos desafiadores todos os dias.",
+        "tokens": [
+          "To break through",
+          "an advanced plateau,",
+          "immerse yourself in",
+          "challenging content",
+          "daily."
+        ]
+      },
+      {
+        "context": "Prática ativa de fala",
+        "en": "Recording short voice notes helps you articulate complex thoughts more smoothly.",
+        "ipa": "/rɪˈkɔːrdɪŋ ʃɔːrt vɔɪs noʊts hɛlps ju ɑːrˈtɪkjəleɪt ˈkɑːmplɛks θɔːts mɔːr ˈsmuːðli/",
+        "pt": "Gravar áudios curtos ajuda você a articular pensamentos complexos com mais fluidez.",
+        "tokens": [
+          "Recording short voice notes",
+          "helps you articulate",
+          "complex thoughts",
+          "more smoothly."
+        ]
+      },
+      {
+        "context": "Mentalidade de aprendizado contínuo",
+        "en": "Even fluent speakers stay curious so their skills never get rusty.",
+        "ipa": "/ˈiːvən ˈfluːənt ˈspiːkərz steɪ ˈkjʊriəs soʊ ðɛr skɪlz ˈnɛvər ɡɛt ˈrʌsti/",
+        "pt": "Mesmo falantes fluentes permanecem curiosos para que suas habilidades nunca enferrujem.",
+        "tokens": [
+          "Even fluent speakers",
+          "stay curious",
+          "so their skills",
+          "never get rusty."
+        ]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Conversa entre dois alunos celebrando a conclusão do curso C1 e planejando os próximos passos.",
+      "lines": [
+        {
+          "speaker": "Camila",
+          "en": "I can't believe we've reached Lesson 60! Looking back, reaching C1 feels like a huge milestone.",
+          "ipa": "/aɪ kænt bɪˈliːv wiːv riːtʃt ˈlɛsən ˈsɪksti! ˈlʊkɪŋ bæk, ˈriːtʃɪŋ siː wʌn fiːlz laɪk ə hjuːdʒ ˈmaɪlstoʊn/",
+          "pt": "Nem acredito que chegamos à Aula 60! Olhando para trás, alcançar o C1 parece um marco enorme."
+        },
+        {
+          "speaker": "Gabriel",
+          "en": "Definitely. Now my goal is to sharpen my skills with podcasts and a weekly book club.",
+          "ipa": "/ˈdɛfənətli. naʊ maɪ ɡoʊl ɪz tə ˈʃɑːrpən maɪ skɪlz wɪð ˈpɑːdkæsts ænd ə ˈwiːkli bʊk klʌb/",
+          "pt": "Com certeza. Agora minha meta é aprimorar minhas habilidades com podcasts e um clube do livro semanal."
+        },
+        {
+          "speaker": "Camila",
+          "en": "Smart plan. Picking up nuances in real conversations is the best part of being a lifelong learner.",
+          "ipa": "/smɑːrt plæn. ˈpɪkɪŋ ʌp ˈnuːɑːnsɪz ɪn rɪl ˌkɑːnvərˈseɪʃənz ɪz ðə bɛst pɑːrt əv ˈbiːɪŋ ə ˈlaɪflɔːŋ ˈlɜːrnər/",
+          "pt": "Ótimo plano. Captar nuances em conversas reais é a melhor parte de ser um aprendiz contínuo."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "id": 52,
+  "slug": "aula-52",
+  "moduleId": 9,
+  "moduleTitle": "Nuances, Inversões e Conectores Avançados",
+  "cefr": "C1",
+  "title": "Modais no Passado: Should Have, Could Have, Must Have",
+  "summary": "Nesta aula, você vai dominar os verbos modais perfeitos (modal + have + particípio) para fazer deduções sobre o passado, expressar arrependimento, fazer críticas diplomáticas e discutir possibilidades que não se concretizaram.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "overlook",
+      "ipa": "/ˌoʊvərˈlʊk/",
+      "pt": "deixar passar, não perceber"
+    },
+    {
+      "en": "jump to conclusions",
+      "ipa": "/dʒʌmp tə kənˈkluːʒənz/",
+      "pt": "tirar conclusões precipitadas"
+    },
+    {
+      "en": "in hindsight",
+      "ipa": "/ɪn ˈhaɪndsaɪt/",
+      "pt": "olhando para trás, depois do ocorrido"
+    },
+    {
+      "en": "double-check",
+      "ipa": "/ˌdʌbəlˈtʃɛk/",
+      "pt": "conferir duas vezes, revisar"
+    },
+    {
+      "en": "plausible",
+      "ipa": "/ˈplɔːzəbəl/",
+      "pt": "plausível, verossímil"
+    },
+    {
+      "en": "oversight",
+      "ipa": "/ˈoʊvərsaɪt/",
+      "pt": "descuido, lapso involuntário"
+    },
+    {
+      "en": "regret",
+      "ipa": "/rɪˈɡrɛt/",
+      "pt": "arrependimento, lamentar"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l52-abertura",
+      "kind": "abertura",
+      "title": "Aula 52: Modais no Passado: Should Have, Could Have, Must Have",
+      "lead": "Nesta aula, você vai dominar os verbos modais perfeitos (modal + have + particípio) para fazer deduções sobre o passado, expressar arrependimento, fazer críticas diplomáticas e discutir possibilidades que não se concretizaram.",
+      "previewItems": [
+        {
+          "en": "overlook",
+          "ipa": "/ˌoʊvərˈlʊk/",
+          "pt": "deixar passar, não perceber"
+        },
+        {
+          "en": "jump to conclusions",
+          "ipa": "/dʒʌmp tə kənˈkluːʒənz/",
+          "pt": "tirar conclusões precipitadas"
+        },
+        {
+          "en": "in hindsight",
+          "ipa": "/ɪn ˈhaɪndsaɪt/",
+          "pt": "olhando para trás, depois do ocorrido"
+        },
+        {
+          "en": "double-check",
+          "ipa": "/ˌdʌbəlˈtʃɛk/",
+          "pt": "conferir duas vezes, revisar"
+        },
+        {
+          "en": "plausible",
+          "ipa": "/ˈplɔːzəbəl/",
+          "pt": "plausível, verossímil"
+        },
+        {
+          "en": "oversight",
+          "ipa": "/ˈoʊvərsaɪt/",
+          "pt": "descuido, lapso involuntário"
+        }
+      ]
+    },
+    {
+      "id": "l52-sec-1",
+      "kind": "tabela",
+      "title": "Julgamento, Dedução e Possibilidade no Passado",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para falar de hipóteses ou conclusões sobre algo que já aconteceu, combinamos um verbo modal com \"have\" e o particípio passado do verbo principal. O grande desafio para brasileiros é distinguir certeza lógica (\"must have\" e \"can't have\") de possibilidade (\"might have\" e \"could have\") e de conselho ou crítica retrospectiva (\"should have\" e \"shouldn't have\"). Note que o oposto lógico de \"must have\" (com certeza aconteceu) não é \"mustn't have\", e sim \"can't have\" ou \"couldn't have\" (impossível ter acontecido)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "She must have left her keys at the office.",
+              "/ʃi mʌst hæv lɛft hɜːr kiːz æt ði ˈɔːfɪs/",
+              "Ela com certeza deixou as chaves no escritório (dedução forte)"
+            ],
+            [
+              "He can't have finished the whole book in one hour.",
+              "/hi kænt hæv ˈfɪnɪʃt ðə hoʊl bʊk ɪn wʌn ˈaʊər/",
+              "É impossível que ele tenha terminado o livro em uma hora (impossibilidade)"
+            ],
+            [
+              "We should have double-checked the numbers earlier.",
+              "/wi ʃʊd hæv ˌdʌbəlˈtʃɛkt ðə ˈnʌmbərz ˈɜːrliər/",
+              "Deveríamos ter conferido os números antes (arrependimento ou crítica)"
+            ],
+            [
+              "You shouldn't have spoken so harshly to the client.",
+              "/ju ˈʃʊdənt hæv ˈspoʊkən soʊ ˈhɑːrʃli tə ðə ˈklaɪənt/",
+              "Você não deveria ter falado tão duramente com o cliente (crítica)"
+            ],
+            [
+              "They might have misunderstood the instructions.",
+              "/ðeɪ maɪt hæv ˌmɪsʌndərˈstʊd ði ɪnˈstrʌkʃənz/",
+              "Eles podem ter entendido mal as instruções (possibilidade incerta)"
+            ],
+            [
+              "I could have accepted the offer, but I chose to wait.",
+              "/aɪ kʊd hæv əkˈsɛptɪd ði ˈɔːfər, bʌt aɪ tʃoʊz tə weɪt/",
+              "Eu poderia ter aceito a oferta, mas escolhi esperar (capacidade não usada)"
+            ],
+            [
+              "You needn't have worried — everything went smoothly.",
+              "/ju ˈniːdənt hæv ˈwɜːrid ˈɛvriθɪŋ wɛnt ˈsmuːðli/",
+              "Você não precisava ter se preocupado (algo feito sem necessidade, mais comum no UK)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: na fala natural, \"have\" quase nunca é pronunciado com força; ele se reduz a /əv/, soando como \"must've\", \"should've\" e \"could've\" — mas na escrita formal sempre escreva \"have\", nunca \"of\"."
+        }
+      ]
+    },
+    {
+      "id": "l52-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "overlook",
+          "ipa": "/ˌoʊvərˈlʊk/",
+          "pt": "deixar passar, não perceber"
+        },
+        {
+          "en": "jump to conclusions",
+          "ipa": "/dʒʌmp tə kənˈkluːʒənz/",
+          "pt": "tirar conclusões precipitadas"
+        },
+        {
+          "en": "in hindsight",
+          "ipa": "/ɪn ˈhaɪndsaɪt/",
+          "pt": "olhando para trás, depois do ocorrido"
+        },
+        {
+          "en": "double-check",
+          "ipa": "/ˌdʌbəlˈtʃɛk/",
+          "pt": "conferir duas vezes, revisar"
+        },
+        {
+          "en": "plausible",
+          "ipa": "/ˈplɔːzəbəl/",
+          "pt": "plausível, verossímil"
+        },
+        {
+          "en": "oversight",
+          "ipa": "/ˈoʊvərsaɪt/",
+          "pt": "descuido, lapso involuntário"
+        },
+        {
+          "en": "regret",
+          "ipa": "/rɪˈɡrɛt/",
+          "pt": "arrependimento, lamentar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "overlook (/ˌoʊvərˈlʊk/) = deixar passar, não perceber",
+            "jump to conclusions (/dʒʌmp tə kənˈkluːʒənz/) = tirar conclusões precipitadas",
+            "in hindsight (/ɪn ˈhaɪndsaɪt/) = olhando para trás, depois do ocorrido",
+            "double-check (/ˌdʌbəlˈtʃɛk/) = conferir duas vezes, revisar",
+            "plausible (/ˈplɔːzəbəl/) = plausível, verossímil",
+            "oversight (/ˈoʊvərsaɪt/) = descuido, lapso involuntário",
+            "regret (/rɪˈɡrɛt/) = arrependimento, lamentar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l52-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Dedução lógica sobre o passado",
+          "en": "She must have forgotten her badge at home this morning.",
+          "ipa": "/ʃi mʌst hæv fərˈɡɑːɾən hɜːr bædʒ æt hoʊm ðɪs ˈmɔːrnɪŋ/",
+          "pt": "Ela com certeza esqueceu o crachá em casa hoje de manhã.",
+          "tokens": [
+            "She must have forgotten",
+            "her badge",
+            "at home",
+            "this morning."
+          ]
+        },
+        {
+          "context": "Impossibilidade lógica",
+          "en": "He can't have written the entire proposal in twenty minutes.",
+          "ipa": "/hi kænt hæv ˈrɪɾən ði ɪnˈtaɪər prəˈpoʊzəl ɪn ˈtwɛnti ˈmɪnɪts/",
+          "pt": "É impossível que ele tenha escrito a proposta inteira em vinte minutos.",
+          "tokens": [
+            "He can't have written",
+            "the entire",
+            "proposal",
+            "in twenty minutes."
+          ]
+        },
+        {
+          "context": "Arrependimento construtivo",
+          "en": "We should have confirmed the venue before sending out the invites.",
+          "ipa": "/wi ʃʊd hæv kənˈfɜːrmd ðə ˈvɛnjuː bɪˈfɔːr ˈsɛndɪŋ aʊt ði ˈɪnvaɪts/",
+          "pt": "Deveríamos ter confirmado o local antes de enviar os convites.",
+          "tokens": [
+            "We should have confirmed",
+            "the venue",
+            "before sending out",
+            "the invites."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l52-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Dois colegas investigam por que um cliente importante não apareceu na videochamada.",
+        "lines": [
+          {
+            "speaker": "Sofia",
+            "en": "It's already 10:15. He might have mixed up the time zones.",
+            "ipa": "/ɪts ɔːlˈrɛdi tɛn fɪfˈtiːn. hi maɪt hæv mɪkst ʌp ðə ˈtaɪm zoʊnz/",
+            "pt": "Já são 10h15. Ele pode ter confundido os fusos horários."
+          },
+          {
+            "speaker": "Tom",
+            "en": "He can't have forgotten—he replied to my email an hour ago.",
+            "ipa": "/hi kænt hæv fərˈɡɑːɾən hi rɪˈplaɪd tə maɪ ˈiːmeɪl ən ˈaʊər əˈɡoʊ/",
+            "pt": "Ele não pode ter esquecido — respondeu ao meu e-mail há uma hora."
+          },
+          {
+            "speaker": "Sofia",
+            "en": "Wait, I should have checked the calendar link. I sent the old room by mistake!",
+            "ipa": "/weɪt, aɪ ʃʊd hæv tʃɛkt ðə ˈkæləndər lɪŋk. aɪ sɛnt ði oʊld ruːm baɪ mɪˈsteɪk/",
+            "pt": "Espera, eu deveria ter conferido o link da agenda. Enviei a sala antiga por engano!"
+          },
+          {
+            "speaker": "Tom",
+            "en": "No worries, he must have clicked that one. Let's jump in right now.",
+            "ipa": "/noʊ ˈwɜːriz, hi mʌst hæv klɪkt ðæt wʌn. lɛts dʒʌmp ɪn raɪt naʊ/",
+            "pt": "Sem problemas, ele com certeza clicou naquele. Vamos entrar lá agora mesmo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l52-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"You Shouldn't Have!\" Como Elogio",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Embora \"you shouldn't have\" sirva para criticar algo feito no passado, em situações sociais ele tem um sentido completamente oposto e afetuoso: quando alguém traz um presente, flores ou paga o jantar, dizer \"Oh, you shouldn't have!\" equivale ao nosso \"Imagina, não precisava!\". Já no trabalho, para dar feedback sem soar duro, nativos costumam suavizar \"You should have sent this yesterday\" para \"It would have been helpful to have this yesterday\"."
+        }
+      ]
+    },
+    {
+      "id": "l52-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l52-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "overlook",
+        "promptIpa": "/ˌoʊvərˈlʊk/",
+        "options": [
+          "tirar conclusões precipitadas",
+          "arrependimento, lamentar",
+          "descuido, lapso involuntário",
+          "deixar passar, não perceber"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “overlook” (/ˌoʊvərˈlʊk/) significa “deixar passar, não perceber”.",
+        "feedbackWrong": "A resposta correta é “deixar passar, não perceber”. Revise “overlook” (/ˌoʊvərˈlʊk/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l52-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l52-q2",
+        "mode": "choice",
+        "question": "Como dizer “tirar conclusões precipitadas” em inglês?",
+        "options": [
+          "jump to conclusions",
+          "regret",
+          "overlook",
+          "in hindsight"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “jump to conclusions” (/dʒʌmp tə kənˈkluːʒənz/) é a forma natural para “tirar conclusões precipitadas”.",
+        "feedbackWrong": "A forma correta é “jump to conclusions” (/dʒʌmp tə kənˈkluːʒənz/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l52-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l52-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "She must have forgotten her badge at home this morning.",
+        "promptIpa": "/ʃi mʌst hæv fərˈɡɑːɾən hɜːr bædʒ æt hoʊm ðɪs ˈmɔːrnɪŋ/",
+        "options": [
+          "É impossível que ele tenha escrito a proposta inteira em vinte minutos.",
+          "deixar passar, não perceber",
+          "Ela com certeza esqueceu o crachá em casa hoje de manhã.",
+          "conferir duas vezes, revisar"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “She must have forgotten her badge at home this morning.” — “Ela com certeza esqueceu o crachá em casa hoje de manhã.”.",
+        "feedbackWrong": "O áudio disse “She must have forgotten her badge at home this morning.”, que significa “Ela com certeza esqueceu o crachá em casa hoje de manhã.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l52-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l52-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "She must have forgotten her badge at home this morning.",
+        "promptIpa": "/ʃi mʌst hæv fərˈɡɑːɾən hɜːr bædʒ æt hoʊm ðɪs ˈmɔːrnɪŋ/",
+        "promptPt": "Ela com certeza esqueceu o crachá em casa hoje de manhã.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "She must have forgotten",
+          "her badge",
+          "at home",
+          "this morning."
+        ],
+        "builderShuffled": [
+          "She must have forgotten",
+          "at home",
+          "this morning.",
+          "her badge"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “She must have forgotten her badge at home this morning.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “She must have forgotten her badge at home this morning.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l52-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "overlook",
+          "ipa": "/ˌoʊvərˈlʊk/",
+          "pt": "deixar passar, não perceber"
+        },
+        {
+          "en": "jump to conclusions",
+          "ipa": "/dʒʌmp tə kənˈkluːʒənz/",
+          "pt": "tirar conclusões precipitadas"
+        },
+        {
+          "en": "in hindsight",
+          "ipa": "/ɪn ˈhaɪndsaɪt/",
+          "pt": "olhando para trás, depois do ocorrido"
+        },
+        {
+          "en": "double-check",
+          "ipa": "/ˌdʌbəlˈtʃɛk/",
+          "pt": "conferir duas vezes, revisar"
+        },
+        {
+          "en": "plausible",
+          "ipa": "/ˈplɔːzəbəl/",
+          "pt": "plausível, verossímil"
+        },
+        {
+          "en": "oversight",
+          "ipa": "/ˈoʊvərsaɪt/",
+          "pt": "descuido, lapso involuntário"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Julgamento, Dedução e Possibilidade no Passado",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para falar de hipóteses ou conclusões sobre algo que já aconteceu, combinamos um verbo modal com \"have\" e o particípio passado do verbo principal. O grande desafio para brasileiros é distinguir certeza lógica (\"must have\" e \"can't have\") de possibilidade (\"might have\" e \"could have\") e de conselho ou crítica retrospectiva (\"should have\" e \"shouldn't have\"). Note que o oposto lógico de \"must have\" (com certeza aconteceu) não é \"mustn't have\", e sim \"can't have\" ou \"couldn't have\" (impossível ter acontecido)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "She must have left her keys at the office.",
+              "/ʃi mʌst hæv lɛft hɜːr kiːz æt ði ˈɔːfɪs/",
+              "Ela com certeza deixou as chaves no escritório (dedução forte)"
+            ],
+            [
+              "He can't have finished the whole book in one hour.",
+              "/hi kænt hæv ˈfɪnɪʃt ðə hoʊl bʊk ɪn wʌn ˈaʊər/",
+              "É impossível que ele tenha terminado o livro em uma hora (impossibilidade)"
+            ],
+            [
+              "We should have double-checked the numbers earlier.",
+              "/wi ʃʊd hæv ˌdʌbəlˈtʃɛkt ðə ˈnʌmbərz ˈɜːrliər/",
+              "Deveríamos ter conferido os números antes (arrependimento ou crítica)"
+            ],
+            [
+              "You shouldn't have spoken so harshly to the client.",
+              "/ju ˈʃʊdənt hæv ˈspoʊkən soʊ ˈhɑːrʃli tə ðə ˈklaɪənt/",
+              "Você não deveria ter falado tão duramente com o cliente (crítica)"
+            ],
+            [
+              "They might have misunderstood the instructions.",
+              "/ðeɪ maɪt hæv ˌmɪsʌndərˈstʊd ði ɪnˈstrʌkʃənz/",
+              "Eles podem ter entendido mal as instruções (possibilidade incerta)"
+            ],
+            [
+              "I could have accepted the offer, but I chose to wait.",
+              "/aɪ kʊd hæv əkˈsɛptɪd ði ˈɔːfər, bʌt aɪ tʃoʊz tə weɪt/",
+              "Eu poderia ter aceito a oferta, mas escolhi esperar (capacidade não usada)"
+            ],
+            [
+              "You needn't have worried — everything went smoothly.",
+              "/ju ˈniːdənt hæv ˈwɜːrid ˈɛvriθɪŋ wɛnt ˈsmuːðli/",
+              "Você não precisava ter se preocupado (algo feito sem necessidade, mais comum no UK)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: na fala natural, \"have\" quase nunca é pronunciado com força; ele se reduz a /əv/, soando como \"must've\", \"should've\" e \"could've\" — mas na escrita formal sempre escreva \"have\", nunca \"of\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "overlook (/ˌoʊvərˈlʊk/) = deixar passar, não perceber",
+            "jump to conclusions (/dʒʌmp tə kənˈkluːʒənz/) = tirar conclusões precipitadas",
+            "in hindsight (/ɪn ˈhaɪndsaɪt/) = olhando para trás, depois do ocorrido",
+            "double-check (/ˌdʌbəlˈtʃɛk/) = conferir duas vezes, revisar",
+            "plausible (/ˈplɔːzəbəl/) = plausível, verossímil",
+            "oversight (/ˈoʊvərsaɪt/) = descuido, lapso involuntário",
+            "regret (/rɪˈɡrɛt/) = arrependimento, lamentar"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"You Shouldn't Have!\" Como Elogio",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Embora \"you shouldn't have\" sirva para criticar algo feito no passado, em situações sociais ele tem um sentido completamente oposto e afetuoso: quando alguém traz um presente, flores ou paga o jantar, dizer \"Oh, you shouldn't have!\" equivale ao nosso \"Imagina, não precisava!\". Já no trabalho, para dar feedback sem soar duro, nativos costumam suavizar \"You should have sent this yesterday\" para \"It would have been helpful to have this yesterday\"."
+        }
+      ]
+    }
+  ]
+}

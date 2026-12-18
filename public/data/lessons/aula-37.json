@@ -1,0 +1,510 @@
+{
+  "id": 37,
+  "slug": "aula-37",
+  "moduleId": 7,
+  "moduleTitle": "Phrasal Verbs, Voz Passiva e Discurso Indireto",
+  "cefr": "B2",
+  "title": "Phrasal Verbs Separados vs. Inseparáveis na Prática",
+  "summary": "Nesta aula, você vai dominar a regra prática que decide quando um phrasal verb pode ser separado pelo objeto e quando ele precisa ficar junto. Esse ajuste elimina um dos erros mais comuns de brasileiros no nível intermediário-avançado e deixa sua fala muito mais natural.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "figure out",
+      "ipa": "/ˈfɪɡjər aʊt/",
+      "pt": "descobrir, decifrar, resolver"
+    },
+    {
+      "en": "put off",
+      "ipa": "/pʊt ɔːf/",
+      "pt": "adiar, postergar"
+    },
+    {
+      "en": "call off",
+      "ipa": "/kɔːl ɔːf/",
+      "pt": "cancelar"
+    },
+    {
+      "en": "bring up",
+      "ipa": "/brɪŋ ʌp/",
+      "pt": "mencionar um assunto, trazer à tona"
+    },
+    {
+      "en": "look into",
+      "ipa": "/lʊk ˈɪntuː/",
+      "pt": "investigar, averiguar"
+    },
+    {
+      "en": "run into",
+      "ipa": "/rʌn ˈɪntuː/",
+      "pt": "encontrar por acaso, esbarrar em"
+    },
+    {
+      "en": "deal with",
+      "ipa": "/diːl wɪð/",
+      "pt": "lidar com, resolver"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l37-abertura",
+      "kind": "abertura",
+      "title": "Aula 37: Phrasal Verbs Separados vs. Inseparáveis na Prática",
+      "lead": "Nesta aula, você vai dominar a regra prática que decide quando um phrasal verb pode ser separado pelo objeto e quando ele precisa ficar junto. Esse ajuste elimina um dos erros mais comuns de brasileiros no nível intermediário-avançado e deixa sua fala muito mais natural.",
+      "previewItems": [
+        {
+          "en": "figure out",
+          "ipa": "/ˈfɪɡjər aʊt/",
+          "pt": "descobrir, decifrar, resolver"
+        },
+        {
+          "en": "put off",
+          "ipa": "/pʊt ɔːf/",
+          "pt": "adiar, postergar"
+        },
+        {
+          "en": "call off",
+          "ipa": "/kɔːl ɔːf/",
+          "pt": "cancelar"
+        },
+        {
+          "en": "bring up",
+          "ipa": "/brɪŋ ʌp/",
+          "pt": "mencionar um assunto, trazer à tona"
+        },
+        {
+          "en": "look into",
+          "ipa": "/lʊk ˈɪntuː/",
+          "pt": "investigar, averiguar"
+        },
+        {
+          "en": "run into",
+          "ipa": "/rʌn ˈɪntuː/",
+          "pt": "encontrar por acaso, esbarrar em"
+        }
+      ]
+    },
+    {
+      "id": "l37-sec-1",
+      "kind": "tabela",
+      "title": "Quando Separar e Quando Manter Junto",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um phrasal verb é um verbo combinado com uma partícula (como up, off, out, into) que ganha um significado próprio. Nos phrasal verbs separáveis, você pode colocar um substantivo no meio ou no final (turn the lights off ou turn off the lights), mas se o objeto for um pronome (it, them, him, her), ele obrigatoriamente vai no meio (turn it off — nunca turn off it). Já nos inseparáveis, verbo e partícula nunca se separam, mesmo com pronomes (look after her, run into him)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "turn it off",
+              "/tɜːrn ɪt ɔːf/",
+              "desligar (separável; pronome sempre no meio)"
+            ],
+            [
+              "figure it out",
+              "/ˈfɪɡjər ɪt aʊt/",
+              "descobrir ou resolver algo (separável)"
+            ],
+            [
+              "call the meeting off",
+              "/kɔːl ðə ˈmiːtɪŋ ɔːf/",
+              "cancelar a reunião (separável)"
+            ],
+            [
+              "put it off",
+              "/pʊt ɪt ɔːf/",
+              "adiar algo para depois (separável)"
+            ],
+            [
+              "look into it",
+              "/lʊk ˈɪntuː ɪt/",
+              "investigar ou verificar (inseparável)"
+            ],
+            [
+              "run into someone",
+              "/rʌn ˈɪntuː ˈsʌmwʌn/",
+              "encontrar alguém por acaso (inseparável)"
+            ],
+            [
+              "get over it",
+              "/ɡɛt ˈoʊvər ɪt/",
+              "superar uma situação difícil (inseparável)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: sempre que aprender um phrasal verb novo, memorize-o já com o pronome \"it\" ou \"them\" no lugar certo (como \"fill it out\" ou \"deal with it\"), em vez de decorar a regra abstrata."
+        }
+      ]
+    },
+    {
+      "id": "l37-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "figure out",
+          "ipa": "/ˈfɪɡjər aʊt/",
+          "pt": "descobrir, decifrar, resolver"
+        },
+        {
+          "en": "put off",
+          "ipa": "/pʊt ɔːf/",
+          "pt": "adiar, postergar"
+        },
+        {
+          "en": "call off",
+          "ipa": "/kɔːl ɔːf/",
+          "pt": "cancelar"
+        },
+        {
+          "en": "bring up",
+          "ipa": "/brɪŋ ʌp/",
+          "pt": "mencionar um assunto, trazer à tona"
+        },
+        {
+          "en": "look into",
+          "ipa": "/lʊk ˈɪntuː/",
+          "pt": "investigar, averiguar"
+        },
+        {
+          "en": "run into",
+          "ipa": "/rʌn ˈɪntuː/",
+          "pt": "encontrar por acaso, esbarrar em"
+        },
+        {
+          "en": "deal with",
+          "ipa": "/diːl wɪð/",
+          "pt": "lidar com, resolver"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "figure out (/ˈfɪɡjər aʊt/) = descobrir, decifrar, resolver",
+            "put off (/pʊt ɔːf/) = adiar, postergar",
+            "call off (/kɔːl ɔːf/) = cancelar",
+            "bring up (/brɪŋ ʌp/) = mencionar um assunto, trazer à tona",
+            "look into (/lʊk ˈɪntuː/) = investigar, averiguar",
+            "run into (/rʌn ˈɪntuː/) = encontrar por acaso, esbarrar em",
+            "deal with (/diːl wɪð/) = lidar com, resolver"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l37-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "No escritório",
+          "en": "We need to figure it out before the client calls.",
+          "ipa": "/wiː niːd tuː ˈfɪɡjər ɪt aʊt bɪˈfɔːr ðə ˈklaɪənt kɔːlz/",
+          "pt": "Precisamos resolver isso antes que o cliente ligue.",
+          "tokens": [
+            "We need to",
+            "figure it out",
+            "before",
+            "the client",
+            "calls."
+          ]
+        },
+        {
+          "context": "Reagendando tarefas",
+          "en": "Please don't put it off until Friday afternoon.",
+          "ipa": "/pliːz doʊnt pʊt ɪt ɔːf ʌnˈtɪl ˈfraɪdeɪ ˌæftərˈnuːn/",
+          "pt": "Por favor, não adie isso até sexta-feira à tarde.",
+          "tokens": [
+            "Please don't",
+            "put it off",
+            "until",
+            "Friday",
+            "afternoon."
+          ]
+        },
+        {
+          "context": "Suporte ao cliente",
+          "en": "Our team will look into it right away.",
+          "ipa": "/ˈaʊər tiːm wɪl lʊk ˈɪntuː ɪt raɪt əˈweɪ/",
+          "pt": "Nossa equipe vai investigar isso imediatamente.",
+          "tokens": [
+            "Our team",
+            "will",
+            "look into it",
+            "right away."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l37-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Dois colegas comentam sobre um problema técnico antes de uma reunião importante.",
+        "lines": [
+          {
+            "speaker": "Lucas",
+            "en": "Did the client call the meeting off?",
+            "ipa": "/dɪd ðə ˈklaɪənt kɔːl ðə ˈmiːtɪŋ ɔːf/",
+            "pt": "O cliente cancelou a reunião?"
+          },
+          {
+            "speaker": "Hannah",
+            "en": "No, they just put it off until three o'clock.",
+            "ipa": "/noʊ ðeɪ dʒʌst pʊt ɪt ɔːf ʌnˈtɪl θriː əˈklɑːk/",
+            "pt": "Não, eles só adiaram para as três horas."
+          },
+          {
+            "speaker": "Lucas",
+            "en": "Good. That gives us time to look into the billing issue.",
+            "ipa": "/ɡʊd ðæt ɡɪvz ʌs taɪm tuː lʊk ˈɪntuː ðə ˈbɪlɪŋ ˈɪʃuː/",
+            "pt": "Ótimo. Isso nos dá tempo para investigar o problema de cobrança."
+          },
+          {
+            "speaker": "Hannah",
+            "en": "Don't worry, we'll figure it out before then.",
+            "ipa": "/doʊnt ˈwɜːri wiːl ˈfɪɡjər ɪt aʊt bɪˈfɔːr ðɛn/",
+            "pt": "Não se preocupe, vamos resolver isso antes disso."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l37-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Phrasal Verbs no Trabalho vs. Verbos Latinos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Brasileiros costumam preferir verbos parecidos com o português, como \"postpone\", \"cancel\" ou \"investigate\", porque parecem mais claros. Em conversas reais nos EUA e no Reino Unido — inclusive em reuniões corporativas — falantes nativos usam \"put off\", \"call off\" e \"look into\" com muito mais frequência. Reservar os verbos de origem latina para documentos jurídicos ou relatórios muito formais evita que sua fala soe rígida demais no dia a dia."
+        }
+      ]
+    },
+    {
+      "id": "l37-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l37-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "figure out",
+        "promptIpa": "/ˈfɪɡjər aʊt/",
+        "options": [
+          "descobrir, decifrar, resolver",
+          "mencionar um assunto, trazer à tona",
+          "lidar com, resolver",
+          "investigar, averiguar"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “figure out” (/ˈfɪɡjər aʊt/) significa “descobrir, decifrar, resolver”.",
+        "feedbackWrong": "A resposta correta é “descobrir, decifrar, resolver”. Revise “figure out” (/ˈfɪɡjər aʊt/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l37-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l37-q2",
+        "mode": "choice",
+        "question": "Como dizer “adiar, postergar” em inglês?",
+        "options": [
+          "figure out",
+          "put off",
+          "deal with",
+          "run into"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Exato! “put off” (/pʊt ɔːf/) é a forma natural para “adiar, postergar”.",
+        "feedbackWrong": "A forma correta é “put off” (/pʊt ɔːf/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l37-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l37-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "We need to figure it out before the client calls.",
+        "promptIpa": "/wiː niːd tuː ˈfɪɡjər ɪt aʊt bɪˈfɔːr ðə ˈklaɪənt kɔːlz/",
+        "options": [
+          "lidar com, resolver",
+          "adiar, postergar",
+          "Precisamos resolver isso antes que o cliente ligue.",
+          "investigar, averiguar"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “We need to figure it out before the client calls.” — “Precisamos resolver isso antes que o cliente ligue.”.",
+        "feedbackWrong": "O áudio disse “We need to figure it out before the client calls.”, que significa “Precisamos resolver isso antes que o cliente ligue.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l37-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l37-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "We need to figure it out before the client calls.",
+        "promptIpa": "/wiː niːd tuː ˈfɪɡjər ɪt aʊt bɪˈfɔːr ðə ˈklaɪənt kɔːlz/",
+        "promptPt": "Precisamos resolver isso antes que o cliente ligue.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "We need to",
+          "figure it out",
+          "before",
+          "the client",
+          "calls."
+        ],
+        "builderShuffled": [
+          "before",
+          "calls.",
+          "We need to",
+          "figure it out",
+          "the client"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “We need to figure it out before the client calls.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “We need to figure it out before the client calls.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l37-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "figure out",
+          "ipa": "/ˈfɪɡjər aʊt/",
+          "pt": "descobrir, decifrar, resolver"
+        },
+        {
+          "en": "put off",
+          "ipa": "/pʊt ɔːf/",
+          "pt": "adiar, postergar"
+        },
+        {
+          "en": "call off",
+          "ipa": "/kɔːl ɔːf/",
+          "pt": "cancelar"
+        },
+        {
+          "en": "bring up",
+          "ipa": "/brɪŋ ʌp/",
+          "pt": "mencionar um assunto, trazer à tona"
+        },
+        {
+          "en": "look into",
+          "ipa": "/lʊk ˈɪntuː/",
+          "pt": "investigar, averiguar"
+        },
+        {
+          "en": "run into",
+          "ipa": "/rʌn ˈɪntuː/",
+          "pt": "encontrar por acaso, esbarrar em"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Quando Separar e Quando Manter Junto",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um phrasal verb é um verbo combinado com uma partícula (como up, off, out, into) que ganha um significado próprio. Nos phrasal verbs separáveis, você pode colocar um substantivo no meio ou no final (turn the lights off ou turn off the lights), mas se o objeto for um pronome (it, them, him, her), ele obrigatoriamente vai no meio (turn it off — nunca turn off it). Já nos inseparáveis, verbo e partícula nunca se separam, mesmo com pronomes (look after her, run into him)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "turn it off",
+              "/tɜːrn ɪt ɔːf/",
+              "desligar (separável; pronome sempre no meio)"
+            ],
+            [
+              "figure it out",
+              "/ˈfɪɡjər ɪt aʊt/",
+              "descobrir ou resolver algo (separável)"
+            ],
+            [
+              "call the meeting off",
+              "/kɔːl ðə ˈmiːtɪŋ ɔːf/",
+              "cancelar a reunião (separável)"
+            ],
+            [
+              "put it off",
+              "/pʊt ɪt ɔːf/",
+              "adiar algo para depois (separável)"
+            ],
+            [
+              "look into it",
+              "/lʊk ˈɪntuː ɪt/",
+              "investigar ou verificar (inseparável)"
+            ],
+            [
+              "run into someone",
+              "/rʌn ˈɪntuː ˈsʌmwʌn/",
+              "encontrar alguém por acaso (inseparável)"
+            ],
+            [
+              "get over it",
+              "/ɡɛt ˈoʊvər ɪt/",
+              "superar uma situação difícil (inseparável)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: sempre que aprender um phrasal verb novo, memorize-o já com o pronome \"it\" ou \"them\" no lugar certo (como \"fill it out\" ou \"deal with it\"), em vez de decorar a regra abstrata."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "figure out (/ˈfɪɡjər aʊt/) = descobrir, decifrar, resolver",
+            "put off (/pʊt ɔːf/) = adiar, postergar",
+            "call off (/kɔːl ɔːf/) = cancelar",
+            "bring up (/brɪŋ ʌp/) = mencionar um assunto, trazer à tona",
+            "look into (/lʊk ˈɪntuː/) = investigar, averiguar",
+            "run into (/rʌn ˈɪntuː/) = encontrar por acaso, esbarrar em",
+            "deal with (/diːl wɪð/) = lidar com, resolver"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Phrasal Verbs no Trabalho vs. Verbos Latinos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Brasileiros costumam preferir verbos parecidos com o português, como \"postpone\", \"cancel\" ou \"investigate\", porque parecem mais claros. Em conversas reais nos EUA e no Reino Unido — inclusive em reuniões corporativas — falantes nativos usam \"put off\", \"call off\" e \"look into\" com muito mais frequência. Reservar os verbos de origem latina para documentos jurídicos ou relatórios muito formais evita que sua fala soe rígida demais no dia a dia."
+        }
+      ]
+    }
+  ]
+}

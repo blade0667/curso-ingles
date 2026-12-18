@@ -1,0 +1,501 @@
+{
+  "id": 31,
+  "slug": "aula-31",
+  "moduleId": 6,
+  "moduleTitle": "Comparações, Condicionais e Conversa Natural",
+  "cefr": "B1",
+  "title": "Comparativos, Superlativos e Estruturas com As... As",
+  "summary": "Nesta aula, você vai aprender a comparar pessoas, lugares, produtos e experiências com precisão, usando comparativos, superlativos e a estrutura de igualdade as... as. Essas formas são indispensáveis para argumentar, negociar e fazer escolhas em inglês.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "convenient",
+      "ipa": "/kənˈviːniənt/",
+      "pt": "prático, conveniente"
+    },
+    {
+      "en": "affordable",
+      "ipa": "/əˈfɔːrdəbəl/",
+      "pt": "acessível (de preço)"
+    },
+    {
+      "en": "reliable",
+      "ipa": "/rɪˈlaɪəbəl/",
+      "pt": "confiável"
+    },
+    {
+      "en": "crowded",
+      "ipa": "/ˈkraʊdɪd/",
+      "pt": "lotado"
+    },
+    {
+      "en": "far better",
+      "ipa": "/fɑːr ˈbɛtər/",
+      "pt": "muito melhor"
+    },
+    {
+      "en": "slightly cheaper",
+      "ipa": "/ˈslaɪtli ˈtʃiːpər/",
+      "pt": "ligeiramente mais barato"
+    },
+    {
+      "en": "by far",
+      "ipa": "/baɪ fɑːr/",
+      "pt": "de longe, disparado"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l31-abertura",
+      "kind": "abertura",
+      "title": "Aula 31: Comparativos, Superlativos e Estruturas com As... As",
+      "lead": "Nesta aula, você vai aprender a comparar pessoas, lugares, produtos e experiências com precisão, usando comparativos, superlativos e a estrutura de igualdade as... as. Essas formas são indispensáveis para argumentar, negociar e fazer escolhas em inglês.",
+      "previewItems": [
+        {
+          "en": "convenient",
+          "ipa": "/kənˈviːniənt/",
+          "pt": "prático, conveniente"
+        },
+        {
+          "en": "affordable",
+          "ipa": "/əˈfɔːrdəbəl/",
+          "pt": "acessível (de preço)"
+        },
+        {
+          "en": "reliable",
+          "ipa": "/rɪˈlaɪəbəl/",
+          "pt": "confiável"
+        },
+        {
+          "en": "crowded",
+          "ipa": "/ˈkraʊdɪd/",
+          "pt": "lotado"
+        },
+        {
+          "en": "far better",
+          "ipa": "/fɑːr ˈbɛtər/",
+          "pt": "muito melhor"
+        },
+        {
+          "en": "slightly cheaper",
+          "ipa": "/ˈslaɪtli ˈtʃiːpər/",
+          "pt": "ligeiramente mais barato"
+        }
+      ]
+    },
+    {
+      "id": "l31-sec-1",
+      "kind": "tabela",
+      "title": "Comparando com Precisão: -er/more, -est/most e As... As",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, adjetivos curtos (em geral de 1 sílaba, ou 2 terminados em -y) recebem -er no comparativo e the ... -est no superlativo (fast -> faster -> the fastest; easy -> easier -> the easiest). Adjetivos longos usam more e the most (more expensive, the most useful). Para expressar igualdade — ou dizer que algo não é tão intenso quanto outro — usamos as + adjetivo + as e not as + adjetivo + as."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "This train is faster than the bus.",
+              "/ðɪs treɪn ɪz ˈfæstər ðæn ðə bʌs/",
+              "Este trem é mais rápido que o ônibus. (adjetivo curto + -er + than)"
+            ],
+            [
+              "That hotel is more comfortable.",
+              "/ðæt hoʊˈtɛl ɪz mɔːr ˈkʌmftərbəl/",
+              "Aquele hotel é mais confortável. (more + adjetivo longo)"
+            ],
+            [
+              "It's the best coffee in town.",
+              "/ɪts ðə bɛst ˈkɔːfi ɪn taʊn/",
+              "É o melhor café da cidade. (superlativo irregular de good)"
+            ],
+            [
+              "She's the most reliable person here.",
+              "/ʃiːz ðə moʊst rɪˈlaɪəbəl ˈpɜːrsən hɪər/",
+              "Ela é a pessoa mais confiável daqui. (the most + adjetivo longo)"
+            ],
+            [
+              "The exam was as hard as I expected.",
+              "/ði ɪɡˈzæm wʌz æz hɑːrd æz aɪ ɪkˈspɛktɪd/",
+              "A prova foi tão difícil quanto eu esperava. (comparação de igualdade)"
+            ],
+            [
+              "Today isn't as cold as yesterday.",
+              "/təˈdeɪ ˈɪzənt æz koʊld æz ˈjɛstərdeɪ/",
+              "Hoje não está tão frio quanto ontem. (desigualdade suave)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: fique atento aos três irregulares mais importantes: good -> better -> the best, bad -> worse -> the worst e far -> farther/further -> the farthest/furthest. Além disso, para reforçar um comparativo, use much ou a lot (much better, a lot faster), e nunca more better."
+        }
+      ]
+    },
+    {
+      "id": "l31-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "convenient",
+          "ipa": "/kənˈviːniənt/",
+          "pt": "prático, conveniente"
+        },
+        {
+          "en": "affordable",
+          "ipa": "/əˈfɔːrdəbəl/",
+          "pt": "acessível (de preço)"
+        },
+        {
+          "en": "reliable",
+          "ipa": "/rɪˈlaɪəbəl/",
+          "pt": "confiável"
+        },
+        {
+          "en": "crowded",
+          "ipa": "/ˈkraʊdɪd/",
+          "pt": "lotado"
+        },
+        {
+          "en": "far better",
+          "ipa": "/fɑːr ˈbɛtər/",
+          "pt": "muito melhor"
+        },
+        {
+          "en": "slightly cheaper",
+          "ipa": "/ˈslaɪtli ˈtʃiːpər/",
+          "pt": "ligeiramente mais barato"
+        },
+        {
+          "en": "by far",
+          "ipa": "/baɪ fɑːr/",
+          "pt": "de longe, disparado"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "convenient (/kənˈviːniənt/) = prático, conveniente",
+            "affordable (/əˈfɔːrdəbəl/) = acessível (de preço)",
+            "reliable (/rɪˈlaɪəbəl/) = confiável",
+            "crowded (/ˈkraʊdɪd/) = lotado",
+            "far better (/fɑːr ˈbɛtər/) = muito melhor",
+            "slightly cheaper (/ˈslaɪtli ˈtʃiːpər/) = ligeiramente mais barato",
+            "by far (/baɪ fɑːr/) = de longe, disparado"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l31-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Comparativo reforçado",
+          "en": "Working from home is much quieter than the office.",
+          "ipa": "/ˈwɜːrkɪŋ frʌm hoʊm ɪz mʌtʃ ˈkwaɪətər ðæn ði ˈɔːfɪs/",
+          "pt": "Trabalhar de casa é muito mais silencioso que o escritório.",
+          "tokens": [
+            "Working from home",
+            "is",
+            "much quieter",
+            "than",
+            "the office."
+          ]
+        },
+        {
+          "context": "Estrutura not as... as",
+          "en": "This neighborhood isn't as crowded as downtown.",
+          "ipa": "/ðɪs ˈneɪbərhʊd ˈɪzənt æz ˈkraʊdɪd æz ˌdaʊnˈtaʊn/",
+          "pt": "Este bairro não é tão lotado quanto o centro.",
+          "tokens": [
+            "This neighborhood",
+            "isn't",
+            "as crowded",
+            "as",
+            "downtown."
+          ]
+        },
+        {
+          "context": "Superlativo com destaque",
+          "en": "That was by far the best concert I've ever seen.",
+          "ipa": "/ðæt wʌz baɪ fɑːr ðə bɛst ˈkɑːnsərt aɪv ˈɛvər siːn/",
+          "pt": "Aquele foi de longe o melhor show que eu já vi.",
+          "tokens": [
+            "That was",
+            "by far",
+            "the best concert",
+            "I've ever",
+            "seen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l31-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Escolhendo entre dois hotéis para uma viagem de fim de semana",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "en": "Which hotel looks better to you, the downtown one or the seaside one?",
+            "ipa": "/wɪtʃ hoʊˈtɛl lʊks ˈbɛtər tuː juː ðə ˌdaʊnˈtaʊn wʌn ɔːr ðə ˈsiːsaɪd wʌn/",
+            "pt": "Qual hotel parece melhor para você, o do centro ou o da beira-mar?"
+          },
+          {
+            "speaker": "Ben",
+            "en": "The downtown hotel is slightly cheaper and much more convenient.",
+            "ipa": "/ðə ˌdaʊnˈtaʊn hoʊˈtɛl ɪz ˈslaɪtli ˈtʃiːpər ænd mʌtʃ mɔːr kənˈviːniənt/",
+            "pt": "O hotel do centro é ligeiramente mais barato e muito mais prático."
+          },
+          {
+            "speaker": "Elena",
+            "en": "True, though the rooms aren't as spacious as the seaside one.",
+            "ipa": "/truː ðoʊ ðə ruːmz ɑːrnt æz ˈspeɪʃəs æz ðə ˈsiːsaɪd wʌn/",
+            "pt": "Verdade, embora os quartos não sejam tão espaçosos quanto os da beira-mar."
+          },
+          {
+            "speaker": "Ben",
+            "en": "Let's check the reviews and pick the highest-rated option.",
+            "ipa": "/lɛts tʃɛk ðə rɪˈvjuːz ænd pɪk ðə ˈhaɪɪst ˈreɪtɪd ˈɑːpʃən/",
+            "pt": "Vamos conferir as avaliações e escolher a opção mais bem avaliada."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l31-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"Not as... as\" para Criticar com Elegância",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Falantes nativos de inglês preferem muitas vezes usar not as... as em vez de um adjetivo negativo direto. Dizer \"The new app isn't as intuitive as the old one\" (O novo aplicativo não é tão intuitivo quanto o antigo) soa muito mais construtivo e educado do que dizer \"The new app is worse\", especialmente em reviews ou reuniões de feedback."
+        }
+      ]
+    },
+    {
+      "id": "l31-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l31-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "convenient",
+        "promptIpa": "/kənˈviːniənt/",
+        "options": [
+          "acessível (de preço)",
+          "ligeiramente mais barato",
+          "prático, conveniente",
+          "confiável"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! “convenient” (/kənˈviːniənt/) significa “prático, conveniente”.",
+        "feedbackWrong": "A resposta correta é “prático, conveniente”. Revise “convenient” (/kənˈviːniənt/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l31-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l31-q2",
+        "mode": "choice",
+        "question": "Como dizer “acessível (de preço)” em inglês?",
+        "options": [
+          "convenient",
+          "reliable",
+          "slightly cheaper",
+          "affordable"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “affordable” (/əˈfɔːrdəbəl/) é a forma natural para “acessível (de preço)”.",
+        "feedbackWrong": "A forma correta é “affordable” (/əˈfɔːrdəbəl/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l31-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l31-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "Working from home is much quieter than the office.",
+        "promptIpa": "/ˈwɜːrkɪŋ frʌm hoʊm ɪz mʌtʃ ˈkwaɪətər ðæn ði ˈɔːfɪs/",
+        "options": [
+          "Trabalhar de casa é muito mais silencioso que o escritório.",
+          "acessível (de preço)",
+          "Aquele foi de longe o melhor show que eu já vi.",
+          "Este bairro não é tão lotado quanto o centro."
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “Working from home is much quieter than the office.” — “Trabalhar de casa é muito mais silencioso que o escritório.”.",
+        "feedbackWrong": "O áudio disse “Working from home is much quieter than the office.”, que significa “Trabalhar de casa é muito mais silencioso que o escritório.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l31-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l31-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "Working from home is much quieter than the office.",
+        "promptIpa": "/ˈwɜːrkɪŋ frʌm hoʊm ɪz mʌtʃ ˈkwaɪətər ðæn ði ˈɔːfɪs/",
+        "promptPt": "Trabalhar de casa é muito mais silencioso que o escritório.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "Working from home",
+          "is",
+          "much quieter",
+          "than",
+          "the office."
+        ],
+        "builderShuffled": [
+          "the office.",
+          "is",
+          "Working from home",
+          "than",
+          "much quieter"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “Working from home is much quieter than the office.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “Working from home is much quieter than the office.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l31-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "convenient",
+          "ipa": "/kənˈviːniənt/",
+          "pt": "prático, conveniente"
+        },
+        {
+          "en": "affordable",
+          "ipa": "/əˈfɔːrdəbəl/",
+          "pt": "acessível (de preço)"
+        },
+        {
+          "en": "reliable",
+          "ipa": "/rɪˈlaɪəbəl/",
+          "pt": "confiável"
+        },
+        {
+          "en": "crowded",
+          "ipa": "/ˈkraʊdɪd/",
+          "pt": "lotado"
+        },
+        {
+          "en": "far better",
+          "ipa": "/fɑːr ˈbɛtər/",
+          "pt": "muito melhor"
+        },
+        {
+          "en": "slightly cheaper",
+          "ipa": "/ˈslaɪtli ˈtʃiːpər/",
+          "pt": "ligeiramente mais barato"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Comparando com Precisão: -er/more, -est/most e As... As",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, adjetivos curtos (em geral de 1 sílaba, ou 2 terminados em -y) recebem -er no comparativo e the ... -est no superlativo (fast -> faster -> the fastest; easy -> easier -> the easiest). Adjetivos longos usam more e the most (more expensive, the most useful). Para expressar igualdade — ou dizer que algo não é tão intenso quanto outro — usamos as + adjetivo + as e not as + adjetivo + as."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "This train is faster than the bus.",
+              "/ðɪs treɪn ɪz ˈfæstər ðæn ðə bʌs/",
+              "Este trem é mais rápido que o ônibus. (adjetivo curto + -er + than)"
+            ],
+            [
+              "That hotel is more comfortable.",
+              "/ðæt hoʊˈtɛl ɪz mɔːr ˈkʌmftərbəl/",
+              "Aquele hotel é mais confortável. (more + adjetivo longo)"
+            ],
+            [
+              "It's the best coffee in town.",
+              "/ɪts ðə bɛst ˈkɔːfi ɪn taʊn/",
+              "É o melhor café da cidade. (superlativo irregular de good)"
+            ],
+            [
+              "She's the most reliable person here.",
+              "/ʃiːz ðə moʊst rɪˈlaɪəbəl ˈpɜːrsən hɪər/",
+              "Ela é a pessoa mais confiável daqui. (the most + adjetivo longo)"
+            ],
+            [
+              "The exam was as hard as I expected.",
+              "/ði ɪɡˈzæm wʌz æz hɑːrd æz aɪ ɪkˈspɛktɪd/",
+              "A prova foi tão difícil quanto eu esperava. (comparação de igualdade)"
+            ],
+            [
+              "Today isn't as cold as yesterday.",
+              "/təˈdeɪ ˈɪzənt æz koʊld æz ˈjɛstərdeɪ/",
+              "Hoje não está tão frio quanto ontem. (desigualdade suave)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: fique atento aos três irregulares mais importantes: good -> better -> the best, bad -> worse -> the worst e far -> farther/further -> the farthest/furthest. Além disso, para reforçar um comparativo, use much ou a lot (much better, a lot faster), e nunca more better."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "convenient (/kənˈviːniənt/) = prático, conveniente",
+            "affordable (/əˈfɔːrdəbəl/) = acessível (de preço)",
+            "reliable (/rɪˈlaɪəbəl/) = confiável",
+            "crowded (/ˈkraʊdɪd/) = lotado",
+            "far better (/fɑːr ˈbɛtər/) = muito melhor",
+            "slightly cheaper (/ˈslaɪtli ˈtʃiːpər/) = ligeiramente mais barato",
+            "by far (/baɪ fɑːr/) = de longe, disparado"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"Not as... as\" para Criticar com Elegância",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Falantes nativos de inglês preferem muitas vezes usar not as... as em vez de um adjetivo negativo direto. Dizer \"The new app isn't as intuitive as the old one\" (O novo aplicativo não é tão intuitivo quanto o antigo) soa muito mais construtivo e educado do que dizer \"The new app is worse\", especialmente em reviews ou reuniões de feedback."
+        }
+      ]
+    }
+  ]
+}

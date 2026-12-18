@@ -1,0 +1,501 @@
+{
+  "id": 7,
+  "slug": "aula-07",
+  "moduleId": 2,
+  "moduleTitle": "Rotina, Presente Simples e Vida Cotidiana",
+  "cefr": "A1",
+  "title": "Present Simple: Rotina e Hábitos Diários",
+  "summary": "Para falar sobre a sua rotina, seus gostos, seu trabalho e fatos que se repetem no dia a dia, você usa o Present Simple. Ele é a base da conversa cotidiana em inglês e tem uma conjugação bem mais enxuta do que a do português.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "wake up",
+      "ipa": "/weɪk ʌp/",
+      "pt": "acordar"
+    },
+    {
+      "en": "have breakfast",
+      "ipa": "/hæv ˈbrekfəst/",
+      "pt": "tomar café da manhã"
+    },
+    {
+      "en": "commute",
+      "ipa": "/kəˈmjuːt/",
+      "pt": "deslocar-se para o trabalho"
+    },
+    {
+      "en": "work out",
+      "ipa": "/wɜːrk aʊt/",
+      "pt": "treinar / malhar"
+    },
+    {
+      "en": "cook dinner",
+      "ipa": "/kʊk ˈdɪnər/",
+      "pt": "fazer o jantar"
+    },
+    {
+      "en": "go to bed",
+      "ipa": "/ɡoʊ tə bed/",
+      "pt": "ir dormir"
+    },
+    {
+      "en": "routine",
+      "ipa": "/ruːˈtiːn/",
+      "pt": "rotina"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l07-abertura",
+      "kind": "abertura",
+      "title": "Aula 07: Present Simple: Rotina e Hábitos Diários",
+      "lead": "Para falar sobre a sua rotina, seus gostos, seu trabalho e fatos que se repetem no dia a dia, você usa o Present Simple. Ele é a base da conversa cotidiana em inglês e tem uma conjugação bem mais enxuta do que a do português.",
+      "previewItems": [
+        {
+          "en": "wake up",
+          "ipa": "/weɪk ʌp/",
+          "pt": "acordar"
+        },
+        {
+          "en": "have breakfast",
+          "ipa": "/hæv ˈbrekfəst/",
+          "pt": "tomar café da manhã"
+        },
+        {
+          "en": "commute",
+          "ipa": "/kəˈmjuːt/",
+          "pt": "deslocar-se para o trabalho"
+        },
+        {
+          "en": "work out",
+          "ipa": "/wɜːrk aʊt/",
+          "pt": "treinar / malhar"
+        },
+        {
+          "en": "cook dinner",
+          "ipa": "/kʊk ˈdɪnər/",
+          "pt": "fazer o jantar"
+        },
+        {
+          "en": "go to bed",
+          "ipa": "/ɡoʊ tə bed/",
+          "pt": "ir dormir"
+        }
+      ]
+    },
+    {
+      "id": "l07-sec-1",
+      "kind": "tabela",
+      "title": "Como Funciona o Present Simple na Afirmativa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Com I, you, we e they, o verbo fica exatamente na sua forma básica (work, live, drink). A única mudança acontece na terceira pessoa do singular (he, she, it), quando adicionamos -s ou -es ao final do verbo."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I wake up at seven",
+              "/aɪ weɪk ʌp æt ˈsevən/",
+              "Eu acordo às sete — verbo sem alteração para I, you, we, they"
+            ],
+            [
+              "She works from home",
+              "/ʃiː wɜːrks frʌm hoʊm/",
+              "Ela trabalha de casa — acréscimo de -s para he, she, it"
+            ],
+            [
+              "He watches the news",
+              "/hiː ˈwɑːtʃɪz ðə nuːz/",
+              "Ele assiste ao jornal — verbos em ch, sh, s, x, o ganham -es"
+            ],
+            [
+              "She studies English",
+              "/ʃiː ˈstʌdiz ˈɪŋɡlɪʃ/",
+              "Ela estuda inglês — consoante + y vira -ies"
+            ],
+            [
+              "He has a meeting",
+              "/hiː hæz ə ˈmiːtɪŋ/",
+              "Ele tem uma reunião — forma irregular de \"have\" para he, she, it"
+            ],
+            [
+              "We go to the gym",
+              "/wiː ɡoʊ tə ðə dʒɪm/",
+              "Nós vamos à academia — rotina compartilhada"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Um erro muito comum de quem fala português é esquecer o -s de he/she/it ao falar rápido. Treine em voz alta pares curtos como \"I work / she works\" e \"I go / he goes\" até o som final ficar automático."
+        }
+      ]
+    },
+    {
+      "id": "l07-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "wake up",
+          "ipa": "/weɪk ʌp/",
+          "pt": "acordar"
+        },
+        {
+          "en": "have breakfast",
+          "ipa": "/hæv ˈbrekfəst/",
+          "pt": "tomar café da manhã"
+        },
+        {
+          "en": "commute",
+          "ipa": "/kəˈmjuːt/",
+          "pt": "deslocar-se para o trabalho"
+        },
+        {
+          "en": "work out",
+          "ipa": "/wɜːrk aʊt/",
+          "pt": "treinar / malhar"
+        },
+        {
+          "en": "cook dinner",
+          "ipa": "/kʊk ˈdɪnər/",
+          "pt": "fazer o jantar"
+        },
+        {
+          "en": "go to bed",
+          "ipa": "/ɡoʊ tə bed/",
+          "pt": "ir dormir"
+        },
+        {
+          "en": "routine",
+          "ipa": "/ruːˈtiːn/",
+          "pt": "rotina"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "wake up (/weɪk ʌp/) = acordar",
+            "have breakfast (/hæv ˈbrekfəst/) = tomar café da manhã",
+            "commute (/kəˈmjuːt/) = deslocar-se para o trabalho",
+            "work out (/wɜːrk aʊt/) = treinar / malhar",
+            "cook dinner (/kʊk ˈdɪnər/) = fazer o jantar",
+            "go to bed (/ɡoʊ tə bed/) = ir dormir",
+            "routine (/ruːˈtiːn/) = rotina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l07-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Falando sobre a rotina matinal",
+          "en": "I wake up early and have breakfast at seven.",
+          "ipa": "/aɪ weɪk ʌp ˈɜːrli ænd hæv ˈbrekfəst æt ˈsevən/",
+          "pt": "Eu acordo cedo e tomo café da manhã às sete.",
+          "tokens": [
+            "I wake up",
+            "early",
+            "and",
+            "have breakfast",
+            "at seven."
+          ]
+        },
+        {
+          "context": "Descrevendo o trabalho de uma amiga",
+          "en": "She works from home and studies English at night.",
+          "ipa": "/ʃiː wɜːrks frʌm hoʊm ænd ˈstʌdiz ˈɪŋɡlɪʃ æt naɪt/",
+          "pt": "Ela trabalha de casa e estuda inglês à noite.",
+          "tokens": [
+            "She works",
+            "from home",
+            "and",
+            "studies English",
+            "at night."
+          ]
+        },
+        {
+          "context": "Sobre a rotina do fim do dia",
+          "en": "He goes to the gym and cooks dinner.",
+          "ipa": "/hiː ɡoʊz tə ðə dʒɪm ænd kʊks ˈdɪnər/",
+          "pt": "Ele vai à academia e faz o jantar.",
+          "tokens": [
+            "He goes",
+            "to the gym",
+            "and",
+            "cooks",
+            "dinner."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l07-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Conversando sobre a rotina da semana",
+        "lines": [
+          {
+            "speaker": "Liam",
+            "en": "You look energized! What is your morning routine like?",
+            "ipa": "/juː lʊk ˈenərdʒaɪzd wʌt ɪz jʊr ˈmɔːrnɪŋ ruːˈtiːn laɪk/",
+            "pt": "Você parece cheio de energia! Como é a sua rotina matinal?"
+          },
+          {
+            "speaker": "Bruno",
+            "en": "I wake up at six thirty and work out before work.",
+            "ipa": "/aɪ weɪk ʌp æt sɪks ˈθɜːrti ænd wɜːrk aʊt bɪˈfɔːr wɜːrk/",
+            "pt": "Eu acordo às seis e meia e treino antes do trabalho."
+          },
+          {
+            "speaker": "Liam",
+            "en": "Nice! My sister does the same thing every morning.",
+            "ipa": "/naɪs maɪ ˈsɪstər dʌz ðə seɪm θɪŋ ˈevri ˈmɔːrnɪŋ/",
+            "pt": "Legal! Minha irmã faz a mesma coisa todas as manhãs."
+          },
+          {
+            "speaker": "Bruno",
+            "en": "Then I commute by subway and start work at nine.",
+            "ipa": "/ðen aɪ kəˈmjuːt baɪ ˈsʌbweɪ ænd stɑːrt wɜːrk æt naɪn/",
+            "pt": "Depois eu vou de metrô e começo a trabalhar às nove."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l07-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"Have Breakfast\" e o Almoço Rápido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, não dizemos \"take breakfast\" ou \"eat lunch\" o tempo todo: o verbo mais natural para refeições é \"have\" (have breakfast, have lunch, have dinner). Além disso, em países como EUA e Reino Unido, o almoço durante a semana costuma ser bem rápido — muitas vezes um sanduíche ou salada na mesa de trabalho — enquanto o jantar (dinner) é a principal refeição quente do dia."
+        }
+      ]
+    },
+    {
+      "id": "l07-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l07-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "wake up",
+        "promptIpa": "/weɪk ʌp/",
+        "options": [
+          "treinar / malhar",
+          "acordar",
+          "tomar café da manhã",
+          "fazer o jantar"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “wake up” (/weɪk ʌp/) significa “acordar”.",
+        "feedbackWrong": "A resposta correta é “acordar”. Revise “wake up” (/weɪk ʌp/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l07-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l07-q2",
+        "mode": "choice",
+        "question": "Como dizer “tomar café da manhã” em inglês?",
+        "options": [
+          "have breakfast",
+          "cook dinner",
+          "wake up",
+          "commute"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “have breakfast” (/hæv ˈbrekfəst/) é a forma natural para “tomar café da manhã”.",
+        "feedbackWrong": "A forma correta é “have breakfast” (/hæv ˈbrekfəst/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l07-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l07-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I wake up early and have breakfast at seven.",
+        "promptIpa": "/aɪ weɪk ʌp ˈɜːrli ænd hæv ˈbrekfəst æt ˈsevən/",
+        "options": [
+          "treinar / malhar",
+          "rotina",
+          "acordar",
+          "Eu acordo cedo e tomo café da manhã às sete."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I wake up early and have breakfast at seven.” — “Eu acordo cedo e tomo café da manhã às sete.”.",
+        "feedbackWrong": "O áudio disse “I wake up early and have breakfast at seven.”, que significa “Eu acordo cedo e tomo café da manhã às sete.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l07-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l07-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I wake up early and have breakfast at seven.",
+        "promptIpa": "/aɪ weɪk ʌp ˈɜːrli ænd hæv ˈbrekfəst æt ˈsevən/",
+        "promptPt": "Eu acordo cedo e tomo café da manhã às sete.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I wake up",
+          "early",
+          "and",
+          "have breakfast",
+          "at seven."
+        ],
+        "builderShuffled": [
+          "early",
+          "I wake up",
+          "have breakfast",
+          "and",
+          "at seven."
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I wake up early and have breakfast at seven.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I wake up early and have breakfast at seven.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l07-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "wake up",
+          "ipa": "/weɪk ʌp/",
+          "pt": "acordar"
+        },
+        {
+          "en": "have breakfast",
+          "ipa": "/hæv ˈbrekfəst/",
+          "pt": "tomar café da manhã"
+        },
+        {
+          "en": "commute",
+          "ipa": "/kəˈmjuːt/",
+          "pt": "deslocar-se para o trabalho"
+        },
+        {
+          "en": "work out",
+          "ipa": "/wɜːrk aʊt/",
+          "pt": "treinar / malhar"
+        },
+        {
+          "en": "cook dinner",
+          "ipa": "/kʊk ˈdɪnər/",
+          "pt": "fazer o jantar"
+        },
+        {
+          "en": "go to bed",
+          "ipa": "/ɡoʊ tə bed/",
+          "pt": "ir dormir"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Funciona o Present Simple na Afirmativa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Com I, you, we e they, o verbo fica exatamente na sua forma básica (work, live, drink). A única mudança acontece na terceira pessoa do singular (he, she, it), quando adicionamos -s ou -es ao final do verbo."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I wake up at seven",
+              "/aɪ weɪk ʌp æt ˈsevən/",
+              "Eu acordo às sete — verbo sem alteração para I, you, we, they"
+            ],
+            [
+              "She works from home",
+              "/ʃiː wɜːrks frʌm hoʊm/",
+              "Ela trabalha de casa — acréscimo de -s para he, she, it"
+            ],
+            [
+              "He watches the news",
+              "/hiː ˈwɑːtʃɪz ðə nuːz/",
+              "Ele assiste ao jornal — verbos em ch, sh, s, x, o ganham -es"
+            ],
+            [
+              "She studies English",
+              "/ʃiː ˈstʌdiz ˈɪŋɡlɪʃ/",
+              "Ela estuda inglês — consoante + y vira -ies"
+            ],
+            [
+              "He has a meeting",
+              "/hiː hæz ə ˈmiːtɪŋ/",
+              "Ele tem uma reunião — forma irregular de \"have\" para he, she, it"
+            ],
+            [
+              "We go to the gym",
+              "/wiː ɡoʊ tə ðə dʒɪm/",
+              "Nós vamos à academia — rotina compartilhada"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Um erro muito comum de quem fala português é esquecer o -s de he/she/it ao falar rápido. Treine em voz alta pares curtos como \"I work / she works\" e \"I go / he goes\" até o som final ficar automático."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "wake up (/weɪk ʌp/) = acordar",
+            "have breakfast (/hæv ˈbrekfəst/) = tomar café da manhã",
+            "commute (/kəˈmjuːt/) = deslocar-se para o trabalho",
+            "work out (/wɜːrk aʊt/) = treinar / malhar",
+            "cook dinner (/kʊk ˈdɪnər/) = fazer o jantar",
+            "go to bed (/ɡoʊ tə bed/) = ir dormir",
+            "routine (/ruːˈtiːn/) = rotina"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"Have Breakfast\" e o Almoço Rápido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, não dizemos \"take breakfast\" ou \"eat lunch\" o tempo todo: o verbo mais natural para refeições é \"have\" (have breakfast, have lunch, have dinner). Além disso, em países como EUA e Reino Unido, o almoço durante a semana costuma ser bem rápido — muitas vezes um sanduíche ou salada na mesa de trabalho — enquanto o jantar (dinner) é a principal refeição quente do dia."
+        }
+      ]
+    }
+  ]
+}

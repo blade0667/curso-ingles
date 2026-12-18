@@ -1,0 +1,507 @@
+{
+  "id": 48,
+  "slug": "aula-48",
+  "moduleId": 8,
+  "moduleTitle": "Inglês Profissional, Reuniões e Negociação",
+  "cefr": "B2",
+  "title": "Feedback Construtivo, Prazos e Resolução de Conflitos",
+  "summary": "Nesta aula, você vai aprender a dar e receber feedback construtivo, renegociar prazos com transparência e conduzir conversas difíceis sem gerar atrito pessoal. Essas habilidades fecham o nível B2 com autonomia real para situações delicadas no trabalho.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "constructive",
+      "ipa": "/kənˈstrʌktɪv/",
+      "pt": "construtivo, útil para melhoria"
+    },
+    {
+      "en": "flag",
+      "ipa": "/flæɡ/",
+      "pt": "sinalizar um risco ou problema com antecedência"
+    },
+    {
+      "en": "push back",
+      "ipa": "/pʊʃ bæk/",
+      "pt": "adiar um prazo ou questionar uma demanda"
+    },
+    {
+      "en": "bottleneck",
+      "ipa": "/ˈbɑːtəlnɛk/",
+      "pt": "gargalo que atrasa o processo"
+    },
+    {
+      "en": "bandwidth",
+      "ipa": "/ˈbændwɪdθ/",
+      "pt": "disponibilidade de tempo ou capacidade atual"
+    },
+    {
+      "en": "accountability",
+      "ipa": "/əˌkaʊntəˈbɪləti/",
+      "pt": "responsabilidade assumida por resultados"
+    },
+    {
+      "en": "de-escalate",
+      "ipa": "/ˌdiː ˈɛskəleɪt/",
+      "pt": "acalmar, reduzir a tensão de um conflito"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l48-abertura",
+      "kind": "abertura",
+      "title": "Aula 48: Feedback Construtivo, Prazos e Resolução de Conflitos",
+      "lead": "Nesta aula, você vai aprender a dar e receber feedback construtivo, renegociar prazos com transparência e conduzir conversas difíceis sem gerar atrito pessoal. Essas habilidades fecham o nível B2 com autonomia real para situações delicadas no trabalho.",
+      "previewItems": [
+        {
+          "en": "constructive",
+          "ipa": "/kənˈstrʌktɪv/",
+          "pt": "construtivo, útil para melhoria"
+        },
+        {
+          "en": "flag",
+          "ipa": "/flæɡ/",
+          "pt": "sinalizar um risco ou problema com antecedência"
+        },
+        {
+          "en": "push back",
+          "ipa": "/pʊʃ bæk/",
+          "pt": "adiar um prazo ou questionar uma demanda"
+        },
+        {
+          "en": "bottleneck",
+          "ipa": "/ˈbɑːtəlnɛk/",
+          "pt": "gargalo que atrasa o processo"
+        },
+        {
+          "en": "bandwidth",
+          "ipa": "/ˈbændwɪdθ/",
+          "pt": "disponibilidade de tempo ou capacidade atual"
+        },
+        {
+          "en": "accountability",
+          "ipa": "/əˌkaʊntəˈbɪləti/",
+          "pt": "responsabilidade assumida por resultados"
+        }
+      ]
+    },
+    {
+      "id": "l48-sec-1",
+      "kind": "tabela",
+      "title": "Separando o Comportamento da Pessoa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A regra de ouro do feedback eficaz em inglês é focar em fatos observáveis e no impacto do trabalho, nunca em julgamentos sobre o caráter do colega. Use afirmações em primeira pessoa (\"I noticed...\", \"From my perspective...\") em vez de acusações (\"You always...\"). Ao renegociar um prazo, avise com antecedência, explique o motivo brevemente e já ofereça uma nova data realista."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I really appreciate how you",
+              "/aɪ ˈrɪəli əˈpriːʃieɪt haʊ juː/",
+              "Eu realmente valorizo como você (reconhecimento)"
+            ],
+            [
+              "One area we could improve is",
+              "/wʌn ˈɛriə wiː kʊd ɪmˈpruːv ɪz/",
+              "Uma área que poderíamos melhorar é (ajuste)"
+            ],
+            [
+              "Going forward, it would help if",
+              "/ˈɡoʊɪŋ ˈfɔːrwərd ɪt wʊd hɛlp ɪf/",
+              "Daqui para frente, ajudaria se (orientação futura)"
+            ],
+            [
+              "I want to flag a potential delay",
+              "/aɪ wɑːnt tuː flæɡ ə pəˈtɛnʃəl dɪˈleɪ/",
+              "Quero sinalizar um possível atraso (transparência)"
+            ],
+            [
+              "Would it be possible to push the deadline?",
+              "/wʊd ɪt biː ˈpɑːsəbəl tuː pʊʃ ðə ˈdɛdlaɪn/",
+              "Seria possível estender o prazo?"
+            ],
+            [
+              "I hear your frustration",
+              "/aɪ hɪr jʊr frʌˈstreɪʃən/",
+              "Eu entendo a sua frustração (desarmar conflito)"
+            ],
+            [
+              "Let's focus on how to fix this",
+              "/lɛts ˈfoʊkəs ɑːn haʊ tuː fɪks ðɪs/",
+              "Vamos focar em como resolver isso (solução)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando receber uma crítica em inglês, evite se defender imediatamente; ganhe tempo e demonstre maturidade dizendo \"Thanks for bringing that up — let me look into it and get back to you.\""
+        }
+      ]
+    },
+    {
+      "id": "l48-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "constructive",
+          "ipa": "/kənˈstrʌktɪv/",
+          "pt": "construtivo, útil para melhoria"
+        },
+        {
+          "en": "flag",
+          "ipa": "/flæɡ/",
+          "pt": "sinalizar um risco ou problema com antecedência"
+        },
+        {
+          "en": "push back",
+          "ipa": "/pʊʃ bæk/",
+          "pt": "adiar um prazo ou questionar uma demanda"
+        },
+        {
+          "en": "bottleneck",
+          "ipa": "/ˈbɑːtəlnɛk/",
+          "pt": "gargalo que atrasa o processo"
+        },
+        {
+          "en": "bandwidth",
+          "ipa": "/ˈbændwɪdθ/",
+          "pt": "disponibilidade de tempo ou capacidade atual"
+        },
+        {
+          "en": "accountability",
+          "ipa": "/əˌkaʊntəˈbɪləti/",
+          "pt": "responsabilidade assumida por resultados"
+        },
+        {
+          "en": "de-escalate",
+          "ipa": "/ˌdiː ˈɛskəleɪt/",
+          "pt": "acalmar, reduzir a tensão de um conflito"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "constructive (/kənˈstrʌktɪv/) = construtivo, útil para melhoria",
+            "flag (/flæɡ/) = sinalizar um risco ou problema com antecedência",
+            "push back (/pʊʃ bæk/) = adiar um prazo ou questionar uma demanda",
+            "bottleneck (/ˈbɑːtəlnɛk/) = gargalo que atrasa o processo",
+            "bandwidth (/ˈbændwɪdθ/) = disponibilidade de tempo ou capacidade atual",
+            "accountability (/əˌkaʊntəˈbɪləti/) = responsabilidade assumida por resultados",
+            "de-escalate (/ˌdiː ˈɛskəleɪt/) = acalmar, reduzir a tensão de um conflito"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l48-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Dando feedback construtivo",
+          "en": "Going forward, it would help if you shared drafts earlier.",
+          "ipa": "/ˈɡoʊɪŋ ˈfɔːrwərd ɪt wʊd hɛlp ɪf juː ʃɛrd dræfts ˈɜːrliər/",
+          "pt": "Daqui para frente, ajudaria se você compartilhasse os rascunhos mais cedo.",
+          "tokens": [
+            "Going forward,",
+            "it would help",
+            "if you shared",
+            "drafts earlier."
+          ]
+        },
+        {
+          "context": "Renegociando um prazo",
+          "en": "I want to flag a potential delay on the Q4 report.",
+          "ipa": "/aɪ wɑːnt tuː flæɡ ə pəˈtɛnʃəl dɪˈleɪ ɑːn ðə kjuː fɔːr rɪˈpɔːrt/",
+          "pt": "Quero sinalizar um possível atraso no relatório do quarto trimestre.",
+          "tokens": [
+            "I want to flag",
+            "a potential delay",
+            "on the",
+            "Q4 report."
+          ]
+        },
+        {
+          "context": "Resolvendo um conflito",
+          "en": "I hear your frustration, so let's focus on how to fix this.",
+          "ipa": "/aɪ hɪr jʊr frʌˈstreɪʃən soʊ lɛts ˈfoʊkəs ɑːn haʊ tuː fɪks ðɪs/",
+          "pt": "Eu entendo a sua frustração, então vamos focar em como resolver isso.",
+          "tokens": [
+            "I hear your",
+            "frustration,",
+            "so let's focus",
+            "on how to",
+            "fix this."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l48-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Conversa franca entre líder e analista sobre um prazo apertado.",
+        "lines": [
+          {
+            "speaker": "Amanda",
+            "en": "I want to flag a potential delay on the analytics dashboard.",
+            "ipa": "/aɪ wɑːnt tuː flæɡ ə pəˈtɛnʃəl dɪˈleɪ ɑːn ði ˌænəˈlɪtɪks ˈdæʃbɔːrd/",
+            "pt": "Quero sinalizar um possível atraso no painel de analytics."
+          },
+          {
+            "speaker": "Chris",
+            "en": "Thanks for bringing that up early. What's causing the bottleneck?",
+            "ipa": "/θæŋks fɔːr ˈbrɪŋɪŋ ðæt ʌp ˈɜːrli wʌts ˈkɔːzɪŋ ðə ˈbɑːtəlnɛk/",
+            "pt": "Obrigado por trazer isso cedo. O que está causando o gargalo?"
+          },
+          {
+            "speaker": "Amanda",
+            "en": "The raw data came in late. Would it be possible to push the deadline to Wednesday?",
+            "ipa": "/ðə rɔː ˈdeɪtə keɪm ɪn leɪt wʊd ɪt biː ˈpɑːsəbəl tuː pʊʃ ðə ˈdɛdlaɪn tuː ˈwɛnzdeɪ/",
+            "pt": "Os dados brutos chegaram tarde. Seria possível adiar o prazo para quarta-feira?"
+          },
+          {
+            "speaker": "Chris",
+            "en": "That works. Going forward, let's build a two-day buffer into the schedule.",
+            "ipa": "/ðæt wɜːrks ˈɡoʊɪŋ ˈfɔːrwərd lɛts bɪld ə tuː deɪ ˈbʌfər ˈɪntuː ðə ˈskɛdʒuːl/",
+            "pt": "Isso funciona. Daqui para frente, vamos incluir uma margem de dois dias no cronograma."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l48-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Feedback Direto vs. \"Sandwich Method\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em ambientes corporativos norte-americanos, muitos gestores ainda usam o chamado \"feedback sandwich\" (elogio, crítica, elogio), enquanto equipes europeias — como na Holanda ou Alemanha — costumam dar feedback muito mais direto, sem rodeios. Em times internacionais, o mais importante é ser claro sobre o que precisa mudar (\"going forward\") para que a mensagem principal não se perca no meio de elogios genéricos."
+        }
+      ]
+    },
+    {
+      "id": "l48-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l48-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "constructive",
+        "promptIpa": "/kənˈstrʌktɪv/",
+        "options": [
+          "construtivo, útil para melhoria",
+          "disponibilidade de tempo ou capacidade atual",
+          "acalmar, reduzir a tensão de um conflito",
+          "responsabilidade assumida por resultados"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “constructive” (/kənˈstrʌktɪv/) significa “construtivo, útil para melhoria”.",
+        "feedbackWrong": "A resposta correta é “construtivo, útil para melhoria”. Revise “constructive” (/kənˈstrʌktɪv/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l48-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l48-q2",
+        "mode": "choice",
+        "question": "Como dizer “sinalizar um risco ou problema com antecedência” em inglês?",
+        "options": [
+          "push back",
+          "constructive",
+          "bottleneck",
+          "flag"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “flag” (/flæɡ/) é a forma natural para “sinalizar um risco ou problema com antecedência”.",
+        "feedbackWrong": "A forma correta é “flag” (/flæɡ/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l48-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l48-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "Going forward, it would help if you shared drafts earlier.",
+        "promptIpa": "/ˈɡoʊɪŋ ˈfɔːrwərd ɪt wʊd hɛlp ɪf juː ʃɛrd dræfts ˈɜːrliər/",
+        "options": [
+          "Daqui para frente, ajudaria se você compartilhasse os rascunhos mais cedo.",
+          "Eu entendo a sua frustração, então vamos focar em como resolver isso.",
+          "sinalizar um risco ou problema com antecedência",
+          "responsabilidade assumida por resultados"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “Going forward, it would help if you shared drafts earlier.” — “Daqui para frente, ajudaria se você compartilhasse os rascunhos mais cedo.”.",
+        "feedbackWrong": "O áudio disse “Going forward, it would help if you shared drafts earlier.”, que significa “Daqui para frente, ajudaria se você compartilhasse os rascunhos mais cedo.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l48-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l48-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "Going forward, it would help if you shared drafts earlier.",
+        "promptIpa": "/ˈɡoʊɪŋ ˈfɔːrwərd ɪt wʊd hɛlp ɪf juː ʃɛrd dræfts ˈɜːrliər/",
+        "promptPt": "Daqui para frente, ajudaria se você compartilhasse os rascunhos mais cedo.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "Going forward,",
+          "it would help",
+          "if you shared",
+          "drafts earlier."
+        ],
+        "builderShuffled": [
+          "if you shared",
+          "drafts earlier.",
+          "it would help",
+          "Going forward,"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “Going forward, it would help if you shared drafts earlier.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “Going forward, it would help if you shared drafts earlier.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l48-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "constructive",
+          "ipa": "/kənˈstrʌktɪv/",
+          "pt": "construtivo, útil para melhoria"
+        },
+        {
+          "en": "flag",
+          "ipa": "/flæɡ/",
+          "pt": "sinalizar um risco ou problema com antecedência"
+        },
+        {
+          "en": "push back",
+          "ipa": "/pʊʃ bæk/",
+          "pt": "adiar um prazo ou questionar uma demanda"
+        },
+        {
+          "en": "bottleneck",
+          "ipa": "/ˈbɑːtəlnɛk/",
+          "pt": "gargalo que atrasa o processo"
+        },
+        {
+          "en": "bandwidth",
+          "ipa": "/ˈbændwɪdθ/",
+          "pt": "disponibilidade de tempo ou capacidade atual"
+        },
+        {
+          "en": "accountability",
+          "ipa": "/əˌkaʊntəˈbɪləti/",
+          "pt": "responsabilidade assumida por resultados"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Separando o Comportamento da Pessoa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A regra de ouro do feedback eficaz em inglês é focar em fatos observáveis e no impacto do trabalho, nunca em julgamentos sobre o caráter do colega. Use afirmações em primeira pessoa (\"I noticed...\", \"From my perspective...\") em vez de acusações (\"You always...\"). Ao renegociar um prazo, avise com antecedência, explique o motivo brevemente e já ofereça uma nova data realista."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I really appreciate how you",
+              "/aɪ ˈrɪəli əˈpriːʃieɪt haʊ juː/",
+              "Eu realmente valorizo como você (reconhecimento)"
+            ],
+            [
+              "One area we could improve is",
+              "/wʌn ˈɛriə wiː kʊd ɪmˈpruːv ɪz/",
+              "Uma área que poderíamos melhorar é (ajuste)"
+            ],
+            [
+              "Going forward, it would help if",
+              "/ˈɡoʊɪŋ ˈfɔːrwərd ɪt wʊd hɛlp ɪf/",
+              "Daqui para frente, ajudaria se (orientação futura)"
+            ],
+            [
+              "I want to flag a potential delay",
+              "/aɪ wɑːnt tuː flæɡ ə pəˈtɛnʃəl dɪˈleɪ/",
+              "Quero sinalizar um possível atraso (transparência)"
+            ],
+            [
+              "Would it be possible to push the deadline?",
+              "/wʊd ɪt biː ˈpɑːsəbəl tuː pʊʃ ðə ˈdɛdlaɪn/",
+              "Seria possível estender o prazo?"
+            ],
+            [
+              "I hear your frustration",
+              "/aɪ hɪr jʊr frʌˈstreɪʃən/",
+              "Eu entendo a sua frustração (desarmar conflito)"
+            ],
+            [
+              "Let's focus on how to fix this",
+              "/lɛts ˈfoʊkəs ɑːn haʊ tuː fɪks ðɪs/",
+              "Vamos focar em como resolver isso (solução)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando receber uma crítica em inglês, evite se defender imediatamente; ganhe tempo e demonstre maturidade dizendo \"Thanks for bringing that up — let me look into it and get back to you.\""
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "constructive (/kənˈstrʌktɪv/) = construtivo, útil para melhoria",
+            "flag (/flæɡ/) = sinalizar um risco ou problema com antecedência",
+            "push back (/pʊʃ bæk/) = adiar um prazo ou questionar uma demanda",
+            "bottleneck (/ˈbɑːtəlnɛk/) = gargalo que atrasa o processo",
+            "bandwidth (/ˈbændwɪdθ/) = disponibilidade de tempo ou capacidade atual",
+            "accountability (/əˌkaʊntəˈbɪləti/) = responsabilidade assumida por resultados",
+            "de-escalate (/ˌdiː ˈɛskəleɪt/) = acalmar, reduzir a tensão de um conflito"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Feedback Direto vs. \"Sandwich Method\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em ambientes corporativos norte-americanos, muitos gestores ainda usam o chamado \"feedback sandwich\" (elogio, crítica, elogio), enquanto equipes europeias — como na Holanda ou Alemanha — costumam dar feedback muito mais direto, sem rodeios. Em times internacionais, o mais importante é ser claro sobre o que precisa mudar (\"going forward\") para que a mensagem principal não se perca no meio de elogios genéricos."
+        }
+      ]
+    }
+  ]
+}

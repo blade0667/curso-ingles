@@ -1,0 +1,543 @@
+{
+  "id": 40,
+  "slug": "aula-40",
+  "moduleId": 7,
+  "moduleTitle": "Phrasal Verbs, Voz Passiva e Discurso Indireto",
+  "cefr": "B2",
+  "title": "Third Conditional e Arrependimentos (Wish / If Only)",
+  "summary": "Nesta aula, você vai aprender a falar sobre cenários hipotéticos no passado que não aconteceram e a expressar arrependimentos com naturalidade. Essas estruturas são essenciais para refletir sobre decisões, analisar lições aprendidas e contar histórias com nuance emocional.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "regret",
+      "ipa": "/rɪˈɡrɛt/",
+      "pt": "arrependimento, arrepender-se"
+    },
+    {
+      "en": "hindsight",
+      "ipa": "/ˈhaɪndsaɪt/",
+      "pt": "visão retrospectiva, perceber depois do fato"
+    },
+    {
+      "en": "miss out on",
+      "ipa": "/mɪs aʊt ɑːn/",
+      "pt": "perder uma boa oportunidade"
+    },
+    {
+      "en": "overlook",
+      "ipa": "/ˌoʊvərˈlʊk/",
+      "pt": "deixar passar, não perceber um detalhe"
+    },
+    {
+      "en": "back up",
+      "ipa": "/bæk ʌp/",
+      "pt": "fazer cópia de segurança"
+    },
+    {
+      "en": "double-check",
+      "ipa": "/ˌdʌbəl ˈtʃɛk/",
+      "pt": "conferir duas vezes"
+    },
+    {
+      "en": "turn out",
+      "ipa": "/tɜːrn aʊt/",
+      "pt": "acabar resultando em"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l40-abertura",
+      "kind": "abertura",
+      "title": "Aula 40: Third Conditional e Arrependimentos (Wish / If Only)",
+      "lead": "Nesta aula, você vai aprender a falar sobre cenários hipotéticos no passado que não aconteceram e a expressar arrependimentos com naturalidade. Essas estruturas são essenciais para refletir sobre decisões, analisar lições aprendidas e contar histórias com nuance emocional.",
+      "previewItems": [
+        {
+          "en": "regret",
+          "ipa": "/rɪˈɡrɛt/",
+          "pt": "arrependimento, arrepender-se"
+        },
+        {
+          "en": "hindsight",
+          "ipa": "/ˈhaɪndsaɪt/",
+          "pt": "visão retrospectiva, perceber depois do fato"
+        },
+        {
+          "en": "miss out on",
+          "ipa": "/mɪs aʊt ɑːn/",
+          "pt": "perder uma boa oportunidade"
+        },
+        {
+          "en": "overlook",
+          "ipa": "/ˌoʊvərˈlʊk/",
+          "pt": "deixar passar, não perceber um detalhe"
+        },
+        {
+          "en": "back up",
+          "ipa": "/bæk ʌp/",
+          "pt": "fazer cópia de segurança"
+        },
+        {
+          "en": "double-check",
+          "ipa": "/ˌdʌbəl ˈtʃɛk/",
+          "pt": "conferir duas vezes"
+        }
+      ]
+    },
+    {
+      "id": "l40-vocab",
+      "kind": "vocabulario",
+      "title": "Third Conditional e Expressões de Arrependimento",
+      "vocabItems": [
+        {
+          "en": "regret",
+          "ipa": "/rɪˈɡrɛt/",
+          "pt": "arrependimento, arrepender-se"
+        },
+        {
+          "en": "hindsight",
+          "ipa": "/ˈhaɪndsaɪt/",
+          "pt": "visão retrospectiva, perceber depois do fato"
+        },
+        {
+          "en": "miss out on",
+          "ipa": "/mɪs aʊt ɑːn/",
+          "pt": "perder uma boa oportunidade"
+        },
+        {
+          "en": "overlook",
+          "ipa": "/ˌoʊvərˈlʊk/",
+          "pt": "deixar passar, não perceber um detalhe"
+        },
+        {
+          "en": "back up",
+          "ipa": "/bæk ʌp/",
+          "pt": "fazer cópia de segurança"
+        },
+        {
+          "en": "double-check",
+          "ipa": "/ˌdʌbəl ˈtʃɛk/",
+          "pt": "conferir duas vezes"
+        },
+        {
+          "en": "turn out",
+          "ipa": "/tɜːrn aʊt/",
+          "pt": "acabar resultando em"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Third Conditional descreve uma condição impossível no passado e o resultado que ela teria gerado. A estrutura usa \"if + had + particípio passado\" na condição e \"would have + particípio passado\" no resultado (podendo trocar \"would\" por \"could\" ou \"might\"). Para expressar arrependimento direto sobre o passado, usamos \"I wish + had + particípio\" ou \"If only + had + particípio\", enquanto \"should have + particípio\" aponta algo que deveria ter sido feito."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "If I had known",
+              "/ɪf aɪ hæd noʊn/",
+              "Se eu soubesse / tivesse sabido (condição no passado)"
+            ],
+            [
+              "I would have called",
+              "/aɪ wʊd hæv kɔːld/",
+              "eu teria ligado (resultado hipotético)"
+            ],
+            [
+              "We could have saved time",
+              "/wiː kʊd hæv seɪvd taɪm/",
+              "nós poderíamos ter economizado tempo"
+            ],
+            [
+              "She might have accepted",
+              "/ʃiː maɪt hæv əkˈsɛptɪd/",
+              "ela talvez tivesse aceitado"
+            ],
+            [
+              "I wish I had checked",
+              "/aɪ wɪʃ aɪ hæd tʃɛkt/",
+              "Quem me dera eu tivesse verificado (arrependimento)"
+            ],
+            [
+              "If only we had left earlier",
+              "/ɪf ˈoʊnli wiː hæd lɛft ˈɜːrliər/",
+              "Se ao menos tivéssemos saído mais cedo (ênfase forte)"
+            ],
+            [
+              "I should have asked",
+              "/aɪ ʃʊd hæv æskt/",
+              "Eu deveria ter perguntado (autocrítica prática)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção à pronúncia falada: no ritmo natural, \"would have\", \"could have\" e \"should have\" soam como \"would've\" (/ˈwʊdəv/), \"could've\" (/ˈkʊdəv/) e \"should've\" (/ˈʃʊdəv/), mas na escrita nunca substitua \"have\" por \"of\"."
+        }
+      ]
+    },
+    {
+      "id": "l40-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "regret",
+          "ipa": "/rɪˈɡrɛt/",
+          "pt": "arrependimento, arrepender-se"
+        },
+        {
+          "en": "hindsight",
+          "ipa": "/ˈhaɪndsaɪt/",
+          "pt": "visão retrospectiva, perceber depois do fato"
+        },
+        {
+          "en": "miss out on",
+          "ipa": "/mɪs aʊt ɑːn/",
+          "pt": "perder uma boa oportunidade"
+        },
+        {
+          "en": "overlook",
+          "ipa": "/ˌoʊvərˈlʊk/",
+          "pt": "deixar passar, não perceber um detalhe"
+        },
+        {
+          "en": "back up",
+          "ipa": "/bæk ʌp/",
+          "pt": "fazer cópia de segurança"
+        },
+        {
+          "en": "double-check",
+          "ipa": "/ˌdʌbəl ˈtʃɛk/",
+          "pt": "conferir duas vezes"
+        },
+        {
+          "en": "turn out",
+          "ipa": "/tɜːrn aʊt/",
+          "pt": "acabar resultando em"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "regret (/rɪˈɡrɛt/) = arrependimento, arrepender-se",
+            "hindsight (/ˈhaɪndsaɪt/) = visão retrospectiva, perceber depois do fato",
+            "miss out on (/mɪs aʊt ɑːn/) = perder uma boa oportunidade",
+            "overlook (/ˌoʊvərˈlʊk/) = deixar passar, não perceber um detalhe",
+            "back up (/bæk ʌp/) = fazer cópia de segurança",
+            "double-check (/ˌdʌbəl ˈtʃɛk/) = conferir duas vezes",
+            "turn out (/tɜːrn aʊt/) = acabar resultando em"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l40-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Reflexão sobre uma viagem",
+          "en": "If we had booked earlier, we would have saved money.",
+          "ipa": "/ɪf wiː hæd bʊkt ˈɜːrliər wiː wʊd hæv seɪvd ˈmʌni/",
+          "pt": "Se tivéssemos reservado mais cedo, teríamos economizado dinheiro.",
+          "tokens": [
+            "If we had",
+            "booked earlier,",
+            "we would have",
+            "saved money."
+          ]
+        },
+        {
+          "context": "Arrependimento no trabalho",
+          "en": "I wish I had double-checked the numbers before presenting.",
+          "ipa": "/aɪ wɪʃ aɪ hæd ˌdʌbəl ˈtʃɛkt ðə ˈnʌmbərz bɪˈfɔːr prɪˈzɛntɪŋ/",
+          "pt": "Quem me dera eu tivesse conferido os números duas vezes antes de apresentar.",
+          "tokens": [
+            "I wish",
+            "I had double-checked",
+            "the numbers",
+            "before presenting."
+          ]
+        },
+        {
+          "context": "Lição aprendida",
+          "en": "We should have asked for feedback much sooner.",
+          "ipa": "/wiː ʃʊd hæv æskt fɔːr ˈfiːdbæk mʌtʃ ˈsuːnər/",
+          "pt": "Nós deveríamos ter pedido feedback muito antes.",
+          "tokens": [
+            "We should have",
+            "asked for",
+            "feedback",
+            "much sooner."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l40-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Dois amigos comentam depois de perderem o último trem para o aeroporto.",
+        "lines": [
+          {
+            "speaker": "Bruno",
+            "en": "If only we had left the hotel ten minutes earlier.",
+            "ipa": "/ɪf ˈoʊnli wiː hæd lɛft ðə hoʊˈtɛl tɛn ˈmɪnɪts ˈɜːrliər/",
+            "pt": "Se ao menos tivéssemos saído do hotel dez minutos mais cedo."
+          },
+          {
+            "speaker": "Megan",
+            "en": "I know. I should have checked the train schedule last night.",
+            "ipa": "/aɪ noʊ aɪ ʃʊd hæv tʃɛkt ðə treɪn ˈskɛdʒuːl læst naɪt/",
+            "pt": "Eu sei. Eu deveria ter conferido o horário do trem ontem à noite."
+          },
+          {
+            "speaker": "Bruno",
+            "en": "If we had taken a cab right away, we would have made it.",
+            "ipa": "/ɪf wiː hæd ˈteɪkən ə kæb raɪt əˈweɪ wiː wʊd hæv meɪd ɪt/",
+            "pt": "Se tivéssemos pegado um táxi na hora, teríamos conseguido."
+          },
+          {
+            "speaker": "Megan",
+            "en": "True, but let's grab a taxi now so we don't miss our flight.",
+            "ipa": "/truː bʌt lɛts ɡræb ə ˈtæksi naʊ soʊ wiː doʊnt mɪs ˈaʊər flaɪt/",
+            "pt": "Verdade, mas vamos pegar um táxi agora para não perder o voo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l40-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"Shoulda, Coulda, Woulda\" e Retrospectivas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês americano, existe a expressão informal \"shoulda, coulda, woulda\", usada com bom humor quando alguém fica remoendo escolhas passadas que não podem mais ser mudadas. No contexto profissional, porém, usar a Third Conditional em reuniões de pós-projeto (post-mortems) é visto como sinal de maturidade analítica, desde que o foco esteja em aprender com o processo e não em culpar colegas."
+        }
+      ]
+    },
+    {
+      "id": "l40-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l40-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "regret",
+        "promptIpa": "/rɪˈɡrɛt/",
+        "options": [
+          "arrependimento, arrepender-se",
+          "visão retrospectiva, perceber depois do fato",
+          "perder uma boa oportunidade",
+          "acabar resultando em"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “regret” (/rɪˈɡrɛt/) significa “arrependimento, arrepender-se”.",
+        "feedbackWrong": "A resposta correta é “arrependimento, arrepender-se”. Revise “regret” (/rɪˈɡrɛt/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l40-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l40-q2",
+        "mode": "choice",
+        "question": "Como dizer “visão retrospectiva, perceber depois do fato” em inglês?",
+        "options": [
+          "overlook",
+          "turn out",
+          "regret",
+          "hindsight"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “hindsight” (/ˈhaɪndsaɪt/) é a forma natural para “visão retrospectiva, perceber depois do fato”.",
+        "feedbackWrong": "A forma correta é “hindsight” (/ˈhaɪndsaɪt/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l40-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l40-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "If we had booked earlier, we would have saved money.",
+        "promptIpa": "/ɪf wiː hæd bʊkt ˈɜːrliər wiː wʊd hæv seɪvd ˈmʌni/",
+        "options": [
+          "Se tivéssemos reservado mais cedo, teríamos economizado dinheiro.",
+          "Nós deveríamos ter pedido feedback muito antes.",
+          "conferir duas vezes",
+          "visão retrospectiva, perceber depois do fato"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “If we had booked earlier, we would have saved money.” — “Se tivéssemos reservado mais cedo, teríamos economizado dinheiro.”.",
+        "feedbackWrong": "O áudio disse “If we had booked earlier, we would have saved money.”, que significa “Se tivéssemos reservado mais cedo, teríamos economizado dinheiro.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l40-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l40-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "If we had booked earlier, we would have saved money.",
+        "promptIpa": "/ɪf wiː hæd bʊkt ˈɜːrliər wiː wʊd hæv seɪvd ˈmʌni/",
+        "promptPt": "Se tivéssemos reservado mais cedo, teríamos economizado dinheiro.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "If we had",
+          "booked earlier,",
+          "we would have",
+          "saved money."
+        ],
+        "builderShuffled": [
+          "we would have",
+          "saved money.",
+          "booked earlier,",
+          "If we had"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “If we had booked earlier, we would have saved money.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “If we had booked earlier, we would have saved money.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l40-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "regret",
+          "ipa": "/rɪˈɡrɛt/",
+          "pt": "arrependimento, arrepender-se"
+        },
+        {
+          "en": "hindsight",
+          "ipa": "/ˈhaɪndsaɪt/",
+          "pt": "visão retrospectiva, perceber depois do fato"
+        },
+        {
+          "en": "miss out on",
+          "ipa": "/mɪs aʊt ɑːn/",
+          "pt": "perder uma boa oportunidade"
+        },
+        {
+          "en": "overlook",
+          "ipa": "/ˌoʊvərˈlʊk/",
+          "pt": "deixar passar, não perceber um detalhe"
+        },
+        {
+          "en": "back up",
+          "ipa": "/bæk ʌp/",
+          "pt": "fazer cópia de segurança"
+        },
+        {
+          "en": "double-check",
+          "ipa": "/ˌdʌbəl ˈtʃɛk/",
+          "pt": "conferir duas vezes"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Third Conditional e Expressões de Arrependimento",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Third Conditional descreve uma condição impossível no passado e o resultado que ela teria gerado. A estrutura usa \"if + had + particípio passado\" na condição e \"would have + particípio passado\" no resultado (podendo trocar \"would\" por \"could\" ou \"might\"). Para expressar arrependimento direto sobre o passado, usamos \"I wish + had + particípio\" ou \"If only + had + particípio\", enquanto \"should have + particípio\" aponta algo que deveria ter sido feito."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "If I had known",
+              "/ɪf aɪ hæd noʊn/",
+              "Se eu soubesse / tivesse sabido (condição no passado)"
+            ],
+            [
+              "I would have called",
+              "/aɪ wʊd hæv kɔːld/",
+              "eu teria ligado (resultado hipotético)"
+            ],
+            [
+              "We could have saved time",
+              "/wiː kʊd hæv seɪvd taɪm/",
+              "nós poderíamos ter economizado tempo"
+            ],
+            [
+              "She might have accepted",
+              "/ʃiː maɪt hæv əkˈsɛptɪd/",
+              "ela talvez tivesse aceitado"
+            ],
+            [
+              "I wish I had checked",
+              "/aɪ wɪʃ aɪ hæd tʃɛkt/",
+              "Quem me dera eu tivesse verificado (arrependimento)"
+            ],
+            [
+              "If only we had left earlier",
+              "/ɪf ˈoʊnli wiː hæd lɛft ˈɜːrliər/",
+              "Se ao menos tivéssemos saído mais cedo (ênfase forte)"
+            ],
+            [
+              "I should have asked",
+              "/aɪ ʃʊd hæv æskt/",
+              "Eu deveria ter perguntado (autocrítica prática)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção à pronúncia falada: no ritmo natural, \"would have\", \"could have\" e \"should have\" soam como \"would've\" (/ˈwʊdəv/), \"could've\" (/ˈkʊdəv/) e \"should've\" (/ˈʃʊdəv/), mas na escrita nunca substitua \"have\" por \"of\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "regret (/rɪˈɡrɛt/) = arrependimento, arrepender-se",
+            "hindsight (/ˈhaɪndsaɪt/) = visão retrospectiva, perceber depois do fato",
+            "miss out on (/mɪs aʊt ɑːn/) = perder uma boa oportunidade",
+            "overlook (/ˌoʊvərˈlʊk/) = deixar passar, não perceber um detalhe",
+            "back up (/bæk ʌp/) = fazer cópia de segurança",
+            "double-check (/ˌdʌbəl ˈtʃɛk/) = conferir duas vezes",
+            "turn out (/tɜːrn aʊt/) = acabar resultando em"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"Shoulda, Coulda, Woulda\" e Retrospectivas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês americano, existe a expressão informal \"shoulda, coulda, woulda\", usada com bom humor quando alguém fica remoendo escolhas passadas que não podem mais ser mudadas. No contexto profissional, porém, usar a Third Conditional em reuniões de pós-projeto (post-mortems) é visto como sinal de maturidade analítica, desde que o foco esteja em aprender com o processo e não em culpar colegas."
+        }
+      ]
+    }
+  ]
+}

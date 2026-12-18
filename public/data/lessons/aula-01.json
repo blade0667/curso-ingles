@@ -1,0 +1,515 @@
+{
+  "id": 1,
+  "slug": "aula-01",
+  "moduleId": 1,
+  "moduleTitle": "Sons do Inglês, Cumprimentos e Sobrevivência",
+  "cefr": "A1",
+  "title": "Sons Essenciais, Alfabeto e Cumprimentos",
+  "summary": "Nesta primeira aula, você vai destravar os sons que mais diferenciam o inglês do português, soletrar seu nome com confiança e cumprimentar pessoas em situações reais do dia a dia.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "alphabet",
+      "ipa": "/ˈælfəbet/",
+      "pt": "alfabeto"
+    },
+    {
+      "en": "spelling",
+      "ipa": "/ˈspelɪŋ/",
+      "pt": "soletração"
+    },
+    {
+      "en": "first name",
+      "ipa": "/fɜːrst neɪm/",
+      "pt": "primeiro nome"
+    },
+    {
+      "en": "last name",
+      "ipa": "/læst neɪm/",
+      "pt": "sobrenome"
+    },
+    {
+      "en": "thank you",
+      "ipa": "/θæŋk juː/",
+      "pt": "obrigado / obrigada"
+    },
+    {
+      "en": "please",
+      "ipa": "/pliːz/",
+      "pt": "por favor"
+    },
+    {
+      "en": "see you later",
+      "ipa": "/siː juː ˈleɪtər/",
+      "pt": "até mais tarde"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l01-abertura",
+      "kind": "abertura",
+      "title": "Aula 01: Sons Essenciais, Alfabeto e Cumprimentos",
+      "lead": "Nesta primeira aula, você vai destravar os sons que mais diferenciam o inglês do português, soletrar seu nome com confiança e cumprimentar pessoas em situações reais do dia a dia.",
+      "previewItems": [
+        {
+          "en": "alphabet",
+          "ipa": "/ˈælfəbet/",
+          "pt": "alfabeto"
+        },
+        {
+          "en": "spelling",
+          "ipa": "/ˈspelɪŋ/",
+          "pt": "soletração"
+        },
+        {
+          "en": "first name",
+          "ipa": "/fɜːrst neɪm/",
+          "pt": "primeiro nome"
+        },
+        {
+          "en": "last name",
+          "ipa": "/læst neɪm/",
+          "pt": "sobrenome"
+        },
+        {
+          "en": "thank you",
+          "ipa": "/θæŋk juː/",
+          "pt": "obrigado / obrigada"
+        },
+        {
+          "en": "please",
+          "ipa": "/pliːz/",
+          "pt": "por favor"
+        }
+      ]
+    },
+    {
+      "id": "l01-sec-1",
+      "kind": "tabela",
+      "title": "Cumprimentos e Sons que Fazem Diferença",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No inglês, a mesma letra pode ter sons diferentes, e alguns sons não existem no português — como o famoso TH (língua suavemente entre os dentes) e o R retroflexo (língua enrolada para trás, sem vibrar). Em vez de decorar regras soltas, comece praticando os cumprimentos mais usados na vida real com atenção à pronúncia."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Hello / Hi",
+              "/həˈloʊ/ /haɪ/",
+              "Olá / Oi — o H inicial tem som soprado, como o R de rato"
+            ],
+            [
+              "Good morning",
+              "/ɡʊd ˈmɔːrnɪŋ/",
+              "Bom dia — usado até o meio-dia"
+            ],
+            [
+              "Good afternoon",
+              "/ɡʊd ˌæftərˈnuːn/",
+              "Boa tarde — usado do meio-dia até o fim da tarde"
+            ],
+            [
+              "Good evening",
+              "/ɡʊd ˈiːvnɪŋ/",
+              "Boa noite — usado ao chegar ou cumprimentar à noite"
+            ],
+            [
+              "Good night",
+              "/ɡʊd naɪt/",
+              "Boa noite — usado apenas para se despedir ou ir dormir"
+            ],
+            [
+              "How are you?",
+              "/haʊ ɑːr juː/",
+              "Como você está? — clássico em encontros formais e informais"
+            ],
+            [
+              "Nice to meet you",
+              "/naɪs tə miːt juː/",
+              "Prazer em conhecer você — usado na primeira vez que vê alguém"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática para brasileiros: evite adicionar um som de \"i\" no final de palavras terminadas em consoante. Em \"good\", termine a palavra secamente no D, sem dizer \"gúdi\"."
+        }
+      ]
+    },
+    {
+      "id": "l01-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "alphabet",
+          "ipa": "/ˈælfəbet/",
+          "pt": "alfabeto"
+        },
+        {
+          "en": "spelling",
+          "ipa": "/ˈspelɪŋ/",
+          "pt": "soletração"
+        },
+        {
+          "en": "first name",
+          "ipa": "/fɜːrst neɪm/",
+          "pt": "primeiro nome"
+        },
+        {
+          "en": "last name",
+          "ipa": "/læst neɪm/",
+          "pt": "sobrenome"
+        },
+        {
+          "en": "thank you",
+          "ipa": "/θæŋk juː/",
+          "pt": "obrigado / obrigada"
+        },
+        {
+          "en": "please",
+          "ipa": "/pliːz/",
+          "pt": "por favor"
+        },
+        {
+          "en": "see you later",
+          "ipa": "/siː juː ˈleɪtər/",
+          "pt": "até mais tarde"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "alphabet (/ˈælfəbet/) = alfabeto",
+            "spelling (/ˈspelɪŋ/) = soletração",
+            "first name (/fɜːrst neɪm/) = primeiro nome",
+            "last name (/læst neɪm/) = sobrenome",
+            "thank you (/θæŋk juː/) = obrigado / obrigada",
+            "please (/pliːz/) = por favor",
+            "see you later (/siː juː ˈleɪtər/) = até mais tarde"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l01-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Na cafeteria pela manhã",
+          "en": "Good morning! How are you doing today?",
+          "ipa": "/ɡʊd ˈmɔːrnɪŋ haʊ ɑːr juː ˈduːɪŋ təˈdeɪ/",
+          "pt": "Bom dia! Como você está hoje?",
+          "tokens": [
+            "Good morning!",
+            "How",
+            "are",
+            "you",
+            "doing",
+            "today?"
+          ]
+        },
+        {
+          "context": "Soletrando o nome na recepção",
+          "en": "How do you spell your last name?",
+          "ipa": "/haʊ duː juː spel jʊr læst neɪm/",
+          "pt": "Como se soletra o seu sobrenome?",
+          "tokens": [
+            "How",
+            "do",
+            "you",
+            "spell",
+            "your",
+            "last name?"
+          ]
+        },
+        {
+          "context": "Despedida no fim do expediente",
+          "en": "Have a great evening, see you tomorrow!",
+          "ipa": "/hæv ə ɡreɪt ˈiːvnɪŋ siː juː təˈmɑːroʊ/",
+          "pt": "Tenha uma ótima noite, até amanhã!",
+          "tokens": [
+            "Have a",
+            "great evening,",
+            "see",
+            "you",
+            "tomorrow!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l01-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Primeiro encontro no trabalho",
+        "lines": [
+          {
+            "speaker": "Emma",
+            "en": "Good morning! Welcome to the team. I'm Emma.",
+            "ipa": "/ɡʊd ˈmɔːrnɪŋ ˈwelkəm tə ðə tiːm aɪm ˈemə/",
+            "pt": "Bom dia! Bem-vindo à equipe. Eu sou a Emma."
+          },
+          {
+            "speaker": "Lucas",
+            "en": "Hi Emma! Nice to meet you. My name is Lucas.",
+            "ipa": "/haɪ ˈemə naɪs tə miːt juː maɪ neɪm ɪz ˈluːkəs/",
+            "pt": "Oi Emma! Prazer em conhecer você. Meu nome é Lucas."
+          },
+          {
+            "speaker": "Emma",
+            "en": "How do you spell your last name for your badge?",
+            "ipa": "/haʊ duː juː spel jʊr læst neɪm fɔːr jʊr bædʒ/",
+            "pt": "Como se soletra o seu sobrenome para o crachá?"
+          },
+          {
+            "speaker": "Lucas",
+            "en": "It's S-I-L-V-A. Thank you very much!",
+            "ipa": "/ɪts es aɪ el viː eɪ θæŋk juː ˈveri mʌtʃ/",
+            "pt": "É S-I-L-V-A. Muito obrigado!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l01-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"How are you?\" Nem Sempre é uma Pergunta Profunda",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nos Estados Unidos e no Reino Unido, dizer \"Hey, how are you?\" ou \"How's it going?\" ao cruzar com alguém funciona quase sempre como um cumprimento educado, equivalente ao nosso \"Tudo bem?\". A resposta esperada no dia a dia costuma ser curta e positiva — como \"Good, thanks! And you?\" — sem precisar detalhar como está a sua semana."
+        }
+      ]
+    },
+    {
+      "id": "l01-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l01-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "alphabet",
+        "promptIpa": "/ˈælfəbet/",
+        "options": [
+          "sobrenome",
+          "até mais tarde",
+          "soletração",
+          "alfabeto"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “alphabet” (/ˈælfəbet/) significa “alfabeto”.",
+        "feedbackWrong": "A resposta correta é “alfabeto”. Revise “alphabet” (/ˈælfəbet/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l01-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l01-q2",
+        "mode": "choice",
+        "question": "Como dizer “soletração” em inglês?",
+        "options": [
+          "spelling",
+          "first name",
+          "thank you",
+          "see you later"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “spelling” (/ˈspelɪŋ/) é a forma natural para “soletração”.",
+        "feedbackWrong": "A forma correta é “spelling” (/ˈspelɪŋ/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l01-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l01-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "Good morning! How are you doing today?",
+        "promptIpa": "/ɡʊd ˈmɔːrnɪŋ haʊ ɑːr juː ˈduːɪŋ təˈdeɪ/",
+        "options": [
+          "obrigado / obrigada",
+          "Bom dia! Como você está hoje?",
+          "Como se soletra o seu sobrenome?",
+          "soletração"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “Good morning! How are you doing today?” — “Bom dia! Como você está hoje?”.",
+        "feedbackWrong": "O áudio disse “Good morning! How are you doing today?”, que significa “Bom dia! Como você está hoje?”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l01-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l01-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "Good morning! How are you doing today?",
+        "promptIpa": "/ɡʊd ˈmɔːrnɪŋ haʊ ɑːr juː ˈduːɪŋ təˈdeɪ/",
+        "promptPt": "Bom dia! Como você está hoje?",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "Good morning!",
+          "How",
+          "are",
+          "you",
+          "doing",
+          "today?"
+        ],
+        "builderShuffled": [
+          "Good morning!",
+          "today?",
+          "are",
+          "you",
+          "doing",
+          "How"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “Good morning! How are you doing today?”.",
+        "feedbackWrong": "A ordem natural em inglês é: “Good morning! How are you doing today?”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l01-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "alphabet",
+          "ipa": "/ˈælfəbet/",
+          "pt": "alfabeto"
+        },
+        {
+          "en": "spelling",
+          "ipa": "/ˈspelɪŋ/",
+          "pt": "soletração"
+        },
+        {
+          "en": "first name",
+          "ipa": "/fɜːrst neɪm/",
+          "pt": "primeiro nome"
+        },
+        {
+          "en": "last name",
+          "ipa": "/læst neɪm/",
+          "pt": "sobrenome"
+        },
+        {
+          "en": "thank you",
+          "ipa": "/θæŋk juː/",
+          "pt": "obrigado / obrigada"
+        },
+        {
+          "en": "please",
+          "ipa": "/pliːz/",
+          "pt": "por favor"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Cumprimentos e Sons que Fazem Diferença",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No inglês, a mesma letra pode ter sons diferentes, e alguns sons não existem no português — como o famoso TH (língua suavemente entre os dentes) e o R retroflexo (língua enrolada para trás, sem vibrar). Em vez de decorar regras soltas, comece praticando os cumprimentos mais usados na vida real com atenção à pronúncia."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Hello / Hi",
+              "/həˈloʊ/ /haɪ/",
+              "Olá / Oi — o H inicial tem som soprado, como o R de rato"
+            ],
+            [
+              "Good morning",
+              "/ɡʊd ˈmɔːrnɪŋ/",
+              "Bom dia — usado até o meio-dia"
+            ],
+            [
+              "Good afternoon",
+              "/ɡʊd ˌæftərˈnuːn/",
+              "Boa tarde — usado do meio-dia até o fim da tarde"
+            ],
+            [
+              "Good evening",
+              "/ɡʊd ˈiːvnɪŋ/",
+              "Boa noite — usado ao chegar ou cumprimentar à noite"
+            ],
+            [
+              "Good night",
+              "/ɡʊd naɪt/",
+              "Boa noite — usado apenas para se despedir ou ir dormir"
+            ],
+            [
+              "How are you?",
+              "/haʊ ɑːr juː/",
+              "Como você está? — clássico em encontros formais e informais"
+            ],
+            [
+              "Nice to meet you",
+              "/naɪs tə miːt juː/",
+              "Prazer em conhecer você — usado na primeira vez que vê alguém"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática para brasileiros: evite adicionar um som de \"i\" no final de palavras terminadas em consoante. Em \"good\", termine a palavra secamente no D, sem dizer \"gúdi\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "alphabet (/ˈælfəbet/) = alfabeto",
+            "spelling (/ˈspelɪŋ/) = soletração",
+            "first name (/fɜːrst neɪm/) = primeiro nome",
+            "last name (/læst neɪm/) = sobrenome",
+            "thank you (/θæŋk juː/) = obrigado / obrigada",
+            "please (/pliːz/) = por favor",
+            "see you later (/siː juː ˈleɪtər/) = até mais tarde"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"How are you?\" Nem Sempre é uma Pergunta Profunda",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nos Estados Unidos e no Reino Unido, dizer \"Hey, how are you?\" ou \"How's it going?\" ao cruzar com alguém funciona quase sempre como um cumprimento educado, equivalente ao nosso \"Tudo bem?\". A resposta esperada no dia a dia costuma ser curta e positiva — como \"Good, thanks! And you?\" — sem precisar detalhar como está a sua semana."
+        }
+      ]
+    }
+  ]
+}

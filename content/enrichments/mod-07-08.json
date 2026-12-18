@@ -1,0 +1,650 @@
+{
+  "37": {
+    "examples": [
+      {
+        "context": "No escritório",
+        "en": "We need to figure it out before the client calls.",
+        "ipa": "/wiː niːd tuː ˈfɪɡjər ɪt aʊt bɪˈfɔːr ðə ˈklaɪənt kɔːlz/",
+        "pt": "Precisamos resolver isso antes que o cliente ligue.",
+        "tokens": ["We need to", "figure it out", "before", "the client", "calls."]
+      },
+      {
+        "context": "Reagendando tarefas",
+        "en": "Please don't put it off until Friday afternoon.",
+        "ipa": "/pliːz doʊnt pʊt ɪt ɔːf ʌnˈtɪl ˈfraɪdeɪ ˌæftərˈnuːn/",
+        "pt": "Por favor, não adie isso até sexta-feira à tarde.",
+        "tokens": ["Please don't", "put it off", "until", "Friday", "afternoon."]
+      },
+      {
+        "context": "Suporte ao cliente",
+        "en": "Our team will look into it right away.",
+        "ipa": "/ˈaʊər tiːm wɪl lʊk ˈɪntuː ɪt raɪt əˈweɪ/",
+        "pt": "Nossa equipe vai investigar isso imediatamente.",
+        "tokens": ["Our team", "will", "look into it", "right away."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois colegas comentam sobre um problema técnico antes de uma reunião importante.",
+      "lines": [
+        {
+          "speaker": "Lucas",
+          "en": "Did the client call the meeting off?",
+          "ipa": "/dɪd ðə ˈklaɪənt kɔːl ðə ˈmiːtɪŋ ɔːf/",
+          "pt": "O cliente cancelou a reunião?"
+        },
+        {
+          "speaker": "Hannah",
+          "en": "No, they just put it off until three o'clock.",
+          "ipa": "/noʊ ðeɪ dʒʌst pʊt ɪt ɔːf ʌnˈtɪl θriː əˈklɑːk/",
+          "pt": "Não, eles só adiaram para as três horas."
+        },
+        {
+          "speaker": "Lucas",
+          "en": "Good. That gives us time to look into the billing issue.",
+          "ipa": "/ɡʊd ðæt ɡɪvz ʌs taɪm tuː lʊk ˈɪntuː ðə ˈbɪlɪŋ ˈɪʃuː/",
+          "pt": "Ótimo. Isso nos dá tempo para investigar o problema de cobrança."
+        },
+        {
+          "speaker": "Hannah",
+          "en": "Don't worry, we'll figure it out before then.",
+          "ipa": "/doʊnt ˈwɜːri wiːl ˈfɪɡjər ɪt aʊt bɪˈfɔːr ðɛn/",
+          "pt": "Não se preocupe, vamos resolver isso antes disso."
+        }
+      ]
+    }
+  },
+  "38": {
+    "examples": [
+      {
+        "context": "Notícia corporativa",
+        "en": "The new policy was announced during the town hall.",
+        "ipa": "/ðə nuː ˈpɑːləsi wʌz əˈnaʊnst ˈdʊrɪŋ ðə taʊn hɔːl/",
+        "pt": "A nova política foi anunciada durante a reunião geral.",
+        "tokens": ["The new policy", "was announced", "during", "the town hall."]
+      },
+      {
+        "context": "Acompanhamento de processo",
+        "en": "Your application is being reviewed by the hiring manager.",
+        "ipa": "/jʊr ˌæplɪˈkeɪʃən ɪz ˈbiːɪŋ rɪˈvjuːd baɪ ðə ˈhaɪərɪŋ ˈmænɪdʒər/",
+        "pt": "Sua candidatura está sendo analisada pelo gerente de contratação.",
+        "tokens": ["Your application", "is being reviewed", "by", "the hiring manager."]
+      },
+      {
+        "context": "Logística e entregas",
+        "en": "All orders will be delivered within three business days.",
+        "ipa": "/ɔːl ˈɔːrdərz wɪl biː dɪˈlɪvərd wɪˈðɪn θriː ˈbɪznəs deɪz/",
+        "pt": "Todos os pedidos serão entregues em até três dias úteis.",
+        "tokens": ["All orders", "will be delivered", "within", "three business", "days."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Atualização sobre o lançamento de um aplicativo no escritório.",
+      "lines": [
+        {
+          "speaker": "Camila",
+          "en": "Has the final version been approved yet?",
+          "ipa": "/hæz ðə ˈfaɪnəl ˈvɜːrʒən bɪn əˈpruːvd jɛt/",
+          "pt": "A versão final já foi aprovada?"
+        },
+        {
+          "speaker": "David",
+          "en": "Not yet. It is being tested by the security team right now.",
+          "ipa": "/nɑːt jɛt ɪt ɪz ˈbiːɪŋ ˈtɛstɪd baɪ ðə sɪˈkjʊrəti tiːm raɪt naʊ/",
+          "pt": "Ainda não. Ela está sendo testada pela equipe de segurança agora."
+        },
+        {
+          "speaker": "Camila",
+          "en": "Got it. When will the update be released to users?",
+          "ipa": "/ɡɑːt ɪt wɛn wɪl ði ˈʌpdeɪt biː rɪˈliːst tuː ˈjuːzərz/",
+          "pt": "Entendi. Quando a atualização será liberada para os usuários?"
+        },
+        {
+          "speaker": "David",
+          "en": "If everything passes, it will be launched tomorrow morning.",
+          "ipa": "/ɪf ˈɛvriθɪŋ ˈpæsɪz ɪt wɪl biː lɔːntʃt təˈmɑːroʊ ˈmɔːrnɪŋ/",
+          "pt": "Se tudo passar, ela será lançada amanhã de manhã."
+        }
+      ]
+    }
+  },
+  "39": {
+    "examples": [
+      {
+        "context": "Repassando um recado",
+        "en": "She told me she would send the contract today.",
+        "ipa": "/ʃiː toʊld miː ʃiː wʊd sɛnd ðə ˈkɑːntrækt təˈdeɪ/",
+        "pt": "Ela me disse que enviaria o contrato hoje.",
+        "tokens": ["She told me", "she would send", "the contract", "today."]
+      },
+      {
+        "context": "Resumindo uma conversa",
+        "en": "He asked if we had received the updated schedule.",
+        "ipa": "/hiː æskt ɪf wiː hæd rɪˈsiːvd ði ʌpˈdeɪtɪd ˈskɛdʒuːl/",
+        "pt": "Ele perguntou se tínhamos recebido o cronograma atualizado.",
+        "tokens": ["He asked", "if we had", "received", "the updated", "schedule."]
+      },
+      {
+        "context": "Instrução de equipe",
+        "en": "The manager reminded us to back up our files.",
+        "ipa": "/ðə ˈmænɪdʒər rɪˈmaɪndɪd ʌs tuː bæk ʌp ˈaʊər faɪlz/",
+        "pt": "O gerente nos lembrou de fazer backup dos nossos arquivos.",
+        "tokens": ["The manager", "reminded us", "to back up", "our files."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois colegas conversam depois que um deles falou com o diretor.",
+      "lines": [
+        {
+          "speaker": "Rafael",
+          "en": "Did you talk to Mark about the travel budget?",
+          "ipa": "/dɪd juː tɔːk tuː mɑːrk əˈbaʊt ðə ˈtrævəl ˈbʌdʒɪt/",
+          "pt": "Você falou com o Mark sobre o orçamento de viagem?"
+        },
+        {
+          "speaker": "Claire",
+          "en": "Yes. He said he had already reviewed our request.",
+          "ipa": "/jɛs hiː sɛd hiː hæd ɔːlˈrɛdi rɪˈvjuːd ˈaʊər rɪˈkwɛst/",
+          "pt": "Sim. Ele disse que já tinha revisado o nosso pedido."
+        },
+        {
+          "speaker": "Rafael",
+          "en": "Great! Did he mention when we would get an answer?",
+          "ipa": "/ɡreɪt dɪd hiː ˈmɛnʃən wɛn wiː wʊd ɡɛt ən ˈænsər/",
+          "pt": "Ótimo! Ele mencionou quando receberíamos uma resposta?"
+        },
+        {
+          "speaker": "Claire",
+          "en": "He told me to check my inbox by noon tomorrow.",
+          "ipa": "/hiː toʊld miː tuː tʃɛk maɪ ˈɪnbɑːks baɪ nuːn təˈmɑːroʊ/",
+          "pt": "Ele me disse para checar minha caixa de entrada até o meio-dia de amanhã."
+        }
+      ]
+    }
+  },
+  "40": {
+    "examples": [
+      {
+        "context": "Reflexão sobre uma viagem",
+        "en": "If we had booked earlier, we would have saved money.",
+        "ipa": "/ɪf wiː hæd bʊkt ˈɜːrliər wiː wʊd hæv seɪvd ˈmʌni/",
+        "pt": "Se tivéssemos reservado mais cedo, teríamos economizado dinheiro.",
+        "tokens": ["If we had", "booked earlier,", "we would have", "saved money."]
+      },
+      {
+        "context": "Arrependimento no trabalho",
+        "en": "I wish I had double-checked the numbers before presenting.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˌdʌbəl ˈtʃɛkt ðə ˈnʌmbərz bɪˈfɔːr prɪˈzɛntɪŋ/",
+        "pt": "Quem me dera eu tivesse conferido os números duas vezes antes de apresentar.",
+        "tokens": ["I wish", "I had double-checked", "the numbers", "before presenting."]
+      },
+      {
+        "context": "Lição aprendida",
+        "en": "We should have asked for feedback much sooner.",
+        "ipa": "/wiː ʃʊd hæv æskt fɔːr ˈfiːdbæk mʌtʃ ˈsuːnər/",
+        "pt": "Nós deveríamos ter pedido feedback muito antes.",
+        "tokens": ["We should have", "asked for", "feedback", "much sooner."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois amigos comentam depois de perderem o último trem para o aeroporto.",
+      "lines": [
+        {
+          "speaker": "Bruno",
+          "en": "If only we had left the hotel ten minutes earlier.",
+          "ipa": "/ɪf ˈoʊnli wiː hæd lɛft ðə hoʊˈtɛl tɛn ˈmɪnɪts ˈɜːrliər/",
+          "pt": "Se ao menos tivéssemos saído do hotel dez minutos mais cedo."
+        },
+        {
+          "speaker": "Megan",
+          "en": "I know. I should have checked the train schedule last night.",
+          "ipa": "/aɪ noʊ aɪ ʃʊd hæv tʃɛkt ðə treɪn ˈskɛdʒuːl læst naɪt/",
+          "pt": "Eu sei. Eu deveria ter conferido o horário do trem ontem à noite."
+        },
+        {
+          "speaker": "Bruno",
+          "en": "If we had taken a cab right away, we would have made it.",
+          "ipa": "/ɪf wiː hæd ˈteɪkən ə kæb raɪt əˈweɪ wiː wʊd hæv meɪd ɪt/",
+          "pt": "Se tivéssemos pegado um táxi na hora, teríamos conseguido."
+        },
+        {
+          "speaker": "Megan",
+          "en": "True, but let's grab a taxi now so we don't miss our flight.",
+          "ipa": "/truː bʌt lɛts ɡræb ə ˈtæksi naʊ soʊ wiː doʊnt mɪs ˈaʊər flaɪt/",
+          "pt": "Verdade, mas vamos pegar um táxi agora para não perder o voo."
+        }
+      ]
+    }
+  },
+  "41": {
+    "examples": [
+      {
+        "context": "Chegando atrasado a um evento",
+        "en": "By the time we arrived, the keynote had already started.",
+        "ipa": "/baɪ ðə taɪm wiː əˈraɪvd ðə ˈkiːnoʊt hæd ɔːlˈrɛdi ˈstɑːrtɪd/",
+        "pt": "Quando chegamos, a palestra principal já tinha começado.",
+        "tokens": ["By the time", "we arrived,", "the keynote", "had already", "started."]
+      },
+      {
+        "context": "Experiência anterior",
+        "en": "She had never lived abroad before moving to Toronto.",
+        "ipa": "/ʃiː hæd ˈnɛvər lɪvd əˈbrɔːd bɪˈfɔːr ˈmuːvɪŋ tuː təˈrɑːntoʊ/",
+        "pt": "Ela nunca tinha morado no exterior antes de se mudar para Toronto.",
+        "tokens": ["She had never", "lived abroad", "before moving", "to Toronto."]
+      },
+      {
+        "context": "Imprevisto no dia a dia",
+        "en": "I realized I had left my badge at home.",
+        "ipa": "/aɪ ˈriːəlaɪzd aɪ hæd lɛft maɪ bædʒ æt hoʊm/",
+        "pt": "Eu percebi que tinha deixado meu crachá em casa.",
+        "tokens": ["I realized", "I had left", "my badge", "at home."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Uma colega conta como foi sua primeira manhã em um escritório novo.",
+      "lines": [
+        {
+          "speaker": "Elena",
+          "en": "How did your first day at the new branch go?",
+          "ipa": "/haʊ dɪd jʊr fɜːrst deɪ æt ðə nuː bræntʃ ɡoʊ/",
+          "pt": "Como foi seu primeiro dia na filial nova?"
+        },
+        {
+          "speaker": "Pedro",
+          "en": "Pretty well, though I hadn't realized how busy the subway was.",
+          "ipa": "/ˈprɪti wɛl ðoʊ aɪ ˈhædənt ˈriːəlaɪzd haʊ ˈbɪzi ðə ˈsʌbweɪ wʌz/",
+          "pt": "Muito bem, embora eu não tivesse percebido o quanto o metrô ficava cheio."
+        },
+        {
+          "speaker": "Elena",
+          "en": "Oh no! Had the welcome meeting already begun when you got there?",
+          "ipa": "/oʊ noʊ hæd ðə ˈwɛlkəm ˈmiːtɪŋ ɔːlˈrɛdi bɪˈɡʌn wɛn juː ɡɑːt ðɛr/",
+          "pt": "Ah não! A reunião de boas-vindas já tinha começado quando você chegou lá?"
+        },
+        {
+          "speaker": "Pedro",
+          "en": "Luckily, they had just finished setting up the projector, so I made it on time.",
+          "ipa": "/ˈlʌkɪli ðeɪ hæd dʒʌst ˈfɪnɪʃt ˈsɛtɪŋ ʌp ðə prəˈdʒɛktər soʊ aɪ meɪd ɪt ɑːn taɪm/",
+          "pt": "Por sorte, eles tinham acabado de configurar o projetor, então cheguei a tempo."
+        }
+      ]
+    }
+  },
+  "42": {
+    "examples": [
+      {
+        "context": "Manutenção do carro",
+        "en": "I need to get my car serviced before the road trip.",
+        "ipa": "/aɪ niːd tuː ɡɛt maɪ kɑːr ˈsɜːrvɪst bɪˈfɔːr ðə roʊd trɪp/",
+        "pt": "Preciso levar meu carro para revisão antes da viagem de estrada.",
+        "tokens": ["I need to", "get my car", "serviced", "before", "the road trip."]
+      },
+      {
+        "context": "Ambiente jurídico e empresarial",
+        "en": "We had the contract reviewed by our legal team.",
+        "ipa": "/wiː hæd ðə ˈkɑːntrækt rɪˈvjuːd baɪ ˈaʊər ˈliːɡəl tiːm/",
+        "pt": "Mandamos revisar o contrato pela nossa equipe jurídica.",
+        "tokens": ["We had", "the contract", "reviewed", "by our", "legal team."]
+      },
+      {
+        "context": "Reforma em casa",
+        "en": "They are getting their kitchen remodeled this month.",
+        "ipa": "/ðeɪ ɑːr ˈɡɛtɪŋ ðɛr ˈkɪtʃən riːˈmɑːdəld ðɪs mʌnθ/",
+        "pt": "Eles estão reformando a cozinha (com profissionais) este mês.",
+        "tokens": ["They are getting", "their kitchen", "remodeled", "this month."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois amigos conversam sobre preparativos antes de uma viagem internacional.",
+      "lines": [
+        {
+          "speaker": "Sofia",
+          "en": "Love your hair! Did you just have it cut?",
+          "ipa": "/lʌv jʊr hɛr dɪd juː dʒʌst hæv ɪt kʌt/",
+          "pt": "Adorei seu cabelo! Você acabou de cortar?"
+        },
+        {
+          "speaker": "Tom",
+          "en": "Thanks! Yes, I also got my passport renewed yesterday.",
+          "ipa": "/θæŋks jɛs aɪ ˈɔːlsoʊ ɡɑːt maɪ ˈpæspɔːrt rɪˈnjuːd ˈjɛstərdeɪ/",
+          "pt": "Obrigado! Sim, eu também renovei meu passaporte ontem."
+        },
+        {
+          "speaker": "Sofia",
+          "en": "Smart move. Are you having your suit tailored for the conference too?",
+          "ipa": "/smɑːrt muːv ɑːr juː ˈhævɪŋ jʊr suːt ˈteɪlərd fɔːr ðə ˈkɑːnfərəns tuː/",
+          "pt": "Boa ideia. Você vai mandar ajustar seu terno para a conferência também?"
+        },
+        {
+          "speaker": "Tom",
+          "en": "Already done — I'm picking it up this afternoon.",
+          "ipa": "/ɔːlˈrɛdi dʌn aɪm ˈpɪkɪŋ ɪt ʌp ðɪs ˌæftərˈnuːn/",
+          "pt": "Já está feito — vou buscá-lo hoje à tarde."
+        }
+      ]
+    }
+  },
+  "43": {
+    "examples": [
+      {
+        "context": "Acompanhamento por e-mail",
+        "en": "I'm writing to follow up on the proposal I sent Monday.",
+        "ipa": "/aɪm ˈraɪtɪŋ tuː ˈfɑːloʊ ʌp ɑːn ðə prəˈpoʊzəl aɪ sɛnt ˈmʌndeɪ/",
+        "pt": "Escrevo para acompanhar a proposta que enviei na segunda-feira.",
+        "tokens": ["I'm writing to", "follow up on", "the proposal", "I sent", "Monday."]
+      },
+      {
+        "context": "Enviando documentos",
+        "en": "I've attached the updated budget for your review.",
+        "ipa": "/aɪv əˈtætʃt ði ʌpˈdeɪtɪd ˈbʌdʒɪt fɔːr jʊr rɪˈvjuː/",
+        "pt": "Anexei o orçamento atualizado para sua revisão.",
+        "tokens": ["I've attached", "the updated budget", "for", "your review."]
+      },
+      {
+        "context": "Confirmando agenda",
+        "en": "Could you please confirm whether Thursday at ten works?",
+        "ipa": "/kʊd juː pliːz kənˈfɜːrm ˈwɛðər ˈθɜːrzdeɪ æt tɛn wɜːrks/",
+        "pt": "Você poderia confirmar se quinta-feira às dez funciona?",
+        "tokens": ["Could you please", "confirm whether", "Thursday", "at ten", "works?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois colegas revisam um e-mail antes de enviá-lo a um cliente estrangeiro.",
+      "lines": [
+        {
+          "speaker": "Marina",
+          "en": "Should I loop Sarah in on this email thread?",
+          "ipa": "/ʃʊd aɪ luːp ˈsɛrə ɪn ɑːn ðɪs ˈiːmeɪl θrɛd/",
+          "pt": "Devo incluir a Sarah nesta troca de e-mails?"
+        },
+        {
+          "speaker": "Kevin",
+          "en": "Yes, please. Also give her a quick heads-up about the Friday deadline.",
+          "ipa": "/jɛs pliːz ˈɔːlsoʊ ɡɪv hɜːr ə kwɪk ˈhɛdz ʌp əˈbaʊt ðə ˈfraɪdeɪ ˈdɛdlaɪn/",
+          "pt": "Sim, por favor. Também dê a ela um aviso rápido sobre o prazo de sexta."
+        },
+        {
+          "speaker": "Marina",
+          "en": "Got it. I've attached the final deck and listed the action items.",
+          "ipa": "/ɡɑːt ɪt aɪv əˈtætʃt ðə ˈfaɪnəl dɛk ænd ˈlɪstɪd ði ˈækʃən ˈaɪtəmz/",
+          "pt": "Entendido. Anexei a apresentação final e listei os encaminhamentos."
+        },
+        {
+          "speaker": "Kevin",
+          "en": "Looks super clear. Go ahead and send it.",
+          "ipa": "/lʊks ˈsuːpər klɪr ɡoʊ əˈhɛd ænd sɛnd ɪt/",
+          "pt": "Está super claro. Pode enviar."
+        }
+      ]
+    }
+  },
+  "44": {
+    "examples": [
+      {
+        "context": "Interrompendo com educação",
+        "en": "Sorry to jump in, but could you clarify that last point?",
+        "ipa": "/ˈsɑːri tuː dʒʌmp ɪn bʌt kʊd juː ˈklærəfaɪ ðæt læst pɔɪnt/",
+        "pt": "Desculpe interromper, mas você poderia esclarecer esse último ponto?",
+        "tokens": ["Sorry to", "jump in,", "but could you", "clarify", "that last point?"]
+      },
+      {
+        "context": "Mantendo a pauta sob controle",
+        "en": "Let's park this topic for now and circle back tomorrow.",
+        "ipa": "/lɛts pɑːrk ðɪs ˈtɑːpɪk fɔːr naʊ ænd ˈsɜːrkəl bæk təˈmɑːroʊ/",
+        "pt": "Vamos deixar esse tema de lado por enquanto e retomar amanhã.",
+        "tokens": ["Let's park", "this topic", "for now", "and circle back", "tomorrow."]
+      },
+      {
+        "context": "Encerrando uma chamada",
+        "en": "Just to recap, Lucas is taking the lead on QA.",
+        "ipa": "/dʒʌst tuː ˈriːkæp ˈluːkəs ɪz ˈteɪkɪŋ ðə liːd ɑːn kjuː eɪ/",
+        "pt": "Só para recapitular, o Lucas vai liderar a frente de QA.",
+        "tokens": ["Just to recap,", "Lucas is", "taking the lead", "on QA."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Reunião semanal de alinhamento de projeto por videoconferência.",
+      "lines": [
+        {
+          "speaker": "Rachel",
+          "en": "Thanks everyone for joining. Let's get started with the launch timeline.",
+          "ipa": "/θæŋks ˈɛvriwʌn fɔːr ˈdʒɔɪnɪŋ lɛts ɡɛt ˈstɑːrtɪd wɪð ðə lɔːntʃ ˈtaɪmlaɪn/",
+          "pt": "Obrigado a todos por entrarem. Vamos começar com o cronograma de lançamento."
+        },
+        {
+          "speaker": "Diego",
+          "en": "To build on what Rachel mentioned, design is completely on track.",
+          "ipa": "/tuː bɪld ɑːn wʌt ˈreɪtʃəl ˈmɛnʃənd dɪˈzaɪn ɪz kəmˈpliːtli ɑːn træk/",
+          "pt": "Complementando o que a Rachel mencionou, o design está totalmente no prazo."
+        },
+        {
+          "speaker": "Rachel",
+          "en": "Awesome. Before we wrap up, who's taking the lead on the client demo?",
+          "ipa": "/ˈɔːsəm bɪˈfɔːr wiː ræp ʌp huːz ˈteɪkɪŋ ðə liːd ɑːn ðə ˈklaɪənt ˈdɛmoʊ/",
+          "pt": "Excelente. Antes de encerrarmos, quem vai liderar a demonstração para o cliente?"
+        },
+        {
+          "speaker": "Diego",
+          "en": "I can handle that and share the minutes right after this call.",
+          "ipa": "/aɪ kæn ˈhændəl ðæt ænd ʃɛr ðə ˈmɪnɪts raɪt ˈæftər ðɪs kɔːl/",
+          "pt": "Eu posso cuidar disso e compartilhar a ata logo após esta chamada."
+        }
+      ]
+    }
+  },
+  "45": {
+    "examples": [
+      {
+        "context": "Apresentando resultados trimestrais",
+        "en": "As you can see, revenue rose sharply by 22%.",
+        "ipa": "/æz juː kæn siː ˈrɛvənuː roʊz ˈʃɑːrpli baɪ ˈtwɛnti tuː pərˈsɛnt/",
+        "pt": "Como vocês podem ver, a receita subiu fortemente em 22%.",
+        "tokens": ["As you can see,", "revenue", "rose sharply", "by 22%."]
+      },
+      {
+        "context": "Transição entre slides",
+        "en": "Moving on to the next slide, here is the regional breakdown.",
+        "ipa": "/ˈmuːvɪŋ ɑːn tuː ðə nɛkst slaɪd hɪr ɪz ðə ˈriːdʒənəl ˈbreɪkdaʊn/",
+        "pt": "Passando para o próximo slide, aqui está o detalhamento regional.",
+        "tokens": ["Moving on to", "the next slide,", "here is", "the regional", "breakdown."]
+      },
+      {
+        "context": "Destacando a conclusão",
+        "en": "The key takeaway here is that customer retention remained steady.",
+        "ipa": "/ðə kiː ˈteɪkəweɪ hɪr ɪz ðæt ˈkʌstəmər rɪˈtɛnʃən rɪˈmeɪnd ˈstɛdi/",
+        "pt": "A principal conclusão aqui é que a retenção de clientes permaneceu estável.",
+        "tokens": ["The key takeaway", "here is that", "customer retention", "remained steady."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Trecho de uma apresentação de resultados para a diretoria.",
+      "lines": [
+        {
+          "speaker": "Juliana",
+          "en": "Let's take a look at this chart comparing Q2 and Q3.",
+          "ipa": "/lɛts teɪk ə lʊk æt ðɪs tʃɑːrt kəmˈpɛrɪŋ kjuː tuː ænd kjuː θriː/",
+          "pt": "Vamos olhar para este gráfico comparando o segundo e o terceiro trimestres."
+        },
+        {
+          "speaker": "Juliana",
+          "en": "Online sales peaked in August, while operating costs dropped slightly.",
+          "ipa": "/ˌɑːnˈlaɪn seɪlz piːkt ɪn ˈɔːɡəst waɪl ˈɑːpəreɪtɪŋ kɔːsts drɑːpt ˈslaɪtli/",
+          "pt": "As vendas online atingiram o pico em agosto, enquanto os custos operacionais caíram levemente."
+        },
+        {
+          "speaker": "Liam",
+          "en": "That's impressive. What is our forecast for the final quarter?",
+          "ipa": "/ðæts ɪmˈprɛsɪv wʌt ɪz ˈaʊər ˈfɔːrkæst fɔːr ðə ˈfaɪnəl ˈkwɔːrtər/",
+          "pt": "Isso é impressionante. Qual é a nossa projeção para o último trimestre?"
+        },
+        {
+          "speaker": "Juliana",
+          "en": "We expect steady growth of around 10%. I'd be happy to take more questions at the end.",
+          "ipa": "/wiː ɪkˈspɛkt ˈstɛdi ɡroʊθ ʌv əˈraʊnd tɛn pərˈsɛnt aɪd biː ˈhæpi tuː teɪk mɔːr ˈkwɛstʃənz æt ði ɛnd/",
+          "pt": "Esperamos um crescimento constante de cerca de 10%. Ficarei feliz em responder mais perguntas no final."
+        }
+      ]
+    }
+  },
+  "46": {
+    "examples": [
+      {
+        "context": "Negociando preço com fornecedor",
+        "en": "I'm afraid that quote is a bit above our budget.",
+        "ipa": "/aɪm əˈfreɪd ðæt kwoʊt ɪz ə bɪt əˈbʌv ˈaʊər ˈbʌdʒɪt/",
+        "pt": "Receio que esse orçamento esteja um pouco acima da nossa verba.",
+        "tokens": ["I'm afraid", "that quote is", "a bit above", "our budget."]
+      },
+      {
+        "context": "Oferecendo contrapartida",
+        "en": "If we sign an annual plan, could you offer a discount?",
+        "ipa": "/ɪf wiː saɪn ən ˈænjuəl plæn kʊd juː ˈɔːfər ə ˈdɪskaʊnt/",
+        "pt": "Se assinarmos um plano anual, vocês poderiam oferecer um desconto?",
+        "tokens": ["If we sign", "an annual plan,", "could you offer", "a discount?"]
+      },
+      {
+        "context": "Buscando acordo mútuo",
+        "en": "Would you be open to meeting halfway on the delivery fee?",
+        "ipa": "/wʊd juː biː ˈoʊpən tuː ˈmiːtɪŋ ˈhæfweɪ ɑːn ðə dɪˈlɪvəri fiː/",
+        "pt": "Você estaria aberto a chegar a um meio-termo na taxa de entrega?",
+        "tokens": ["Would you be", "open to", "meeting halfway", "on the", "delivery fee?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Negociação de contrato de software entre compradora e executivo de vendas.",
+      "lines": [
+        {
+          "speaker": "Beatriz",
+          "en": "We really like the platform, however the setup fee feels a bit steep.",
+          "ipa": "/wiː ˈrɪəli laɪk ðə ˈplætfɔːrm haʊˈɛvər ðə ˈsɛtʌp fiː fiːlz ə bɪt stiːp/",
+          "pt": "Nós gostamos muito da plataforma, porém a taxa de implantação parece um pouco salgada."
+        },
+        {
+          "speaker": "Oliver",
+          "en": "I understand. Is there any wiggle room on the contract length?",
+          "ipa": "/aɪ ˌʌndərˈstænd ɪz ðɛr ˈɛni ˈwɪɡəl ruːm ɑːn ðə ˈkɑːntrækt lɛŋθ/",
+          "pt": "Eu entendo. Existe alguma margem de negociação na duração do contrato?"
+        },
+        {
+          "speaker": "Beatriz",
+          "en": "We could commit to two years, provided that you waive the onboarding cost.",
+          "ipa": "/wiː kʊd kəˈmɪt tuː tuː jɪrz prəˈvaɪdɪd ðæt juː weɪv ði ˈɑːnbɔːrdɪŋ kɔːst/",
+          "pt": "Poderíamos fechar por dois anos, desde que vocês isentem o custo de onboarding."
+        },
+        {
+          "speaker": "Oliver",
+          "en": "That sounds mutually beneficial. Let me draft the updated terms today.",
+          "ipa": "/ðæt saʊndz ˈmjuːtʃuəli ˌbɛnəˈfɪʃəl lɛt miː dræft ði ʌpˈdeɪtɪd tɜːrmz təˈdeɪ/",
+          "pt": "Isso parece benéfico para ambos os lados. Deixe-me redigir os termos atualizados hoje."
+        }
+      ]
+    }
+  },
+  "47": {
+    "examples": [
+      {
+        "context": "Etapa Action do método STAR",
+        "en": "I took the initiative to streamline our weekly reporting process.",
+        "ipa": "/aɪ tʊk ði ɪˈnɪʃətɪv tuː ˈstriːmlaɪn ˈaʊər ˈwiːkli rɪˈpɔːrtɪŋ ˈprɑːsɛs/",
+        "pt": "Eu tomei a iniciativa de otimizar nosso processo semanal de relatórios.",
+        "tokens": ["I took the initiative", "to streamline", "our weekly", "reporting process."]
+      },
+      {
+        "context": "Etapa Result com métrica",
+        "en": "As a result, we cut response times by 35%.",
+        "ipa": "/æz ə rɪˈzʌlt wiː kʌt rɪˈspɑːns taɪmz baɪ ˈθɜːrti faɪv pərˈsɛnt/",
+        "pt": "Como resultado, reduzimos o tempo de resposta em 35%.",
+        "tokens": ["As a result,", "we cut", "response times", "by 35%."]
+      },
+      {
+        "context": "Demonstrando interesse na vaga",
+        "en": "I'm particularly excited about working with a cross-functional team.",
+        "ipa": "/aɪm pərˈtɪkjələrli ɪkˈsaɪtɪd əˈbaʊt ˈwɜːrkɪŋ wɪð ə ˌkrɔːs ˈfʌŋkʃənəl tiːm/",
+        "pt": "Estou especialmente empolgado em trabalhar com uma equipe multidisciplinar.",
+        "tokens": ["I'm particularly", "excited about", "working with", "a cross-functional", "team."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Entrevista de emprego em inglês para uma vaga de gerente de projetos.",
+      "lines": [
+        {
+          "speaker": "Interviewer",
+          "en": "Tell me about a time when you had to solve a major bottleneck.",
+          "ipa": "/tɛl miː əˈbaʊt ə taɪm wɛn juː hæd tuː sɑːlv ə ˈmeɪdʒər ˈbɑːtəlnɛk/",
+          "pt": "Conte-me sobre uma vez em que você precisou resolver um grande gargalo."
+        },
+        {
+          "speaker": "Gabriel",
+          "en": "In my previous role, client onboarding was taking three weeks because approvals were manual.",
+          "ipa": "/ɪn maɪ ˈpriːviəs roʊl ˈklaɪənt ˈɑːnbɔːrdɪŋ wʌz ˈteɪkɪŋ θriː wiːks bɪˈkɔːz əˈpruːvəlz wɜːr ˈmænjuəl/",
+          "pt": "No meu cargo anterior, o onboarding de clientes levava três semanas porque as aprovações eram manuais."
+        },
+        {
+          "speaker": "Gabriel",
+          "en": "I spearheaded a new workflow with engineering and automated the handoff steps.",
+          "ipa": "/aɪ ˈspɪrhɛdɪd ə nuː ˈwɜːrkfloʊ wɪð ˌɛndʒəˈnɪrɪŋ ænd ˈɔːtəmeɪtɪd ðə ˈhændɔːf stɛps/",
+          "pt": "Eu liderei um novo fluxo de trabalho com a engenharia e automatizei as etapas de passagem."
+        },
+        {
+          "speaker": "Gabriel",
+          "en": "As a result, we cut onboarding time in half and boosted client satisfaction.",
+          "ipa": "/æz ə rɪˈzʌlt wiː kʌt ˈɑːnbɔːrdɪŋ taɪm ɪn hæf ænd ˈbuːstɪd ˈklaɪənt ˌsætɪsˈfækʃən/",
+          "pt": "Como resultado, reduzimos o tempo de onboarding pela metade e aumentamos a satisfação dos clientes."
+        }
+      ]
+    }
+  },
+  "48": {
+    "examples": [
+      {
+        "context": "Dando feedback construtivo",
+        "en": "Going forward, it would help if you shared drafts earlier.",
+        "ipa": "/ˈɡoʊɪŋ ˈfɔːrwərd ɪt wʊd hɛlp ɪf juː ʃɛrd dræfts ˈɜːrliər/",
+        "pt": "Daqui para frente, ajudaria se você compartilhasse os rascunhos mais cedo.",
+        "tokens": ["Going forward,", "it would help", "if you shared", "drafts earlier."]
+      },
+      {
+        "context": "Renegociando um prazo",
+        "en": "I want to flag a potential delay on the Q4 report.",
+        "ipa": "/aɪ wɑːnt tuː flæɡ ə pəˈtɛnʃəl dɪˈleɪ ɑːn ðə kjuː fɔːr rɪˈpɔːrt/",
+        "pt": "Quero sinalizar um possível atraso no relatório do quarto trimestre.",
+        "tokens": ["I want to flag", "a potential delay", "on the", "Q4 report."]
+      },
+      {
+        "context": "Resolvendo um conflito",
+        "en": "I hear your frustration, so let's focus on how to fix this.",
+        "ipa": "/aɪ hɪr jʊr frʌˈstreɪʃən soʊ lɛts ˈfoʊkəs ɑːn haʊ tuː fɪks ðɪs/",
+        "pt": "Eu entendo a sua frustração, então vamos focar em como resolver isso.",
+        "tokens": ["I hear your", "frustration,", "so let's focus", "on how to", "fix this."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Conversa franca entre líder e analista sobre um prazo apertado.",
+      "lines": [
+        {
+          "speaker": "Amanda",
+          "en": "I want to flag a potential delay on the analytics dashboard.",
+          "ipa": "/aɪ wɑːnt tuː flæɡ ə pəˈtɛnʃəl dɪˈleɪ ɑːn ði ˌænəˈlɪtɪks ˈdæʃbɔːrd/",
+          "pt": "Quero sinalizar um possível atraso no painel de analytics."
+        },
+        {
+          "speaker": "Chris",
+          "en": "Thanks for bringing that up early. What's causing the bottleneck?",
+          "ipa": "/θæŋks fɔːr ˈbrɪŋɪŋ ðæt ʌp ˈɜːrli wʌts ˈkɔːzɪŋ ðə ˈbɑːtəlnɛk/",
+          "pt": "Obrigado por trazer isso cedo. O que está causando o gargalo?"
+        },
+        {
+          "speaker": "Amanda",
+          "en": "The raw data came in late. Would it be possible to push the deadline to Wednesday?",
+          "ipa": "/ðə rɔː ˈdeɪtə keɪm ɪn leɪt wʊd ɪt biː ˈpɑːsəbəl tuː pʊʃ ðə ˈdɛdlaɪn tuː ˈwɛnzdeɪ/",
+          "pt": "Os dados brutos chegaram tarde. Seria possível adiar o prazo para quarta-feira?"
+        },
+        {
+          "speaker": "Chris",
+          "en": "That works. Going forward, let's build a two-day buffer into the schedule.",
+          "ipa": "/ðæt wɜːrks ˈɡoʊɪŋ ˈfɔːrwərd lɛts bɪld ə tuː deɪ ˈbʌfər ˈɪntuː ðə ˈskɛdʒuːl/",
+          "pt": "Isso funciona. Daqui para frente, vamos incluir uma margem de dois dias no cronograma."
+        }
+      ]
+    }
+  }
+}

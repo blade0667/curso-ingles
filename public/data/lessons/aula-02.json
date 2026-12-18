@@ -1,0 +1,511 @@
+{
+  "id": 2,
+  "slug": "aula-02",
+  "moduleId": 1,
+  "moduleTitle": "Sons do Inglês, Cumprimentos e Sobrevivência",
+  "cefr": "A1",
+  "title": "Verbo To Be: Identidade, Origem e Profissões",
+  "summary": "O verbo \"to be\" significa tanto \"ser\" quanto \"estar\" em inglês. Dominar suas formas no presente permite que você se apresente, diga de onde vem, fale sua profissão e descreva como está se sentindo.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "engineer",
+      "ipa": "/ˌendʒɪˈnɪr/",
+      "pt": "engenheiro / engenheira"
+    },
+    {
+      "en": "teacher",
+      "ipa": "/ˈtiːtʃər/",
+      "pt": "professor / professora"
+    },
+    {
+      "en": "student",
+      "ipa": "/ˈstuːdənt/",
+      "pt": "estudante"
+    },
+    {
+      "en": "designer",
+      "ipa": "/dɪˈzaɪnər/",
+      "pt": "designer"
+    },
+    {
+      "en": "Brazilian",
+      "ipa": "/brəˈzɪliən/",
+      "pt": "brasileiro / brasileira"
+    },
+    {
+      "en": "hometown",
+      "ipa": "/ˈhoʊmtaʊn/",
+      "pt": "cidade natal"
+    },
+    {
+      "en": "tired",
+      "ipa": "/ˈtaɪərd/",
+      "pt": "cansado / cansada"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l02-abertura",
+      "kind": "abertura",
+      "title": "Aula 02: Verbo To Be: Identidade, Origem e Profissões",
+      "lead": "O verbo \"to be\" significa tanto \"ser\" quanto \"estar\" em inglês. Dominar suas formas no presente permite que você se apresente, diga de onde vem, fale sua profissão e descreva como está se sentindo.",
+      "previewItems": [
+        {
+          "en": "engineer",
+          "ipa": "/ˌendʒɪˈnɪr/",
+          "pt": "engenheiro / engenheira"
+        },
+        {
+          "en": "teacher",
+          "ipa": "/ˈtiːtʃər/",
+          "pt": "professor / professora"
+        },
+        {
+          "en": "student",
+          "ipa": "/ˈstuːdənt/",
+          "pt": "estudante"
+        },
+        {
+          "en": "designer",
+          "ipa": "/dɪˈzaɪnər/",
+          "pt": "designer"
+        },
+        {
+          "en": "Brazilian",
+          "ipa": "/brəˈzɪliən/",
+          "pt": "brasileiro / brasileira"
+        },
+        {
+          "en": "hometown",
+          "ipa": "/ˈhoʊmtaʊn/",
+          "pt": "cidade natal"
+        }
+      ]
+    },
+    {
+      "id": "l02-sec-1",
+      "kind": "tabela",
+      "title": "Formas Afirmativa, Negativa e Contrações do To Be",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Diferente do português, o inglês quase sempre exige que o sujeito (I, you, he, she, it, we, they) apareça na frase. Na fala cotidiana, falantes nativos quase sempre usam contrações — juntando o pronome com o verbo — para soar mais natural e fluido."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I am / I'm",
+              "/aɪ æm/ /aɪm/",
+              "Eu sou / Eu estou — usado para falar de si mesmo"
+            ],
+            [
+              "You are / You're",
+              "/juː ɑːr/ /jʊr/",
+              "Você é / Vocês são — serve tanto para singular quanto plural"
+            ],
+            [
+              "He is / He's",
+              "/hiː ɪz/ /hiːz/",
+              "Ele é / Ele está — usado para pessoas do gênero masculino"
+            ],
+            [
+              "She is / She's",
+              "/ʃiː ɪz/ /ʃiːz/",
+              "Ela é / Ela está — usado para pessoas do gênero feminino"
+            ],
+            [
+              "It is / It's",
+              "/ɪt ɪz/ /ɪts/",
+              "É / Está — usado para objetos, animais, clima e ideias"
+            ],
+            [
+              "We are / We're",
+              "/wiː ɑːr/ /wɪr/",
+              "Nós somos / Nós estamos — inclui quem fala"
+            ],
+            [
+              "They are / They're",
+              "/ðeɪ ɑːr/ /ðer/",
+              "Eles(as) são / estão — usado para pessoas ou objetos no plural"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Para fazer frases negativas, basta colocar \"not\" logo depois do verbo (I'm not, isn't, aren't). Para fazer perguntas, inverta a ordem: coloque o verbo antes do sujeito, como em \"Are you from Brazil?\" ou \"Is she a doctor?\"."
+        }
+      ]
+    },
+    {
+      "id": "l02-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "engineer",
+          "ipa": "/ˌendʒɪˈnɪr/",
+          "pt": "engenheiro / engenheira"
+        },
+        {
+          "en": "teacher",
+          "ipa": "/ˈtiːtʃər/",
+          "pt": "professor / professora"
+        },
+        {
+          "en": "student",
+          "ipa": "/ˈstuːdənt/",
+          "pt": "estudante"
+        },
+        {
+          "en": "designer",
+          "ipa": "/dɪˈzaɪnər/",
+          "pt": "designer"
+        },
+        {
+          "en": "Brazilian",
+          "ipa": "/brəˈzɪliən/",
+          "pt": "brasileiro / brasileira"
+        },
+        {
+          "en": "hometown",
+          "ipa": "/ˈhoʊmtaʊn/",
+          "pt": "cidade natal"
+        },
+        {
+          "en": "tired",
+          "ipa": "/ˈtaɪərd/",
+          "pt": "cansado / cansada"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "engineer (/ˌendʒɪˈnɪr/) = engenheiro / engenheira",
+            "teacher (/ˈtiːtʃər/) = professor / professora",
+            "student (/ˈstuːdənt/) = estudante",
+            "designer (/dɪˈzaɪnər/) = designer",
+            "Brazilian (/brəˈzɪliən/) = brasileiro / brasileira",
+            "hometown (/ˈhoʊmtaʊn/) = cidade natal",
+            "tired (/ˈtaɪərd/) = cansado / cansada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Apresentando-se em um evento",
+          "en": "I'm from Brazil and I'm a designer.",
+          "ipa": "/aɪm frʌm brəˈzɪl ænd aɪm ə dɪˈzaɪnər/",
+          "pt": "Eu sou do Brasil e sou designer.",
+          "tokens": [
+            "I'm",
+            "from Brazil",
+            "and",
+            "I'm",
+            "a designer."
+          ]
+        },
+        {
+          "context": "Perguntando sobre uma colega",
+          "en": "Is she an engineer at your company?",
+          "ipa": "/ɪz ʃiː ən ˌendʒɪˈnɪr æt jʊr ˈkʌmpəni/",
+          "pt": "Ela é engenheira na sua empresa?",
+          "tokens": [
+            "Is",
+            "she",
+            "an engineer",
+            "at",
+            "your company?"
+          ]
+        },
+        {
+          "context": "Depois de um voo longo",
+          "en": "We're not tired, we're just really hungry.",
+          "ipa": "/wɪr nɑːt ˈtaɪərd wɪr dʒʌst ˈrɪəli ˈhʌŋɡri/",
+          "pt": "Nós não estamos cansados, só estamos com muita fome.",
+          "tokens": [
+            "We're",
+            "not tired,",
+            "we're",
+            "just",
+            "really hungry."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l02-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Conversa em um curso internacional",
+        "lines": [
+          {
+            "speaker": "Noah",
+            "en": "Hey! Are you a student in this class?",
+            "ipa": "/heɪ ɑːr juː ə ˈstuːdənt ɪn ðɪs klæs/",
+            "pt": "Ei! Você é estudante nesta turma?"
+          },
+          {
+            "speaker": "Carla",
+            "en": "Yes, I am! I'm Carla. I'm from Curitiba.",
+            "ipa": "/jes aɪ æm aɪm ˈkɑːrlə aɪm frʌm ˌkʊrɪˈtiːbə/",
+            "pt": "Sim, eu sou! Eu sou a Carla. Sou de Curitiba."
+          },
+          {
+            "speaker": "Noah",
+            "en": "Cool! What do you do in Brazil?",
+            "ipa": "/kuːl wʌt duː juː duː ɪn brəˈzɪl/",
+            "pt": "Legal! O que você faz no Brasil?"
+          },
+          {
+            "speaker": "Carla",
+            "en": "I'm a software engineer, and my husband is a teacher.",
+            "ipa": "/aɪm ə ˈsɔːftwer ˌendʒɪˈnɪr ænd maɪ ˈhʌzbənd ɪz ə ˈtiːtʃər/",
+            "pt": "Eu sou engenheira de software e meu marido é professor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l02-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: O Uso de \"A\" e \"An\" Antes de Profissões",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em português dizemos \"Eu sou professor\", sem artigo. Em inglês, porém, sempre usamos \"a\" ou \"an\" antes de uma profissão no singular: dizemos \"I'm a teacher\" e \"She's an engineer\", nunca \"I'm teacher\". Outro hábito comum em conversas nos EUA é perguntar \"What do you do?\" logo nos primeiros minutos para saber com o que a pessoa trabalha."
+        }
+      ]
+    },
+    {
+      "id": "l02-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l02-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "engineer",
+        "promptIpa": "/ˌendʒɪˈnɪr/",
+        "options": [
+          "engenheiro / engenheira",
+          "estudante",
+          "designer",
+          "brasileiro / brasileira"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “engineer” (/ˌendʒɪˈnɪr/) significa “engenheiro / engenheira”.",
+        "feedbackWrong": "A resposta correta é “engenheiro / engenheira”. Revise “engineer” (/ˌendʒɪˈnɪr/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l02-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l02-q2",
+        "mode": "choice",
+        "question": "Como dizer “professor / professora” em inglês?",
+        "options": [
+          "hometown",
+          "designer",
+          "student",
+          "teacher"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “teacher” (/ˈtiːtʃər/) é a forma natural para “professor / professora”.",
+        "feedbackWrong": "A forma correta é “teacher” (/ˈtiːtʃər/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l02-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l02-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I'm from Brazil and I'm a designer.",
+        "promptIpa": "/aɪm frʌm brəˈzɪl ænd aɪm ə dɪˈzaɪnər/",
+        "options": [
+          "engenheiro / engenheira",
+          "professor / professora",
+          "Eu sou do Brasil e sou designer.",
+          "Nós não estamos cansados, só estamos com muita fome."
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I'm from Brazil and I'm a designer.” — “Eu sou do Brasil e sou designer.”.",
+        "feedbackWrong": "O áudio disse “I'm from Brazil and I'm a designer.”, que significa “Eu sou do Brasil e sou designer.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l02-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l02-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I'm from Brazil and I'm a designer.",
+        "promptIpa": "/aɪm frʌm brəˈzɪl ænd aɪm ə dɪˈzaɪnər/",
+        "promptPt": "Eu sou do Brasil e sou designer.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I'm",
+          "from Brazil",
+          "and",
+          "I'm",
+          "a designer."
+        ],
+        "builderShuffled": [
+          "and",
+          "a designer.",
+          "I'm",
+          "from Brazil",
+          "I'm"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I'm from Brazil and I'm a designer.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I'm from Brazil and I'm a designer.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l02-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "engineer",
+          "ipa": "/ˌendʒɪˈnɪr/",
+          "pt": "engenheiro / engenheira"
+        },
+        {
+          "en": "teacher",
+          "ipa": "/ˈtiːtʃər/",
+          "pt": "professor / professora"
+        },
+        {
+          "en": "student",
+          "ipa": "/ˈstuːdənt/",
+          "pt": "estudante"
+        },
+        {
+          "en": "designer",
+          "ipa": "/dɪˈzaɪnər/",
+          "pt": "designer"
+        },
+        {
+          "en": "Brazilian",
+          "ipa": "/brəˈzɪliən/",
+          "pt": "brasileiro / brasileira"
+        },
+        {
+          "en": "hometown",
+          "ipa": "/ˈhoʊmtaʊn/",
+          "pt": "cidade natal"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Formas Afirmativa, Negativa e Contrações do To Be",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Diferente do português, o inglês quase sempre exige que o sujeito (I, you, he, she, it, we, they) apareça na frase. Na fala cotidiana, falantes nativos quase sempre usam contrações — juntando o pronome com o verbo — para soar mais natural e fluido."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I am / I'm",
+              "/aɪ æm/ /aɪm/",
+              "Eu sou / Eu estou — usado para falar de si mesmo"
+            ],
+            [
+              "You are / You're",
+              "/juː ɑːr/ /jʊr/",
+              "Você é / Vocês são — serve tanto para singular quanto plural"
+            ],
+            [
+              "He is / He's",
+              "/hiː ɪz/ /hiːz/",
+              "Ele é / Ele está — usado para pessoas do gênero masculino"
+            ],
+            [
+              "She is / She's",
+              "/ʃiː ɪz/ /ʃiːz/",
+              "Ela é / Ela está — usado para pessoas do gênero feminino"
+            ],
+            [
+              "It is / It's",
+              "/ɪt ɪz/ /ɪts/",
+              "É / Está — usado para objetos, animais, clima e ideias"
+            ],
+            [
+              "We are / We're",
+              "/wiː ɑːr/ /wɪr/",
+              "Nós somos / Nós estamos — inclui quem fala"
+            ],
+            [
+              "They are / They're",
+              "/ðeɪ ɑːr/ /ðer/",
+              "Eles(as) são / estão — usado para pessoas ou objetos no plural"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Para fazer frases negativas, basta colocar \"not\" logo depois do verbo (I'm not, isn't, aren't). Para fazer perguntas, inverta a ordem: coloque o verbo antes do sujeito, como em \"Are you from Brazil?\" ou \"Is she a doctor?\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "engineer (/ˌendʒɪˈnɪr/) = engenheiro / engenheira",
+            "teacher (/ˈtiːtʃər/) = professor / professora",
+            "student (/ˈstuːdənt/) = estudante",
+            "designer (/dɪˈzaɪnər/) = designer",
+            "Brazilian (/brəˈzɪliən/) = brasileiro / brasileira",
+            "hometown (/ˈhoʊmtaʊn/) = cidade natal",
+            "tired (/ˈtaɪərd/) = cansado / cansada"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: O Uso de \"A\" e \"An\" Antes de Profissões",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em português dizemos \"Eu sou professor\", sem artigo. Em inglês, porém, sempre usamos \"a\" ou \"an\" antes de uma profissão no singular: dizemos \"I'm a teacher\" e \"She's an engineer\", nunca \"I'm teacher\". Outro hábito comum em conversas nos EUA é perguntar \"What do you do?\" logo nos primeiros minutos para saber com o que a pessoa trabalha."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+{
+  "id": 16,
+  "slug": "aula-16",
+  "moduleId": 3,
+  "moduleTitle": "Passado, Histórias e Experiências",
+  "cefr": "A2",
+  "title": "Past Continuous: Cenas em Andamento e Interrupções",
+  "summary": "Quando contamos uma história, não listamos apenas fatos secos: descrevemos o cenário e o que estava acontecendo no momento em que algo inesperado ocorreu. O Past Continuous é a estrutura usada para pintar esse pano de fundo em andamento no passado.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "while",
+      "ipa": "/waɪl/",
+      "pt": "enquanto"
+    },
+    {
+      "en": "when",
+      "ipa": "/wen/",
+      "pt": "quando"
+    },
+    {
+      "en": "suddenly",
+      "ipa": "/ˈsʌdənli/",
+      "pt": "de repente"
+    },
+    {
+      "en": "at that moment",
+      "ipa": "/æt ðæt ˈmoʊmənt/",
+      "pt": "naquele momento"
+    },
+    {
+      "en": "all morning",
+      "ipa": "/ɔːl ˈmɔːrnɪŋ/",
+      "pt": "a manhã inteira"
+    },
+    {
+      "en": "rang",
+      "ipa": "/ræŋ/",
+      "pt": "tocou (passado de ring)"
+    },
+    {
+      "en": "fell asleep",
+      "ipa": "/fel əˈsliːp/",
+      "pt": "pegou no sono"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l16-abertura",
+      "kind": "abertura",
+      "title": "Aula 16: Past Continuous: Cenas em Andamento e Interrupções",
+      "lead": "Quando contamos uma história, não listamos apenas fatos secos: descrevemos o cenário e o que estava acontecendo no momento em que algo inesperado ocorreu. O Past Continuous é a estrutura usada para pintar esse pano de fundo em andamento no passado.",
+      "previewItems": [
+        {
+          "en": "while",
+          "ipa": "/waɪl/",
+          "pt": "enquanto"
+        },
+        {
+          "en": "when",
+          "ipa": "/wen/",
+          "pt": "quando"
+        },
+        {
+          "en": "suddenly",
+          "ipa": "/ˈsʌdənli/",
+          "pt": "de repente"
+        },
+        {
+          "en": "at that moment",
+          "ipa": "/æt ðæt ˈmoʊmənt/",
+          "pt": "naquele momento"
+        },
+        {
+          "en": "all morning",
+          "ipa": "/ɔːl ˈmɔːrnɪŋ/",
+          "pt": "a manhã inteira"
+        },
+        {
+          "en": "rang",
+          "ipa": "/ræŋ/",
+          "pt": "tocou (passado de ring)"
+        }
+      ]
+    },
+    {
+      "id": "l16-sec-1",
+      "kind": "tabela",
+      "title": "Ações em Progresso e o Encontro com o Past Simple",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Formamos o Past Continuous com was ou were seguido do verbo com -ing (ex.: \"I was cooking\" = Eu estava cozinhando). Ele brilha especialmente quando combinado com o Past Simple na mesma frase: o Past Continuous mostra a ação mais longa que estava em andamento, enquanto o Past Simple marca o evento curto que a interrompeu."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I was working",
+              "/aɪ wʌz ˈwɜːrkɪŋ/",
+              "Eu estava trabalhando (ação contínua no singular)"
+            ],
+            [
+              "They were sleeping",
+              "/ðeɪ wɜːr ˈsliːpɪŋ/",
+              "Eles estavam dormindo (ação contínua no plural)"
+            ],
+            [
+              "What were you doing?",
+              "/wʌt wɜːr juː ˈduːɪŋ/",
+              "O que você estava fazendo? (pergunta sobre ação em andamento)"
+            ],
+            [
+              "when the phone rang",
+              "/wen ðə foʊn ræŋ/",
+              "quando o telefone tocou (interrupção curta no Past Simple)"
+            ],
+            [
+              "while I was driving",
+              "/waɪl aɪ wʌz ˈdraɪvɪŋ/",
+              "enquanto eu estava dirigindo (ação em progresso após while)"
+            ],
+            [
+              "It was raining",
+              "/ɪt wʌz ˈreɪnɪŋ/",
+              "Estava chovendo (descrição de clima e cenário)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: na maioria das frases de interrupção, while (enquanto) costuma introduzir a ação longa no Past Continuous, e when (quando) costuma introduzir o evento pontual no Past Simple."
+        }
+      ]
+    },
+    {
+      "id": "l16-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "while",
+          "ipa": "/waɪl/",
+          "pt": "enquanto"
+        },
+        {
+          "en": "when",
+          "ipa": "/wen/",
+          "pt": "quando"
+        },
+        {
+          "en": "suddenly",
+          "ipa": "/ˈsʌdənli/",
+          "pt": "de repente"
+        },
+        {
+          "en": "at that moment",
+          "ipa": "/æt ðæt ˈmoʊmənt/",
+          "pt": "naquele momento"
+        },
+        {
+          "en": "all morning",
+          "ipa": "/ɔːl ˈmɔːrnɪŋ/",
+          "pt": "a manhã inteira"
+        },
+        {
+          "en": "rang",
+          "ipa": "/ræŋ/",
+          "pt": "tocou (passado de ring)"
+        },
+        {
+          "en": "fell asleep",
+          "ipa": "/fel əˈsliːp/",
+          "pt": "pegou no sono"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "while (/waɪl/) = enquanto",
+            "when (/wen/) = quando",
+            "suddenly (/ˈsʌdənli/) = de repente",
+            "at that moment (/æt ðæt ˈmoʊmənt/) = naquele momento",
+            "all morning (/ɔːl ˈmɔːrnɪŋ/) = a manhã inteira",
+            "rang (/ræŋ/) = tocou (passado de ring)",
+            "fell asleep (/fel əˈsliːp/) = pegou no sono"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l16-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Ação em andamento interrompida por evento pontual",
+          "en": "I was cooking dinner when the lights went out.",
+          "ipa": "/aɪ wʌz ˈkʊkɪŋ ˈdɪnər wen ðə laɪts went aʊt/",
+          "pt": "Eu estava fazendo o jantar quando a luz acabou.",
+          "tokens": [
+            "I",
+            "was cooking",
+            "dinner",
+            "when",
+            "the lights",
+            "went out."
+          ]
+        },
+        {
+          "context": "Uso de while para introduzir ação longa",
+          "en": "She met an old friend while she was jogging.",
+          "ipa": "/ʃiː met ən oʊld frend waɪl ʃiː wʌz ˈdʒɑːɡɪŋ/",
+          "pt": "Ela encontrou um velho amigo enquanto estava correndo.",
+          "tokens": [
+            "She",
+            "met",
+            "an old friend",
+            "while",
+            "she was jogging."
+          ]
+        },
+        {
+          "context": "Pergunta sobre o que alguém fazia em um momento exato",
+          "en": "What were you doing at nine last night?",
+          "ipa": "/wʌt wɜːr juː ˈduːɪŋ æt naɪn læst naɪt/",
+          "pt": "O que você estava fazendo às nove ontem à noite?",
+          "tokens": [
+            "What",
+            "were",
+            "you",
+            "doing",
+            "at nine",
+            "last night?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l16-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Explicando por que não atendeu uma ligação importante.",
+        "lines": [
+          {
+            "speaker": "Nina",
+            "en": "Hey, I called you twice this morning!",
+            "ipa": "/heɪ aɪ kɔːld juː twaɪs ðɪs ˈmɔːrnɪŋ/",
+            "pt": "Ei, eu te liguei duas vezes hoje de manhã!"
+          },
+          {
+            "speaker": "Rafael",
+            "en": "Sorry! I was driving in heavy rain when you called.",
+            "ipa": "/ˈsɑːri aɪ wʌz ˈdraɪvɪŋ ɪn ˈhevi reɪn wen juː kɔːld/",
+            "pt": "Desculpa! Eu estava dirigindo na chuva forte quando você ligou."
+          },
+          {
+            "speaker": "Nina",
+            "en": "No problem at all. I was just checking if you needed a ride.",
+            "ipa": "/noʊ ˈprɑːbləm æt ɔːl aɪ wʌz dʒʌst ˈtʃekɪŋ ɪf juː ˈniːdɪd ə raɪd/",
+            "pt": "Sem problema nenhum. Eu só estava checando se você precisava de carona."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l16-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"I Was Wondering...\" para Pedidos Educados",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Embora seja um tempo verbal do passado, o Past Continuous é muito usado no presente em países de língua inglesa para deixar pedidos mais suaves e educados. Dizer \"I was wondering if you could help me\" (Eu estava pensando se você poderia me ajudar) soa muito mais gentil e diplomático em e-mails de trabalho ou com desconhecidos do que um pedido direto."
+        }
+      ]
+    },
+    {
+      "id": "l16-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l16-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "while",
+        "promptIpa": "/waɪl/",
+        "options": [
+          "quando",
+          "naquele momento",
+          "pegou no sono",
+          "enquanto"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “while” (/waɪl/) significa “enquanto”.",
+        "feedbackWrong": "A resposta correta é “enquanto”. Revise “while” (/waɪl/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l16-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l16-q2",
+        "mode": "choice",
+        "question": "Como dizer “quando” em inglês?",
+        "options": [
+          "while",
+          "all morning",
+          "when",
+          "suddenly"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “when” (/wen/) é a forma natural para “quando”.",
+        "feedbackWrong": "A forma correta é “when” (/wen/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l16-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l16-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I was cooking dinner when the lights went out.",
+        "promptIpa": "/aɪ wʌz ˈkʊkɪŋ ˈdɪnər wen ðə laɪts went aʊt/",
+        "options": [
+          "enquanto",
+          "Eu estava fazendo o jantar quando a luz acabou.",
+          "a manhã inteira",
+          "quando"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I was cooking dinner when the lights went out.” — “Eu estava fazendo o jantar quando a luz acabou.”.",
+        "feedbackWrong": "O áudio disse “I was cooking dinner when the lights went out.”, que significa “Eu estava fazendo o jantar quando a luz acabou.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l16-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l16-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I was cooking dinner when the lights went out.",
+        "promptIpa": "/aɪ wʌz ˈkʊkɪŋ ˈdɪnər wen ðə laɪts went aʊt/",
+        "promptPt": "Eu estava fazendo o jantar quando a luz acabou.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I",
+          "was cooking",
+          "dinner",
+          "when",
+          "the lights",
+          "went out."
+        ],
+        "builderShuffled": [
+          "dinner",
+          "the lights",
+          "I",
+          "when",
+          "went out.",
+          "was cooking"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I was cooking dinner when the lights went out.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I was cooking dinner when the lights went out.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l16-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "while",
+          "ipa": "/waɪl/",
+          "pt": "enquanto"
+        },
+        {
+          "en": "when",
+          "ipa": "/wen/",
+          "pt": "quando"
+        },
+        {
+          "en": "suddenly",
+          "ipa": "/ˈsʌdənli/",
+          "pt": "de repente"
+        },
+        {
+          "en": "at that moment",
+          "ipa": "/æt ðæt ˈmoʊmənt/",
+          "pt": "naquele momento"
+        },
+        {
+          "en": "all morning",
+          "ipa": "/ɔːl ˈmɔːrnɪŋ/",
+          "pt": "a manhã inteira"
+        },
+        {
+          "en": "rang",
+          "ipa": "/ræŋ/",
+          "pt": "tocou (passado de ring)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Ações em Progresso e o Encontro com o Past Simple",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Formamos o Past Continuous com was ou were seguido do verbo com -ing (ex.: \"I was cooking\" = Eu estava cozinhando). Ele brilha especialmente quando combinado com o Past Simple na mesma frase: o Past Continuous mostra a ação mais longa que estava em andamento, enquanto o Past Simple marca o evento curto que a interrompeu."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I was working",
+              "/aɪ wʌz ˈwɜːrkɪŋ/",
+              "Eu estava trabalhando (ação contínua no singular)"
+            ],
+            [
+              "They were sleeping",
+              "/ðeɪ wɜːr ˈsliːpɪŋ/",
+              "Eles estavam dormindo (ação contínua no plural)"
+            ],
+            [
+              "What were you doing?",
+              "/wʌt wɜːr juː ˈduːɪŋ/",
+              "O que você estava fazendo? (pergunta sobre ação em andamento)"
+            ],
+            [
+              "when the phone rang",
+              "/wen ðə foʊn ræŋ/",
+              "quando o telefone tocou (interrupção curta no Past Simple)"
+            ],
+            [
+              "while I was driving",
+              "/waɪl aɪ wʌz ˈdraɪvɪŋ/",
+              "enquanto eu estava dirigindo (ação em progresso após while)"
+            ],
+            [
+              "It was raining",
+              "/ɪt wʌz ˈreɪnɪŋ/",
+              "Estava chovendo (descrição de clima e cenário)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: na maioria das frases de interrupção, while (enquanto) costuma introduzir a ação longa no Past Continuous, e when (quando) costuma introduzir o evento pontual no Past Simple."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "while (/waɪl/) = enquanto",
+            "when (/wen/) = quando",
+            "suddenly (/ˈsʌdənli/) = de repente",
+            "at that moment (/æt ðæt ˈmoʊmənt/) = naquele momento",
+            "all morning (/ɔːl ˈmɔːrnɪŋ/) = a manhã inteira",
+            "rang (/ræŋ/) = tocou (passado de ring)",
+            "fell asleep (/fel əˈsliːp/) = pegou no sono"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"I Was Wondering...\" para Pedidos Educados",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Embora seja um tempo verbal do passado, o Past Continuous é muito usado no presente em países de língua inglesa para deixar pedidos mais suaves e educados. Dizer \"I was wondering if you could help me\" (Eu estava pensando se você poderia me ajudar) soa muito mais gentil e diplomático em e-mails de trabalho ou com desconhecidos do que um pedido direto."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "id": 46,
+  "slug": "aula-46",
+  "moduleId": 8,
+  "moduleTitle": "Inglês Profissional, Reuniões e Negociação",
+  "cefr": "B2",
+  "title": "Negociação, Propostas e Diplomacia (Softening Language)",
+  "summary": "Nesta aula, você vai aprender a fazer propostas, negociar condições e discordar de maneira firme e diplomática usando \"softening language\" (linguagem de suavização). Dominar esse registro evita que você pareça brusco demais em inglês sem perder poder de negociação.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "compromise",
+      "ipa": "/ˈkɑːmprəmaɪz/",
+      "pt": "acordo mútuo, meio-termo (não é \"compromisso\")"
+    },
+    {
+      "en": "concession",
+      "ipa": "/kənˈsɛʃən/",
+      "pt": "concessão"
+    },
+    {
+      "en": "leverage",
+      "ipa": "/ˈlɛvərɪdʒ/",
+      "pt": "poder de barganha, vantagem estratégica"
+    },
+    {
+      "en": "terms",
+      "ipa": "/tɜːrmz/",
+      "pt": "termos, condições de contrato"
+    },
+    {
+      "en": "deal-breaker",
+      "ipa": "/ˈdiːl ˌbreɪkər/",
+      "pt": "ponto inegociável que impede o acordo"
+    },
+    {
+      "en": "counteroffer",
+      "ipa": "/ˈkaʊntərˌɔːfər/",
+      "pt": "contraproposta"
+    },
+    {
+      "en": "mutually beneficial",
+      "ipa": "/ˈmjuːtʃuəli ˌbɛnəˈfɪʃəl/",
+      "pt": "benéfico para ambos os lados"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l46-abertura",
+      "kind": "abertura",
+      "title": "Aula 46: Negociação, Propostas e Diplomacia (Softening Language)",
+      "lead": "Nesta aula, você vai aprender a fazer propostas, negociar condições e discordar de maneira firme e diplomática usando \"softening language\" (linguagem de suavização). Dominar esse registro evita que você pareça brusco demais em inglês sem perder poder de negociação.",
+      "previewItems": [
+        {
+          "en": "compromise",
+          "ipa": "/ˈkɑːmprəmaɪz/",
+          "pt": "acordo mútuo, meio-termo (não é \"compromisso\")"
+        },
+        {
+          "en": "concession",
+          "ipa": "/kənˈsɛʃən/",
+          "pt": "concessão"
+        },
+        {
+          "en": "leverage",
+          "ipa": "/ˈlɛvərɪdʒ/",
+          "pt": "poder de barganha, vantagem estratégica"
+        },
+        {
+          "en": "terms",
+          "ipa": "/tɜːrmz/",
+          "pt": "termos, condições de contrato"
+        },
+        {
+          "en": "deal-breaker",
+          "ipa": "/ˈdiːl ˌbreɪkər/",
+          "pt": "ponto inegociável que impede o acordo"
+        },
+        {
+          "en": "counteroffer",
+          "ipa": "/ˈkaʊntərˌɔːfər/",
+          "pt": "contraproposta"
+        }
+      ]
+    },
+    {
+      "id": "l46-sec-1",
+      "kind": "tabela",
+      "title": "Como Suavizar Objeções e Propor Alternativas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês profissional, frases muito diretas como \"That's too expensive\" ou \"I disagree\" podem soar agressivas. A solução é usar \"softeners\" — expressões de suavização como verbos modais (could, might, would), advérbios atenuadores (a bit, slightly, somewhat) e perguntas negativas ou condicionais (\"Would you be open to...?\", \"I'm afraid that...\"). Na negociação, sempre conecte concessões a contrapartidas usando estruturas condicionais (\"If you can..., we could...\")."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Would you be open to...?",
+              "/wʊd juː biː ˈoʊpən tuː/",
+              "Você estaria aberto a...? (propor alternativa)"
+            ],
+            [
+              "I'm afraid that's a bit steep",
+              "/aɪm əˈfreɪd ðæts ə bɪt stiːp/",
+              "Receio que esse valor esteja um pouco alto"
+            ],
+            [
+              "I see your point, however...",
+              "/aɪ siː jʊr pɔɪnt haʊˈɛvər/",
+              "Entendo seu ponto, porém... (discordância polida)"
+            ],
+            [
+              "If we commit to a year, could you...?",
+              "/ɪf wiː kəˈmɪt tuː ə jɪr kʊd juː/",
+              "Se fecharmos por um ano, vocês poderiam...?"
+            ],
+            [
+              "Is there any wiggle room on...?",
+              "/ɪz ðɛr ˈɛni ˈwɪɡəl ruːm ɑːn/",
+              "Existe alguma margem de negociação em...?"
+            ],
+            [
+              "That could work, provided that...",
+              "/ðæt kʊd wɜːrk prəˈvaɪdɪd ðæt/",
+              "Isso pode funcionar, desde que... (condição)"
+            ],
+            [
+              "Let's meet halfway",
+              "/lɛts miːt ˈhæfweɪ/",
+              "Vamos chegar a um meio-termo"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Evite usar \"but\" logo após validar a ideia do outro, pois ele apaga o elogio anterior; prefira \"however\", \"at the same time\" ou \"having said that\" para manter a conversa colaborativa."
+        }
+      ]
+    },
+    {
+      "id": "l46-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "compromise",
+          "ipa": "/ˈkɑːmprəmaɪz/",
+          "pt": "acordo mútuo, meio-termo (não é \"compromisso\")"
+        },
+        {
+          "en": "concession",
+          "ipa": "/kənˈsɛʃən/",
+          "pt": "concessão"
+        },
+        {
+          "en": "leverage",
+          "ipa": "/ˈlɛvərɪdʒ/",
+          "pt": "poder de barganha, vantagem estratégica"
+        },
+        {
+          "en": "terms",
+          "ipa": "/tɜːrmz/",
+          "pt": "termos, condições de contrato"
+        },
+        {
+          "en": "deal-breaker",
+          "ipa": "/ˈdiːl ˌbreɪkər/",
+          "pt": "ponto inegociável que impede o acordo"
+        },
+        {
+          "en": "counteroffer",
+          "ipa": "/ˈkaʊntərˌɔːfər/",
+          "pt": "contraproposta"
+        },
+        {
+          "en": "mutually beneficial",
+          "ipa": "/ˈmjuːtʃuəli ˌbɛnəˈfɪʃəl/",
+          "pt": "benéfico para ambos os lados"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "compromise (/ˈkɑːmprəmaɪz/) = acordo mútuo, meio-termo (não é \"compromisso\")",
+            "concession (/kənˈsɛʃən/) = concessão",
+            "leverage (/ˈlɛvərɪdʒ/) = poder de barganha, vantagem estratégica",
+            "terms (/tɜːrmz/) = termos, condições de contrato",
+            "deal-breaker (/ˈdiːl ˌbreɪkər/) = ponto inegociável que impede o acordo",
+            "counteroffer (/ˈkaʊntərˌɔːfər/) = contraproposta",
+            "mutually beneficial (/ˈmjuːtʃuəli ˌbɛnəˈfɪʃəl/) = benéfico para ambos os lados"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l46-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Negociando preço com fornecedor",
+          "en": "I'm afraid that quote is a bit above our budget.",
+          "ipa": "/aɪm əˈfreɪd ðæt kwoʊt ɪz ə bɪt əˈbʌv ˈaʊər ˈbʌdʒɪt/",
+          "pt": "Receio que esse orçamento esteja um pouco acima da nossa verba.",
+          "tokens": [
+            "I'm afraid",
+            "that quote is",
+            "a bit above",
+            "our budget."
+          ]
+        },
+        {
+          "context": "Oferecendo contrapartida",
+          "en": "If we sign an annual plan, could you offer a discount?",
+          "ipa": "/ɪf wiː saɪn ən ˈænjuəl plæn kʊd juː ˈɔːfər ə ˈdɪskaʊnt/",
+          "pt": "Se assinarmos um plano anual, vocês poderiam oferecer um desconto?",
+          "tokens": [
+            "If we sign",
+            "an annual plan,",
+            "could you offer",
+            "a discount?"
+          ]
+        },
+        {
+          "context": "Buscando acordo mútuo",
+          "en": "Would you be open to meeting halfway on the delivery fee?",
+          "ipa": "/wʊd juː biː ˈoʊpən tuː ˈmiːtɪŋ ˈhæfweɪ ɑːn ðə dɪˈlɪvəri fiː/",
+          "pt": "Você estaria aberto a chegar a um meio-termo na taxa de entrega?",
+          "tokens": [
+            "Would you be",
+            "open to",
+            "meeting halfway",
+            "on the",
+            "delivery fee?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l46-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Negociação de contrato de software entre compradora e executivo de vendas.",
+        "lines": [
+          {
+            "speaker": "Beatriz",
+            "en": "We really like the platform, however the setup fee feels a bit steep.",
+            "ipa": "/wiː ˈrɪəli laɪk ðə ˈplætfɔːrm haʊˈɛvər ðə ˈsɛtʌp fiː fiːlz ə bɪt stiːp/",
+            "pt": "Nós gostamos muito da plataforma, porém a taxa de implantação parece um pouco salgada."
+          },
+          {
+            "speaker": "Oliver",
+            "en": "I understand. Is there any wiggle room on the contract length?",
+            "ipa": "/aɪ ˌʌndərˈstænd ɪz ðɛr ˈɛni ˈwɪɡəl ruːm ɑːn ðə ˈkɑːntrækt lɛŋθ/",
+            "pt": "Eu entendo. Existe alguma margem de negociação na duração do contrato?"
+          },
+          {
+            "speaker": "Beatriz",
+            "en": "We could commit to two years, provided that you waive the onboarding cost.",
+            "ipa": "/wiː kʊd kəˈmɪt tuː tuː jɪrz prəˈvaɪdɪd ðæt juː weɪv ði ˈɑːnbɔːrdɪŋ kɔːst/",
+            "pt": "Poderíamos fechar por dois anos, desde que vocês isentem o custo de onboarding."
+          },
+          {
+            "speaker": "Oliver",
+            "en": "That sounds mutually beneficial. Let me draft the updated terms today.",
+            "ipa": "/ðæt saʊndz ˈmjuːtʃuəli ˌbɛnəˈfɪʃəl lɛt miː dræft ði ʌpˈdeɪtɪd tɜːrmz təˈdeɪ/",
+            "pt": "Isso parece benéfico para ambos os lados. Deixe-me redigir os termos atualizados hoje."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l46-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: O Subtexto da Diplomacia Britânica vs. Clareza Americana",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na cultura corporativa britânica, o softening language é tão forte que frases como \"With the greatest respect\" ou \"That's an interesting proposal\" muitas vezes significam discordância clara. Já em negociações americanas, o tom costuma ser mais explícito e orientado a números, embora ainda valorize cordialidade. Saber ler essa camada diplomática evita interpretar um \"I'm not sure that's feasible\" como dúvida quando na verdade é um \"não\" educado."
+        }
+      ]
+    },
+    {
+      "id": "l46-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l46-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "compromise",
+        "promptIpa": "/ˈkɑːmprəmaɪz/",
+        "options": [
+          "ponto inegociável que impede o acordo",
+          "poder de barganha, vantagem estratégica",
+          "acordo mútuo, meio-termo (não é \"compromisso\")",
+          "termos, condições de contrato"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! “compromise” (/ˈkɑːmprəmaɪz/) significa “acordo mútuo, meio-termo (não é \"compromisso\")”.",
+        "feedbackWrong": "A resposta correta é “acordo mútuo, meio-termo (não é \"compromisso\")”. Revise “compromise” (/ˈkɑːmprəmaɪz/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l46-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l46-q2",
+        "mode": "choice",
+        "question": "Como dizer “concessão” em inglês?",
+        "options": [
+          "terms",
+          "concession",
+          "compromise",
+          "deal-breaker"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Exato! “concession” (/kənˈsɛʃən/) é a forma natural para “concessão”.",
+        "feedbackWrong": "A forma correta é “concession” (/kənˈsɛʃən/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l46-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l46-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I'm afraid that quote is a bit above our budget.",
+        "promptIpa": "/aɪm əˈfreɪd ðæt kwoʊt ɪz ə bɪt əˈbʌv ˈaʊər ˈbʌdʒɪt/",
+        "options": [
+          "Receio que esse orçamento esteja um pouco acima da nossa verba.",
+          "concessão",
+          "termos, condições de contrato",
+          "benéfico para ambos os lados"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I'm afraid that quote is a bit above our budget.” — “Receio que esse orçamento esteja um pouco acima da nossa verba.”.",
+        "feedbackWrong": "O áudio disse “I'm afraid that quote is a bit above our budget.”, que significa “Receio que esse orçamento esteja um pouco acima da nossa verba.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l46-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l46-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I'm afraid that quote is a bit above our budget.",
+        "promptIpa": "/aɪm əˈfreɪd ðæt kwoʊt ɪz ə bɪt əˈbʌv ˈaʊər ˈbʌdʒɪt/",
+        "promptPt": "Receio que esse orçamento esteja um pouco acima da nossa verba.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I'm afraid",
+          "that quote is",
+          "a bit above",
+          "our budget."
+        ],
+        "builderShuffled": [
+          "that quote is",
+          "I'm afraid",
+          "our budget.",
+          "a bit above"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I'm afraid that quote is a bit above our budget.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I'm afraid that quote is a bit above our budget.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l46-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "compromise",
+          "ipa": "/ˈkɑːmprəmaɪz/",
+          "pt": "acordo mútuo, meio-termo (não é \"compromisso\")"
+        },
+        {
+          "en": "concession",
+          "ipa": "/kənˈsɛʃən/",
+          "pt": "concessão"
+        },
+        {
+          "en": "leverage",
+          "ipa": "/ˈlɛvərɪdʒ/",
+          "pt": "poder de barganha, vantagem estratégica"
+        },
+        {
+          "en": "terms",
+          "ipa": "/tɜːrmz/",
+          "pt": "termos, condições de contrato"
+        },
+        {
+          "en": "deal-breaker",
+          "ipa": "/ˈdiːl ˌbreɪkər/",
+          "pt": "ponto inegociável que impede o acordo"
+        },
+        {
+          "en": "counteroffer",
+          "ipa": "/ˈkaʊntərˌɔːfər/",
+          "pt": "contraproposta"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Suavizar Objeções e Propor Alternativas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês profissional, frases muito diretas como \"That's too expensive\" ou \"I disagree\" podem soar agressivas. A solução é usar \"softeners\" — expressões de suavização como verbos modais (could, might, would), advérbios atenuadores (a bit, slightly, somewhat) e perguntas negativas ou condicionais (\"Would you be open to...?\", \"I'm afraid that...\"). Na negociação, sempre conecte concessões a contrapartidas usando estruturas condicionais (\"If you can..., we could...\")."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Would you be open to...?",
+              "/wʊd juː biː ˈoʊpən tuː/",
+              "Você estaria aberto a...? (propor alternativa)"
+            ],
+            [
+              "I'm afraid that's a bit steep",
+              "/aɪm əˈfreɪd ðæts ə bɪt stiːp/",
+              "Receio que esse valor esteja um pouco alto"
+            ],
+            [
+              "I see your point, however...",
+              "/aɪ siː jʊr pɔɪnt haʊˈɛvər/",
+              "Entendo seu ponto, porém... (discordância polida)"
+            ],
+            [
+              "If we commit to a year, could you...?",
+              "/ɪf wiː kəˈmɪt tuː ə jɪr kʊd juː/",
+              "Se fecharmos por um ano, vocês poderiam...?"
+            ],
+            [
+              "Is there any wiggle room on...?",
+              "/ɪz ðɛr ˈɛni ˈwɪɡəl ruːm ɑːn/",
+              "Existe alguma margem de negociação em...?"
+            ],
+            [
+              "That could work, provided that...",
+              "/ðæt kʊd wɜːrk prəˈvaɪdɪd ðæt/",
+              "Isso pode funcionar, desde que... (condição)"
+            ],
+            [
+              "Let's meet halfway",
+              "/lɛts miːt ˈhæfweɪ/",
+              "Vamos chegar a um meio-termo"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Evite usar \"but\" logo após validar a ideia do outro, pois ele apaga o elogio anterior; prefira \"however\", \"at the same time\" ou \"having said that\" para manter a conversa colaborativa."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "compromise (/ˈkɑːmprəmaɪz/) = acordo mútuo, meio-termo (não é \"compromisso\")",
+            "concession (/kənˈsɛʃən/) = concessão",
+            "leverage (/ˈlɛvərɪdʒ/) = poder de barganha, vantagem estratégica",
+            "terms (/tɜːrmz/) = termos, condições de contrato",
+            "deal-breaker (/ˈdiːl ˌbreɪkər/) = ponto inegociável que impede o acordo",
+            "counteroffer (/ˈkaʊntərˌɔːfər/) = contraproposta",
+            "mutually beneficial (/ˈmjuːtʃuəli ˌbɛnəˈfɪʃəl/) = benéfico para ambos os lados"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: O Subtexto da Diplomacia Britânica vs. Clareza Americana",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na cultura corporativa britânica, o softening language é tão forte que frases como \"With the greatest respect\" ou \"That's an interesting proposal\" muitas vezes significam discordância clara. Já em negociações americanas, o tom costuma ser mais explícito e orientado a números, embora ainda valorize cordialidade. Saber ler essa camada diplomática evita interpretar um \"I'm not sure that's feasible\" como dúvida quando na verdade é um \"não\" educado."
+        }
+      ]
+    }
+  ]
+}

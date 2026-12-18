@@ -1,0 +1,490 @@
+{
+  "id": 55,
+  "slug": "aula-55",
+  "moduleId": 10,
+  "moduleTitle": "Idioms, Connected Speech e Fluência Autêntica",
+  "cefr": "C1",
+  "title": "Connected Speech: Linking, Elision e Flap T na Escuta Real",
+  "summary": "Nesta aula, você vai decifrar o que realmente acontece quando nativos falam em velocidade normal: palavras que se fundem, sons que desaparecem e consoantes que mudam de som. Entender o connected speech transforma sua compreensão auditiva de filmes, podcasts e reuniões reais.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "connected speech",
+      "ipa": "/kəˈnɛktɪd spiːtʃ/",
+      "pt": "fala conectada, encadeamento sonoro"
+    },
+    {
+      "en": "linking",
+      "ipa": "/ˈlɪŋkɪŋ/",
+      "pt": "ligação entre sons de palavras vizinhas"
+    },
+    {
+      "en": "elision",
+      "ipa": "/ɪˈlɪʒən/",
+      "pt": "elisão, omissão de um som na fala rápida"
+    },
+    {
+      "en": "flap T",
+      "ipa": "/flæp tiː/",
+      "pt": "som vibrante breve do T entre vogais (como \"r\" de \"caro\")"
+    },
+    {
+      "en": "schwa",
+      "ipa": "/ʃwɑː/",
+      "pt": "vogal neutra e átona /ə/, o som mais comum do inglês"
+    },
+    {
+      "en": "stress-timed",
+      "ipa": "/strɛs taɪmd/",
+      "pt": "ritmo acentual (tempo controlado pelas sílabas tônicas)"
+    },
+    {
+      "en": "assimilation",
+      "ipa": "/əˌsɪməˈleɪʃən/",
+      "pt": "assimilação, adaptação de um som ao som vizinho"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l55-abertura",
+      "kind": "abertura",
+      "title": "Aula 55: Connected Speech: Linking, Elision e Flap T na Escuta Real",
+      "lead": "Nesta aula, você vai decifrar o que realmente acontece quando nativos falam em velocidade normal: palavras que se fundem, sons que desaparecem e consoantes que mudam de som. Entender o connected speech transforma sua compreensão auditiva de filmes, podcasts e reuniões reais.",
+      "previewItems": [
+        {
+          "en": "connected speech",
+          "ipa": "/kəˈnɛktɪd spiːtʃ/",
+          "pt": "fala conectada, encadeamento sonoro"
+        },
+        {
+          "en": "linking",
+          "ipa": "/ˈlɪŋkɪŋ/",
+          "pt": "ligação entre sons de palavras vizinhas"
+        },
+        {
+          "en": "elision",
+          "ipa": "/ɪˈlɪʒən/",
+          "pt": "elisão, omissão de um som na fala rápida"
+        },
+        {
+          "en": "flap T",
+          "ipa": "/flæp tiː/",
+          "pt": "som vibrante breve do T entre vogais (como \"r\" de \"caro\")"
+        },
+        {
+          "en": "schwa",
+          "ipa": "/ʃwɑː/",
+          "pt": "vogal neutra e átona /ə/, o som mais comum do inglês"
+        },
+        {
+          "en": "stress-timed",
+          "ipa": "/strɛs taɪmd/",
+          "pt": "ritmo acentual (tempo controlado pelas sílabas tônicas)"
+        }
+      ]
+    },
+    {
+      "id": "l55-sec-1",
+      "kind": "tabela",
+      "title": "Os Três Fenômenos da Fala Conectada",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nativos não pronunciam palavras isoladas como em um dicionário; eles conectam blocos inteiros em um único fluxo sonoro. No linking (ligação), a consoante final de uma palavra gruda na vogal inicial da seguinte (\"turn it off\" vira \"tur-ni-toff\"). Na elision (elisão), um som — geralmente o /t/ ou /d/ entre duas consoantes — some por economia de esforço (\"next week\" soa \"neks week\"). Já o flap T (no inglês americano) transforma o /t/ ou /d/ entre vogais em um toque rápido da língua no céu da boca, muito parecido com o nosso \"r\" fraco em \"caro\" (\"water\" soa como \"wá-rer\")."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Turn it off right now.",
+              "/tɜːr nɪɾ ɔːf raɪt naʊ/",
+              "Desligue isso agora mesmo (linking + flap T em \"it off\")"
+            ],
+            [
+              "Let's meet next week.",
+              "/lɛts miːt nɛks wiːk/",
+              "Vamos nos encontrar na semana que vem (elisão do /t/ em \"next\")"
+            ],
+            [
+              "What are you doing?",
+              "/ˈwʌɾər ju ˈduːɪŋ/",
+              "O que você está fazendo? (flap T ligando \"what\" e \"are\")"
+            ],
+            [
+              "Did you see her?",
+              "/ˈdɪdʒə ˈsiː ər/",
+              "Você a viu? (assimilação /d/ + /j/ vira /dʒ/ e elisão do /h/)"
+            ],
+            [
+              "I'd like a cup of coffee.",
+              "/aɪd laɪk ə ˈkʌp ə ˈkɔːfi/",
+              "Eu gostaria de uma xícara de café (redução de \"of\" para /ə/)"
+            ],
+            [
+              "Send it to me later.",
+              "/ˈsɛnd ɪt tə mi ˈleɪɾər/",
+              "Envie para mim depois (flap T em \"later\" e fusão de /t/ + /t/)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: você não precisa imitar todas essas reduções ao falar para ser entendido, mas precisa reconhecê-las ao ouvir — especialmente o desaparecimento do /h/ em pronomes como \"him\", \"her\" e \"have\"."
+        }
+      ]
+    },
+    {
+      "id": "l55-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "connected speech",
+          "ipa": "/kəˈnɛktɪd spiːtʃ/",
+          "pt": "fala conectada, encadeamento sonoro"
+        },
+        {
+          "en": "linking",
+          "ipa": "/ˈlɪŋkɪŋ/",
+          "pt": "ligação entre sons de palavras vizinhas"
+        },
+        {
+          "en": "elision",
+          "ipa": "/ɪˈlɪʒən/",
+          "pt": "elisão, omissão de um som na fala rápida"
+        },
+        {
+          "en": "flap T",
+          "ipa": "/flæp tiː/",
+          "pt": "som vibrante breve do T entre vogais (como \"r\" de \"caro\")"
+        },
+        {
+          "en": "schwa",
+          "ipa": "/ʃwɑː/",
+          "pt": "vogal neutra e átona /ə/, o som mais comum do inglês"
+        },
+        {
+          "en": "stress-timed",
+          "ipa": "/strɛs taɪmd/",
+          "pt": "ritmo acentual (tempo controlado pelas sílabas tônicas)"
+        },
+        {
+          "en": "assimilation",
+          "ipa": "/əˌsɪməˈleɪʃən/",
+          "pt": "assimilação, adaptação de um som ao som vizinho"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "connected speech (/kəˈnɛktɪd spiːtʃ/) = fala conectada, encadeamento sonoro",
+            "linking (/ˈlɪŋkɪŋ/) = ligação entre sons de palavras vizinhas",
+            "elision (/ɪˈlɪʒən/) = elisão, omissão de um som na fala rápida",
+            "flap T (/flæp tiː/) = som vibrante breve do T entre vogais (como \"r\" de \"caro\")",
+            "schwa (/ʃwɑː/) = vogal neutra e átona /ə/, o som mais comum do inglês",
+            "stress-timed (/strɛs taɪmd/) = ritmo acentual (tempo controlado pelas sílabas tônicas)",
+            "assimilation (/əˌsɪməˈleɪʃən/) = assimilação, adaptação de um som ao som vizinho"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l55-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Linking e flap T na fala cotidiana",
+          "en": "Could you turn it off before you head out?",
+          "ipa": "/ˈkʊdʒə tɜːr nɪɾ ɔːf bɪˈfɔːr ju hɛd aʊt/",
+          "pt": "Você poderia desligar isso antes de sair?",
+          "tokens": [
+            "Could you",
+            "turn it off",
+            "before you",
+            "head out?"
+          ]
+        },
+        {
+          "context": "Elisão do /t/ entre consoantes",
+          "en": "Let's catch up next week over a cup of coffee.",
+          "ipa": "/lɛts kætʃ ʌp nɛks wiːk ˈoʊvər ə ˈkʌp ə ˈkɔːfi/",
+          "pt": "Vamos colocar o papo em dia semana que vem tomando um café.",
+          "tokens": [
+            "Let's catch up",
+            "next week",
+            "over a cup",
+            "of coffee."
+          ]
+        },
+        {
+          "context": "Assimilação e redução do /h/",
+          "en": "Did you ask her what she thought about it?",
+          "ipa": "/ˈdɪdʒə ˈæsk ər wʌt ʃi θɔːt əˈbaʊɾ ɪt/",
+          "pt": "Você perguntou a ela o que ela achou disso?",
+          "tokens": [
+            "Did you",
+            "ask her",
+            "what she thought",
+            "about it?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l55-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Conversa rápida entre amigos em um café barulhento em Nova York.",
+        "lines": [
+          {
+            "speaker": "Sam",
+            "en": "What are you getting? I'd love a bottle of water and an espresso.",
+            "ipa": "/ˈwʌɾər ju ˈɡɛɾɪŋ? aɪd lʌv ə ˈbɑːɾəl ə ˈwɔːɾər ən ən ɛˈsprɛsoʊ/",
+            "pt": "O que você vai pedir? Eu adoraria uma garrafa de água e um expresso."
+          },
+          {
+            "speaker": "Julia",
+            "en": "Same here. Did you tell him we're meeting next Friday instead?",
+            "ipa": "/seɪm hɪr. ˈdɪdʒə ˈtɛl ɪm wɪr ˈmiːɾɪŋ nɛks ˈfraɪdeɪ ɪnˈstɛd/",
+            "pt": "O mesmo para mim. Você avisou a ele que vamos nos encontrar na sexta que vem?"
+          },
+          {
+            "speaker": "Sam",
+            "en": "Yeah, I sent him a text a bit earlier and he's totally fine with it.",
+            "ipa": "/jæ, aɪ ˈsɛnɾ ɪm ə tɛkst ə bɪɾ ˈɜːrliər ən hiz ˈtoʊɾəli faɪn wɪð ɪt/",
+            "pt": "Sim, mandei uma mensagem para ele um pouco antes e por ele está tudo ótimo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l55-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Ritmo do Inglês vs. Ritmo do Português",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O inglês é uma língua de ritmo acentual (stress-timed): as sílabas fortes ditam a batida, e as palavras funcionais no meio (\"to\", \"for\", \"of\", \"and\") são comprimidas para caber no compasso. É por isso que brasileiros às vezes sentem que nativos \"engolem palavras\". Nos EUA, o flap T é onipresente (\"better\", \"city\", \"get it\"), enquanto em boa parte do Reino Unido o /t/ costuma ser mantido nítido ou substituído por uma pequena pausa na garganta (glottal stop)."
+        }
+      ]
+    },
+    {
+      "id": "l55-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l55-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "connected speech",
+        "promptIpa": "/kəˈnɛktɪd spiːtʃ/",
+        "options": [
+          "fala conectada, encadeamento sonoro",
+          "vogal neutra e átona /ə/, o som mais comum do inglês",
+          "assimilação, adaptação de um som ao som vizinho",
+          "elisão, omissão de um som na fala rápida"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “connected speech” (/kəˈnɛktɪd spiːtʃ/) significa “fala conectada, encadeamento sonoro”.",
+        "feedbackWrong": "A resposta correta é “fala conectada, encadeamento sonoro”. Revise “connected speech” (/kəˈnɛktɪd spiːtʃ/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l55-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l55-q2",
+        "mode": "choice",
+        "question": "Como dizer “ligação entre sons de palavras vizinhas” em inglês?",
+        "options": [
+          "connected speech",
+          "linking",
+          "flap T",
+          "stress-timed"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Exato! “linking” (/ˈlɪŋkɪŋ/) é a forma natural para “ligação entre sons de palavras vizinhas”.",
+        "feedbackWrong": "A forma correta é “linking” (/ˈlɪŋkɪŋ/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l55-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l55-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "Could you turn it off before you head out?",
+        "promptIpa": "/ˈkʊdʒə tɜːr nɪɾ ɔːf bɪˈfɔːr ju hɛd aʊt/",
+        "options": [
+          "Você poderia desligar isso antes de sair?",
+          "fala conectada, encadeamento sonoro",
+          "som vibrante breve do T entre vogais (como \"r\" de \"caro\")",
+          "Você perguntou a ela o que ela achou disso?"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “Could you turn it off before you head out?” — “Você poderia desligar isso antes de sair?”.",
+        "feedbackWrong": "O áudio disse “Could you turn it off before you head out?”, que significa “Você poderia desligar isso antes de sair?”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l55-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l55-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "Could you turn it off before you head out?",
+        "promptIpa": "/ˈkʊdʒə tɜːr nɪɾ ɔːf bɪˈfɔːr ju hɛd aʊt/",
+        "promptPt": "Você poderia desligar isso antes de sair?",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "Could you",
+          "turn it off",
+          "before you",
+          "head out?"
+        ],
+        "builderShuffled": [
+          "turn it off",
+          "head out?",
+          "Could you",
+          "before you"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “Could you turn it off before you head out?”.",
+        "feedbackWrong": "A ordem natural em inglês é: “Could you turn it off before you head out?”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l55-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "connected speech",
+          "ipa": "/kəˈnɛktɪd spiːtʃ/",
+          "pt": "fala conectada, encadeamento sonoro"
+        },
+        {
+          "en": "linking",
+          "ipa": "/ˈlɪŋkɪŋ/",
+          "pt": "ligação entre sons de palavras vizinhas"
+        },
+        {
+          "en": "elision",
+          "ipa": "/ɪˈlɪʒən/",
+          "pt": "elisão, omissão de um som na fala rápida"
+        },
+        {
+          "en": "flap T",
+          "ipa": "/flæp tiː/",
+          "pt": "som vibrante breve do T entre vogais (como \"r\" de \"caro\")"
+        },
+        {
+          "en": "schwa",
+          "ipa": "/ʃwɑː/",
+          "pt": "vogal neutra e átona /ə/, o som mais comum do inglês"
+        },
+        {
+          "en": "stress-timed",
+          "ipa": "/strɛs taɪmd/",
+          "pt": "ritmo acentual (tempo controlado pelas sílabas tônicas)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os Três Fenômenos da Fala Conectada",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nativos não pronunciam palavras isoladas como em um dicionário; eles conectam blocos inteiros em um único fluxo sonoro. No linking (ligação), a consoante final de uma palavra gruda na vogal inicial da seguinte (\"turn it off\" vira \"tur-ni-toff\"). Na elision (elisão), um som — geralmente o /t/ ou /d/ entre duas consoantes — some por economia de esforço (\"next week\" soa \"neks week\"). Já o flap T (no inglês americano) transforma o /t/ ou /d/ entre vogais em um toque rápido da língua no céu da boca, muito parecido com o nosso \"r\" fraco em \"caro\" (\"water\" soa como \"wá-rer\")."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Turn it off right now.",
+              "/tɜːr nɪɾ ɔːf raɪt naʊ/",
+              "Desligue isso agora mesmo (linking + flap T em \"it off\")"
+            ],
+            [
+              "Let's meet next week.",
+              "/lɛts miːt nɛks wiːk/",
+              "Vamos nos encontrar na semana que vem (elisão do /t/ em \"next\")"
+            ],
+            [
+              "What are you doing?",
+              "/ˈwʌɾər ju ˈduːɪŋ/",
+              "O que você está fazendo? (flap T ligando \"what\" e \"are\")"
+            ],
+            [
+              "Did you see her?",
+              "/ˈdɪdʒə ˈsiː ər/",
+              "Você a viu? (assimilação /d/ + /j/ vira /dʒ/ e elisão do /h/)"
+            ],
+            [
+              "I'd like a cup of coffee.",
+              "/aɪd laɪk ə ˈkʌp ə ˈkɔːfi/",
+              "Eu gostaria de uma xícara de café (redução de \"of\" para /ə/)"
+            ],
+            [
+              "Send it to me later.",
+              "/ˈsɛnd ɪt tə mi ˈleɪɾər/",
+              "Envie para mim depois (flap T em \"later\" e fusão de /t/ + /t/)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: você não precisa imitar todas essas reduções ao falar para ser entendido, mas precisa reconhecê-las ao ouvir — especialmente o desaparecimento do /h/ em pronomes como \"him\", \"her\" e \"have\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "connected speech (/kəˈnɛktɪd spiːtʃ/) = fala conectada, encadeamento sonoro",
+            "linking (/ˈlɪŋkɪŋ/) = ligação entre sons de palavras vizinhas",
+            "elision (/ɪˈlɪʒən/) = elisão, omissão de um som na fala rápida",
+            "flap T (/flæp tiː/) = som vibrante breve do T entre vogais (como \"r\" de \"caro\")",
+            "schwa (/ʃwɑː/) = vogal neutra e átona /ə/, o som mais comum do inglês",
+            "stress-timed (/strɛs taɪmd/) = ritmo acentual (tempo controlado pelas sílabas tônicas)",
+            "assimilation (/əˌsɪməˈleɪʃən/) = assimilação, adaptação de um som ao som vizinho"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Ritmo do Inglês vs. Ritmo do Português",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O inglês é uma língua de ritmo acentual (stress-timed): as sílabas fortes ditam a batida, e as palavras funcionais no meio (\"to\", \"for\", \"of\", \"and\") são comprimidas para caber no compasso. É por isso que brasileiros às vezes sentem que nativos \"engolem palavras\". Nos EUA, o flap T é onipresente (\"better\", \"city\", \"get it\"), enquanto em boa parte do Reino Unido o /t/ costuma ser mantido nítido ou substituído por uma pequena pausa na garganta (glottal stop)."
+        }
+      ]
+    }
+  ]
+}

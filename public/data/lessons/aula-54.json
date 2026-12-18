@@ -1,0 +1,501 @@
+{
+  "id": 54,
+  "slug": "aula-54",
+  "moduleId": 9,
+  "moduleTitle": "Nuances, Inversões e Conectores Avançados",
+  "cefr": "C1",
+  "title": "Precisão Lexical: Collocations e Falsos Cognatos Avançados",
+  "summary": "Nesta aula, você vai refinar a escolha das palavras para soar verdadeiramente idiomático, substituindo traduções literais por collocations (combinações naturais de palavras) e evitando falsos cognatos sutis que ainda pegam falantes avançados.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "comprehensive",
+      "ipa": "/ˌkɑːmprɪˈhɛnsɪv/",
+      "pt": "abrangente, completo (falso cognato de \"compreensivo\")"
+    },
+    {
+      "en": "eventually",
+      "ipa": "/ɪˈvɛntʃuəli/",
+      "pt": "finalmente, no fim das contas (falso cognato de \"eventualmente\")"
+    },
+    {
+      "en": "intend",
+      "ipa": "/ɪnˈtɛnd/",
+      "pt": "pretender, ter a intenção de (diferente de \"pretend\" = fingir)"
+    },
+    {
+      "en": "resume",
+      "ipa": "/rɪˈzuːm/",
+      "pt": "retomar, recomeçar (diferente de \"summarize\" = resumir)"
+    },
+    {
+      "en": "compelling case",
+      "ipa": "/kəmˈpɛlɪŋ keɪs/",
+      "pt": "argumento convincente, defesa sólida"
+    },
+    {
+      "en": "deeply rooted",
+      "ipa": "/ˈdiːpli ˈruːtɪd/",
+      "pt": "profundamente enraizado"
+    },
+    {
+      "en": "viable alternative",
+      "ipa": "/ˈvaɪəbəl ɔːlˈtɜːrnətɪv/",
+      "pt": "alternativa viável"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l54-abertura",
+      "kind": "abertura",
+      "title": "Aula 54: Precisão Lexical: Collocations e Falsos Cognatos Avançados",
+      "lead": "Nesta aula, você vai refinar a escolha das palavras para soar verdadeiramente idiomático, substituindo traduções literais por collocations (combinações naturais de palavras) e evitando falsos cognatos sutis que ainda pegam falantes avançados.",
+      "previewItems": [
+        {
+          "en": "comprehensive",
+          "ipa": "/ˌkɑːmprɪˈhɛnsɪv/",
+          "pt": "abrangente, completo (falso cognato de \"compreensivo\")"
+        },
+        {
+          "en": "eventually",
+          "ipa": "/ɪˈvɛntʃuəli/",
+          "pt": "finalmente, no fim das contas (falso cognato de \"eventualmente\")"
+        },
+        {
+          "en": "intend",
+          "ipa": "/ɪnˈtɛnd/",
+          "pt": "pretender, ter a intenção de (diferente de \"pretend\" = fingir)"
+        },
+        {
+          "en": "resume",
+          "ipa": "/rɪˈzuːm/",
+          "pt": "retomar, recomeçar (diferente de \"summarize\" = resumir)"
+        },
+        {
+          "en": "compelling case",
+          "ipa": "/kəmˈpɛlɪŋ keɪs/",
+          "pt": "argumento convincente, defesa sólida"
+        },
+        {
+          "en": "deeply rooted",
+          "ipa": "/ˈdiːpli ˈruːtɪd/",
+          "pt": "profundamente enraizado"
+        }
+      ]
+    },
+    {
+      "id": "l54-sec-1",
+      "kind": "tabela",
+      "title": "Collocations Naturais e Armadilhas de Cognatos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Collocations são pares ou grupos de palavras que nativos combinam automaticamente — dizemos \"heavy rain\" (e não \"strong rain\") e \"make a compelling case\" (e não \"do a compelling case\"). Mesmo quem já fala inglês com fluência muitas vezes traduz combinações do português ou cai em falsos cognatos de registro formal, como usar \"pretend\" para \"pretender\" ou \"actually\" para \"atualmente\". Dominar essas nuances é o que separa um inglês compreensível de um inglês realmente natural e preciso."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "draw a conclusion",
+              "/drɔː ə kənˈkluːʒən/",
+              "Tirar uma conclusão (evite \"take a conclusion\")"
+            ],
+            [
+              "address an issue",
+              "/əˈdrɛs ən ˈɪʃuː/",
+              "Abordar ou resolver um problema (mais natural que \"treat a problem\")"
+            ],
+            [
+              "meet a deadline",
+              "/miːt ə ˈdɛdlaɪn/",
+              "Cumprir um prazo (evite \"accomplish a deadline\")"
+            ],
+            [
+              "pose a threat",
+              "/poʊz ə θrɛt/",
+              "Representar uma ameaça (collocation formal e jornalística)"
+            ],
+            [
+              "comprehensive report",
+              "/ˌkɑːmprɪˈhɛnsɪv rɪˈpɔːrt/",
+              "Relatório abrangente, completo (não significa \"compreensivo\")"
+            ],
+            [
+              "eventually agree",
+              "/ɪˈvɛntʃuəli əˈɡriː/",
+              "Acabar concordando no final (não significa \"eventualmente/às vezes\")"
+            ],
+            [
+              "resume the meeting",
+              "/rɪˈzuːm ðə ˈmiːtɪŋ/",
+              "Retomar a reunião (não significa \"resumir\"; resumir é \"summarize\")"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: sempre aprenda substantivos avançados junto com o verbo que os acompanha. Anote blocos inteiros como \"raise concerns\", \"allocate resources\" e \"mitigate risks\" em vez de palavras soltas."
+        }
+      ]
+    },
+    {
+      "id": "l54-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "comprehensive",
+          "ipa": "/ˌkɑːmprɪˈhɛnsɪv/",
+          "pt": "abrangente, completo (falso cognato de \"compreensivo\")"
+        },
+        {
+          "en": "eventually",
+          "ipa": "/ɪˈvɛntʃuəli/",
+          "pt": "finalmente, no fim das contas (falso cognato de \"eventualmente\")"
+        },
+        {
+          "en": "intend",
+          "ipa": "/ɪnˈtɛnd/",
+          "pt": "pretender, ter a intenção de (diferente de \"pretend\" = fingir)"
+        },
+        {
+          "en": "resume",
+          "ipa": "/rɪˈzuːm/",
+          "pt": "retomar, recomeçar (diferente de \"summarize\" = resumir)"
+        },
+        {
+          "en": "compelling case",
+          "ipa": "/kəmˈpɛlɪŋ keɪs/",
+          "pt": "argumento convincente, defesa sólida"
+        },
+        {
+          "en": "deeply rooted",
+          "ipa": "/ˈdiːpli ˈruːtɪd/",
+          "pt": "profundamente enraizado"
+        },
+        {
+          "en": "viable alternative",
+          "ipa": "/ˈvaɪəbəl ɔːlˈtɜːrnətɪv/",
+          "pt": "alternativa viável"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "comprehensive (/ˌkɑːmprɪˈhɛnsɪv/) = abrangente, completo (falso cognato de \"compreensivo\")",
+            "eventually (/ɪˈvɛntʃuəli/) = finalmente, no fim das contas (falso cognato de \"eventualmente\")",
+            "intend (/ɪnˈtɛnd/) = pretender, ter a intenção de (diferente de \"pretend\" = fingir)",
+            "resume (/rɪˈzuːm/) = retomar, recomeçar (diferente de \"summarize\" = resumir)",
+            "compelling case (/kəmˈpɛlɪŋ keɪs/) = argumento convincente, defesa sólida",
+            "deeply rooted (/ˈdiːpli ˈruːtɪd/) = profundamente enraizado",
+            "viable alternative (/ˈvaɪəbəl ɔːlˈtɜːrnətɪv/) = alternativa viável"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l54-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Evitando falso cognato (comprehensive)",
+          "en": "The auditors delivered a comprehensive review of our security protocols.",
+          "ipa": "/ði ˈɔːdɪɾərz dɪˈlɪvərd ə ˌkɑːmprɪˈhɛnsɪv rɪˈvjuː əv aʊər sɪˈkjʊrəɾi ˈproʊɾəkɑːlz/",
+          "pt": "Os auditores entregaram uma revisão abrangente dos nossos protocolos de segurança.",
+          "tokens": [
+            "The auditors delivered",
+            "a comprehensive review",
+            "of our",
+            "security protocols."
+          ]
+        },
+        {
+          "context": "Collocation profissional (address an issue)",
+          "en": "We need to address this issue before it poses a serious threat.",
+          "ipa": "/wi niːd tu əˈdrɛs ðɪs ˈɪʃuː bɪˈfɔːr ɪt ˈpoʊzɪz ə ˈsɪriəs θrɛt/",
+          "pt": "Precisamos resolver esse problema antes que ele represente uma ameaça séria.",
+          "tokens": [
+            "We need to",
+            "address this issue",
+            "before it poses",
+            "a serious threat."
+          ]
+        },
+        {
+          "context": "Evitando falso cognato (resume vs. summarize)",
+          "en": "Let's summarize the key points now and resume the discussion after lunch.",
+          "ipa": "/lɛts ˈsʌməraɪz ðə kiː pɔɪnts naʊ ænd rɪˈzuːm ðə dɪˈskʌʃən ˈæftər lʌntʃ/",
+          "pt": "Vamos resumir os pontos-chave agora e retomar a discussão depois do almoço.",
+          "tokens": [
+            "Let's summarize",
+            "the key points now",
+            "and resume",
+            "the discussion",
+            "after lunch."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l54-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Um consultor brasileiro revisa um e-mail importante com uma colega americana.",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "en": "I wrote that we intend to meet the deadline, and that we'll eventually expand to Canada.",
+            "ipa": "/aɪ roʊt ðæt wi ɪnˈtɛnd tə miːt ðə ˈdɛdlaɪn, ænd ðæt wiːl ɪˈvɛntʃuəli ɪkˈspænd tə ˈkænədə/",
+            "pt": "Eu escrevi que pretendemos cumprir o prazo e que acabaremos expandindo para o Canadá."
+          },
+          {
+            "speaker": "Megan",
+            "en": "Nice! That's super clear. Just change 'take a conclusion' to 'draw a conclusion' in paragraph two.",
+            "ipa": "/naɪs! ðæts ˈsuːpər klɪr. dʒʌst tʃeɪndʒ teɪk ə kənˈkluːʒən tə drɔː ə kənˈkluːʒən ɪn ˈpærəɡræf tuː/",
+            "pt": "Ótimo! Ficou super claro. Só troque 'take a conclusion' por 'draw a conclusion' no segundo parágrafo."
+          },
+          {
+            "speaker": "Rafael",
+            "en": "Good catch! Thanks for helping me make a compelling case.",
+            "ipa": "/ɡʊd kætʃ! θæŋks fɔːr ˈhɛlpɪŋ mi meɪk ə kəmˈpɛlɪŋ keɪs/",
+            "pt": "Boa observação! Obrigado por me ajudar a construir um argumento convincente."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l54-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Precisão Lexical Gera Credibilidade",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em ambientes internacionais, erros leves de sotaque raramente prejudicam a credibilidade de um profissional, mas falsos cognatos podem gerar ruídos reais de significado. Dizer \"We will resume the project\" quando você queria dizer \"vamos resumir o projeto\" leva um colega americano ou britânico a achar que o projeto estava pausado e vai recomeçar. Investir em collocations precisas demonstra domínio real do idioma e evita retrabalho em e-mails e contratos."
+        }
+      ]
+    },
+    {
+      "id": "l54-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l54-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "comprehensive",
+        "promptIpa": "/ˌkɑːmprɪˈhɛnsɪv/",
+        "options": [
+          "finalmente, no fim das contas (falso cognato de \"eventualmente\")",
+          "abrangente, completo (falso cognato de \"compreensivo\")",
+          "argumento convincente, defesa sólida",
+          "retomar, recomeçar (diferente de \"summarize\" = resumir)"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “comprehensive” (/ˌkɑːmprɪˈhɛnsɪv/) significa “abrangente, completo (falso cognato de \"compreensivo\")”.",
+        "feedbackWrong": "A resposta correta é “abrangente, completo (falso cognato de \"compreensivo\")”. Revise “comprehensive” (/ˌkɑːmprɪˈhɛnsɪv/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l54-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l54-q2",
+        "mode": "choice",
+        "question": "Como dizer “finalmente, no fim das contas (falso cognato de \"eventualmente\")” em inglês?",
+        "options": [
+          "eventually",
+          "compelling case",
+          "viable alternative",
+          "resume"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “eventually” (/ɪˈvɛntʃuəli/) é a forma natural para “finalmente, no fim das contas (falso cognato de \"eventualmente\")”.",
+        "feedbackWrong": "A forma correta é “eventually” (/ɪˈvɛntʃuəli/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l54-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l54-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "The auditors delivered a comprehensive review of our security protocols.",
+        "promptIpa": "/ði ˈɔːdɪɾərz dɪˈlɪvərd ə ˌkɑːmprɪˈhɛnsɪv rɪˈvjuː əv aʊər sɪˈkjʊrəɾi ˈproʊɾəkɑːlz/",
+        "options": [
+          "abrangente, completo (falso cognato de \"compreensivo\")",
+          "alternativa viável",
+          "retomar, recomeçar (diferente de \"summarize\" = resumir)",
+          "Os auditores entregaram uma revisão abrangente dos nossos protocolos de segurança."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “The auditors delivered a comprehensive review of our security protocols.” — “Os auditores entregaram uma revisão abrangente dos nossos protocolos de segurança.”.",
+        "feedbackWrong": "O áudio disse “The auditors delivered a comprehensive review of our security protocols.”, que significa “Os auditores entregaram uma revisão abrangente dos nossos protocolos de segurança.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l54-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l54-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "The auditors delivered a comprehensive review of our security protocols.",
+        "promptIpa": "/ði ˈɔːdɪɾərz dɪˈlɪvərd ə ˌkɑːmprɪˈhɛnsɪv rɪˈvjuː əv aʊər sɪˈkjʊrəɾi ˈproʊɾəkɑːlz/",
+        "promptPt": "Os auditores entregaram uma revisão abrangente dos nossos protocolos de segurança.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "The auditors delivered",
+          "a comprehensive review",
+          "of our",
+          "security protocols."
+        ],
+        "builderShuffled": [
+          "The auditors delivered",
+          "of our",
+          "a comprehensive review",
+          "security protocols."
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “The auditors delivered a comprehensive review of our security protocols.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “The auditors delivered a comprehensive review of our security protocols.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l54-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "comprehensive",
+          "ipa": "/ˌkɑːmprɪˈhɛnsɪv/",
+          "pt": "abrangente, completo (falso cognato de \"compreensivo\")"
+        },
+        {
+          "en": "eventually",
+          "ipa": "/ɪˈvɛntʃuəli/",
+          "pt": "finalmente, no fim das contas (falso cognato de \"eventualmente\")"
+        },
+        {
+          "en": "intend",
+          "ipa": "/ɪnˈtɛnd/",
+          "pt": "pretender, ter a intenção de (diferente de \"pretend\" = fingir)"
+        },
+        {
+          "en": "resume",
+          "ipa": "/rɪˈzuːm/",
+          "pt": "retomar, recomeçar (diferente de \"summarize\" = resumir)"
+        },
+        {
+          "en": "compelling case",
+          "ipa": "/kəmˈpɛlɪŋ keɪs/",
+          "pt": "argumento convincente, defesa sólida"
+        },
+        {
+          "en": "deeply rooted",
+          "ipa": "/ˈdiːpli ˈruːtɪd/",
+          "pt": "profundamente enraizado"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Collocations Naturais e Armadilhas de Cognatos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Collocations são pares ou grupos de palavras que nativos combinam automaticamente — dizemos \"heavy rain\" (e não \"strong rain\") e \"make a compelling case\" (e não \"do a compelling case\"). Mesmo quem já fala inglês com fluência muitas vezes traduz combinações do português ou cai em falsos cognatos de registro formal, como usar \"pretend\" para \"pretender\" ou \"actually\" para \"atualmente\". Dominar essas nuances é o que separa um inglês compreensível de um inglês realmente natural e preciso."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "draw a conclusion",
+              "/drɔː ə kənˈkluːʒən/",
+              "Tirar uma conclusão (evite \"take a conclusion\")"
+            ],
+            [
+              "address an issue",
+              "/əˈdrɛs ən ˈɪʃuː/",
+              "Abordar ou resolver um problema (mais natural que \"treat a problem\")"
+            ],
+            [
+              "meet a deadline",
+              "/miːt ə ˈdɛdlaɪn/",
+              "Cumprir um prazo (evite \"accomplish a deadline\")"
+            ],
+            [
+              "pose a threat",
+              "/poʊz ə θrɛt/",
+              "Representar uma ameaça (collocation formal e jornalística)"
+            ],
+            [
+              "comprehensive report",
+              "/ˌkɑːmprɪˈhɛnsɪv rɪˈpɔːrt/",
+              "Relatório abrangente, completo (não significa \"compreensivo\")"
+            ],
+            [
+              "eventually agree",
+              "/ɪˈvɛntʃuəli əˈɡriː/",
+              "Acabar concordando no final (não significa \"eventualmente/às vezes\")"
+            ],
+            [
+              "resume the meeting",
+              "/rɪˈzuːm ðə ˈmiːtɪŋ/",
+              "Retomar a reunião (não significa \"resumir\"; resumir é \"summarize\")"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: sempre aprenda substantivos avançados junto com o verbo que os acompanha. Anote blocos inteiros como \"raise concerns\", \"allocate resources\" e \"mitigate risks\" em vez de palavras soltas."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "comprehensive (/ˌkɑːmprɪˈhɛnsɪv/) = abrangente, completo (falso cognato de \"compreensivo\")",
+            "eventually (/ɪˈvɛntʃuəli/) = finalmente, no fim das contas (falso cognato de \"eventualmente\")",
+            "intend (/ɪnˈtɛnd/) = pretender, ter a intenção de (diferente de \"pretend\" = fingir)",
+            "resume (/rɪˈzuːm/) = retomar, recomeçar (diferente de \"summarize\" = resumir)",
+            "compelling case (/kəmˈpɛlɪŋ keɪs/) = argumento convincente, defesa sólida",
+            "deeply rooted (/ˈdiːpli ˈruːtɪd/) = profundamente enraizado",
+            "viable alternative (/ˈvaɪəbəl ɔːlˈtɜːrnətɪv/) = alternativa viável"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Precisão Lexical Gera Credibilidade",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em ambientes internacionais, erros leves de sotaque raramente prejudicam a credibilidade de um profissional, mas falsos cognatos podem gerar ruídos reais de significado. Dizer \"We will resume the project\" quando você queria dizer \"vamos resumir o projeto\" leva um colega americano ou britânico a achar que o projeto estava pausado e vai recomeçar. Investir em collocations precisas demonstra domínio real do idioma e evita retrabalho em e-mails e contratos."
+        }
+      ]
+    }
+  ]
+}

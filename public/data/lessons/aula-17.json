@@ -1,0 +1,502 @@
+{
+  "id": 17,
+  "slug": "aula-17",
+  "moduleId": 3,
+  "moduleTitle": "Passado, Histórias e Experiências",
+  "cefr": "A2",
+  "title": "Used To: Hábitos e Estados que Mudaram",
+  "summary": "Para falar de costumes antigos, rotinas de infância ou coisas que eram verdade no passado e não são mais, o inglês tem uma expressão indispensável: used to. Nesta aula, você vai aprender a usá-la em afirmações, perguntas e negativas sem cair na armadilha da tradução literal.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "used to",
+      "ipa": "/ˈjuːst tə/",
+      "pt": "costumava"
+    },
+    {
+      "en": "anymore",
+      "ipa": "/ˌeniˈmɔːr/",
+      "pt": "mais (em frases negativas)"
+    },
+    {
+      "en": "back then",
+      "ipa": "/bæk ðen/",
+      "pt": "naquela época"
+    },
+    {
+      "en": "as a kid",
+      "ipa": "/æz ə kɪd/",
+      "pt": "quando criança"
+    },
+    {
+      "en": "neighborhood",
+      "ipa": "/ˈneɪbərhʊd/",
+      "pt": "bairro, vizinhança"
+    },
+    {
+      "en": "habit",
+      "ipa": "/ˈhæbɪt/",
+      "pt": "hábito, costume"
+    },
+    {
+      "en": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "pt": "mudar, mudança"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l17-abertura",
+      "kind": "abertura",
+      "title": "Aula 17: Used To: Hábitos e Estados que Mudaram",
+      "lead": "Para falar de costumes antigos, rotinas de infância ou coisas que eram verdade no passado e não são mais, o inglês tem uma expressão indispensável: used to. Nesta aula, você vai aprender a usá-la em afirmações, perguntas e negativas sem cair na armadilha da tradução literal.",
+      "previewItems": [
+        {
+          "en": "used to",
+          "ipa": "/ˈjuːst tə/",
+          "pt": "costumava"
+        },
+        {
+          "en": "anymore",
+          "ipa": "/ˌeniˈmɔːr/",
+          "pt": "mais (em frases negativas)"
+        },
+        {
+          "en": "back then",
+          "ipa": "/bæk ðen/",
+          "pt": "naquela época"
+        },
+        {
+          "en": "as a kid",
+          "ipa": "/æz ə kɪd/",
+          "pt": "quando criança"
+        },
+        {
+          "en": "neighborhood",
+          "ipa": "/ˈneɪbərhʊd/",
+          "pt": "bairro, vizinhança"
+        },
+        {
+          "en": "habit",
+          "ipa": "/ˈhæbɪt/",
+          "pt": "hábito, costume"
+        }
+      ]
+    },
+    {
+      "id": "l17-sec-1",
+      "kind": "tabela",
+      "title": "Como Usar Used To para Contrastar Passado e Presente",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Used to equivale ao nosso \"costumava\" ou ao pretérito imperfeito do português (\"eu morava\", \"eu jogava\"). Ele só existe no passado e vem sempre seguido do verbo na forma base. Atenção ao detalhe ortográfico: em negativas e perguntas com did, o \"d\" final desaparece (didn't use to / Did you use to), embora a pronúncia continue exatamente igual (/ˈjuːst tə/)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I used to live",
+              "/aɪ ˈjuːst tə lɪv/",
+              "Eu costumava morar ou Eu morava (estado que mudou)"
+            ],
+            [
+              "She used to play",
+              "/ʃiː ˈjuːst tə pleɪ/",
+              "Ela costumava jogar (hábito antigo no passado)"
+            ],
+            [
+              "There used to be",
+              "/ðer ˈjuːst tə biː/",
+              "Costumava haver ou Havia (algo que existia antes)"
+            ],
+            [
+              "I didn't use to like",
+              "/aɪ ˈdɪdənt ˈjuːs tə laɪk/",
+              "Eu não costumava gostar (negativa sem o -d em use)"
+            ],
+            [
+              "Did you use to work?",
+              "/dɪd juː ˈjuːs tə wɜːrk/",
+              "Você costumava trabalhar? (pergunta com did + use to)"
+            ],
+            [
+              "anymore",
+              "/ˌeniˈmɔːr/",
+              "mais (usado no fim de negativas para reforçar mudança)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuidado para não confundir used to + verbo (\"costumava fazer\") com be used to + substantivo/-ing (\"estar acostumado a\"). Para hábitos no presente, nunca use \"I use to\" — diga simplesmente \"I usually...\" (Eu geralmente...)."
+        }
+      ]
+    },
+    {
+      "id": "l17-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "used to",
+          "ipa": "/ˈjuːst tə/",
+          "pt": "costumava"
+        },
+        {
+          "en": "anymore",
+          "ipa": "/ˌeniˈmɔːr/",
+          "pt": "mais (em frases negativas)"
+        },
+        {
+          "en": "back then",
+          "ipa": "/bæk ðen/",
+          "pt": "naquela época"
+        },
+        {
+          "en": "as a kid",
+          "ipa": "/æz ə kɪd/",
+          "pt": "quando criança"
+        },
+        {
+          "en": "neighborhood",
+          "ipa": "/ˈneɪbərhʊd/",
+          "pt": "bairro, vizinhança"
+        },
+        {
+          "en": "habit",
+          "ipa": "/ˈhæbɪt/",
+          "pt": "hábito, costume"
+        },
+        {
+          "en": "change",
+          "ipa": "/tʃeɪndʒ/",
+          "pt": "mudar, mudança"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "used to (/ˈjuːst tə/) = costumava",
+            "anymore (/ˌeniˈmɔːr/) = mais (em frases negativas)",
+            "back then (/bæk ðen/) = naquela época",
+            "as a kid (/æz ə kɪd/) = quando criança",
+            "neighborhood (/ˈneɪbərhʊd/) = bairro, vizinhança",
+            "habit (/ˈhæbɪt/) = hábito, costume",
+            "change (/tʃeɪndʒ/) = mudar, mudança"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l17-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Estado antigo que mudou com o tempo",
+          "en": "I used to live near the beach.",
+          "ipa": "/aɪ ˈjuːst tə lɪv nɪr ðə biːtʃ/",
+          "pt": "Eu costumava morar perto da praia.",
+          "tokens": [
+            "I",
+            "used to",
+            "live",
+            "near",
+            "the beach."
+          ]
+        },
+        {
+          "context": "Negativa com didn't use to (sem o -d final)",
+          "en": "He didn't use to drink coffee in the morning.",
+          "ipa": "/hiː ˈdɪdənt ˈjuːs tə drɪŋk ˈkɔːfi ɪn ðə ˈmɔːrnɪŋ/",
+          "pt": "Ele não costumava tomar café de manhã.",
+          "tokens": [
+            "He",
+            "didn't",
+            "use to",
+            "drink coffee",
+            "in the morning."
+          ]
+        },
+        {
+          "context": "Pergunta sobre hábitos antigos",
+          "en": "Did you use to play any sports as a kid?",
+          "ipa": "/dɪd juː ˈjuːs tə pleɪ ˈeni spɔːrts æz ə kɪd/",
+          "pt": "Você costumava praticar algum esporte quando criança?",
+          "tokens": [
+            "Did",
+            "you",
+            "use to",
+            "play",
+            "any sports",
+            "as a kid?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l17-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Dois amigos caminhando por um bairro que mudou bastante.",
+        "lines": [
+          {
+            "speaker": "Bruno",
+            "en": "Look at that new cafe. There used to be a bookstore here.",
+            "ipa": "/lʊk æt ðæt nuː kæˈfeɪ ðer ˈjuːst tə biː ə ˈbʊkstɔːr hɪr/",
+            "pt": "Olha aquele café novo. Costumava haver uma livraria aqui."
+          },
+          {
+            "speaker": "Claire",
+            "en": "Really? Did you use to come here often?",
+            "ipa": "/ˈrɪəli dɪd juː ˈjuːs tə kʌm hɪr ˈɔːfən/",
+            "pt": "Sério? Você costumava vir aqui com frequência?"
+          },
+          {
+            "speaker": "Bruno",
+            "en": "Every Friday! I used to spend hours reading there.",
+            "ipa": "/ˈevri ˈfraɪdeɪ aɪ ˈjuːst tə spend ˈaʊərz ˈriːdɪŋ ðer/",
+            "pt": "Toda sexta! Eu costumava passar horas lendo lá."
+          },
+          {
+            "speaker": "Claire",
+            "en": "This whole neighborhood doesn't look the same anymore.",
+            "ipa": "/ðɪs hoʊl ˈneɪbərhʊd ˈdʌzənt lʊk ðə seɪm ˌeniˈmɔːr/",
+            "pt": "Esse bairro inteiro não parece mais o mesmo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l17-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Pronúncia Conectada de \"Used To\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na fala natural, ninguém pronuncia o \"d\" de used separado do \"t\" de to, nem usa o som de /z/ como no verbo to use (usar). Em \"used to\", o som é sempre /s/ surdo fundido ao to: /ˈjuːstə/ ou /ˈjuːst tə/. Esse pequeno ajuste faz sua frase soar imediatamente natural para ouvidos nativos."
+        }
+      ]
+    },
+    {
+      "id": "l17-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l17-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "used to",
+        "promptIpa": "/ˈjuːst tə/",
+        "options": [
+          "costumava",
+          "mais (em frases negativas)",
+          "hábito, costume",
+          "naquela época"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “used to” (/ˈjuːst tə/) significa “costumava”.",
+        "feedbackWrong": "A resposta correta é “costumava”. Revise “used to” (/ˈjuːst tə/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l17-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l17-q2",
+        "mode": "choice",
+        "question": "Como dizer “mais (em frases negativas)” em inglês?",
+        "options": [
+          "used to",
+          "back then",
+          "as a kid",
+          "anymore"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “anymore” (/ˌeniˈmɔːr/) é a forma natural para “mais (em frases negativas)”.",
+        "feedbackWrong": "A forma correta é “anymore” (/ˌeniˈmɔːr/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l17-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l17-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I used to live near the beach.",
+        "promptIpa": "/aɪ ˈjuːst tə lɪv nɪr ðə biːtʃ/",
+        "options": [
+          "Eu costumava morar perto da praia.",
+          "Você costumava praticar algum esporte quando criança?",
+          "mais (em frases negativas)",
+          "Ele não costumava tomar café de manhã."
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I used to live near the beach.” — “Eu costumava morar perto da praia.”.",
+        "feedbackWrong": "O áudio disse “I used to live near the beach.”, que significa “Eu costumava morar perto da praia.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l17-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l17-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I used to live near the beach.",
+        "promptIpa": "/aɪ ˈjuːst tə lɪv nɪr ðə biːtʃ/",
+        "promptPt": "Eu costumava morar perto da praia.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I",
+          "used to",
+          "live",
+          "near",
+          "the beach."
+        ],
+        "builderShuffled": [
+          "I",
+          "the beach.",
+          "used to",
+          "near",
+          "live"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I used to live near the beach.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I used to live near the beach.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l17-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "used to",
+          "ipa": "/ˈjuːst tə/",
+          "pt": "costumava"
+        },
+        {
+          "en": "anymore",
+          "ipa": "/ˌeniˈmɔːr/",
+          "pt": "mais (em frases negativas)"
+        },
+        {
+          "en": "back then",
+          "ipa": "/bæk ðen/",
+          "pt": "naquela época"
+        },
+        {
+          "en": "as a kid",
+          "ipa": "/æz ə kɪd/",
+          "pt": "quando criança"
+        },
+        {
+          "en": "neighborhood",
+          "ipa": "/ˈneɪbərhʊd/",
+          "pt": "bairro, vizinhança"
+        },
+        {
+          "en": "habit",
+          "ipa": "/ˈhæbɪt/",
+          "pt": "hábito, costume"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Usar Used To para Contrastar Passado e Presente",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Used to equivale ao nosso \"costumava\" ou ao pretérito imperfeito do português (\"eu morava\", \"eu jogava\"). Ele só existe no passado e vem sempre seguido do verbo na forma base. Atenção ao detalhe ortográfico: em negativas e perguntas com did, o \"d\" final desaparece (didn't use to / Did you use to), embora a pronúncia continue exatamente igual (/ˈjuːst tə/)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I used to live",
+              "/aɪ ˈjuːst tə lɪv/",
+              "Eu costumava morar ou Eu morava (estado que mudou)"
+            ],
+            [
+              "She used to play",
+              "/ʃiː ˈjuːst tə pleɪ/",
+              "Ela costumava jogar (hábito antigo no passado)"
+            ],
+            [
+              "There used to be",
+              "/ðer ˈjuːst tə biː/",
+              "Costumava haver ou Havia (algo que existia antes)"
+            ],
+            [
+              "I didn't use to like",
+              "/aɪ ˈdɪdənt ˈjuːs tə laɪk/",
+              "Eu não costumava gostar (negativa sem o -d em use)"
+            ],
+            [
+              "Did you use to work?",
+              "/dɪd juː ˈjuːs tə wɜːrk/",
+              "Você costumava trabalhar? (pergunta com did + use to)"
+            ],
+            [
+              "anymore",
+              "/ˌeniˈmɔːr/",
+              "mais (usado no fim de negativas para reforçar mudança)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuidado para não confundir used to + verbo (\"costumava fazer\") com be used to + substantivo/-ing (\"estar acostumado a\"). Para hábitos no presente, nunca use \"I use to\" — diga simplesmente \"I usually...\" (Eu geralmente...)."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "used to (/ˈjuːst tə/) = costumava",
+            "anymore (/ˌeniˈmɔːr/) = mais (em frases negativas)",
+            "back then (/bæk ðen/) = naquela época",
+            "as a kid (/æz ə kɪd/) = quando criança",
+            "neighborhood (/ˈneɪbərhʊd/) = bairro, vizinhança",
+            "habit (/ˈhæbɪt/) = hábito, costume",
+            "change (/tʃeɪndʒ/) = mudar, mudança"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Pronúncia Conectada de \"Used To\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na fala natural, ninguém pronuncia o \"d\" de used separado do \"t\" de to, nem usa o som de /z/ como no verbo to use (usar). Em \"used to\", o som é sempre /s/ surdo fundido ao to: /ˈjuːstə/ ou /ˈjuːst tə/. Esse pequeno ajuste faz sua frase soar imediatamente natural para ouvidos nativos."
+        }
+      ]
+    }
+  ]
+}

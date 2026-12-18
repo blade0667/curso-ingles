@@ -1,0 +1,501 @@
+{
+  "id": 21,
+  "slug": "aula-21",
+  "moduleId": 4,
+  "moduleTitle": "Futuro, Planos, Viagens e Pedidos",
+  "cefr": "A2",
+  "title": "Modais Essenciais: Can, Could e Be Able To",
+  "summary": "Falar sobre o que você sabe fazer, o que conseguia fazer antes ou o que será capaz de fazer no futuro exige dominar o trio can, could e be able to. Nesta aula, você vai entender como cada um funciona e evitar os erros mais comuns de estrutura.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "can",
+      "ipa": "/kæn/",
+      "pt": "poder, saber, conseguir (presente)"
+    },
+    {
+      "en": "can't",
+      "ipa": "/kænt/",
+      "pt": "não poder, não conseguir"
+    },
+    {
+      "en": "could",
+      "ipa": "/kʊd/",
+      "pt": "podia, conseguia, poderia"
+    },
+    {
+      "en": "couldn't",
+      "ipa": "/ˈkʊdənt/",
+      "pt": "não podia, não conseguiu"
+    },
+    {
+      "en": "be able to",
+      "ipa": "/biː ˈeɪbəl tə/",
+      "pt": "ser capaz de, conseguir"
+    },
+    {
+      "en": "manage to",
+      "ipa": "/ˈmænɪdʒ tə/",
+      "pt": "dar um jeito de, conseguir"
+    },
+    {
+      "en": "skill",
+      "ipa": "/skɪl/",
+      "pt": "habilidade"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l21-abertura",
+      "kind": "abertura",
+      "title": "Aula 21: Modais Essenciais: Can, Could e Be Able To",
+      "lead": "Falar sobre o que você sabe fazer, o que conseguia fazer antes ou o que será capaz de fazer no futuro exige dominar o trio can, could e be able to. Nesta aula, você vai entender como cada um funciona e evitar os erros mais comuns de estrutura.",
+      "previewItems": [
+        {
+          "en": "can",
+          "ipa": "/kæn/",
+          "pt": "poder, saber, conseguir (presente)"
+        },
+        {
+          "en": "can't",
+          "ipa": "/kænt/",
+          "pt": "não poder, não conseguir"
+        },
+        {
+          "en": "could",
+          "ipa": "/kʊd/",
+          "pt": "podia, conseguia, poderia"
+        },
+        {
+          "en": "couldn't",
+          "ipa": "/ˈkʊdənt/",
+          "pt": "não podia, não conseguiu"
+        },
+        {
+          "en": "be able to",
+          "ipa": "/biː ˈeɪbəl tə/",
+          "pt": "ser capaz de, conseguir"
+        },
+        {
+          "en": "manage to",
+          "ipa": "/ˈmænɪdʒ tə/",
+          "pt": "dar um jeito de, conseguir"
+        }
+      ]
+    },
+    {
+      "id": "l21-sec-1",
+      "kind": "tabela",
+      "title": "Habilidades, Possibilidades e Pedidos Educados",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Can e could são verbos modais: eles nunca recebem -s na terceira pessoa, não usam do/does em perguntas e vêm sempre seguidos do verbo direto na forma base, sem to (ex.: \"She can swim\", nunca \"She cans to swim\"). Como can não tem forma de futuro (não existe \"will can\"), usamos be able to sempre que precisamos falar de capacidade no futuro ou após outros modais."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I can speak English",
+              "/aɪ kæn spiːk ˈɪŋɡlɪʃ/",
+              "Eu sei/consigo falar inglês (habilidade no presente)"
+            ],
+            [
+              "I can't hear you",
+              "/aɪ kænt hɪr juː/",
+              "Eu não consigo te ouvir (impossibilidade no momento)"
+            ],
+            [
+              "Could you repeat that?",
+              "/kʊd juː rɪˈpiːt ðæt/",
+              "Você poderia repetir isso? (pedido educado)"
+            ],
+            [
+              "I could swim at five",
+              "/aɪ kʊd swɪm æt faɪv/",
+              "Eu sabia nadar aos cinco anos (habilidade geral no passado)"
+            ],
+            [
+              "I'll be able to join",
+              "/aɪl biː ˈeɪbəl tə dʒɔɪn/",
+              "Eu vou conseguir participar (habilidade no futuro)"
+            ],
+            [
+              "Were you able to finish?",
+              "/wɜːr juː ˈeɪbəl tə ˈfɪnɪʃ/",
+              "Você conseguiu terminar? (êxito em uma situação específica no passado)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica de ouro: para uma conquista pontual no passado (\"consegui pegar o ônibus hoje\"), prefira was/were able to ou managed to em vez de could (\"I was able to catch the bus\"). Na negativa, porém, couldn't funciona para qualquer situação (\"I couldn't catch the bus\")."
+        }
+      ]
+    },
+    {
+      "id": "l21-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "can",
+          "ipa": "/kæn/",
+          "pt": "poder, saber, conseguir (presente)"
+        },
+        {
+          "en": "can't",
+          "ipa": "/kænt/",
+          "pt": "não poder, não conseguir"
+        },
+        {
+          "en": "could",
+          "ipa": "/kʊd/",
+          "pt": "podia, conseguia, poderia"
+        },
+        {
+          "en": "couldn't",
+          "ipa": "/ˈkʊdənt/",
+          "pt": "não podia, não conseguiu"
+        },
+        {
+          "en": "be able to",
+          "ipa": "/biː ˈeɪbəl tə/",
+          "pt": "ser capaz de, conseguir"
+        },
+        {
+          "en": "manage to",
+          "ipa": "/ˈmænɪdʒ tə/",
+          "pt": "dar um jeito de, conseguir"
+        },
+        {
+          "en": "skill",
+          "ipa": "/skɪl/",
+          "pt": "habilidade"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "can (/kæn/) = poder, saber, conseguir (presente)",
+            "can't (/kænt/) = não poder, não conseguir",
+            "could (/kʊd/) = podia, conseguia, poderia",
+            "couldn't (/ˈkʊdənt/) = não podia, não conseguiu",
+            "be able to (/biː ˈeɪbəl tə/) = ser capaz de, conseguir",
+            "manage to (/ˈmænɪdʒ tə/) = dar um jeito de, conseguir",
+            "skill (/skɪl/) = habilidade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l21-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Habilidade no presente com can",
+          "en": "She can speak three languages very clearly.",
+          "ipa": "/ʃiː kæn spiːk θriː ˈlæŋɡwɪdʒɪz ˈveri ˈklɪrli/",
+          "pt": "Ela sabe falar três idiomas com muita clareza.",
+          "tokens": [
+            "She",
+            "can",
+            "speak",
+            "three languages",
+            "very clearly."
+          ]
+        },
+        {
+          "context": "Pedido educado usando could",
+          "en": "Could you send me the link by email?",
+          "ipa": "/kʊd juː send miː ðə lɪŋk baɪ ˈiːmeɪl/",
+          "pt": "Você poderia me enviar o link por e-mail?",
+          "tokens": [
+            "Could",
+            "you",
+            "send me",
+            "the link",
+            "by email?"
+          ]
+        },
+        {
+          "context": "Capacidade no futuro com will be able to",
+          "en": "I won't be able to join the morning call.",
+          "ipa": "/aɪ woʊnt biː ˈeɪbəl tə dʒɔɪn ðə ˈmɔːrnɪŋ kɔːl/",
+          "pt": "Eu não vou conseguir participar da reunião da manhã.",
+          "tokens": [
+            "I",
+            "won't",
+            "be able to",
+            "join",
+            "the morning call."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l21-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Resolvendo um problema técnico rápido em uma chamada de vídeo.",
+        "lines": [
+          {
+            "speaker": "Hannah",
+            "en": "Can you hear me okay? My microphone was acting up.",
+            "ipa": "/kæn juː hɪr miː oʊˈkeɪ maɪ ˈmaɪkrəfoʊn wʌz ˈæktɪŋ ʌp/",
+            "pt": "Você consegue me ouvir bem? Meu microfone estava dando problema."
+          },
+          {
+            "speaker": "Leo",
+            "en": "Yes, loud and clear! Could you share your screen?",
+            "ipa": "/jes laʊd ænd klɪr kʊd juː ʃer jʊr skriːn/",
+            "pt": "Sim, alto e claro! Você poderia compartilhar sua tela?"
+          },
+          {
+            "speaker": "Hannah",
+            "en": "Sure. Give me a second, I wasn't able to open the slides earlier.",
+            "ipa": "/ʃʊr ɡɪv miː ə ˈsekənd aɪ ˈwʌzənt ˈeɪbəl tə ˈoʊpən ðə slaɪdz ˈɜːrliər/",
+            "pt": "Claro. Só um segundo, eu não tinha conseguido abrir os slides mais cedo."
+          },
+          {
+            "speaker": "Leo",
+            "en": "No rush, I can see it now!",
+            "ipa": "/noʊ rʌʃ aɪ kæn siː ɪt naʊ/",
+            "pt": "Sem pressa, agora eu consigo ver!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l21-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Diferença entre Can e Can't na Pronúncia Americana",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para brasileiros, ouvir a diferença entre can e can't no inglês americano costuma ser um desafio, porque o \"t\" final de can't muitas vezes não é explodido. O segredo está na vogal e na ênfase: em frases afirmativas, can é fraco e rápido (/kən/, quase \"kn\"), enquanto can't é sempre forte, com a vogal aberta /æ/ bem destacada (\"I kn GO\" vs. \"I KÆNT go\")."
+        }
+      ]
+    },
+    {
+      "id": "l21-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l21-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "can",
+        "promptIpa": "/kæn/",
+        "options": [
+          "não poder, não conseguir",
+          "poder, saber, conseguir (presente)",
+          "dar um jeito de, conseguir",
+          "não podia, não conseguiu"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “can” (/kæn/) significa “poder, saber, conseguir (presente)”.",
+        "feedbackWrong": "A resposta correta é “poder, saber, conseguir (presente)”. Revise “can” (/kæn/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l21-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l21-q2",
+        "mode": "choice",
+        "question": "Como dizer “não poder, não conseguir” em inglês?",
+        "options": [
+          "couldn't",
+          "manage to",
+          "can't",
+          "be able to"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “can't” (/kænt/) é a forma natural para “não poder, não conseguir”.",
+        "feedbackWrong": "A forma correta é “can't” (/kænt/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l21-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l21-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "She can speak three languages very clearly.",
+        "promptIpa": "/ʃiː kæn spiːk θriː ˈlæŋɡwɪdʒɪz ˈveri ˈklɪrli/",
+        "options": [
+          "ser capaz de, conseguir",
+          "habilidade",
+          "poder, saber, conseguir (presente)",
+          "Ela sabe falar três idiomas com muita clareza."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “She can speak three languages very clearly.” — “Ela sabe falar três idiomas com muita clareza.”.",
+        "feedbackWrong": "O áudio disse “She can speak three languages very clearly.”, que significa “Ela sabe falar três idiomas com muita clareza.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l21-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l21-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "She can speak three languages very clearly.",
+        "promptIpa": "/ʃiː kæn spiːk θriː ˈlæŋɡwɪdʒɪz ˈveri ˈklɪrli/",
+        "promptPt": "Ela sabe falar três idiomas com muita clareza.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "She",
+          "can",
+          "speak",
+          "three languages",
+          "very clearly."
+        ],
+        "builderShuffled": [
+          "can",
+          "very clearly.",
+          "She",
+          "speak",
+          "three languages"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “She can speak three languages very clearly.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “She can speak three languages very clearly.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l21-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "can",
+          "ipa": "/kæn/",
+          "pt": "poder, saber, conseguir (presente)"
+        },
+        {
+          "en": "can't",
+          "ipa": "/kænt/",
+          "pt": "não poder, não conseguir"
+        },
+        {
+          "en": "could",
+          "ipa": "/kʊd/",
+          "pt": "podia, conseguia, poderia"
+        },
+        {
+          "en": "couldn't",
+          "ipa": "/ˈkʊdənt/",
+          "pt": "não podia, não conseguiu"
+        },
+        {
+          "en": "be able to",
+          "ipa": "/biː ˈeɪbəl tə/",
+          "pt": "ser capaz de, conseguir"
+        },
+        {
+          "en": "manage to",
+          "ipa": "/ˈmænɪdʒ tə/",
+          "pt": "dar um jeito de, conseguir"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Habilidades, Possibilidades e Pedidos Educados",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Can e could são verbos modais: eles nunca recebem -s na terceira pessoa, não usam do/does em perguntas e vêm sempre seguidos do verbo direto na forma base, sem to (ex.: \"She can swim\", nunca \"She cans to swim\"). Como can não tem forma de futuro (não existe \"will can\"), usamos be able to sempre que precisamos falar de capacidade no futuro ou após outros modais."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I can speak English",
+              "/aɪ kæn spiːk ˈɪŋɡlɪʃ/",
+              "Eu sei/consigo falar inglês (habilidade no presente)"
+            ],
+            [
+              "I can't hear you",
+              "/aɪ kænt hɪr juː/",
+              "Eu não consigo te ouvir (impossibilidade no momento)"
+            ],
+            [
+              "Could you repeat that?",
+              "/kʊd juː rɪˈpiːt ðæt/",
+              "Você poderia repetir isso? (pedido educado)"
+            ],
+            [
+              "I could swim at five",
+              "/aɪ kʊd swɪm æt faɪv/",
+              "Eu sabia nadar aos cinco anos (habilidade geral no passado)"
+            ],
+            [
+              "I'll be able to join",
+              "/aɪl biː ˈeɪbəl tə dʒɔɪn/",
+              "Eu vou conseguir participar (habilidade no futuro)"
+            ],
+            [
+              "Were you able to finish?",
+              "/wɜːr juː ˈeɪbəl tə ˈfɪnɪʃ/",
+              "Você conseguiu terminar? (êxito em uma situação específica no passado)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica de ouro: para uma conquista pontual no passado (\"consegui pegar o ônibus hoje\"), prefira was/were able to ou managed to em vez de could (\"I was able to catch the bus\"). Na negativa, porém, couldn't funciona para qualquer situação (\"I couldn't catch the bus\")."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "can (/kæn/) = poder, saber, conseguir (presente)",
+            "can't (/kænt/) = não poder, não conseguir",
+            "could (/kʊd/) = podia, conseguia, poderia",
+            "couldn't (/ˈkʊdənt/) = não podia, não conseguiu",
+            "be able to (/biː ˈeɪbəl tə/) = ser capaz de, conseguir",
+            "manage to (/ˈmænɪdʒ tə/) = dar um jeito de, conseguir",
+            "skill (/skɪl/) = habilidade"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Diferença entre Can e Can't na Pronúncia Americana",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para brasileiros, ouvir a diferença entre can e can't no inglês americano costuma ser um desafio, porque o \"t\" final de can't muitas vezes não é explodido. O segredo está na vogal e na ênfase: em frases afirmativas, can é fraco e rápido (/kən/, quase \"kn\"), enquanto can't é sempre forte, com a vogal aberta /æ/ bem destacada (\"I kn GO\" vs. \"I KÆNT go\")."
+        }
+      ]
+    }
+  ]
+}

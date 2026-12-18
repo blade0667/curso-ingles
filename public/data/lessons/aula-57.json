@@ -1,0 +1,500 @@
+{
+  "id": 57,
+  "slug": "aula-57",
+  "moduleId": 10,
+  "moduleTitle": "Idioms, Connected Speech e Fluência Autêntica",
+  "cefr": "C1",
+  "title": "Expressões Idiomáticas do Dia a Dia e do Trabalho",
+  "summary": "Nesta aula, você vai incorporar expressões idiomáticas de alta frequência usadas tanto em conversas cotidianas quanto em reuniões corporativas. Mais do que memorizar traduções, você vai aprender a ler o sentido figurado e o registro adequado de cada expressão.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "touch base",
+      "ipa": "/tʌtʃ beɪs/",
+      "pt": "fazer um contato rápido para alinhar novidades"
+    },
+    {
+      "en": "think outside the box",
+      "ipa": "/θɪŋk ˌaʊtˈsaɪd ðə bɑːks/",
+      "pt": "pensar fora da caixa, buscar solução criativa"
+    },
+    {
+      "en": "in a nutshell",
+      "ipa": "/ɪn ə ˈnʌtʃɛl/",
+      "pt": "em resumo, em poucas palavras"
+    },
+    {
+      "en": "call it a day",
+      "ipa": "/kɔːl ɪt ə deɪ/",
+      "pt": "encerrar o expediente, dar o trabalho por terminado"
+    },
+    {
+      "en": "break the ice",
+      "ipa": "/breɪk ði aɪs/",
+      "pt": "quebrar o gelo, iniciar a conversa"
+    },
+    {
+      "en": "up in the air",
+      "ipa": "/ʌp ɪn ði ɛr/",
+      "pt": "em aberto, ainda sem definição"
+    },
+    {
+      "en": "take it with a grain of salt",
+      "ipa": "/teɪk ɪt wɪð ə ɡreɪn əv sɔːlt/",
+      "pt": "encarar com cautela, sem acreditar cegamente"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l57-abertura",
+      "kind": "abertura",
+      "title": "Aula 57: Expressões Idiomáticas do Dia a Dia e do Trabalho",
+      "lead": "Nesta aula, você vai incorporar expressões idiomáticas de alta frequência usadas tanto em conversas cotidianas quanto em reuniões corporativas. Mais do que memorizar traduções, você vai aprender a ler o sentido figurado e o registro adequado de cada expressão.",
+      "previewItems": [
+        {
+          "en": "touch base",
+          "ipa": "/tʌtʃ beɪs/",
+          "pt": "fazer um contato rápido para alinhar novidades"
+        },
+        {
+          "en": "think outside the box",
+          "ipa": "/θɪŋk ˌaʊtˈsaɪd ðə bɑːks/",
+          "pt": "pensar fora da caixa, buscar solução criativa"
+        },
+        {
+          "en": "in a nutshell",
+          "ipa": "/ɪn ə ˈnʌtʃɛl/",
+          "pt": "em resumo, em poucas palavras"
+        },
+        {
+          "en": "call it a day",
+          "ipa": "/kɔːl ɪt ə deɪ/",
+          "pt": "encerrar o expediente, dar o trabalho por terminado"
+        },
+        {
+          "en": "break the ice",
+          "ipa": "/breɪk ði aɪs/",
+          "pt": "quebrar o gelo, iniciar a conversa"
+        },
+        {
+          "en": "up in the air",
+          "ipa": "/ʌp ɪn ði ɛr/",
+          "pt": "em aberto, ainda sem definição"
+        }
+      ]
+    },
+    {
+      "id": "l57-sec-1",
+      "kind": "tabela",
+      "title": "Idioms Que Todo Falante C1 Encontra na Prática",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um idiom (expressão idiomática) é uma combinação cujo sentido geral não pode ser deduzido literalmente de cada palavra isolada. No inglês corporativo e social moderno, muitos idioms vêm de esportes, navegação ou cotidiano prático. O erro mais comum de alunos avançados é forçar idioms raros ou antiquados (como \"it's raining cats and dogs\"); o verdadeiro domínio C1 consiste em usar expressões atuais, enxutas e perfeitamente encaixadas no contexto."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "get the ball rolling",
+              "/ɡɛt ðə bɔːl ˈroʊlɪŋ/",
+              "Dar o pontapé inicial em um projeto ou conversa"
+            ],
+            [
+              "on the same page",
+              "/ɑːn ðə seɪm peɪdʒ/",
+              "Na mesma página, alinhados sobre o mesmo plano"
+            ],
+            [
+              "cut corners",
+              "/kʌt ˈkɔːrnərz/",
+              "Pegar atalhos comprometendo a qualidade"
+            ],
+            [
+              "back to the drawing board",
+              "/bæk tə ðə ˈdrɔːɪŋ bɔːrd/",
+              "Voltar à estaca zero para repensar uma ideia que falhou"
+            ],
+            [
+              "play it by ear",
+              "/pleɪ ɪt baɪ ɪr/",
+              "Decidir na hora, ir sentindo conforme a situação evolui"
+            ],
+            [
+              "bite the bullet",
+              "/baɪt ðə ˈbʊlɪt/",
+              "Encarar uma decisão difícil e inevitável de uma vez"
+            ],
+            [
+              "the elephant in the room",
+              "/ði ˈɛlɪfənt ɪn ðə ruːm/",
+              "O problema óbvio que ninguém quer mencionar"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: nunca altere as palavras internas de um idiom (não diga \"on the same sheet\" ou \"get the sphere rolling\"). Eles funcionam como blocos fixos."
+        }
+      ]
+    },
+    {
+      "id": "l57-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "touch base",
+          "ipa": "/tʌtʃ beɪs/",
+          "pt": "fazer um contato rápido para alinhar novidades"
+        },
+        {
+          "en": "think outside the box",
+          "ipa": "/θɪŋk ˌaʊtˈsaɪd ðə bɑːks/",
+          "pt": "pensar fora da caixa, buscar solução criativa"
+        },
+        {
+          "en": "in a nutshell",
+          "ipa": "/ɪn ə ˈnʌtʃɛl/",
+          "pt": "em resumo, em poucas palavras"
+        },
+        {
+          "en": "call it a day",
+          "ipa": "/kɔːl ɪt ə deɪ/",
+          "pt": "encerrar o expediente, dar o trabalho por terminado"
+        },
+        {
+          "en": "break the ice",
+          "ipa": "/breɪk ði aɪs/",
+          "pt": "quebrar o gelo, iniciar a conversa"
+        },
+        {
+          "en": "up in the air",
+          "ipa": "/ʌp ɪn ði ɛr/",
+          "pt": "em aberto, ainda sem definição"
+        },
+        {
+          "en": "take it with a grain of salt",
+          "ipa": "/teɪk ɪt wɪð ə ɡreɪn əv sɔːlt/",
+          "pt": "encarar com cautela, sem acreditar cegamente"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "touch base (/tʌtʃ beɪs/) = fazer um contato rápido para alinhar novidades",
+            "think outside the box (/θɪŋk ˌaʊtˈsaɪd ðə bɑːks/) = pensar fora da caixa, buscar solução criativa",
+            "in a nutshell (/ɪn ə ˈnʌtʃɛl/) = em resumo, em poucas palavras",
+            "call it a day (/kɔːl ɪt ə deɪ/) = encerrar o expediente, dar o trabalho por terminado",
+            "break the ice (/breɪk ði aɪs/) = quebrar o gelo, iniciar a conversa",
+            "up in the air (/ʌp ɪn ði ɛr/) = em aberto, ainda sem definição",
+            "take it with a grain of salt (/teɪk ɪt wɪð ə ɡreɪn əv sɔːlt/) = encarar com cautela, sem acreditar cegamente"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l57-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Iniciando uma reunião",
+          "en": "Let's get the ball rolling so everyone stays on the same page.",
+          "ipa": "/lɛts ɡɛt ðə bɔːl ˈroʊlɪŋ soʊ ˈɛvriwʌn steɪz ɑːn ðə seɪm peɪdʒ/",
+          "pt": "Vamos dar o pontapé inicial para que todos fiquem alinhados.",
+          "tokens": [
+            "Let's get",
+            "the ball rolling",
+            "so everyone stays",
+            "on the same page."
+          ]
+        },
+        {
+          "context": "Alerta sobre qualidade",
+          "en": "If we cut corners now, we'll end up back at the drawing board.",
+          "ipa": "/ɪf wi kʌt ˈkɔːrnərz naʊ, wiːl ɛnd ʌp bæk æt ðə ˈdrɔːɪŋ bɔːrd/",
+          "pt": "Se pegarmos atalhos agora, vamos acabar voltando à estaca zero.",
+          "tokens": [
+            "If we cut corners",
+            "now,",
+            "we'll end up",
+            "back at the drawing board."
+          ]
+        },
+        {
+          "context": "Enfrentando um tema delicado",
+          "en": "It's time to bite the bullet and address the elephant in the room.",
+          "ipa": "/ɪts taɪm tə baɪt ðə ˈbʊlɪt ænd əˈdrɛs ði ˈɛlɪfənt ɪn ðə ruːm/",
+          "pt": "É hora de encarar o desafio de frente e falar sobre o problema óbvio que ninguém menciona.",
+          "tokens": [
+            "It's time to",
+            "bite the bullet",
+            "and address",
+            "the elephant in the room."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l57-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Fim de tarde em um estúdio de design após uma revisão difícil com o cliente.",
+        "lines": [
+          {
+            "speaker": "Nina",
+            "en": "In a nutshell, the client liked the concept, but the budget is still up in the air.",
+            "ipa": "/ɪn ə ˈnʌtʃɛl, ðə ˈklaɪənt laɪkt ðə ˈkɑːnsɛpt, bʌt ðə ˈbʌdʒɪt ɪz stɪl ʌp ɪn ði ɛr/",
+            "pt": "Em resumo, o cliente gostou do conceito, mas o orçamento ainda está em aberto."
+          },
+          {
+            "speaker": "Leo",
+            "en": "Well, let's play it by ear until Monday. No point stressing over it tonight.",
+            "ipa": "/wɛl, lɛts pleɪ ɪt baɪ ɪr ʌnˈtɪl ˈmʌndeɪ. noʊ pɔɪnt ˈstrɛsɪŋ ˈoʊvər ɪt təˈnaɪt/",
+            "pt": "Bem, vamos decidir conforme evoluir até segunda. Não adianta se estressar com isso hoje à noite."
+          },
+          {
+            "speaker": "Nina",
+            "en": "Agreed. Let's call it a day and touch base first thing tomorrow.",
+            "ipa": "/əˈɡriːd. lɛts kɔːl ɪt ə deɪ ænd tʌtʃ beɪs fɜːrst θɪŋ təˈmɑːroʊ/",
+            "pt": "Combinado. Vamos encerrar o dia e alinhar logo cedo amanhã."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l57-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Jargão de Escritório em Times Globais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Muitas expressões corporativas americanas vêm do beisebol (\"touch base\", \"hit it out of the park\", \"ballpark figure\"). Embora sejam muito comuns nos EUA, em equipes internacionais com falantes não nativos de vários países, exagerar nesses idioms pode dificultar a compreensão. Profissionais globais experientes costumam entender perfeitamente esses idioms ao ouvir, mas escolhem versões mais transparentes ao liderar reuniões multiculturais."
+        }
+      ]
+    },
+    {
+      "id": "l57-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l57-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "touch base",
+        "promptIpa": "/tʌtʃ beɪs/",
+        "options": [
+          "fazer um contato rápido para alinhar novidades",
+          "quebrar o gelo, iniciar a conversa",
+          "pensar fora da caixa, buscar solução criativa",
+          "encarar com cautela, sem acreditar cegamente"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “touch base” (/tʌtʃ beɪs/) significa “fazer um contato rápido para alinhar novidades”.",
+        "feedbackWrong": "A resposta correta é “fazer um contato rápido para alinhar novidades”. Revise “touch base” (/tʌtʃ beɪs/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l57-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l57-q2",
+        "mode": "choice",
+        "question": "Como dizer “pensar fora da caixa, buscar solução criativa” em inglês?",
+        "options": [
+          "call it a day",
+          "take it with a grain of salt",
+          "up in the air",
+          "think outside the box"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “think outside the box” (/θɪŋk ˌaʊtˈsaɪd ðə bɑːks/) é a forma natural para “pensar fora da caixa, buscar solução criativa”.",
+        "feedbackWrong": "A forma correta é “think outside the box” (/θɪŋk ˌaʊtˈsaɪd ðə bɑːks/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l57-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l57-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "Let's get the ball rolling so everyone stays on the same page.",
+        "promptIpa": "/lɛts ɡɛt ðə bɔːl ˈroʊlɪŋ soʊ ˈɛvriwʌn steɪz ɑːn ðə seɪm peɪdʒ/",
+        "options": [
+          "pensar fora da caixa, buscar solução criativa",
+          "É hora de encarar o desafio de frente e falar sobre o problema óbvio que ninguém menciona.",
+          "Vamos dar o pontapé inicial para que todos fiquem alinhados.",
+          "Se pegarmos atalhos agora, vamos acabar voltando à estaca zero."
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “Let's get the ball rolling so everyone stays on the same page.” — “Vamos dar o pontapé inicial para que todos fiquem alinhados.”.",
+        "feedbackWrong": "O áudio disse “Let's get the ball rolling so everyone stays on the same page.”, que significa “Vamos dar o pontapé inicial para que todos fiquem alinhados.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l57-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l57-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "Let's get the ball rolling so everyone stays on the same page.",
+        "promptIpa": "/lɛts ɡɛt ðə bɔːl ˈroʊlɪŋ soʊ ˈɛvriwʌn steɪz ɑːn ðə seɪm peɪdʒ/",
+        "promptPt": "Vamos dar o pontapé inicial para que todos fiquem alinhados.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "Let's get",
+          "the ball rolling",
+          "so everyone stays",
+          "on the same page."
+        ],
+        "builderShuffled": [
+          "the ball rolling",
+          "on the same page.",
+          "so everyone stays",
+          "Let's get"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “Let's get the ball rolling so everyone stays on the same page.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “Let's get the ball rolling so everyone stays on the same page.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l57-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "touch base",
+          "ipa": "/tʌtʃ beɪs/",
+          "pt": "fazer um contato rápido para alinhar novidades"
+        },
+        {
+          "en": "think outside the box",
+          "ipa": "/θɪŋk ˌaʊtˈsaɪd ðə bɑːks/",
+          "pt": "pensar fora da caixa, buscar solução criativa"
+        },
+        {
+          "en": "in a nutshell",
+          "ipa": "/ɪn ə ˈnʌtʃɛl/",
+          "pt": "em resumo, em poucas palavras"
+        },
+        {
+          "en": "call it a day",
+          "ipa": "/kɔːl ɪt ə deɪ/",
+          "pt": "encerrar o expediente, dar o trabalho por terminado"
+        },
+        {
+          "en": "break the ice",
+          "ipa": "/breɪk ði aɪs/",
+          "pt": "quebrar o gelo, iniciar a conversa"
+        },
+        {
+          "en": "up in the air",
+          "ipa": "/ʌp ɪn ði ɛr/",
+          "pt": "em aberto, ainda sem definição"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Idioms Que Todo Falante C1 Encontra na Prática",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um idiom (expressão idiomática) é uma combinação cujo sentido geral não pode ser deduzido literalmente de cada palavra isolada. No inglês corporativo e social moderno, muitos idioms vêm de esportes, navegação ou cotidiano prático. O erro mais comum de alunos avançados é forçar idioms raros ou antiquados (como \"it's raining cats and dogs\"); o verdadeiro domínio C1 consiste em usar expressões atuais, enxutas e perfeitamente encaixadas no contexto."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "get the ball rolling",
+              "/ɡɛt ðə bɔːl ˈroʊlɪŋ/",
+              "Dar o pontapé inicial em um projeto ou conversa"
+            ],
+            [
+              "on the same page",
+              "/ɑːn ðə seɪm peɪdʒ/",
+              "Na mesma página, alinhados sobre o mesmo plano"
+            ],
+            [
+              "cut corners",
+              "/kʌt ˈkɔːrnərz/",
+              "Pegar atalhos comprometendo a qualidade"
+            ],
+            [
+              "back to the drawing board",
+              "/bæk tə ðə ˈdrɔːɪŋ bɔːrd/",
+              "Voltar à estaca zero para repensar uma ideia que falhou"
+            ],
+            [
+              "play it by ear",
+              "/pleɪ ɪt baɪ ɪr/",
+              "Decidir na hora, ir sentindo conforme a situação evolui"
+            ],
+            [
+              "bite the bullet",
+              "/baɪt ðə ˈbʊlɪt/",
+              "Encarar uma decisão difícil e inevitável de uma vez"
+            ],
+            [
+              "the elephant in the room",
+              "/ði ˈɛlɪfənt ɪn ðə ruːm/",
+              "O problema óbvio que ninguém quer mencionar"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: nunca altere as palavras internas de um idiom (não diga \"on the same sheet\" ou \"get the sphere rolling\"). Eles funcionam como blocos fixos."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "touch base (/tʌtʃ beɪs/) = fazer um contato rápido para alinhar novidades",
+            "think outside the box (/θɪŋk ˌaʊtˈsaɪd ðə bɑːks/) = pensar fora da caixa, buscar solução criativa",
+            "in a nutshell (/ɪn ə ˈnʌtʃɛl/) = em resumo, em poucas palavras",
+            "call it a day (/kɔːl ɪt ə deɪ/) = encerrar o expediente, dar o trabalho por terminado",
+            "break the ice (/breɪk ði aɪs/) = quebrar o gelo, iniciar a conversa",
+            "up in the air (/ʌp ɪn ði ɛr/) = em aberto, ainda sem definição",
+            "take it with a grain of salt (/teɪk ɪt wɪð ə ɡreɪn əv sɔːlt/) = encarar com cautela, sem acreditar cegamente"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Jargão de Escritório em Times Globais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Muitas expressões corporativas americanas vêm do beisebol (\"touch base\", \"hit it out of the park\", \"ballpark figure\"). Embora sejam muito comuns nos EUA, em equipes internacionais com falantes não nativos de vários países, exagerar nesses idioms pode dificultar a compreensão. Profissionais globais experientes costumam entender perfeitamente esses idioms ao ouvir, mas escolhem versões mais transparentes ao liderar reuniões multiculturais."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "id": 56,
+  "slug": "aula-56",
+  "moduleId": 10,
+  "moduleTitle": "Idioms, Connected Speech e Fluência Autêntica",
+  "cefr": "C1",
+  "title": "Reduções da Fala Natural (Gonna, Wanna, Gotta, Shoulda)",
+  "summary": "Nesta aula, você vai entender e usar com consciência as reduções informais mais frequentes do inglês falado cotidiano. Saber quando usá-las — e quando evitá-las — é um marcador clássico de maturidade linguística no nível C1.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "colloquial",
+      "ipa": "/kəˈloʊkwiəl/",
+      "pt": "coloquial, próprio da fala cotidiana"
+    },
+    {
+      "en": "register",
+      "ipa": "/ˈrɛdʒɪstər/",
+      "pt": "registro linguístico (grau de formalidade)"
+    },
+    {
+      "en": "dunno",
+      "ipa": "/dəˈnoʊ/",
+      "pt": "não sei (redução informal de \"don't know\")"
+    },
+    {
+      "en": "out of here (outta here)",
+      "ipa": "/ˈaʊɾə hɪr/",
+      "pt": "saindo daqui, indo embora"
+    },
+    {
+      "en": "give me (gimme)",
+      "ipa": "/ˈɡɪmi/",
+      "pt": "me dá, me passe (fala bem informal)"
+    },
+    {
+      "en": "a lot of (lotta)",
+      "ipa": "/ˈlɑːɾə/",
+      "pt": "muito, um monte de"
+    },
+    {
+      "en": "hedge",
+      "ipa": "/hɛdʒ/",
+      "pt": "atenuador de discurso (como \"kinda\", \"sorta\")"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l56-abertura",
+      "kind": "abertura",
+      "title": "Aula 56: Reduções da Fala Natural (Gonna, Wanna, Gotta, Shoulda)",
+      "lead": "Nesta aula, você vai entender e usar com consciência as reduções informais mais frequentes do inglês falado cotidiano. Saber quando usá-las — e quando evitá-las — é um marcador clássico de maturidade linguística no nível C1.",
+      "previewItems": [
+        {
+          "en": "colloquial",
+          "ipa": "/kəˈloʊkwiəl/",
+          "pt": "coloquial, próprio da fala cotidiana"
+        },
+        {
+          "en": "register",
+          "ipa": "/ˈrɛdʒɪstər/",
+          "pt": "registro linguístico (grau de formalidade)"
+        },
+        {
+          "en": "dunno",
+          "ipa": "/dəˈnoʊ/",
+          "pt": "não sei (redução informal de \"don't know\")"
+        },
+        {
+          "en": "out of here (outta here)",
+          "ipa": "/ˈaʊɾə hɪr/",
+          "pt": "saindo daqui, indo embora"
+        },
+        {
+          "en": "give me (gimme)",
+          "ipa": "/ˈɡɪmi/",
+          "pt": "me dá, me passe (fala bem informal)"
+        },
+        {
+          "en": "a lot of (lotta)",
+          "ipa": "/ˈlɑːɾə/",
+          "pt": "muito, um monte de"
+        }
+      ]
+    },
+    {
+      "id": "l56-sec-1",
+      "kind": "tabela",
+      "title": "Como e Quando Acontecem as Reduções Informais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Reduções como \"gonna\", \"wanna\", \"gotta\" e \"shoulda\" não são \"inglês errado\": elas são o resultado natural da fala rápida e descontraída entre nativos de todas as escolaridades. O segredo está em dois pontos: primeiro, respeitar as regras gramaticais ocultas (por exemplo, \"wanna\" funciona com \"I/you/we/they\", mas nunca substitui \"wants to\" na terceira pessoa); segundo, reservar essas formas para a fala informal e mensagens casuais, nunca para e-mails executivos ou documentos formais."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I'm gonna grab some coffee.",
+              "/aɪm ˈɡʌnə ɡræb sʌm ˈkɔːfi/",
+              "Vou pegar um café (redução de \"going to\" + verbo; não use antes de lugar)"
+            ],
+            [
+              "Do you wanna join us?",
+              "/də ju ˈwɑːnə dʒɔɪn ʌs/",
+              "Você quer se juntar a nós? (redução de \"want to\")"
+            ],
+            [
+              "I gotta run, catch you later.",
+              "/aɪ ˈɡɑːɾə rʌn, kætʃ ju ˈleɪɾər/",
+              "Preciso correr, até mais (redução de \"have got to\")"
+            ],
+            [
+              "You shoulda told me sooner.",
+              "/ju ˈʃʊɾə toʊld mi ˈsuːnər/",
+              "Você deveria ter me dito antes (redução de \"should have\")"
+            ],
+            [
+              "She coulda won if she'd tried.",
+              "/ʃi ˈkʊɾə wʌn ɪf ʃid traɪd/",
+              "Ela poderia ter vencido se tivesse tentado (redução de \"could have\")"
+            ],
+            [
+              "Kind of / Sort of (kinda / sorta)",
+              "/ˈkaɪndə/ /ˈsɔːrɾə/",
+              "Meio que, mais ou menos (usado para suavizar opiniões na fala)"
+            ],
+            [
+              "Lemme check that for you.",
+              "/ˈlɛmi tʃɛk ðæt fɔːr ju/",
+              "Deixa eu conferir isso para você (redução rápida de \"let me\")"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: atenção à armadilha clássica com \"gonna\" — nunca diga \"I'm gonna the store\", porque \"gonna\" só substitui \"going to\" seguido de verbo (\"I'm gonna go to the store\")."
+        }
+      ]
+    },
+    {
+      "id": "l56-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "colloquial",
+          "ipa": "/kəˈloʊkwiəl/",
+          "pt": "coloquial, próprio da fala cotidiana"
+        },
+        {
+          "en": "register",
+          "ipa": "/ˈrɛdʒɪstər/",
+          "pt": "registro linguístico (grau de formalidade)"
+        },
+        {
+          "en": "dunno",
+          "ipa": "/dəˈnoʊ/",
+          "pt": "não sei (redução informal de \"don't know\")"
+        },
+        {
+          "en": "out of here (outta here)",
+          "ipa": "/ˈaʊɾə hɪr/",
+          "pt": "saindo daqui, indo embora"
+        },
+        {
+          "en": "give me (gimme)",
+          "ipa": "/ˈɡɪmi/",
+          "pt": "me dá, me passe (fala bem informal)"
+        },
+        {
+          "en": "a lot of (lotta)",
+          "ipa": "/ˈlɑːɾə/",
+          "pt": "muito, um monte de"
+        },
+        {
+          "en": "hedge",
+          "ipa": "/hɛdʒ/",
+          "pt": "atenuador de discurso (como \"kinda\", \"sorta\")"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "colloquial (/kəˈloʊkwiəl/) = coloquial, próprio da fala cotidiana",
+            "register (/ˈrɛdʒɪstər/) = registro linguístico (grau de formalidade)",
+            "dunno (/dəˈnoʊ/) = não sei (redução informal de \"don't know\")",
+            "out of here (outta here) (/ˈaʊɾə hɪr/) = saindo daqui, indo embora",
+            "give me (gimme) (/ˈɡɪmi/) = me dá, me passe (fala bem informal)",
+            "a lot of (lotta) (/ˈlɑːɾə/) = muito, um monte de",
+            "hedge (/hɛdʒ/) = atenuador de discurso (como \"kinda\", \"sorta\")"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l56-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Fala casual com gonna",
+          "en": "I'm gonna grab a quick bite before the workshop starts.",
+          "ipa": "/aɪm ˈɡʌnə ɡræb ə kwɪk baɪt bɪˈfɔːr ðə ˈwɜːrkʃɑːp stɑːrts/",
+          "pt": "Vou comer algo rápido antes de o workshop começar.",
+          "tokens": [
+            "I'm gonna",
+            "grab a quick bite",
+            "before",
+            "the workshop starts."
+          ]
+        },
+        {
+          "context": "Fala casual com gotta e wanna",
+          "en": "I gotta head out soon, but do you wanna walk to the station?",
+          "ipa": "/aɪ ˈɡɑːɾə hɛd aʊt suːn, bʌt də ju ˈwɑːnə wɔːk tə ðə ˈsteɪʃən/",
+          "pt": "Preciso sair logo, mas você quer ir andando até a estação?",
+          "tokens": [
+            "I gotta",
+            "head out soon,",
+            "but do you wanna",
+            "walk to the station?"
+          ]
+        },
+        {
+          "context": "Fala casual com shoulda",
+          "en": "You shoulda seen her face when they announced the winner.",
+          "ipa": "/ju ˈʃʊɾə siːn ər feɪs wɛn ðeɪ əˈnaʊnst ðə ˈwɪnər/",
+          "pt": "Você deveria ter visto a cara dela quando anunciaram a vencedora.",
+          "tokens": [
+            "You shoulda",
+            "seen her face",
+            "when they announced",
+            "the winner."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l56-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Dois colegas saem de um evento de tecnologia no fim da tarde.",
+        "lines": [
+          {
+            "speaker": "Chris",
+            "en": "That last talk was kinda long, wasn't it? Wanna grab dinner nearby?",
+            "ipa": "/ðæt læst tɔːk wəz ˈkaɪndə lɔːŋ, ˈwʌzənt ɪt? ˈwɑːnə ɡræb ˈdɪnər ˌnɪrˈbaɪ/",
+            "pt": "Aquela última palestra foi meio longa, né? Quer jantar aqui por perto?"
+          },
+          {
+            "speaker": "Bea",
+            "en": "I'd love to, but I gotta catch the seven o'clock train.",
+            "ipa": "/aɪd lʌv tuː, bʌt aɪ ˈɡɑːɾə kætʃ ðə ˈsɛvən əˈklɑːk treɪn/",
+            "pt": "Eu adoraria, mas preciso pegar o trem das sete."
+          },
+          {
+            "speaker": "Chris",
+            "en": "Ah, I shoulda asked earlier! Lemme walk you to the exit at least.",
+            "ipa": "/ɑː, aɪ ˈʃʊɾə æskt ˈɜːrliər! ˈlɛmi wɔːk ju tə ði ˈɛɡzɪt æt liːst/",
+            "pt": "Ah, eu deveria ter perguntado antes! Deixa eu te acompanhar até a saída pelo menos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l56-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Falar vs. Escrever Reduções",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Até CEOs e professores universitários dizem \"gonna\" e \"kinda\" naturalmente em conversas ou entrevistas de podcast. Contudo, escrever \"gonna\" ou \"shoulda\" em um e-mail de trabalho, currículo ou relatório soa descuidado e pouco profissional. A regra de ouro nos EUA e no Reino Unido é simples: fale com naturalidade conforme o contexto, mas mantenha a grafia completa (\"going to\", \"want to\", \"should have\") na escrita profissional."
+        }
+      ]
+    },
+    {
+      "id": "l56-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l56-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "colloquial",
+        "promptIpa": "/kəˈloʊkwiəl/",
+        "options": [
+          "registro linguístico (grau de formalidade)",
+          "não sei (redução informal de \"don't know\")",
+          "saindo daqui, indo embora",
+          "coloquial, próprio da fala cotidiana"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “colloquial” (/kəˈloʊkwiəl/) significa “coloquial, próprio da fala cotidiana”.",
+        "feedbackWrong": "A resposta correta é “coloquial, próprio da fala cotidiana”. Revise “colloquial” (/kəˈloʊkwiəl/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l56-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l56-q2",
+        "mode": "choice",
+        "question": "Como dizer “registro linguístico (grau de formalidade)” em inglês?",
+        "options": [
+          "give me (gimme)",
+          "a lot of (lotta)",
+          "register",
+          "dunno"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “register” (/ˈrɛdʒɪstər/) é a forma natural para “registro linguístico (grau de formalidade)”.",
+        "feedbackWrong": "A forma correta é “register” (/ˈrɛdʒɪstər/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l56-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l56-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I'm gonna grab a quick bite before the workshop starts.",
+        "promptIpa": "/aɪm ˈɡʌnə ɡræb ə kwɪk baɪt bɪˈfɔːr ðə ˈwɜːrkʃɑːp stɑːrts/",
+        "options": [
+          "Preciso sair logo, mas você quer ir andando até a estação?",
+          "Vou comer algo rápido antes de o workshop começar.",
+          "coloquial, próprio da fala cotidiana",
+          "registro linguístico (grau de formalidade)"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I'm gonna grab a quick bite before the workshop starts.” — “Vou comer algo rápido antes de o workshop começar.”.",
+        "feedbackWrong": "O áudio disse “I'm gonna grab a quick bite before the workshop starts.”, que significa “Vou comer algo rápido antes de o workshop começar.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l56-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l56-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I'm gonna grab a quick bite before the workshop starts.",
+        "promptIpa": "/aɪm ˈɡʌnə ɡræb ə kwɪk baɪt bɪˈfɔːr ðə ˈwɜːrkʃɑːp stɑːrts/",
+        "promptPt": "Vou comer algo rápido antes de o workshop começar.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I'm gonna",
+          "grab a quick bite",
+          "before",
+          "the workshop starts."
+        ],
+        "builderShuffled": [
+          "I'm gonna",
+          "before",
+          "the workshop starts.",
+          "grab a quick bite"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I'm gonna grab a quick bite before the workshop starts.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I'm gonna grab a quick bite before the workshop starts.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l56-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "colloquial",
+          "ipa": "/kəˈloʊkwiəl/",
+          "pt": "coloquial, próprio da fala cotidiana"
+        },
+        {
+          "en": "register",
+          "ipa": "/ˈrɛdʒɪstər/",
+          "pt": "registro linguístico (grau de formalidade)"
+        },
+        {
+          "en": "dunno",
+          "ipa": "/dəˈnoʊ/",
+          "pt": "não sei (redução informal de \"don't know\")"
+        },
+        {
+          "en": "out of here (outta here)",
+          "ipa": "/ˈaʊɾə hɪr/",
+          "pt": "saindo daqui, indo embora"
+        },
+        {
+          "en": "give me (gimme)",
+          "ipa": "/ˈɡɪmi/",
+          "pt": "me dá, me passe (fala bem informal)"
+        },
+        {
+          "en": "a lot of (lotta)",
+          "ipa": "/ˈlɑːɾə/",
+          "pt": "muito, um monte de"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como e Quando Acontecem as Reduções Informais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Reduções como \"gonna\", \"wanna\", \"gotta\" e \"shoulda\" não são \"inglês errado\": elas são o resultado natural da fala rápida e descontraída entre nativos de todas as escolaridades. O segredo está em dois pontos: primeiro, respeitar as regras gramaticais ocultas (por exemplo, \"wanna\" funciona com \"I/you/we/they\", mas nunca substitui \"wants to\" na terceira pessoa); segundo, reservar essas formas para a fala informal e mensagens casuais, nunca para e-mails executivos ou documentos formais."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I'm gonna grab some coffee.",
+              "/aɪm ˈɡʌnə ɡræb sʌm ˈkɔːfi/",
+              "Vou pegar um café (redução de \"going to\" + verbo; não use antes de lugar)"
+            ],
+            [
+              "Do you wanna join us?",
+              "/də ju ˈwɑːnə dʒɔɪn ʌs/",
+              "Você quer se juntar a nós? (redução de \"want to\")"
+            ],
+            [
+              "I gotta run, catch you later.",
+              "/aɪ ˈɡɑːɾə rʌn, kætʃ ju ˈleɪɾər/",
+              "Preciso correr, até mais (redução de \"have got to\")"
+            ],
+            [
+              "You shoulda told me sooner.",
+              "/ju ˈʃʊɾə toʊld mi ˈsuːnər/",
+              "Você deveria ter me dito antes (redução de \"should have\")"
+            ],
+            [
+              "She coulda won if she'd tried.",
+              "/ʃi ˈkʊɾə wʌn ɪf ʃid traɪd/",
+              "Ela poderia ter vencido se tivesse tentado (redução de \"could have\")"
+            ],
+            [
+              "Kind of / Sort of (kinda / sorta)",
+              "/ˈkaɪndə/ /ˈsɔːrɾə/",
+              "Meio que, mais ou menos (usado para suavizar opiniões na fala)"
+            ],
+            [
+              "Lemme check that for you.",
+              "/ˈlɛmi tʃɛk ðæt fɔːr ju/",
+              "Deixa eu conferir isso para você (redução rápida de \"let me\")"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: atenção à armadilha clássica com \"gonna\" — nunca diga \"I'm gonna the store\", porque \"gonna\" só substitui \"going to\" seguido de verbo (\"I'm gonna go to the store\")."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "colloquial (/kəˈloʊkwiəl/) = coloquial, próprio da fala cotidiana",
+            "register (/ˈrɛdʒɪstər/) = registro linguístico (grau de formalidade)",
+            "dunno (/dəˈnoʊ/) = não sei (redução informal de \"don't know\")",
+            "out of here (outta here) (/ˈaʊɾə hɪr/) = saindo daqui, indo embora",
+            "give me (gimme) (/ˈɡɪmi/) = me dá, me passe (fala bem informal)",
+            "a lot of (lotta) (/ˈlɑːɾə/) = muito, um monte de",
+            "hedge (/hɛdʒ/) = atenuador de discurso (como \"kinda\", \"sorta\")"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Falar vs. Escrever Reduções",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Até CEOs e professores universitários dizem \"gonna\" e \"kinda\" naturalmente em conversas ou entrevistas de podcast. Contudo, escrever \"gonna\" ou \"shoulda\" em um e-mail de trabalho, currículo ou relatório soa descuidado e pouco profissional. A regra de ouro nos EUA e no Reino Unido é simples: fale com naturalidade conforme o contexto, mas mantenha a grafia completa (\"going to\", \"want to\", \"should have\") na escrita profissional."
+        }
+      ]
+    }
+  ]
+}

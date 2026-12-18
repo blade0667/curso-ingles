@@ -1,0 +1,502 @@
+{
+  "id": 13,
+  "slug": "aula-13",
+  "moduleId": 3,
+  "moduleTitle": "Passado, Histórias e Experiências",
+  "cefr": "A2",
+  "title": "Past Simple: Verbos Regulares e os 3 Sons do -ed",
+  "summary": "Nesta aula, você vai aprender a falar sobre ações concluídas no passado usando verbos regulares em inglês. O grande segredo está na pronúncia da terminação -ed, que quase nunca soa como uma sílaba separada \"ed\".",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "worked",
+      "ipa": "/wɜːrkt/",
+      "pt": "trabalhou"
+    },
+    {
+      "en": "watched",
+      "ipa": "/wɑːtʃt/",
+      "pt": "assistiu"
+    },
+    {
+      "en": "studied",
+      "ipa": "/ˈstʌdid/",
+      "pt": "estudou"
+    },
+    {
+      "en": "traveled",
+      "ipa": "/ˈtrævəld/",
+      "pt": "viajou"
+    },
+    {
+      "en": "started",
+      "ipa": "/ˈstɑːrtɪd/",
+      "pt": "começou"
+    },
+    {
+      "en": "decided",
+      "ipa": "/dɪˈsaɪdɪd/",
+      "pt": "decidiu"
+    },
+    {
+      "en": "yesterday",
+      "ipa": "/ˈjestərdeɪ/",
+      "pt": "ontem"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l13-abertura",
+      "kind": "abertura",
+      "title": "Aula 13: Past Simple: Verbos Regulares e os 3 Sons do -ed",
+      "lead": "Nesta aula, você vai aprender a falar sobre ações concluídas no passado usando verbos regulares em inglês. O grande segredo está na pronúncia da terminação -ed, que quase nunca soa como uma sílaba separada \"ed\".",
+      "previewItems": [
+        {
+          "en": "worked",
+          "ipa": "/wɜːrkt/",
+          "pt": "trabalhou"
+        },
+        {
+          "en": "watched",
+          "ipa": "/wɑːtʃt/",
+          "pt": "assistiu"
+        },
+        {
+          "en": "studied",
+          "ipa": "/ˈstʌdid/",
+          "pt": "estudou"
+        },
+        {
+          "en": "traveled",
+          "ipa": "/ˈtrævəld/",
+          "pt": "viajou"
+        },
+        {
+          "en": "started",
+          "ipa": "/ˈstɑːrtɪd/",
+          "pt": "começou"
+        },
+        {
+          "en": "decided",
+          "ipa": "/dɪˈsaɪdɪd/",
+          "pt": "decidiu"
+        }
+      ]
+    },
+    {
+      "id": "l13-sec-1",
+      "kind": "tabela",
+      "title": "Como Formar e Pronunciar o Passado Regular",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para colocar um verbo regular no passado em inglês, basta acrescentar -ed ao final (ou apenas -d se ele já termina em -e, como em lived). A forma é idêntica para todas as pessoas (I, you, he, she, we, they). Para brasileiros, o erro mais comum é pronunciar o \"e\" em todos os verbos: na prática, o -ed tem apenas três sons diferentes, determinados pelo som final do verbo antes do -ed."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "worked",
+              "/wɜːrkt/",
+              "trabalhou (som de /t/ após consoantes surdas como k, p, s, sh, ch, f)"
+            ],
+            [
+              "watched",
+              "/wɑːtʃt/",
+              "assistiu (som de /t/ sem criar sílaba extra)"
+            ],
+            [
+              "played",
+              "/pleɪd/",
+              "jogou ou tocou (som de /d/ após vogais e consoantes sonoras como l, n, r, v, g)"
+            ],
+            [
+              "lived",
+              "/lɪvd/",
+              "morou ou viveu (som de /d/ direto após o /v/)"
+            ],
+            [
+              "wanted",
+              "/ˈwɑːntɪd/",
+              "quis (som de /ɪd/, criando sílaba extra após /t/)"
+            ],
+            [
+              "needed",
+              "/ˈniːdɪd/",
+              "precisou (som de /ɪd/, criando sílaba extra após /d/)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Regra de ouro para a fala natural: só adicione a sílaba extra /ɪd/ quando o verbo já terminar com som de /t/ ou /d/ (como want, need, start, decide). Em todos os outros casos, junte o /t/ ou /d/ direto no final da palavra."
+        }
+      ]
+    },
+    {
+      "id": "l13-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "worked",
+          "ipa": "/wɜːrkt/",
+          "pt": "trabalhou"
+        },
+        {
+          "en": "watched",
+          "ipa": "/wɑːtʃt/",
+          "pt": "assistiu"
+        },
+        {
+          "en": "studied",
+          "ipa": "/ˈstʌdid/",
+          "pt": "estudou"
+        },
+        {
+          "en": "traveled",
+          "ipa": "/ˈtrævəld/",
+          "pt": "viajou"
+        },
+        {
+          "en": "started",
+          "ipa": "/ˈstɑːrtɪd/",
+          "pt": "começou"
+        },
+        {
+          "en": "decided",
+          "ipa": "/dɪˈsaɪdɪd/",
+          "pt": "decidiu"
+        },
+        {
+          "en": "yesterday",
+          "ipa": "/ˈjestərdeɪ/",
+          "pt": "ontem"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "worked (/wɜːrkt/) = trabalhou",
+            "watched (/wɑːtʃt/) = assistiu",
+            "studied (/ˈstʌdid/) = estudou",
+            "traveled (/ˈtrævəld/) = viajou",
+            "started (/ˈstɑːrtɪd/) = começou",
+            "decided (/dɪˈsaɪdɪd/) = decidiu",
+            "yesterday (/ˈjestərdeɪ/) = ontem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l13-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Som de /t/ no -ed após consoante surda",
+          "en": "I worked late at the office yesterday.",
+          "ipa": "/aɪ wɜːrkt leɪt æt ði ˈɔːfɪs ˈjestərdeɪ/",
+          "pt": "Eu trabalhei até tarde no escritório ontem.",
+          "tokens": [
+            "I",
+            "worked",
+            "late",
+            "at the office",
+            "yesterday."
+          ]
+        },
+        {
+          "context": "Som de /d/ no -ed após vogal ou consoante sonora",
+          "en": "We played soccer and talked for hours.",
+          "ipa": "/wiː pleɪd ˈsɑːkər ænd tɔːkt fɔːr ˈaʊərz/",
+          "pt": "Nós jogamos futebol e conversamos por horas.",
+          "tokens": [
+            "We",
+            "played",
+            "soccer",
+            "and talked",
+            "for hours."
+          ]
+        },
+        {
+          "context": "Som de /ɪd/ com sílaba extra após /t/ ou /d/",
+          "en": "She wanted to leave, so we decided quickly.",
+          "ipa": "/ʃiː ˈwɑːntɪd tə liːv soʊ wiː dɪˈsaɪdɪd ˈkwɪkli/",
+          "pt": "Ela quis sair, então decidimos rapidamente.",
+          "tokens": [
+            "She",
+            "wanted",
+            "to leave,",
+            "so we",
+            "decided",
+            "quickly."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l13-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Dois colegas conversando na segunda-feira de manhã sobre o fim de semana.",
+        "lines": [
+          {
+            "speaker": "Lucas",
+            "en": "Hey Maya, how was your weekend?",
+            "ipa": "/heɪ ˈmaɪə haʊ wʌz jʊr ˈwiːkend/",
+            "pt": "Oi Maya, como foi o seu fim de semana?"
+          },
+          {
+            "speaker": "Maya",
+            "en": "Pretty quiet. I cleaned my apartment and studied all Saturday.",
+            "ipa": "/ˈprɪti ˈkwaɪət aɪ kliːnd maɪ əˈpɑːrtmənt ænd ˈstʌdid ɔːl ˈsætərdeɪ/",
+            "pt": "Bem tranquilo. Eu limpei meu apartamento e estudei o sábado inteiro."
+          },
+          {
+            "speaker": "Lucas",
+            "en": "Nice! I watched a great documentary and cooked dinner for my parents.",
+            "ipa": "/naɪs aɪ wɑːtʃt ə ɡreɪt ˌdɑːkjəˈmentəri ænd kʊkt ˈdɪnər fɔːr maɪ ˈperənts/",
+            "pt": "Legal! Eu assisti a um ótimo documentário e fiz o jantar para os meus pais."
+          },
+          {
+            "speaker": "Maya",
+            "en": "That sounds lovely. I needed a relaxing weekend like that.",
+            "ipa": "/ðæt saʊndz ˈlʌvli aɪ ˈniːdɪd ə rɪˈlæksɪŋ ˈwiːkend laɪk ðæt/",
+            "pt": "Parece ótimo. Eu precisava de um fim de semana relaxante assim."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l13-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Omissão do /t/ e /d/ na Fala Rápida",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em conversas cotidianas nos Estados Unidos e no Reino Unido, nativos frequentemente suavizam ou quase engolem o som final de /t/ ou /d/ quando a palavra seguinte começa com outra consoante, como em \"I worked there\" ou \"we watched Netflix\". Não se preocupe se não ouvir o -ed com clareza total: o contexto temporal da frase (como yesterday ou last week) geralmente deixa o passado evidente."
+        }
+      ]
+    },
+    {
+      "id": "l13-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l13-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "worked",
+        "promptIpa": "/wɜːrkt/",
+        "options": [
+          "assistiu",
+          "começou",
+          "trabalhou",
+          "estudou"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! “worked” (/wɜːrkt/) significa “trabalhou”.",
+        "feedbackWrong": "A resposta correta é “trabalhou”. Revise “worked” (/wɜːrkt/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l13-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l13-q2",
+        "mode": "choice",
+        "question": "Como dizer “assistiu” em inglês?",
+        "options": [
+          "traveled",
+          "studied",
+          "worked",
+          "watched"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “watched” (/wɑːtʃt/) é a forma natural para “assistiu”.",
+        "feedbackWrong": "A forma correta é “watched” (/wɑːtʃt/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l13-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l13-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I worked late at the office yesterday.",
+        "promptIpa": "/aɪ wɜːrkt leɪt æt ði ˈɔːfɪs ˈjestərdeɪ/",
+        "options": [
+          "Eu trabalhei até tarde no escritório ontem.",
+          "assistiu",
+          "Nós jogamos futebol e conversamos por horas.",
+          "começou"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I worked late at the office yesterday.” — “Eu trabalhei até tarde no escritório ontem.”.",
+        "feedbackWrong": "O áudio disse “I worked late at the office yesterday.”, que significa “Eu trabalhei até tarde no escritório ontem.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l13-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l13-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I worked late at the office yesterday.",
+        "promptIpa": "/aɪ wɜːrkt leɪt æt ði ˈɔːfɪs ˈjestərdeɪ/",
+        "promptPt": "Eu trabalhei até tarde no escritório ontem.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I",
+          "worked",
+          "late",
+          "at the office",
+          "yesterday."
+        ],
+        "builderShuffled": [
+          "yesterday.",
+          "late",
+          "worked",
+          "at the office",
+          "I"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I worked late at the office yesterday.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I worked late at the office yesterday.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l13-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "worked",
+          "ipa": "/wɜːrkt/",
+          "pt": "trabalhou"
+        },
+        {
+          "en": "watched",
+          "ipa": "/wɑːtʃt/",
+          "pt": "assistiu"
+        },
+        {
+          "en": "studied",
+          "ipa": "/ˈstʌdid/",
+          "pt": "estudou"
+        },
+        {
+          "en": "traveled",
+          "ipa": "/ˈtrævəld/",
+          "pt": "viajou"
+        },
+        {
+          "en": "started",
+          "ipa": "/ˈstɑːrtɪd/",
+          "pt": "começou"
+        },
+        {
+          "en": "decided",
+          "ipa": "/dɪˈsaɪdɪd/",
+          "pt": "decidiu"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Formar e Pronunciar o Passado Regular",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para colocar um verbo regular no passado em inglês, basta acrescentar -ed ao final (ou apenas -d se ele já termina em -e, como em lived). A forma é idêntica para todas as pessoas (I, you, he, she, we, they). Para brasileiros, o erro mais comum é pronunciar o \"e\" em todos os verbos: na prática, o -ed tem apenas três sons diferentes, determinados pelo som final do verbo antes do -ed."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "worked",
+              "/wɜːrkt/",
+              "trabalhou (som de /t/ após consoantes surdas como k, p, s, sh, ch, f)"
+            ],
+            [
+              "watched",
+              "/wɑːtʃt/",
+              "assistiu (som de /t/ sem criar sílaba extra)"
+            ],
+            [
+              "played",
+              "/pleɪd/",
+              "jogou ou tocou (som de /d/ após vogais e consoantes sonoras como l, n, r, v, g)"
+            ],
+            [
+              "lived",
+              "/lɪvd/",
+              "morou ou viveu (som de /d/ direto após o /v/)"
+            ],
+            [
+              "wanted",
+              "/ˈwɑːntɪd/",
+              "quis (som de /ɪd/, criando sílaba extra após /t/)"
+            ],
+            [
+              "needed",
+              "/ˈniːdɪd/",
+              "precisou (som de /ɪd/, criando sílaba extra após /d/)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Regra de ouro para a fala natural: só adicione a sílaba extra /ɪd/ quando o verbo já terminar com som de /t/ ou /d/ (como want, need, start, decide). Em todos os outros casos, junte o /t/ ou /d/ direto no final da palavra."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "worked (/wɜːrkt/) = trabalhou",
+            "watched (/wɑːtʃt/) = assistiu",
+            "studied (/ˈstʌdid/) = estudou",
+            "traveled (/ˈtrævəld/) = viajou",
+            "started (/ˈstɑːrtɪd/) = começou",
+            "decided (/dɪˈsaɪdɪd/) = decidiu",
+            "yesterday (/ˈjestərdeɪ/) = ontem"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Omissão do /t/ e /d/ na Fala Rápida",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em conversas cotidianas nos Estados Unidos e no Reino Unido, nativos frequentemente suavizam ou quase engolem o som final de /t/ ou /d/ quando a palavra seguinte começa com outra consoante, como em \"I worked there\" ou \"we watched Netflix\". Não se preocupe se não ouvir o -ed com clareza total: o contexto temporal da frase (como yesterday ou last week) geralmente deixa o passado evidente."
+        }
+      ]
+    }
+  ]
+}

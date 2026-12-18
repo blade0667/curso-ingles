@@ -1,0 +1,511 @@
+{
+  "id": 30,
+  "slug": "aula-30",
+  "moduleId": 5,
+  "moduleTitle": "Present Perfect, Conexão Passado–Presente e Modais",
+  "cefr": "B1",
+  "title": "Gerúndio (-ing) vs. Infinitivo (to): Padrões que Mudam o Sentido",
+  "summary": "Nesta aula, você vai aprender quais verbos pedem o verbo seguinte com -ing e quais pedem to + verbo, além de dominar os verbos especiais cujo significado muda completamente conforme a escolha.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "avoid",
+      "ipa": "/əˈvɔɪd/",
+      "pt": "evitar"
+    },
+    {
+      "en": "afford",
+      "ipa": "/əˈfɔːrd/",
+      "pt": "ter condições financeiras de pagar"
+    },
+    {
+      "en": "give up",
+      "ipa": "/ɡɪv ʌp/",
+      "pt": "desistir, abandonar um hábito"
+    },
+    {
+      "en": "look forward to",
+      "ipa": "/lʊk ˈfɔːrwərd tuː/",
+      "pt": "estar ansioso por, aguardar com expectativa"
+    },
+    {
+      "en": "regret",
+      "ipa": "/rɪˈɡrɛt/",
+      "pt": "arrepender-se"
+    },
+    {
+      "en": "manage to",
+      "ipa": "/ˈmænɪdʒ tuː/",
+      "pt": "conseguir (com algum esforço)"
+    },
+    {
+      "en": "mind",
+      "ipa": "/maɪnd/",
+      "pt": "importar-se"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l30-abertura",
+      "kind": "abertura",
+      "title": "Aula 30: Gerúndio (-ing) vs. Infinitivo (to): Padrões que Mudam o Sentido",
+      "lead": "Nesta aula, você vai aprender quais verbos pedem o verbo seguinte com -ing e quais pedem to + verbo, além de dominar os verbos especiais cujo significado muda completamente conforme a escolha.",
+      "previewItems": [
+        {
+          "en": "avoid",
+          "ipa": "/əˈvɔɪd/",
+          "pt": "evitar"
+        },
+        {
+          "en": "afford",
+          "ipa": "/əˈfɔːrd/",
+          "pt": "ter condições financeiras de pagar"
+        },
+        {
+          "en": "give up",
+          "ipa": "/ɡɪv ʌp/",
+          "pt": "desistir, abandonar um hábito"
+        },
+        {
+          "en": "look forward to",
+          "ipa": "/lʊk ˈfɔːrwərd tuː/",
+          "pt": "estar ansioso por, aguardar com expectativa"
+        },
+        {
+          "en": "regret",
+          "ipa": "/rɪˈɡrɛt/",
+          "pt": "arrepender-se"
+        },
+        {
+          "en": "manage to",
+          "ipa": "/ˈmænɪdʒ tuː/",
+          "pt": "conseguir (com algum esforço)"
+        }
+      ]
+    },
+    {
+      "id": "l30-sec-1",
+      "kind": "tabela",
+      "title": "Verbo + -ing, Verbo + to e Mudanças de Sentido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, quando dois verbos aparecem juntos, o primeiro dita a forma do segundo. Verbos como enjoy, avoid, mind e finish exigem -ing (gerúndio). Já verbos como decide, plan, hope e promise exigem to + verbo (infinitivo). Porém, alguns verbos muito usados — especialmente stop, remember, forget e try — aceitam as duas formas, mas com sentidos bem diferentes."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I enjoy cooking at home.",
+              "/aɪ ɪnˈdʒɔɪ ˈkʊkɪŋ æt hoʊm/",
+              "Eu gosto de cozinhar em casa. (enjoy sempre pede -ing)"
+            ],
+            [
+              "She decided to move abroad.",
+              "/ʃiː dɪˈsaɪdɪd tuː muːv əˈbrɔːd/",
+              "Ela decidiu se mudar para o exterior. (decide sempre pede to)"
+            ],
+            [
+              "He stopped smoking.",
+              "/hiː stɑːpt ˈsmoʊkɪŋ/",
+              "Ele parou de fumar. (interrompeu o hábito)"
+            ],
+            [
+              "He stopped to smoke.",
+              "/hiː stɑːpt tuː smoʊk/",
+              "Ele parou para fumar. (parou outra ação com esse objetivo)"
+            ],
+            [
+              "Remember to lock the door.",
+              "/rɪˈmɛmbər tuː lɑːk ðə dɔːr/",
+              "Lembre-se de trancar a porta. (tarefa futura a cumprir)"
+            ],
+            [
+              "I remember locking the door.",
+              "/aɪ rɪˈmɛmbər ˈlɑːkɪŋ ðə dɔːr/",
+              "Eu me lembro de ter trancado a porta. (memória de algo já feito)"
+            ],
+            [
+              "Try restarting the router.",
+              "/traɪ ˌriːˈstɑːrtɪŋ ðə ˈraʊtər/",
+              "Experimente reiniciar o roteador. (testar uma solução)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: sempre que um verbo vier logo depois de uma preposição (about, of, in, for, without, before, after), ele obrigatoriamente ganha -ing em inglês (Thanks for helping me, I'm thinking about buying a car, nunca for to help)."
+        }
+      ]
+    },
+    {
+      "id": "l30-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "avoid",
+          "ipa": "/əˈvɔɪd/",
+          "pt": "evitar"
+        },
+        {
+          "en": "afford",
+          "ipa": "/əˈfɔːrd/",
+          "pt": "ter condições financeiras de pagar"
+        },
+        {
+          "en": "give up",
+          "ipa": "/ɡɪv ʌp/",
+          "pt": "desistir, abandonar um hábito"
+        },
+        {
+          "en": "look forward to",
+          "ipa": "/lʊk ˈfɔːrwərd tuː/",
+          "pt": "estar ansioso por, aguardar com expectativa"
+        },
+        {
+          "en": "regret",
+          "ipa": "/rɪˈɡrɛt/",
+          "pt": "arrepender-se"
+        },
+        {
+          "en": "manage to",
+          "ipa": "/ˈmænɪdʒ tuː/",
+          "pt": "conseguir (com algum esforço)"
+        },
+        {
+          "en": "mind",
+          "ipa": "/maɪnd/",
+          "pt": "importar-se"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "avoid (/əˈvɔɪd/) = evitar",
+            "afford (/əˈfɔːrd/) = ter condições financeiras de pagar",
+            "give up (/ɡɪv ʌp/) = desistir, abandonar um hábito",
+            "look forward to (/lʊk ˈfɔːrwərd tuː/) = estar ansioso por, aguardar com expectativa",
+            "regret (/rɪˈɡrɛt/) = arrepender-se",
+            "manage to (/ˈmænɪdʒ tuː/) = conseguir (com algum esforço)",
+            "mind (/maɪnd/) = importar-se"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l30-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Interrompendo um hábito",
+          "en": "She stopped drinking soda two months ago.",
+          "ipa": "/ʃiː stɑːpt ˈdrɪŋkɪŋ ˈsoʊdə tuː mʌnθs əˈɡoʊ/",
+          "pt": "Ela parou de tomar refrigerante há dois meses.",
+          "tokens": [
+            "She",
+            "stopped",
+            "drinking soda",
+            "two months",
+            "ago."
+          ]
+        },
+        {
+          "context": "Lembrando de uma tarefa futura",
+          "en": "Please remember to send the invoice before noon.",
+          "ipa": "/pliːz rɪˈmɛmbər tuː sɛnd ði ˈɪnvɔɪs bɪˈfɔːr nuːn/",
+          "pt": "Por favor, lembre-se de enviar a fatura antes do meio-dia.",
+          "tokens": [
+            "Please",
+            "remember to",
+            "send",
+            "the invoice",
+            "before noon."
+          ]
+        },
+        {
+          "context": "Testando uma solução prática",
+          "en": "If the app freezes, try clearing the cache.",
+          "ipa": "/ɪf ði æp ˈfriːzɪz traɪ ˈklɪərɪŋ ðə kæʃ/",
+          "pt": "Se o aplicativo travar, experimente limpar o cache.",
+          "tokens": [
+            "If the app",
+            "freezes,",
+            "try",
+            "clearing",
+            "the cache."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l30-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Dois amigos voltando de uma viagem de carro",
+        "lines": [
+          {
+            "speaker": "Sofia",
+            "en": "Did you remember to lock the back door before we left?",
+            "ipa": "/dɪd juː rɪˈmɛmbər tuː lɑːk ðə bæk dɔːr bɪˈfɔːr wiː lɛft/",
+            "pt": "Você lembrou de trancar a porta dos fundos antes de sairmos?"
+          },
+          {
+            "speaker": "Alex",
+            "en": "Relax, I clearly remember locking it right after breakfast.",
+            "ipa": "/rɪˈlæks aɪ ˈklɪərli rɪˈmɛmbər ˈlɑːkɪŋ ɪt raɪt ˈæftər ˈbrɛkfəst/",
+            "pt": "Relaxa, eu me lembro claramente de tê-la trancado logo depois do café."
+          },
+          {
+            "speaker": "Sofia",
+            "en": "Good! By the way, do you mind stopping to get some water?",
+            "ipa": "/ɡʊd baɪ ðə weɪ duː juː maɪnd ˈstɑːpɪŋ tuː ɡɛt sʌm ˈwɔːtər/",
+            "pt": "Ótimo! A propósito, você se importa de parar para comprar água?"
+          },
+          {
+            "speaker": "Alex",
+            "en": "Not at all. I'm looking forward to stretching my legs anyway.",
+            "ipa": "/nɑːt æt ɔːl aɪm ˈlʊkɪŋ ˈfɔːrwərd tuː ˈstrɛtʃɪŋ maɪ lɛɡz ˈɛniweɪ/",
+            "pt": "De jeito nenhum. Estou ansioso para esticar as pernas mesmo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l30-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Armadilha do \"Look forward to\" em E-mails",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Uma das expressões mais elegantes para encerrar e-mails profissionais em inglês é \"I look forward to hearing from you\" (Aguardo seu retorno). Como o to aqui é uma preposição e não parte do infinitivo, o verbo seguinte sempre leva -ing (hearing, meeting, working). Acertar esse detalhe passa imediatamente uma impressão de domínio profissional do idioma."
+        }
+      ]
+    },
+    {
+      "id": "l30-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l30-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "avoid",
+        "promptIpa": "/əˈvɔɪd/",
+        "options": [
+          "desistir, abandonar um hábito",
+          "ter condições financeiras de pagar",
+          "estar ansioso por, aguardar com expectativa",
+          "evitar"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “avoid” (/əˈvɔɪd/) significa “evitar”.",
+        "feedbackWrong": "A resposta correta é “evitar”. Revise “avoid” (/əˈvɔɪd/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l30-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l30-q2",
+        "mode": "choice",
+        "question": "Como dizer “ter condições financeiras de pagar” em inglês?",
+        "options": [
+          "afford",
+          "give up",
+          "avoid",
+          "mind"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “afford” (/əˈfɔːrd/) é a forma natural para “ter condições financeiras de pagar”.",
+        "feedbackWrong": "A forma correta é “afford” (/əˈfɔːrd/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l30-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l30-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "She stopped drinking soda two months ago.",
+        "promptIpa": "/ʃiː stɑːpt ˈdrɪŋkɪŋ ˈsoʊdə tuː mʌnθs əˈɡoʊ/",
+        "options": [
+          "evitar",
+          "Ela parou de tomar refrigerante há dois meses.",
+          "importar-se",
+          "ter condições financeiras de pagar"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “She stopped drinking soda two months ago.” — “Ela parou de tomar refrigerante há dois meses.”.",
+        "feedbackWrong": "O áudio disse “She stopped drinking soda two months ago.”, que significa “Ela parou de tomar refrigerante há dois meses.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l30-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l30-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "She stopped drinking soda two months ago.",
+        "promptIpa": "/ʃiː stɑːpt ˈdrɪŋkɪŋ ˈsoʊdə tuː mʌnθs əˈɡoʊ/",
+        "promptPt": "Ela parou de tomar refrigerante há dois meses.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "She",
+          "stopped",
+          "drinking soda",
+          "two months",
+          "ago."
+        ],
+        "builderShuffled": [
+          "stopped",
+          "two months",
+          "ago.",
+          "She",
+          "drinking soda"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “She stopped drinking soda two months ago.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “She stopped drinking soda two months ago.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l30-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "avoid",
+          "ipa": "/əˈvɔɪd/",
+          "pt": "evitar"
+        },
+        {
+          "en": "afford",
+          "ipa": "/əˈfɔːrd/",
+          "pt": "ter condições financeiras de pagar"
+        },
+        {
+          "en": "give up",
+          "ipa": "/ɡɪv ʌp/",
+          "pt": "desistir, abandonar um hábito"
+        },
+        {
+          "en": "look forward to",
+          "ipa": "/lʊk ˈfɔːrwərd tuː/",
+          "pt": "estar ansioso por, aguardar com expectativa"
+        },
+        {
+          "en": "regret",
+          "ipa": "/rɪˈɡrɛt/",
+          "pt": "arrepender-se"
+        },
+        {
+          "en": "manage to",
+          "ipa": "/ˈmænɪdʒ tuː/",
+          "pt": "conseguir (com algum esforço)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Verbo + -ing, Verbo + to e Mudanças de Sentido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, quando dois verbos aparecem juntos, o primeiro dita a forma do segundo. Verbos como enjoy, avoid, mind e finish exigem -ing (gerúndio). Já verbos como decide, plan, hope e promise exigem to + verbo (infinitivo). Porém, alguns verbos muito usados — especialmente stop, remember, forget e try — aceitam as duas formas, mas com sentidos bem diferentes."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I enjoy cooking at home.",
+              "/aɪ ɪnˈdʒɔɪ ˈkʊkɪŋ æt hoʊm/",
+              "Eu gosto de cozinhar em casa. (enjoy sempre pede -ing)"
+            ],
+            [
+              "She decided to move abroad.",
+              "/ʃiː dɪˈsaɪdɪd tuː muːv əˈbrɔːd/",
+              "Ela decidiu se mudar para o exterior. (decide sempre pede to)"
+            ],
+            [
+              "He stopped smoking.",
+              "/hiː stɑːpt ˈsmoʊkɪŋ/",
+              "Ele parou de fumar. (interrompeu o hábito)"
+            ],
+            [
+              "He stopped to smoke.",
+              "/hiː stɑːpt tuː smoʊk/",
+              "Ele parou para fumar. (parou outra ação com esse objetivo)"
+            ],
+            [
+              "Remember to lock the door.",
+              "/rɪˈmɛmbər tuː lɑːk ðə dɔːr/",
+              "Lembre-se de trancar a porta. (tarefa futura a cumprir)"
+            ],
+            [
+              "I remember locking the door.",
+              "/aɪ rɪˈmɛmbər ˈlɑːkɪŋ ðə dɔːr/",
+              "Eu me lembro de ter trancado a porta. (memória de algo já feito)"
+            ],
+            [
+              "Try restarting the router.",
+              "/traɪ ˌriːˈstɑːrtɪŋ ðə ˈraʊtər/",
+              "Experimente reiniciar o roteador. (testar uma solução)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: sempre que um verbo vier logo depois de uma preposição (about, of, in, for, without, before, after), ele obrigatoriamente ganha -ing em inglês (Thanks for helping me, I'm thinking about buying a car, nunca for to help)."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "avoid (/əˈvɔɪd/) = evitar",
+            "afford (/əˈfɔːrd/) = ter condições financeiras de pagar",
+            "give up (/ɡɪv ʌp/) = desistir, abandonar um hábito",
+            "look forward to (/lʊk ˈfɔːrwərd tuː/) = estar ansioso por, aguardar com expectativa",
+            "regret (/rɪˈɡrɛt/) = arrepender-se",
+            "manage to (/ˈmænɪdʒ tuː/) = conseguir (com algum esforço)",
+            "mind (/maɪnd/) = importar-se"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Armadilha do \"Look forward to\" em E-mails",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Uma das expressões mais elegantes para encerrar e-mails profissionais em inglês é \"I look forward to hearing from you\" (Aguardo seu retorno). Como o to aqui é uma preposição e não parte do infinitivo, o verbo seguinte sempre leva -ing (hearing, meeting, working). Acertar esse detalhe passa imediatamente uma impressão de domínio profissional do idioma."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "id": 10,
+  "slug": "aula-10",
+  "moduleId": 2,
+  "moduleTitle": "Rotina, Presente Simples e Vida Cotidiana",
+  "cefr": "A1",
+  "title": "Present Continuous: O Que Está Acontecendo Agora",
+  "summary": "Quando você quer descrever uma ação que está em andamento neste exato momento — ou um projeto temporário desta semana — você usa o Present Continuous. Ele equivale ao nosso gerúndio (\"estou trabalhando\", \"ela está estudando\").",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "right now",
+      "ipa": "/raɪt naʊ/",
+      "pt": "agora mesmo"
+    },
+    {
+      "en": "at the moment",
+      "ipa": "/æt ðə ˈmoʊmənt/",
+      "pt": "no momento"
+    },
+    {
+      "en": "wait",
+      "ipa": "/weɪt/",
+      "pt": "esperar"
+    },
+    {
+      "en": "listen",
+      "ipa": "/ˈlɪsən/",
+      "pt": "ouvir / escutar"
+    },
+    {
+      "en": "wear",
+      "ipa": "/wer/",
+      "pt": "vestir / estar usando (roupa)"
+    },
+    {
+      "en": "rain",
+      "ipa": "/reɪn/",
+      "pt": "chover"
+    },
+    {
+      "en": "focus",
+      "ipa": "/ˈfoʊkəs/",
+      "pt": "focar / concentrar-se"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l10-abertura",
+      "kind": "abertura",
+      "title": "Aula 10: Present Continuous: O Que Está Acontecendo Agora",
+      "lead": "Quando você quer descrever uma ação que está em andamento neste exato momento — ou um projeto temporário desta semana — você usa o Present Continuous. Ele equivale ao nosso gerúndio (\"estou trabalhando\", \"ela está estudando\").",
+      "previewItems": [
+        {
+          "en": "right now",
+          "ipa": "/raɪt naʊ/",
+          "pt": "agora mesmo"
+        },
+        {
+          "en": "at the moment",
+          "ipa": "/æt ðə ˈmoʊmənt/",
+          "pt": "no momento"
+        },
+        {
+          "en": "wait",
+          "ipa": "/weɪt/",
+          "pt": "esperar"
+        },
+        {
+          "en": "listen",
+          "ipa": "/ˈlɪsən/",
+          "pt": "ouvir / escutar"
+        },
+        {
+          "en": "wear",
+          "ipa": "/wer/",
+          "pt": "vestir / estar usando (roupa)"
+        },
+        {
+          "en": "rain",
+          "ipa": "/reɪn/",
+          "pt": "chover"
+        }
+      ]
+    },
+    {
+      "id": "l10-sec-1",
+      "kind": "tabela",
+      "title": "Estrutura To Be + Verbo com -ing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para montar o Present Continuous, você precisa sempre de duas peças juntas: o verbo \"to be\" conjugado (am, is, are) seguido do verbo principal com a terminação -ing. Esquecer o \"to be\" é o erro mais frequente de iniciantes, então mantenha as duas peças sempre coladas."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I'm working right now",
+              "/aɪm ˈwɜːrkɪŋ raɪt naʊ/",
+              "Estou trabalhando agora mesmo — ação acontecendo neste instante"
+            ],
+            [
+              "She's reading a book",
+              "/ʃiːz ˈriːdɪŋ ə bʊk/",
+              "Ela está lendo um livro — verbo regular + ing"
+            ],
+            [
+              "They're making dinner",
+              "/ðer ˈmeɪkɪŋ ˈdɪnər/",
+              "Eles estão fazendo o jantar — verbos terminados em -e perdem o e"
+            ],
+            [
+              "He's sitting by the window",
+              "/hiːz ˈsɪtɪŋ baɪ ðə ˈwɪndoʊ/",
+              "Ele está sentado perto da janela — dobra a última consoante em sílaba curta"
+            ],
+            [
+              "Are you listening to me?",
+              "/ɑːr juː ˈlɪsənɪŋ tə miː/",
+              "Você está me ouvindo? — inverte o verbo to be na pergunta"
+            ],
+            [
+              "I'm not watching TV",
+              "/aɪm nɑːt ˈwɑːtʃɪŋ ˌtiːˈviː/",
+              "Eu não estou assistindo TV — negativa com not após o to be"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuidado com verbos de estado ou sentimento — como know (saber), want (querer), like (gostar) e need (precisar). Em inglês, esses verbos quase nunca vão para o -ing: dizemos \"I need help now\", e não \"I'm needing help\"."
+        }
+      ]
+    },
+    {
+      "id": "l10-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "right now",
+          "ipa": "/raɪt naʊ/",
+          "pt": "agora mesmo"
+        },
+        {
+          "en": "at the moment",
+          "ipa": "/æt ðə ˈmoʊmənt/",
+          "pt": "no momento"
+        },
+        {
+          "en": "wait",
+          "ipa": "/weɪt/",
+          "pt": "esperar"
+        },
+        {
+          "en": "listen",
+          "ipa": "/ˈlɪsən/",
+          "pt": "ouvir / escutar"
+        },
+        {
+          "en": "wear",
+          "ipa": "/wer/",
+          "pt": "vestir / estar usando (roupa)"
+        },
+        {
+          "en": "rain",
+          "ipa": "/reɪn/",
+          "pt": "chover"
+        },
+        {
+          "en": "focus",
+          "ipa": "/ˈfoʊkəs/",
+          "pt": "focar / concentrar-se"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "right now (/raɪt naʊ/) = agora mesmo",
+            "at the moment (/æt ðə ˈmoʊmənt/) = no momento",
+            "wait (/weɪt/) = esperar",
+            "listen (/ˈlɪsən/) = ouvir / escutar",
+            "wear (/wer/) = vestir / estar usando (roupa)",
+            "rain (/reɪn/) = chover",
+            "focus (/ˈfoʊkəs/) = focar / concentrar-se"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Respondendo a uma mensagem no trabalho",
+          "en": "I'm working on the presentation right now.",
+          "ipa": "/aɪm ˈwɜːrkɪŋ ɑːn ðə ˌprezənˈteɪʃən raɪt naʊ/",
+          "pt": "Estou trabalhando na apresentação agora mesmo.",
+          "tokens": [
+            "I'm working",
+            "on",
+            "the presentation",
+            "right",
+            "now."
+          ]
+        },
+        {
+          "context": "Olhando pela janela",
+          "en": "Take a jacket because it's raining outside.",
+          "ipa": "/teɪk ə ˈdʒækɪt bɪˈkɔːz ɪts ˈreɪnɪŋ ˌaʊtˈsaɪd/",
+          "pt": "Pegue uma jaqueta porque está chovendo lá fora.",
+          "tokens": [
+            "Take a jacket",
+            "because",
+            "it's",
+            "raining",
+            "outside."
+          ]
+        },
+        {
+          "context": "Em uma ligação por vídeo",
+          "en": "Are you waiting for the bus at the moment?",
+          "ipa": "/ɑːr juː ˈweɪtɪŋ fɔːr ðə bʌs æt ðə ˈmoʊmənt/",
+          "pt": "Você está esperando o ônibus no momento?",
+          "tokens": [
+            "Are you",
+            "waiting for",
+            "the bus",
+            "at the",
+            "moment?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l10-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Ligação rápida no meio da tarde",
+        "lines": [
+          {
+            "speaker": "Mateus",
+            "en": "Hey Clara, are you busy right now?",
+            "ipa": "/heɪ ˈklɑːrə ɑːr juː ˈbɪzi raɪt naʊ/",
+            "pt": "Oi Clara, você está ocupada agora?"
+          },
+          {
+            "speaker": "Clara",
+            "en": "A little bit! I'm preparing slides for tomorrow's meeting.",
+            "ipa": "/ə ˈlɪtl bɪt aɪm prɪˈperɪŋ slaɪdz fɔːr təˈmɑːroʊz ˈmiːtɪŋ/",
+            "pt": "Um pouco! Estou preparando slides para a reunião de amanhã."
+          },
+          {
+            "speaker": "Mateus",
+            "en": "No problem. I'm walking to the coffee shop. Want anything?",
+            "ipa": "/noʊ ˈprɑːbləm aɪm ˈwɔːkɪŋ tə ðə ˈkɔːfi ʃɑːp wɑːnt ˈeniθɪŋ/",
+            "pt": "Sem problema. Estou indo a pé até a cafeteria. Quer alguma coisa?"
+          },
+          {
+            "speaker": "Clara",
+            "en": "Yes, please! An iced coffee would help me focus.",
+            "ipa": "/jes pliːz ən aɪst ˈkɔːfi wʊd help miː ˈfoʊkəs/",
+            "pt": "Sim, por favor! Um café gelado me ajudaria a focar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l10-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Present Continuous Também Serve para Planos Futuros",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No inglês falado do dia a dia, o Present Continuous é super usado para compromissos já marcados no futuro próximo, mesmo sem falar de \"agora\". Frases como \"I'm meeting Sarah tomorrow\" (Vou encontrar a Sarah amanhã) ou \"We're flying to Lisbon next week\" (Vamos voar para Lisboa na semana que vem) são completamente naturais e muito comuns."
+        }
+      ]
+    },
+    {
+      "id": "l10-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l10-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "right now",
+        "promptIpa": "/raɪt naʊ/",
+        "options": [
+          "no momento",
+          "agora mesmo",
+          "chover",
+          "focar / concentrar-se"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “right now” (/raɪt naʊ/) significa “agora mesmo”.",
+        "feedbackWrong": "A resposta correta é “agora mesmo”. Revise “right now” (/raɪt naʊ/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l10-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l10-q2",
+        "mode": "choice",
+        "question": "Como dizer “no momento” em inglês?",
+        "options": [
+          "at the moment",
+          "wear",
+          "focus",
+          "wait"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “at the moment” (/æt ðə ˈmoʊmənt/) é a forma natural para “no momento”.",
+        "feedbackWrong": "A forma correta é “at the moment” (/æt ðə ˈmoʊmənt/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l10-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l10-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I'm working on the presentation right now.",
+        "promptIpa": "/aɪm ˈwɜːrkɪŋ ɑːn ðə ˌprezənˈteɪʃən raɪt naʊ/",
+        "options": [
+          "Você está esperando o ônibus no momento?",
+          "Pegue uma jaqueta porque está chovendo lá fora.",
+          "vestir / estar usando (roupa)",
+          "Estou trabalhando na apresentação agora mesmo."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I'm working on the presentation right now.” — “Estou trabalhando na apresentação agora mesmo.”.",
+        "feedbackWrong": "O áudio disse “I'm working on the presentation right now.”, que significa “Estou trabalhando na apresentação agora mesmo.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l10-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l10-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I'm working on the presentation right now.",
+        "promptIpa": "/aɪm ˈwɜːrkɪŋ ɑːn ðə ˌprezənˈteɪʃən raɪt naʊ/",
+        "promptPt": "Estou trabalhando na apresentação agora mesmo.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I'm working",
+          "on",
+          "the presentation",
+          "right",
+          "now."
+        ],
+        "builderShuffled": [
+          "on",
+          "I'm working",
+          "right",
+          "the presentation",
+          "now."
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I'm working on the presentation right now.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I'm working on the presentation right now.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l10-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "right now",
+          "ipa": "/raɪt naʊ/",
+          "pt": "agora mesmo"
+        },
+        {
+          "en": "at the moment",
+          "ipa": "/æt ðə ˈmoʊmənt/",
+          "pt": "no momento"
+        },
+        {
+          "en": "wait",
+          "ipa": "/weɪt/",
+          "pt": "esperar"
+        },
+        {
+          "en": "listen",
+          "ipa": "/ˈlɪsən/",
+          "pt": "ouvir / escutar"
+        },
+        {
+          "en": "wear",
+          "ipa": "/wer/",
+          "pt": "vestir / estar usando (roupa)"
+        },
+        {
+          "en": "rain",
+          "ipa": "/reɪn/",
+          "pt": "chover"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Estrutura To Be + Verbo com -ing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para montar o Present Continuous, você precisa sempre de duas peças juntas: o verbo \"to be\" conjugado (am, is, are) seguido do verbo principal com a terminação -ing. Esquecer o \"to be\" é o erro mais frequente de iniciantes, então mantenha as duas peças sempre coladas."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I'm working right now",
+              "/aɪm ˈwɜːrkɪŋ raɪt naʊ/",
+              "Estou trabalhando agora mesmo — ação acontecendo neste instante"
+            ],
+            [
+              "She's reading a book",
+              "/ʃiːz ˈriːdɪŋ ə bʊk/",
+              "Ela está lendo um livro — verbo regular + ing"
+            ],
+            [
+              "They're making dinner",
+              "/ðer ˈmeɪkɪŋ ˈdɪnər/",
+              "Eles estão fazendo o jantar — verbos terminados em -e perdem o e"
+            ],
+            [
+              "He's sitting by the window",
+              "/hiːz ˈsɪtɪŋ baɪ ðə ˈwɪndoʊ/",
+              "Ele está sentado perto da janela — dobra a última consoante em sílaba curta"
+            ],
+            [
+              "Are you listening to me?",
+              "/ɑːr juː ˈlɪsənɪŋ tə miː/",
+              "Você está me ouvindo? — inverte o verbo to be na pergunta"
+            ],
+            [
+              "I'm not watching TV",
+              "/aɪm nɑːt ˈwɑːtʃɪŋ ˌtiːˈviː/",
+              "Eu não estou assistindo TV — negativa com not após o to be"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuidado com verbos de estado ou sentimento — como know (saber), want (querer), like (gostar) e need (precisar). Em inglês, esses verbos quase nunca vão para o -ing: dizemos \"I need help now\", e não \"I'm needing help\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "right now (/raɪt naʊ/) = agora mesmo",
+            "at the moment (/æt ðə ˈmoʊmənt/) = no momento",
+            "wait (/weɪt/) = esperar",
+            "listen (/ˈlɪsən/) = ouvir / escutar",
+            "wear (/wer/) = vestir / estar usando (roupa)",
+            "rain (/reɪn/) = chover",
+            "focus (/ˈfoʊkəs/) = focar / concentrar-se"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Present Continuous Também Serve para Planos Futuros",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No inglês falado do dia a dia, o Present Continuous é super usado para compromissos já marcados no futuro próximo, mesmo sem falar de \"agora\". Frases como \"I'm meeting Sarah tomorrow\" (Vou encontrar a Sarah amanhã) ou \"We're flying to Lisbon next week\" (Vamos voar para Lisboa na semana que vem) são completamente naturais e muito comuns."
+        }
+      ]
+    }
+  ]
+}

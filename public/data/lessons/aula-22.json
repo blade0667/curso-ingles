@@ -1,0 +1,501 @@
+{
+  "id": 22,
+  "slug": "aula-22",
+  "moduleId": 4,
+  "moduleTitle": "Futuro, Planos, Viagens e Pedidos",
+  "cefr": "A2",
+  "title": "Obrigações e Conselhos: Must, Have To e Should",
+  "summary": "Saber diferenciar uma regra obrigatória, uma proibição rígida, algo que não é necessário e um simples conselho faz toda a diferença na comunicação profissional e cotidiana em inglês. Nesta aula, você vai dominar must, have to e should.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "have to",
+      "ipa": "/ˈhæf tə/",
+      "pt": "ter que"
+    },
+    {
+      "en": "don't have to",
+      "ipa": "/doʊnt ˈhæf tə/",
+      "pt": "não precisar"
+    },
+    {
+      "en": "must",
+      "ipa": "/mʌst/",
+      "pt": "dever (obrigação forte)"
+    },
+    {
+      "en": "mustn't",
+      "ipa": "/ˈmʌsənt/",
+      "pt": "não poder (proibição)"
+    },
+    {
+      "en": "should",
+      "ipa": "/ʃʊd/",
+      "pt": "deveria (conselho)"
+    },
+    {
+      "en": "shouldn't",
+      "ipa": "/ˈʃʊdənt/",
+      "pt": "não deveria"
+    },
+    {
+      "en": "rule",
+      "ipa": "/ruːl/",
+      "pt": "regra, norma"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l22-abertura",
+      "kind": "abertura",
+      "title": "Aula 22: Obrigações e Conselhos: Must, Have To e Should",
+      "lead": "Saber diferenciar uma regra obrigatória, uma proibição rígida, algo que não é necessário e um simples conselho faz toda a diferença na comunicação profissional e cotidiana em inglês. Nesta aula, você vai dominar must, have to e should.",
+      "previewItems": [
+        {
+          "en": "have to",
+          "ipa": "/ˈhæf tə/",
+          "pt": "ter que"
+        },
+        {
+          "en": "don't have to",
+          "ipa": "/doʊnt ˈhæf tə/",
+          "pt": "não precisar"
+        },
+        {
+          "en": "must",
+          "ipa": "/mʌst/",
+          "pt": "dever (obrigação forte)"
+        },
+        {
+          "en": "mustn't",
+          "ipa": "/ˈmʌsənt/",
+          "pt": "não poder (proibição)"
+        },
+        {
+          "en": "should",
+          "ipa": "/ʃʊd/",
+          "pt": "deveria (conselho)"
+        },
+        {
+          "en": "shouldn't",
+          "ipa": "/ˈʃʊdənt/",
+          "pt": "não deveria"
+        }
+      ]
+    },
+    {
+      "id": "l22-sec-1",
+      "kind": "tabela",
+      "title": "Obrigação, Ausência de Obrigação e Conselho",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Must e have to expressam obrigação (\"ter que / dever\"), mas have to é muito mais comum na fala do dia a dia, especialmente para regras externas e para o passado (had to). O ponto mais crítico está nas negativas: mustn't significa proibição (\"não pode de jeito nenhum\"), enquanto don't have to significa apenas que algo não é necessário (\"não precisa\"). Já should e shouldn't servem para conselhos e recomendações."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I have to leave early",
+              "/aɪ hæf tə liːv ˈɜːrli/",
+              "Eu tenho que sair cedo (obrigação cotidiana prática)"
+            ],
+            [
+              "You must wear a badge",
+              "/juː mʌst wer ə bædʒ/",
+              "Você deve usar crachá (regra formal ou obrigação forte)"
+            ],
+            [
+              "You mustn't park here",
+              "/juː ˈmʌsənt pɑːrk hɪr/",
+              "Você não pode estacionar aqui (proibição)"
+            ],
+            [
+              "You don't have to pay",
+              "/juː doʊnt hæf tə peɪ/",
+              "Você não precisa pagar (opcional, sem obrigação)"
+            ],
+            [
+              "You should rest",
+              "/juː ʃʊd rest/",
+              "Você deveria descansar (conselho ou recomendação)"
+            ],
+            [
+              "You shouldn't skip lunch",
+              "/juː ˈʃʊdənt skɪp lʌntʃ/",
+              "Você não deveria pular o almoço (conselho negativo)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção à pronúncia de have to: na fala natural, o som de /v/ vira /f/, soando como /ˈhæftə/ (\"hafta\"). E em should, a letra \"l\" é completamente muda (/ʃʊd/, rimando com good)."
+        }
+      ]
+    },
+    {
+      "id": "l22-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "have to",
+          "ipa": "/ˈhæf tə/",
+          "pt": "ter que"
+        },
+        {
+          "en": "don't have to",
+          "ipa": "/doʊnt ˈhæf tə/",
+          "pt": "não precisar"
+        },
+        {
+          "en": "must",
+          "ipa": "/mʌst/",
+          "pt": "dever (obrigação forte)"
+        },
+        {
+          "en": "mustn't",
+          "ipa": "/ˈmʌsənt/",
+          "pt": "não poder (proibição)"
+        },
+        {
+          "en": "should",
+          "ipa": "/ʃʊd/",
+          "pt": "deveria (conselho)"
+        },
+        {
+          "en": "shouldn't",
+          "ipa": "/ˈʃʊdənt/",
+          "pt": "não deveria"
+        },
+        {
+          "en": "rule",
+          "ipa": "/ruːl/",
+          "pt": "regra, norma"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "have to (/ˈhæf tə/) = ter que",
+            "don't have to (/doʊnt ˈhæf tə/) = não precisar",
+            "must (/mʌst/) = dever (obrigação forte)",
+            "mustn't (/ˈmʌsənt/) = não poder (proibição)",
+            "should (/ʃʊd/) = deveria (conselho)",
+            "shouldn't (/ˈʃʊdənt/) = não deveria",
+            "rule (/ruːl/) = regra, norma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l22-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Obrigação prática do dia a dia com have to",
+          "en": "I have to finish this report before five.",
+          "ipa": "/aɪ hæf tə ˈfɪnɪʃ ðɪs rɪˈpɔːrt bɪˈfɔːr faɪv/",
+          "pt": "Eu tenho que terminar este relatório antes das cinco.",
+          "tokens": [
+            "I",
+            "have to",
+            "finish",
+            "this report",
+            "before five."
+          ]
+        },
+        {
+          "context": "Ausência de obrigação com don't have to",
+          "en": "You don't have to wear a suit on Fridays.",
+          "ipa": "/juː doʊnt hæf tə wer ə suːt ɑːn ˈfraɪdeɪz/",
+          "pt": "Você não precisa usar terno às sextas-feiras.",
+          "tokens": [
+            "You",
+            "don't have to",
+            "wear",
+            "a suit",
+            "on Fridays."
+          ]
+        },
+        {
+          "context": "Conselho amigável usando should",
+          "en": "You should back up your photos every month.",
+          "ipa": "/juː ʃʊd bæk ʌp jʊr ˈfoʊtoʊz ˈevri mʌnθ/",
+          "pt": "Você deveria fazer backup das suas fotos todo mês.",
+          "tokens": [
+            "You",
+            "should",
+            "back up",
+            "your photos",
+            "every month."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l22-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Primeiro dia de um novo funcionário recebendo orientações do colega.",
+        "lines": [
+          {
+            "speaker": "Gabriel",
+            "en": "Do I have to bring my own laptop to meetings?",
+            "ipa": "/duː aɪ hæf tə brɪŋ maɪ oʊn ˈlæptɑːp tə ˈmiːtɪŋz/",
+            "pt": "Eu tenho que levar meu próprio notebook para as reuniões?"
+          },
+          {
+            "speaker": "Rachel",
+            "en": "No, you don't have to, unless you're presenting.",
+            "ipa": "/noʊ juː doʊnt hæf tə ənˈles jʊr prɪˈzentɪŋ/",
+            "pt": "Não, você não precisa, a menos que vá apresentar."
+          },
+          {
+            "speaker": "Gabriel",
+            "en": "Got it. Anything else I should know about the office?",
+            "ipa": "/ˈɡɑːt ɪt ˈeniθɪŋ els aɪ ʃʊd noʊ əˈbaʊt ði ˈɔːfɪs/",
+            "pt": "Entendi. Mais alguma coisa que eu deveria saber sobre o escritório?"
+          },
+          {
+            "speaker": "Rachel",
+            "en": "You must scan your badge at the front door, and you should try the coffee on the third floor!",
+            "ipa": "/juː mʌst skæn jʊr bædʒ æt ðə frʌnt dɔːr ænd juː ʃʊd traɪ ðə ˈkɔːfi ɑːn ðə θɜːrd flɔːr/",
+            "pt": "Você deve passar seu crachá na porta da frente, e deveria provar o café do terceiro andar!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l22-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Evitando Soar Autoritário com \"Must\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No inglês cotidiano, dizer \"You must...\" diretamente para um colega ou amigo pode soar autoritário ou ríspido, como uma ordem militar. Nativos reservam must para placas de aviso, regulamentos escritos ou entusiasmo amigável (\"You must try this cake!\"). Em conversas normais sobre deveres, preferem \"You have to...\" ou o ainda mais diplomático \"You should probably...\"."
+        }
+      ]
+    },
+    {
+      "id": "l22-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l22-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "have to",
+        "promptIpa": "/ˈhæf tə/",
+        "options": [
+          "deveria (conselho)",
+          "regra, norma",
+          "ter que",
+          "dever (obrigação forte)"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! “have to” (/ˈhæf tə/) significa “ter que”.",
+        "feedbackWrong": "A resposta correta é “ter que”. Revise “have to” (/ˈhæf tə/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l22-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l22-q2",
+        "mode": "choice",
+        "question": "Como dizer “não precisar” em inglês?",
+        "options": [
+          "mustn't",
+          "shouldn't",
+          "must",
+          "don't have to"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “don't have to” (/doʊnt ˈhæf tə/) é a forma natural para “não precisar”.",
+        "feedbackWrong": "A forma correta é “don't have to” (/doʊnt ˈhæf tə/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l22-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l22-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I have to finish this report before five.",
+        "promptIpa": "/aɪ hæf tə ˈfɪnɪʃ ðɪs rɪˈpɔːrt bɪˈfɔːr faɪv/",
+        "options": [
+          "Eu tenho que terminar este relatório antes das cinco.",
+          "não precisar",
+          "Você não precisa usar terno às sextas-feiras.",
+          "Você deveria fazer backup das suas fotos todo mês."
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I have to finish this report before five.” — “Eu tenho que terminar este relatório antes das cinco.”.",
+        "feedbackWrong": "O áudio disse “I have to finish this report before five.”, que significa “Eu tenho que terminar este relatório antes das cinco.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l22-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l22-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I have to finish this report before five.",
+        "promptIpa": "/aɪ hæf tə ˈfɪnɪʃ ðɪs rɪˈpɔːrt bɪˈfɔːr faɪv/",
+        "promptPt": "Eu tenho que terminar este relatório antes das cinco.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I",
+          "have to",
+          "finish",
+          "this report",
+          "before five."
+        ],
+        "builderShuffled": [
+          "finish",
+          "have to",
+          "I",
+          "this report",
+          "before five."
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I have to finish this report before five.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I have to finish this report before five.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l22-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "have to",
+          "ipa": "/ˈhæf tə/",
+          "pt": "ter que"
+        },
+        {
+          "en": "don't have to",
+          "ipa": "/doʊnt ˈhæf tə/",
+          "pt": "não precisar"
+        },
+        {
+          "en": "must",
+          "ipa": "/mʌst/",
+          "pt": "dever (obrigação forte)"
+        },
+        {
+          "en": "mustn't",
+          "ipa": "/ˈmʌsənt/",
+          "pt": "não poder (proibição)"
+        },
+        {
+          "en": "should",
+          "ipa": "/ʃʊd/",
+          "pt": "deveria (conselho)"
+        },
+        {
+          "en": "shouldn't",
+          "ipa": "/ˈʃʊdənt/",
+          "pt": "não deveria"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Obrigação, Ausência de Obrigação e Conselho",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Must e have to expressam obrigação (\"ter que / dever\"), mas have to é muito mais comum na fala do dia a dia, especialmente para regras externas e para o passado (had to). O ponto mais crítico está nas negativas: mustn't significa proibição (\"não pode de jeito nenhum\"), enquanto don't have to significa apenas que algo não é necessário (\"não precisa\"). Já should e shouldn't servem para conselhos e recomendações."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I have to leave early",
+              "/aɪ hæf tə liːv ˈɜːrli/",
+              "Eu tenho que sair cedo (obrigação cotidiana prática)"
+            ],
+            [
+              "You must wear a badge",
+              "/juː mʌst wer ə bædʒ/",
+              "Você deve usar crachá (regra formal ou obrigação forte)"
+            ],
+            [
+              "You mustn't park here",
+              "/juː ˈmʌsənt pɑːrk hɪr/",
+              "Você não pode estacionar aqui (proibição)"
+            ],
+            [
+              "You don't have to pay",
+              "/juː doʊnt hæf tə peɪ/",
+              "Você não precisa pagar (opcional, sem obrigação)"
+            ],
+            [
+              "You should rest",
+              "/juː ʃʊd rest/",
+              "Você deveria descansar (conselho ou recomendação)"
+            ],
+            [
+              "You shouldn't skip lunch",
+              "/juː ˈʃʊdənt skɪp lʌntʃ/",
+              "Você não deveria pular o almoço (conselho negativo)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção à pronúncia de have to: na fala natural, o som de /v/ vira /f/, soando como /ˈhæftə/ (\"hafta\"). E em should, a letra \"l\" é completamente muda (/ʃʊd/, rimando com good)."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "have to (/ˈhæf tə/) = ter que",
+            "don't have to (/doʊnt ˈhæf tə/) = não precisar",
+            "must (/mʌst/) = dever (obrigação forte)",
+            "mustn't (/ˈmʌsənt/) = não poder (proibição)",
+            "should (/ʃʊd/) = deveria (conselho)",
+            "shouldn't (/ˈʃʊdənt/) = não deveria",
+            "rule (/ruːl/) = regra, norma"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Evitando Soar Autoritário com \"Must\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No inglês cotidiano, dizer \"You must...\" diretamente para um colega ou amigo pode soar autoritário ou ríspido, como uma ordem militar. Nativos reservam must para placas de aviso, regulamentos escritos ou entusiasmo amigável (\"You must try this cake!\"). Em conversas normais sobre deveres, preferem \"You have to...\" ou o ainda mais diplomático \"You should probably...\"."
+        }
+      ]
+    }
+  ]
+}

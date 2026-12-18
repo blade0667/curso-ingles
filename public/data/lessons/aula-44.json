@@ -1,0 +1,510 @@
+{
+  "id": 44,
+  "slug": "aula-44",
+  "moduleId": 8,
+  "moduleTitle": "Inglês Profissional, Reuniões e Negociação",
+  "cefr": "B2",
+  "title": "Conduzindo e Participando de Reuniões em Inglês",
+  "summary": "Nesta aula, você vai dominar as expressões práticas para abrir uma reunião, pedir a palavra, interromper com educação, esclarecer dúvidas e encerrar com próximos passos claros. Essas frases dão segurança para participar ativamente de chamadas internacionais.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "agenda",
+      "ipa": "/əˈdʒɛndə/",
+      "pt": "pauta da reunião"
+    },
+    {
+      "en": "minutes",
+      "ipa": "/ˈmɪnɪts/",
+      "pt": "ata, registro escrito da reunião"
+    },
+    {
+      "en": "wrap up",
+      "ipa": "/ræp ʌp/",
+      "pt": "encerrar, finalizar a reunião"
+    },
+    {
+      "en": "on track",
+      "ipa": "/ɑːn træk/",
+      "pt": "dentro do prazo e do planejado"
+    },
+    {
+      "en": "takeaway",
+      "ipa": "/ˈteɪkəweɪ/",
+      "pt": "conclusão principal, ponto-chave"
+    },
+    {
+      "en": "align",
+      "ipa": "/əˈlaɪn/",
+      "pt": "alinhar expectativas ou decisões"
+    },
+    {
+      "en": "circle back",
+      "ipa": "/ˈsɜːrkəl bæk/",
+      "pt": "retomar um assunto mais tarde"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l44-abertura",
+      "kind": "abertura",
+      "title": "Aula 44: Conduzindo e Participando de Reuniões em Inglês",
+      "lead": "Nesta aula, você vai dominar as expressões práticas para abrir uma reunião, pedir a palavra, interromper com educação, esclarecer dúvidas e encerrar com próximos passos claros. Essas frases dão segurança para participar ativamente de chamadas internacionais.",
+      "previewItems": [
+        {
+          "en": "agenda",
+          "ipa": "/əˈdʒɛndə/",
+          "pt": "pauta da reunião"
+        },
+        {
+          "en": "minutes",
+          "ipa": "/ˈmɪnɪts/",
+          "pt": "ata, registro escrito da reunião"
+        },
+        {
+          "en": "wrap up",
+          "ipa": "/ræp ʌp/",
+          "pt": "encerrar, finalizar a reunião"
+        },
+        {
+          "en": "on track",
+          "ipa": "/ɑːn træk/",
+          "pt": "dentro do prazo e do planejado"
+        },
+        {
+          "en": "takeaway",
+          "ipa": "/ˈteɪkəweɪ/",
+          "pt": "conclusão principal, ponto-chave"
+        },
+        {
+          "en": "align",
+          "ipa": "/əˈlaɪn/",
+          "pt": "alinhar expectativas ou decisões"
+        }
+      ]
+    },
+    {
+      "id": "l44-sec-1",
+      "kind": "tabela",
+      "title": "Frases Essenciais para Cada Momento da Reunião",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Participar bem de uma reunião em inglês não depende de falar rápido, mas de sinalizar suas intenções com marcadores claros. Use frases de transição para manter o grupo alinhado na pauta, peça permissão educadamente antes de entrar na conversa e sempre resuma o que foi decidido antes de desligar a chamada."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Let's get started",
+              "/lɛts ɡɛt ˈstɑːrtɪd/",
+              "Vamos começar (abertura direta)"
+            ],
+            [
+              "Sorry to jump in",
+              "/ˈsɑːri tuː dʒʌmp ɪn/",
+              "Desculpe interromper (pedir a palavra com educação)"
+            ],
+            [
+              "Could you clarify that?",
+              "/kʊd juː ˈklærəfaɪ ðæt/",
+              "Você poderia esclarecer isso?"
+            ],
+            [
+              "To build on what Ana said",
+              "/tuː bɪld ɑːn wʌt ˈɑːnə sɛd/",
+              "Complementando o que a Ana disse"
+            ],
+            [
+              "Let's table that for now",
+              "/lɛts ˈteɪbəl ðæt fɔːr naʊ/",
+              "Vamos deixar esse ponto para depois (EUA)"
+            ],
+            [
+              "Just to recap",
+              "/dʒʌst tuː ˈriːkæp/",
+              "Só para recapitular (resumo final)"
+            ],
+            [
+              "Who's taking the lead on this?",
+              "/huːz ˈteɪkɪŋ ðə liːd ɑːn ðɪs/",
+              "Quem vai liderar / assumir essa frente?"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Se o áudio falhar em uma videoconferência, não diga apenas \"Repeat\"; use frases naturais como \"You're breaking up a bit — could you repeat that last part?\" ou \"Sorry, you were on mute.\""
+        }
+      ]
+    },
+    {
+      "id": "l44-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "agenda",
+          "ipa": "/əˈdʒɛndə/",
+          "pt": "pauta da reunião"
+        },
+        {
+          "en": "minutes",
+          "ipa": "/ˈmɪnɪts/",
+          "pt": "ata, registro escrito da reunião"
+        },
+        {
+          "en": "wrap up",
+          "ipa": "/ræp ʌp/",
+          "pt": "encerrar, finalizar a reunião"
+        },
+        {
+          "en": "on track",
+          "ipa": "/ɑːn træk/",
+          "pt": "dentro do prazo e do planejado"
+        },
+        {
+          "en": "takeaway",
+          "ipa": "/ˈteɪkəweɪ/",
+          "pt": "conclusão principal, ponto-chave"
+        },
+        {
+          "en": "align",
+          "ipa": "/əˈlaɪn/",
+          "pt": "alinhar expectativas ou decisões"
+        },
+        {
+          "en": "circle back",
+          "ipa": "/ˈsɜːrkəl bæk/",
+          "pt": "retomar um assunto mais tarde"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "agenda (/əˈdʒɛndə/) = pauta da reunião",
+            "minutes (/ˈmɪnɪts/) = ata, registro escrito da reunião",
+            "wrap up (/ræp ʌp/) = encerrar, finalizar a reunião",
+            "on track (/ɑːn træk/) = dentro do prazo e do planejado",
+            "takeaway (/ˈteɪkəweɪ/) = conclusão principal, ponto-chave",
+            "align (/əˈlaɪn/) = alinhar expectativas ou decisões",
+            "circle back (/ˈsɜːrkəl bæk/) = retomar um assunto mais tarde"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l44-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Interrompendo com educação",
+          "en": "Sorry to jump in, but could you clarify that last point?",
+          "ipa": "/ˈsɑːri tuː dʒʌmp ɪn bʌt kʊd juː ˈklærəfaɪ ðæt læst pɔɪnt/",
+          "pt": "Desculpe interromper, mas você poderia esclarecer esse último ponto?",
+          "tokens": [
+            "Sorry to",
+            "jump in,",
+            "but could you",
+            "clarify",
+            "that last point?"
+          ]
+        },
+        {
+          "context": "Mantendo a pauta sob controle",
+          "en": "Let's park this topic for now and circle back tomorrow.",
+          "ipa": "/lɛts pɑːrk ðɪs ˈtɑːpɪk fɔːr naʊ ænd ˈsɜːrkəl bæk təˈmɑːroʊ/",
+          "pt": "Vamos deixar esse tema de lado por enquanto e retomar amanhã.",
+          "tokens": [
+            "Let's park",
+            "this topic",
+            "for now",
+            "and circle back",
+            "tomorrow."
+          ]
+        },
+        {
+          "context": "Encerrando uma chamada",
+          "en": "Just to recap, Lucas is taking the lead on QA.",
+          "ipa": "/dʒʌst tuː ˈriːkæp ˈluːkəs ɪz ˈteɪkɪŋ ðə liːd ɑːn kjuː eɪ/",
+          "pt": "Só para recapitular, o Lucas vai liderar a frente de QA.",
+          "tokens": [
+            "Just to recap,",
+            "Lucas is",
+            "taking the lead",
+            "on QA."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l44-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Reunião semanal de alinhamento de projeto por videoconferência.",
+        "lines": [
+          {
+            "speaker": "Rachel",
+            "en": "Thanks everyone for joining. Let's get started with the launch timeline.",
+            "ipa": "/θæŋks ˈɛvriwʌn fɔːr ˈdʒɔɪnɪŋ lɛts ɡɛt ˈstɑːrtɪd wɪð ðə lɔːntʃ ˈtaɪmlaɪn/",
+            "pt": "Obrigado a todos por entrarem. Vamos começar com o cronograma de lançamento."
+          },
+          {
+            "speaker": "Diego",
+            "en": "To build on what Rachel mentioned, design is completely on track.",
+            "ipa": "/tuː bɪld ɑːn wʌt ˈreɪtʃəl ˈmɛnʃənd dɪˈzaɪn ɪz kəmˈpliːtli ɑːn træk/",
+            "pt": "Complementando o que a Rachel mencionou, o design está totalmente no prazo."
+          },
+          {
+            "speaker": "Rachel",
+            "en": "Awesome. Before we wrap up, who's taking the lead on the client demo?",
+            "ipa": "/ˈɔːsəm bɪˈfɔːr wiː ræp ʌp huːz ˈteɪkɪŋ ðə liːd ɑːn ðə ˈklaɪənt ˈdɛmoʊ/",
+            "pt": "Excelente. Antes de encerrarmos, quem vai liderar a demonstração para o cliente?"
+          },
+          {
+            "speaker": "Diego",
+            "en": "I can handle that and share the minutes right after this call.",
+            "ipa": "/aɪ kæn ˈhændəl ðæt ænd ʃɛr ðə ˈmɪnɪts raɪt ˈæftər ðɪs kɔːl/",
+            "pt": "Eu posso cuidar disso e compartilhar a ata logo após esta chamada."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l44-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Diferença de \"Table a Topic\" nos EUA e no Reino Unido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cuidado com uma armadilha clássica entre inglês americano e britânico: nos Estados Unidos, \"to table a topic\" significa adiar ou colocar o assunto de lado para outra hora. No Reino Unido, a mesma expressão significa exatamente o oposto — colocar o assunto sobre a mesa para discutir agora. Em reuniões globais, prefira \"park this for later\" ou \"discuss this now\" para evitar qualquer mal-entendido."
+        }
+      ]
+    },
+    {
+      "id": "l44-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l44-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "agenda",
+        "promptIpa": "/əˈdʒɛndə/",
+        "options": [
+          "pauta da reunião",
+          "retomar um assunto mais tarde",
+          "encerrar, finalizar a reunião",
+          "conclusão principal, ponto-chave"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “agenda” (/əˈdʒɛndə/) significa “pauta da reunião”.",
+        "feedbackWrong": "A resposta correta é “pauta da reunião”. Revise “agenda” (/əˈdʒɛndə/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l44-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l44-q2",
+        "mode": "choice",
+        "question": "Como dizer “ata, registro escrito da reunião” em inglês?",
+        "options": [
+          "on track",
+          "wrap up",
+          "agenda",
+          "minutes"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “minutes” (/ˈmɪnɪts/) é a forma natural para “ata, registro escrito da reunião”.",
+        "feedbackWrong": "A forma correta é “minutes” (/ˈmɪnɪts/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l44-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l44-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "Sorry to jump in, but could you clarify that last point?",
+        "promptIpa": "/ˈsɑːri tuː dʒʌmp ɪn bʌt kʊd juː ˈklærəfaɪ ðæt læst pɔɪnt/",
+        "options": [
+          "Desculpe interromper, mas você poderia esclarecer esse último ponto?",
+          "Só para recapitular, o Lucas vai liderar a frente de QA.",
+          "ata, registro escrito da reunião",
+          "dentro do prazo e do planejado"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “Sorry to jump in, but could you clarify that last point?” — “Desculpe interromper, mas você poderia esclarecer esse último ponto?”.",
+        "feedbackWrong": "O áudio disse “Sorry to jump in, but could you clarify that last point?”, que significa “Desculpe interromper, mas você poderia esclarecer esse último ponto?”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l44-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l44-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "Sorry to jump in, but could you clarify that last point?",
+        "promptIpa": "/ˈsɑːri tuː dʒʌmp ɪn bʌt kʊd juː ˈklærəfaɪ ðæt læst pɔɪnt/",
+        "promptPt": "Desculpe interromper, mas você poderia esclarecer esse último ponto?",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "Sorry to",
+          "jump in,",
+          "but could you",
+          "clarify",
+          "that last point?"
+        ],
+        "builderShuffled": [
+          "Sorry to",
+          "but could you",
+          "jump in,",
+          "that last point?",
+          "clarify"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “Sorry to jump in, but could you clarify that last point?”.",
+        "feedbackWrong": "A ordem natural em inglês é: “Sorry to jump in, but could you clarify that last point?”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l44-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "agenda",
+          "ipa": "/əˈdʒɛndə/",
+          "pt": "pauta da reunião"
+        },
+        {
+          "en": "minutes",
+          "ipa": "/ˈmɪnɪts/",
+          "pt": "ata, registro escrito da reunião"
+        },
+        {
+          "en": "wrap up",
+          "ipa": "/ræp ʌp/",
+          "pt": "encerrar, finalizar a reunião"
+        },
+        {
+          "en": "on track",
+          "ipa": "/ɑːn træk/",
+          "pt": "dentro do prazo e do planejado"
+        },
+        {
+          "en": "takeaway",
+          "ipa": "/ˈteɪkəweɪ/",
+          "pt": "conclusão principal, ponto-chave"
+        },
+        {
+          "en": "align",
+          "ipa": "/əˈlaɪn/",
+          "pt": "alinhar expectativas ou decisões"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Frases Essenciais para Cada Momento da Reunião",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Participar bem de uma reunião em inglês não depende de falar rápido, mas de sinalizar suas intenções com marcadores claros. Use frases de transição para manter o grupo alinhado na pauta, peça permissão educadamente antes de entrar na conversa e sempre resuma o que foi decidido antes de desligar a chamada."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Let's get started",
+              "/lɛts ɡɛt ˈstɑːrtɪd/",
+              "Vamos começar (abertura direta)"
+            ],
+            [
+              "Sorry to jump in",
+              "/ˈsɑːri tuː dʒʌmp ɪn/",
+              "Desculpe interromper (pedir a palavra com educação)"
+            ],
+            [
+              "Could you clarify that?",
+              "/kʊd juː ˈklærəfaɪ ðæt/",
+              "Você poderia esclarecer isso?"
+            ],
+            [
+              "To build on what Ana said",
+              "/tuː bɪld ɑːn wʌt ˈɑːnə sɛd/",
+              "Complementando o que a Ana disse"
+            ],
+            [
+              "Let's table that for now",
+              "/lɛts ˈteɪbəl ðæt fɔːr naʊ/",
+              "Vamos deixar esse ponto para depois (EUA)"
+            ],
+            [
+              "Just to recap",
+              "/dʒʌst tuː ˈriːkæp/",
+              "Só para recapitular (resumo final)"
+            ],
+            [
+              "Who's taking the lead on this?",
+              "/huːz ˈteɪkɪŋ ðə liːd ɑːn ðɪs/",
+              "Quem vai liderar / assumir essa frente?"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Se o áudio falhar em uma videoconferência, não diga apenas \"Repeat\"; use frases naturais como \"You're breaking up a bit — could you repeat that last part?\" ou \"Sorry, you were on mute.\""
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "agenda (/əˈdʒɛndə/) = pauta da reunião",
+            "minutes (/ˈmɪnɪts/) = ata, registro escrito da reunião",
+            "wrap up (/ræp ʌp/) = encerrar, finalizar a reunião",
+            "on track (/ɑːn træk/) = dentro do prazo e do planejado",
+            "takeaway (/ˈteɪkəweɪ/) = conclusão principal, ponto-chave",
+            "align (/əˈlaɪn/) = alinhar expectativas ou decisões",
+            "circle back (/ˈsɜːrkəl bæk/) = retomar um assunto mais tarde"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Diferença de \"Table a Topic\" nos EUA e no Reino Unido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cuidado com uma armadilha clássica entre inglês americano e britânico: nos Estados Unidos, \"to table a topic\" significa adiar ou colocar o assunto de lado para outra hora. No Reino Unido, a mesma expressão significa exatamente o oposto — colocar o assunto sobre a mesa para discutir agora. Em reuniões globais, prefira \"park this for later\" ou \"discuss this now\" para evitar qualquer mal-entendido."
+        }
+      ]
+    }
+  ]
+}

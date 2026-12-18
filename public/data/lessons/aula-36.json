@@ -1,0 +1,511 @@
+{
+  "id": 36,
+  "slug": "aula-36",
+  "moduleId": 6,
+  "moduleTitle": "Comparações, Condicionais e Conversa Natural",
+  "cefr": "B1",
+  "title": "Small Talk, Concordar e Discordar com Naturalidade",
+  "summary": "Nesta aula, você vai reunir ferramentas práticas para sustentar conversas leves (small talk), reagir com empatia ao que o outro diz e expressar concordância ou discordância sem soar seco ou ríspido.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "small talk",
+      "ipa": "/smɔːl tɔːk/",
+      "pt": "conversa fiada, papo leve de abertura"
+    },
+    {
+      "en": "fair point",
+      "ipa": "/fɛər pɔɪnt/",
+      "pt": "ponto justo, bom argumento"
+    },
+    {
+      "en": "on the same page",
+      "ipa": "/ɑːn ðə seɪm peɪdʒ/",
+      "pt": "na mesma página, alinhados"
+    },
+    {
+      "en": "catch up",
+      "ipa": "/kætʃ ʌp/",
+      "pt": "colocar o papo em dia"
+    },
+    {
+      "en": "awkward silence",
+      "ipa": "/ˈɔːkwərd ˈsaɪləns/",
+      "pt": "silêncio constrangedor"
+    },
+    {
+      "en": "perspective",
+      "ipa": "/pərˈspɛktɪv/",
+      "pt": "perspectiva, ponto de vista"
+    },
+    {
+      "en": "take it easy",
+      "ipa": "/teɪk ɪt ˈiːzi/",
+      "pt": "ir com calma, relaxar"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l36-abertura",
+      "kind": "abertura",
+      "title": "Aula 36: Small Talk, Concordar e Discordar com Naturalidade",
+      "lead": "Nesta aula, você vai reunir ferramentas práticas para sustentar conversas leves (small talk), reagir com empatia ao que o outro diz e expressar concordância ou discordância sem soar seco ou ríspido.",
+      "previewItems": [
+        {
+          "en": "small talk",
+          "ipa": "/smɔːl tɔːk/",
+          "pt": "conversa fiada, papo leve de abertura"
+        },
+        {
+          "en": "fair point",
+          "ipa": "/fɛər pɔɪnt/",
+          "pt": "ponto justo, bom argumento"
+        },
+        {
+          "en": "on the same page",
+          "ipa": "/ɑːn ðə seɪm peɪdʒ/",
+          "pt": "na mesma página, alinhados"
+        },
+        {
+          "en": "catch up",
+          "ipa": "/kætʃ ʌp/",
+          "pt": "colocar o papo em dia"
+        },
+        {
+          "en": "awkward silence",
+          "ipa": "/ˈɔːkwərd ˈsaɪləns/",
+          "pt": "silêncio constrangedor"
+        },
+        {
+          "en": "perspective",
+          "ipa": "/pərˈspɛktɪv/",
+          "pt": "perspectiva, ponto de vista"
+        }
+      ]
+    },
+    {
+      "id": "l36-sec-1",
+      "kind": "tabela",
+      "title": "Mantendo a Conversa Fluindo e Discordando com Tato",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Conversar bem em nível B1 não é só fazer perguntas, mas reagir ao que a outra pessoa responde. Para concordar rapidamente com frases afirmativas, usamos So + auxiliar + sujeito (So do I, So am I); para concordar com frases negativas, usamos Neither + auxiliar + sujeito (Neither do I, Neither have I). Para discordar com elegância, comece reconhecendo o ponto do outro antes de introduzir o seu."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "How's your week going so far?",
+              "/haʊz jʊər wiːk ˈɡoʊɪŋ soʊ fɑːr/",
+              "Como está indo sua semana até agora? (abertura clássica de small talk)"
+            ],
+            [
+              "I totally agree with you.",
+              "/aɪ ˈtoʊtəli əˈɡriː wɪð juː/",
+              "Eu concordo totalmente com você. (concordância forte)"
+            ],
+            [
+              "So do I! / Me too!",
+              "/soʊ duː aɪ/",
+              "Eu também! (concordância com frase afirmativa)"
+            ],
+            [
+              "Neither have I.",
+              "/ˈniːðər hæv aɪ/",
+              "Eu também não. (concordância com frase negativa no Present Perfect)"
+            ],
+            [
+              "I see what you mean, but...",
+              "/aɪ siː wʌt juː miːn bʌt/",
+              "Entendo o que você quer dizer, mas... (discordância diplomática)"
+            ],
+            [
+              "That's a fair point, though...",
+              "/ðæts ə fɛər pɔɪnt ðoʊ/",
+              "É um ponto justo, embora... (reconhece o argumento antes de contrapor)"
+            ],
+            [
+              "Speaking of which...",
+              "/ˈspiːkɪŋ əv wɪtʃ/",
+              "Falando nisso... (transição natural de assunto)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: evite traduzir \"Eu concordo\" como I am agree — em inglês, agree é um verbo comum, então diga sempre I agree ou I don't agree. E para discordar com educação, raramente se diz apenas \"I disagree\" seco; suavize com I'm not sure I agree ou I see it a bit differently."
+        }
+      ]
+    },
+    {
+      "id": "l36-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "small talk",
+          "ipa": "/smɔːl tɔːk/",
+          "pt": "conversa fiada, papo leve de abertura"
+        },
+        {
+          "en": "fair point",
+          "ipa": "/fɛər pɔɪnt/",
+          "pt": "ponto justo, bom argumento"
+        },
+        {
+          "en": "on the same page",
+          "ipa": "/ɑːn ðə seɪm peɪdʒ/",
+          "pt": "na mesma página, alinhados"
+        },
+        {
+          "en": "catch up",
+          "ipa": "/kætʃ ʌp/",
+          "pt": "colocar o papo em dia"
+        },
+        {
+          "en": "awkward silence",
+          "ipa": "/ˈɔːkwərd ˈsaɪləns/",
+          "pt": "silêncio constrangedor"
+        },
+        {
+          "en": "perspective",
+          "ipa": "/pərˈspɛktɪv/",
+          "pt": "perspectiva, ponto de vista"
+        },
+        {
+          "en": "take it easy",
+          "ipa": "/teɪk ɪt ˈiːzi/",
+          "pt": "ir com calma, relaxar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "small talk (/smɔːl tɔːk/) = conversa fiada, papo leve de abertura",
+            "fair point (/fɛər pɔɪnt/) = ponto justo, bom argumento",
+            "on the same page (/ɑːn ðə seɪm peɪdʒ/) = na mesma página, alinhados",
+            "catch up (/kætʃ ʌp/) = colocar o papo em dia",
+            "awkward silence (/ˈɔːkwərd ˈsaɪləns/) = silêncio constrangedor",
+            "perspective (/pərˈspɛktɪv/) = perspectiva, ponto de vista",
+            "take it easy (/teɪk ɪt ˈiːzi/) = ir com calma, relaxar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l36-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Concordando com frase negativa",
+          "en": "I haven't seen that series yet. — Neither have I.",
+          "ipa": "/aɪ ˈhævənt siːn ðæt ˈsɪəriːz jɛt ˈniːðər hæv aɪ/",
+          "pt": "Ainda não vi essa série. — Eu também não.",
+          "tokens": [
+            "I haven't",
+            "seen that series",
+            "yet.",
+            "— Neither",
+            "have I."
+          ]
+        },
+        {
+          "context": "Discordância diplomática em reunião",
+          "en": "I see what you mean, but we need more data.",
+          "ipa": "/aɪ siː wʌt juː miːn bʌt wiː niːd mɔːr ˈdeɪtə/",
+          "pt": "Entendo o que você quer dizer, mas precisamos de mais dados.",
+          "tokens": [
+            "I see",
+            "what you mean,",
+            "but we",
+            "need",
+            "more data."
+          ]
+        },
+        {
+          "context": "Puxando assunto no início da conversa",
+          "en": "How has your week been going so far?",
+          "ipa": "/haʊ hæz jʊər wiːk bɪn ˈɡoʊɪŋ soʊ fɑːr/",
+          "pt": "Como tem ido sua semana até agora?",
+          "tokens": [
+            "How has",
+            "your week",
+            "been going",
+            "so",
+            "far?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l36-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Pequeno papo e troca de opiniões antes de uma reunião de trabalho",
+        "lines": [
+          {
+            "speaker": "Liam",
+            "en": "Morning! How was your weekend? Did you do anything fun?",
+            "ipa": "/ˈmɔːrnɪŋ haʊ wʌz jʊər ˈwiːkɛnd dɪd juː duː ˈɛniθɪŋ fʌn/",
+            "pt": "Bom dia! Como foi seu fim de semana? Fez algo divertido?"
+          },
+          {
+            "speaker": "Fernanda",
+            "en": "Pretty quiet, honestly—I just stayed home and caught up on reading.",
+            "ipa": "/ˈprɪti ˈkwaɪət ˈɑːnɪstli aɪ dʒʌst steɪd hoʊm ænd kɔːt ʌp ɑːn ˈriːdɪŋ/",
+            "pt": "Bem tranquilo, sinceramente — só fiquei em casa e coloquei a leitura em dia."
+          },
+          {
+            "speaker": "Liam",
+            "en": "So did I! Speaking of which, I think we should keep today's meeting under thirty minutes.",
+            "ipa": "/soʊ dɪd aɪ ˈspiːkɪŋ əv wɪtʃ aɪ θɪŋk wiː ʃʊd kiːp təˈdeɪz ˈmiːtɪŋ ˈʌndər ˈθɜːrti ˈmɪnɪts/",
+            "pt": "Eu também! Falando nisso, acho que deveríamos manter a reunião de hoje abaixo de trinta minutos."
+          },
+          {
+            "speaker": "Fernanda",
+            "en": "That's a fair point, though we might need a few extra minutes for the budget.",
+            "ipa": "/ðæts ə fɛər pɔɪnt ðoʊ wiː maɪt niːd ə fjuː ˈɛkstrə ˈmɪnɪts fɔːr ðə ˈbʌdʒɪt/",
+            "pt": "É um ponto justo, embora talvez precisemos de alguns minutos extras para o orçamento."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l36-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Os Assuntos Seguros do Small Talk",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Antes de reuniões nos Estados Unidos, Canadá, Reino Unido ou Austrália, é esperado gastar dois ou três minutos em small talk antes de ir direto aos negócios. Clima, fim de semana, viagens, comida local e séries recentes são temas seguros; já perguntas sobre salário, religião ou política costumam ser evitadas com desconhecidos ou colegas recém-conhecidos."
+        }
+      ]
+    },
+    {
+      "id": "l36-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l36-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "small talk",
+        "promptIpa": "/smɔːl tɔːk/",
+        "options": [
+          "ponto justo, bom argumento",
+          "conversa fiada, papo leve de abertura",
+          "silêncio constrangedor",
+          "colocar o papo em dia"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “small talk” (/smɔːl tɔːk/) significa “conversa fiada, papo leve de abertura”.",
+        "feedbackWrong": "A resposta correta é “conversa fiada, papo leve de abertura”. Revise “small talk” (/smɔːl tɔːk/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l36-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l36-q2",
+        "mode": "choice",
+        "question": "Como dizer “ponto justo, bom argumento” em inglês?",
+        "options": [
+          "fair point",
+          "catch up",
+          "on the same page",
+          "take it easy"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “fair point” (/fɛər pɔɪnt/) é a forma natural para “ponto justo, bom argumento”.",
+        "feedbackWrong": "A forma correta é “fair point” (/fɛər pɔɪnt/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l36-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l36-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I haven't seen that series yet. — Neither have I.",
+        "promptIpa": "/aɪ ˈhævənt siːn ðæt ˈsɪəriːz jɛt ˈniːðər hæv aɪ/",
+        "options": [
+          "conversa fiada, papo leve de abertura",
+          "silêncio constrangedor",
+          "Entendo o que você quer dizer, mas precisamos de mais dados.",
+          "Ainda não vi essa série. — Eu também não."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I haven't seen that series yet. — Neither have I.” — “Ainda não vi essa série. — Eu também não.”.",
+        "feedbackWrong": "O áudio disse “I haven't seen that series yet. — Neither have I.”, que significa “Ainda não vi essa série. — Eu também não.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l36-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l36-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I haven't seen that series yet. — Neither have I.",
+        "promptIpa": "/aɪ ˈhævənt siːn ðæt ˈsɪəriːz jɛt ˈniːðər hæv aɪ/",
+        "promptPt": "Ainda não vi essa série. — Eu também não.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I haven't",
+          "seen that series",
+          "yet.",
+          "— Neither",
+          "have I."
+        ],
+        "builderShuffled": [
+          "have I.",
+          "— Neither",
+          "I haven't",
+          "yet.",
+          "seen that series"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I haven't seen that series yet. — Neither have I.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I haven't seen that series yet. — Neither have I.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l36-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "small talk",
+          "ipa": "/smɔːl tɔːk/",
+          "pt": "conversa fiada, papo leve de abertura"
+        },
+        {
+          "en": "fair point",
+          "ipa": "/fɛər pɔɪnt/",
+          "pt": "ponto justo, bom argumento"
+        },
+        {
+          "en": "on the same page",
+          "ipa": "/ɑːn ðə seɪm peɪdʒ/",
+          "pt": "na mesma página, alinhados"
+        },
+        {
+          "en": "catch up",
+          "ipa": "/kætʃ ʌp/",
+          "pt": "colocar o papo em dia"
+        },
+        {
+          "en": "awkward silence",
+          "ipa": "/ˈɔːkwərd ˈsaɪləns/",
+          "pt": "silêncio constrangedor"
+        },
+        {
+          "en": "perspective",
+          "ipa": "/pərˈspɛktɪv/",
+          "pt": "perspectiva, ponto de vista"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Mantendo a Conversa Fluindo e Discordando com Tato",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Conversar bem em nível B1 não é só fazer perguntas, mas reagir ao que a outra pessoa responde. Para concordar rapidamente com frases afirmativas, usamos So + auxiliar + sujeito (So do I, So am I); para concordar com frases negativas, usamos Neither + auxiliar + sujeito (Neither do I, Neither have I). Para discordar com elegância, comece reconhecendo o ponto do outro antes de introduzir o seu."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "How's your week going so far?",
+              "/haʊz jʊər wiːk ˈɡoʊɪŋ soʊ fɑːr/",
+              "Como está indo sua semana até agora? (abertura clássica de small talk)"
+            ],
+            [
+              "I totally agree with you.",
+              "/aɪ ˈtoʊtəli əˈɡriː wɪð juː/",
+              "Eu concordo totalmente com você. (concordância forte)"
+            ],
+            [
+              "So do I! / Me too!",
+              "/soʊ duː aɪ/",
+              "Eu também! (concordância com frase afirmativa)"
+            ],
+            [
+              "Neither have I.",
+              "/ˈniːðər hæv aɪ/",
+              "Eu também não. (concordância com frase negativa no Present Perfect)"
+            ],
+            [
+              "I see what you mean, but...",
+              "/aɪ siː wʌt juː miːn bʌt/",
+              "Entendo o que você quer dizer, mas... (discordância diplomática)"
+            ],
+            [
+              "That's a fair point, though...",
+              "/ðæts ə fɛər pɔɪnt ðoʊ/",
+              "É um ponto justo, embora... (reconhece o argumento antes de contrapor)"
+            ],
+            [
+              "Speaking of which...",
+              "/ˈspiːkɪŋ əv wɪtʃ/",
+              "Falando nisso... (transição natural de assunto)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: evite traduzir \"Eu concordo\" como I am agree — em inglês, agree é um verbo comum, então diga sempre I agree ou I don't agree. E para discordar com educação, raramente se diz apenas \"I disagree\" seco; suavize com I'm not sure I agree ou I see it a bit differently."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "small talk (/smɔːl tɔːk/) = conversa fiada, papo leve de abertura",
+            "fair point (/fɛər pɔɪnt/) = ponto justo, bom argumento",
+            "on the same page (/ɑːn ðə seɪm peɪdʒ/) = na mesma página, alinhados",
+            "catch up (/kætʃ ʌp/) = colocar o papo em dia",
+            "awkward silence (/ˈɔːkwərd ˈsaɪləns/) = silêncio constrangedor",
+            "perspective (/pərˈspɛktɪv/) = perspectiva, ponto de vista",
+            "take it easy (/teɪk ɪt ˈiːzi/) = ir com calma, relaxar"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Os Assuntos Seguros do Small Talk",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Antes de reuniões nos Estados Unidos, Canadá, Reino Unido ou Austrália, é esperado gastar dois ou três minutos em small talk antes de ir direto aos negócios. Clima, fim de semana, viagens, comida local e séries recentes são temas seguros; já perguntas sobre salário, religião ou política costumam ser evitadas com desconhecidos ou colegas recém-conhecidos."
+        }
+      ]
+    }
+  ]
+}

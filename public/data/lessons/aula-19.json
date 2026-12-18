@@ -1,0 +1,496 @@
+{
+  "id": 19,
+  "slug": "aula-19",
+  "moduleId": 4,
+  "moduleTitle": "Futuro, Planos, Viagens e Pedidos",
+  "cefr": "A2",
+  "title": "Going To vs. Will: Planos, Intenções e Decisões na Hora",
+  "summary": "Em português, falamos do futuro quase sempre com \"vou fazer\". Em inglês, a escolha entre going to e will revela algo importante: se você já tinha planejado aquilo antes ou se acabou de decidir no momento da fala.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "going to",
+      "ipa": "/ˈɡoʊɪŋ tə/",
+      "pt": "ir fazer (plano ou intenção)"
+    },
+    {
+      "en": "gonna",
+      "ipa": "/ˈɡʌnə/",
+      "pt": "redução falada de going to"
+    },
+    {
+      "en": "will",
+      "ipa": "/wɪl/",
+      "pt": "auxiliar de futuro para decisões na hora e promessas"
+    },
+    {
+      "en": "won't",
+      "ipa": "/woʊnt/",
+      "pt": "não vai (forma negativa de will)"
+    },
+    {
+      "en": "promise",
+      "ipa": "/ˈprɑːmɪs/",
+      "pt": "prometer, promessa"
+    },
+    {
+      "en": "probably",
+      "ipa": "/ˈprɑːbəbli/",
+      "pt": "provavelmente"
+    },
+    {
+      "en": "soon",
+      "ipa": "/suːn/",
+      "pt": "em breve, logo"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l19-abertura",
+      "kind": "abertura",
+      "title": "Aula 19: Going To vs. Will: Planos, Intenções e Decisões na Hora",
+      "lead": "Em português, falamos do futuro quase sempre com \"vou fazer\". Em inglês, a escolha entre going to e will revela algo importante: se você já tinha planejado aquilo antes ou se acabou de decidir no momento da fala.",
+      "previewItems": [
+        {
+          "en": "going to",
+          "ipa": "/ˈɡoʊɪŋ tə/",
+          "pt": "ir fazer (plano ou intenção)"
+        },
+        {
+          "en": "gonna",
+          "ipa": "/ˈɡʌnə/",
+          "pt": "redução falada de going to"
+        },
+        {
+          "en": "will",
+          "ipa": "/wɪl/",
+          "pt": "auxiliar de futuro para decisões na hora e promessas"
+        },
+        {
+          "en": "won't",
+          "ipa": "/woʊnt/",
+          "pt": "não vai (forma negativa de will)"
+        },
+        {
+          "en": "promise",
+          "ipa": "/ˈprɑːmɪs/",
+          "pt": "prometer, promessa"
+        },
+        {
+          "en": "probably",
+          "ipa": "/ˈprɑːbəbli/",
+          "pt": "provavelmente"
+        }
+      ]
+    },
+    {
+      "id": "l19-sec-1",
+      "kind": "tabela",
+      "title": "Quando Usar Going To e Quando Usar Will",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use be going to + verbo para planos já decididos, intenções prévias ou previsões baseadas em sinais visíveis agora (ex.: nuvens escuras no céu -> \"It's going to rain\"). Use will (geralmente contraído como 'll) para decisões tomadas na hora, ofertas de ajuda, promessas e opiniões sobre o futuro."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I'm going to study",
+              "/aɪm ˈɡoʊɪŋ tə ˈstʌdi/",
+              "Eu vou estudar (plano ou intenção já decidida)"
+            ],
+            [
+              "Look, it's going to rain",
+              "/ɪts ˈɡoʊɪŋ tə reɪn/",
+              "Olha, vai chover (previsão com evidência visual clara)"
+            ],
+            [
+              "I'll get it",
+              "/aɪl ɡet ɪt/",
+              "Eu atendo / Eu pego (decisão espontânea na hora)"
+            ],
+            [
+              "I'll help you",
+              "/aɪl help juː/",
+              "Eu te ajudo (oferta imediata de ajuda)"
+            ],
+            [
+              "I won't tell anyone",
+              "/aɪ woʊnt tel ˈeniwʌn/",
+              "Eu não vou contar para ninguém (promessa negativa com won't)"
+            ],
+            [
+              "Will you be there?",
+              "/wɪl juː biː ðer/",
+              "Você vai estar lá? (pergunta direta sobre o futuro)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção à forma negativa de will: é won't (/woʊnt/), com o som fechado de /oʊ/, bem diferente de want (/wɑːnt/, querer). Treinar esse contraste evita mal-entendidos comuns em conversas rápidas."
+        }
+      ]
+    },
+    {
+      "id": "l19-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "going to",
+          "ipa": "/ˈɡoʊɪŋ tə/",
+          "pt": "ir fazer (plano ou intenção)"
+        },
+        {
+          "en": "gonna",
+          "ipa": "/ˈɡʌnə/",
+          "pt": "redução falada de going to"
+        },
+        {
+          "en": "will",
+          "ipa": "/wɪl/",
+          "pt": "auxiliar de futuro para decisões na hora e promessas"
+        },
+        {
+          "en": "won't",
+          "ipa": "/woʊnt/",
+          "pt": "não vai (forma negativa de will)"
+        },
+        {
+          "en": "promise",
+          "ipa": "/ˈprɑːmɪs/",
+          "pt": "prometer, promessa"
+        },
+        {
+          "en": "probably",
+          "ipa": "/ˈprɑːbəbli/",
+          "pt": "provavelmente"
+        },
+        {
+          "en": "soon",
+          "ipa": "/suːn/",
+          "pt": "em breve, logo"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "going to (/ˈɡoʊɪŋ tə/) = ir fazer (plano ou intenção)",
+            "gonna (/ˈɡʌnə/) = redução falada de going to",
+            "will (/wɪl/) = auxiliar de futuro para decisões na hora e promessas",
+            "won't (/woʊnt/) = não vai (forma negativa de will)",
+            "promise (/ˈprɑːmɪs/) = prometer, promessa",
+            "probably (/ˈprɑːbəbli/) = provavelmente",
+            "soon (/suːn/) = em breve, logo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l19-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Plano ou intenção já decidida com going to",
+          "en": "I'm going to take a Spanish course next semester.",
+          "ipa": "/aɪm ˈɡoʊɪŋ tə teɪk ə ˈspænɪʃ kɔːrs nekst səˈmestər/",
+          "pt": "Eu vou fazer um curso de espanhol no próximo semestre.",
+          "tokens": [
+            "I'm",
+            "going to",
+            "take",
+            "a Spanish course",
+            "next semester."
+          ]
+        },
+        {
+          "context": "Decisão espontânea ou oferta na hora com will",
+          "en": "Those bags look heavy; I'll carry one for you.",
+          "ipa": "/ðoʊz bæɡz lʊk ˈhevi aɪl ˈkæri wʌn fɔːr juː/",
+          "pt": "Essas sacolas parecem pesadas; eu carrego uma para você.",
+          "tokens": [
+            "Those bags",
+            "look heavy;",
+            "I'll",
+            "carry one",
+            "for you."
+          ]
+        },
+        {
+          "context": "Promessa negativa usando won't",
+          "en": "Don't worry, I won't forget to send the file.",
+          "ipa": "/doʊnt ˈwɜːri aɪ woʊnt fərˈɡet tə send ðə faɪl/",
+          "pt": "Não se preocupe, eu não vou esquecer de enviar o arquivo.",
+          "tokens": [
+            "Don't worry,",
+            "I",
+            "won't",
+            "forget",
+            "to send",
+            "the file."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l19-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Combinando detalhes de um churrasco no sábado.",
+        "lines": [
+          {
+            "speaker": "Mark",
+            "en": "Are you going to bring your guitar on Saturday?",
+            "ipa": "/ɑːr juː ˈɡoʊɪŋ tə brɪŋ jʊr ɡɪˈtɑːr ɑːn ˈsætərdeɪ/",
+            "pt": "Você vai levar seu violão no sábado?"
+          },
+          {
+            "speaker": "Thiago",
+            "en": "Yes, I'm going to bring it and some drinks too.",
+            "ipa": "/jes aɪm ˈɡoʊɪŋ tə brɪŋ ɪt ænd sʌm drɪŋks tuː/",
+            "pt": "Sim, vou levar o violão e algumas bebidas também."
+          },
+          {
+            "speaker": "Mark",
+            "en": "Wait, we're out of ice! I'll stop by the store on my way.",
+            "ipa": "/weɪt wɪr aʊt əv aɪs aɪl stɑːp baɪ ðə stɔːr ɑːn maɪ weɪ/",
+            "pt": "Espera, estamos sem gelo! Eu passo no mercado no caminho."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l19-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"Gonna\" na Fala vs. na Escrita",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na língua falada informal, quase todos os nativos reduzem \"going to\" para \"gonna\" (/ˈɡʌnə/) antes de um verbo, como em \"I'm gonna call him\". Porém, nunca se usa \"gonna\" antes de um lugar (\"I'm going to the airport\", nunca \"gonna the airport\") e evita-se escrevê-la em e-mails profissionais ou textos formais."
+        }
+      ]
+    },
+    {
+      "id": "l19-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l19-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "going to",
+        "promptIpa": "/ˈɡoʊɪŋ tə/",
+        "options": [
+          "ir fazer (plano ou intenção)",
+          "em breve, logo",
+          "auxiliar de futuro para decisões na hora e promessas",
+          "não vai (forma negativa de will)"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “going to” (/ˈɡoʊɪŋ tə/) significa “ir fazer (plano ou intenção)”.",
+        "feedbackWrong": "A resposta correta é “ir fazer (plano ou intenção)”. Revise “going to” (/ˈɡoʊɪŋ tə/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l19-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l19-q2",
+        "mode": "choice",
+        "question": "Como dizer “redução falada de going to” em inglês?",
+        "options": [
+          "going to",
+          "gonna",
+          "soon",
+          "won't"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Exato! “gonna” (/ˈɡʌnə/) é a forma natural para “redução falada de going to”.",
+        "feedbackWrong": "A forma correta é “gonna” (/ˈɡʌnə/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l19-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l19-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I'm going to take a Spanish course next semester.",
+        "promptIpa": "/aɪm ˈɡoʊɪŋ tə teɪk ə ˈspænɪʃ kɔːrs nekst səˈmestər/",
+        "options": [
+          "Eu vou fazer um curso de espanhol no próximo semestre.",
+          "auxiliar de futuro para decisões na hora e promessas",
+          "redução falada de going to",
+          "Não se preocupe, eu não vou esquecer de enviar o arquivo."
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I'm going to take a Spanish course next semester.” — “Eu vou fazer um curso de espanhol no próximo semestre.”.",
+        "feedbackWrong": "O áudio disse “I'm going to take a Spanish course next semester.”, que significa “Eu vou fazer um curso de espanhol no próximo semestre.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l19-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l19-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I'm going to take a Spanish course next semester.",
+        "promptIpa": "/aɪm ˈɡoʊɪŋ tə teɪk ə ˈspænɪʃ kɔːrs nekst səˈmestər/",
+        "promptPt": "Eu vou fazer um curso de espanhol no próximo semestre.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I'm",
+          "going to",
+          "take",
+          "a Spanish course",
+          "next semester."
+        ],
+        "builderShuffled": [
+          "I'm",
+          "a Spanish course",
+          "next semester.",
+          "going to",
+          "take"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I'm going to take a Spanish course next semester.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I'm going to take a Spanish course next semester.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l19-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "going to",
+          "ipa": "/ˈɡoʊɪŋ tə/",
+          "pt": "ir fazer (plano ou intenção)"
+        },
+        {
+          "en": "gonna",
+          "ipa": "/ˈɡʌnə/",
+          "pt": "redução falada de going to"
+        },
+        {
+          "en": "will",
+          "ipa": "/wɪl/",
+          "pt": "auxiliar de futuro para decisões na hora e promessas"
+        },
+        {
+          "en": "won't",
+          "ipa": "/woʊnt/",
+          "pt": "não vai (forma negativa de will)"
+        },
+        {
+          "en": "promise",
+          "ipa": "/ˈprɑːmɪs/",
+          "pt": "prometer, promessa"
+        },
+        {
+          "en": "probably",
+          "ipa": "/ˈprɑːbəbli/",
+          "pt": "provavelmente"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Quando Usar Going To e Quando Usar Will",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use be going to + verbo para planos já decididos, intenções prévias ou previsões baseadas em sinais visíveis agora (ex.: nuvens escuras no céu -> \"It's going to rain\"). Use will (geralmente contraído como 'll) para decisões tomadas na hora, ofertas de ajuda, promessas e opiniões sobre o futuro."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I'm going to study",
+              "/aɪm ˈɡoʊɪŋ tə ˈstʌdi/",
+              "Eu vou estudar (plano ou intenção já decidida)"
+            ],
+            [
+              "Look, it's going to rain",
+              "/ɪts ˈɡoʊɪŋ tə reɪn/",
+              "Olha, vai chover (previsão com evidência visual clara)"
+            ],
+            [
+              "I'll get it",
+              "/aɪl ɡet ɪt/",
+              "Eu atendo / Eu pego (decisão espontânea na hora)"
+            ],
+            [
+              "I'll help you",
+              "/aɪl help juː/",
+              "Eu te ajudo (oferta imediata de ajuda)"
+            ],
+            [
+              "I won't tell anyone",
+              "/aɪ woʊnt tel ˈeniwʌn/",
+              "Eu não vou contar para ninguém (promessa negativa com won't)"
+            ],
+            [
+              "Will you be there?",
+              "/wɪl juː biː ðer/",
+              "Você vai estar lá? (pergunta direta sobre o futuro)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção à forma negativa de will: é won't (/woʊnt/), com o som fechado de /oʊ/, bem diferente de want (/wɑːnt/, querer). Treinar esse contraste evita mal-entendidos comuns em conversas rápidas."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "going to (/ˈɡoʊɪŋ tə/) = ir fazer (plano ou intenção)",
+            "gonna (/ˈɡʌnə/) = redução falada de going to",
+            "will (/wɪl/) = auxiliar de futuro para decisões na hora e promessas",
+            "won't (/woʊnt/) = não vai (forma negativa de will)",
+            "promise (/ˈprɑːmɪs/) = prometer, promessa",
+            "probably (/ˈprɑːbəbli/) = provavelmente",
+            "soon (/suːn/) = em breve, logo"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"Gonna\" na Fala vs. na Escrita",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na língua falada informal, quase todos os nativos reduzem \"going to\" para \"gonna\" (/ˈɡʌnə/) antes de um verbo, como em \"I'm gonna call him\". Porém, nunca se usa \"gonna\" antes de um lugar (\"I'm going to the airport\", nunca \"gonna the airport\") e evita-se escrevê-la em e-mails profissionais ou textos formais."
+        }
+      ]
+    }
+  ]
+}

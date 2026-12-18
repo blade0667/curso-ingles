@@ -1,0 +1,503 @@
+{
+  "id": 60,
+  "slug": "aula-60",
+  "moduleId": 10,
+  "moduleTitle": "Idioms, Connected Speech e Fluência Autêntica",
+  "cefr": "C1",
+  "title": "Consolidação C1: Fluência Autônoma e Plano de Imersão Contínua",
+  "summary": "Nesta aula final do curso, você vai consolidar os pilares do nível C1 e montar um sistema sustentável de imersão contínua para nunca perder o ritmo. Chegar à fluência avançada não é um ponto de chegada estático, mas o início de uma relação autônoma e prazerosa com o inglês.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "plateau",
+      "ipa": "/plæˈtoʊ/",
+      "pt": "platô, período de estabilidade sem avanço visível"
+    },
+    {
+      "en": "active recall",
+      "ipa": "/ˈæktɪv ˈriːkɔːl/",
+      "pt": "recordação ativa (testar a memória sem consultar)"
+    },
+    {
+      "en": "shadowing",
+      "ipa": "/ˈʃædoʊɪŋ/",
+      "pt": "técnica de repetir a fala nativa em tempo real copiando ritmo e entonação"
+    },
+    {
+      "en": "self-directed",
+      "ipa": "/ˌsɛlf dɪˈrɛktɪd/",
+      "pt": "autodirigido, conduzido de forma autônoma"
+    },
+    {
+      "en": "articulate",
+      "ipa": "/ɑːrˈtɪkjəlɪt/",
+      "pt": "articulado, que se expressa com clareza"
+    },
+    {
+      "en": "fluency",
+      "ipa": "/ˈfluːənsi/",
+      "pt": "fluência, naturalidade e fluxo na comunicação"
+    },
+    {
+      "en": "milestone",
+      "ipa": "/ˈmaɪlstoʊn/",
+      "pt": "marco importante de uma jornada"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l60-abertura",
+      "kind": "abertura",
+      "title": "Aula 60: Consolidação C1: Fluência Autônoma e Plano de Imersão Contínua",
+      "lead": "Nesta aula final do curso, você vai consolidar os pilares do nível C1 e montar um sistema sustentável de imersão contínua para nunca perder o ritmo. Chegar à fluência avançada não é um ponto de chegada estático, mas o início de uma relação autônoma e prazerosa com o inglês.",
+      "previewItems": [
+        {
+          "en": "plateau",
+          "ipa": "/plæˈtoʊ/",
+          "pt": "platô, período de estabilidade sem avanço visível"
+        },
+        {
+          "en": "active recall",
+          "ipa": "/ˈæktɪv ˈriːkɔːl/",
+          "pt": "recordação ativa (testar a memória sem consultar)"
+        },
+        {
+          "en": "shadowing",
+          "ipa": "/ˈʃædoʊɪŋ/",
+          "pt": "técnica de repetir a fala nativa em tempo real copiando ritmo e entonação"
+        },
+        {
+          "en": "self-directed",
+          "ipa": "/ˌsɛlf dɪˈrɛktɪd/",
+          "pt": "autodirigido, conduzido de forma autônoma"
+        },
+        {
+          "en": "articulate",
+          "ipa": "/ɑːrˈtɪkjəlɪt/",
+          "pt": "articulado, que se expressa com clareza"
+        },
+        {
+          "en": "fluency",
+          "ipa": "/ˈfluːənsi/",
+          "pt": "fluência, naturalidade e fluxo na comunicação"
+        }
+      ]
+    },
+    {
+      "id": "l60-sec-1",
+      "kind": "tabela",
+      "title": "Mantendo e Expandindo a Fluência no Nível C1",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No estágio C1, o maior risco não é a falta de gramática, e sim a estagnação (o chamado \"platô avançado\"), quando você já consegue se comunicar bem e para de notar novas nuances. A chave para continuar evoluindo sem depender de aulas formais é combinar input autêntico e exigente (podcasts de debate, livros de não ficção, documentários sem legenda) com output ativo e deliberado (escrever resumos, gravar áudios de dois minutos sobre notícias e revisar expressões em contexto)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "hit a plateau",
+              "/hɪt ə plæˈtoʊ/",
+              "Atingir um platô, estagnar temporariamente no progresso"
+            ],
+            [
+              "immerse yourself in",
+              "/ɪˈmɜːrs jʊrˈsɛlf ɪn/",
+              "Mergulhar profundamente em algo (imersão ativa no idioma)"
+            ],
+            [
+              "sharpen your skills",
+              "/ˈʃɑːrpən jʊr skɪlz/",
+              "Afiar, aprimorar suas habilidades continuamente"
+            ],
+            [
+              "pick up nuances",
+              "/pɪk ʌp ˈnuːɑːnsɪz/",
+              "Captar nuances naturalmente pelo contato real com a língua"
+            ],
+            [
+              "articulate your thoughts",
+              "/ɑːrˈtɪkjəleɪt jʊr θɔːts/",
+              "Articular suas ideias com clareza e precisão"
+            ],
+            [
+              "stay rusty / get rusty",
+              "/ɡɛt ˈrʌsti/",
+              "Enferrujar por falta de prática regular"
+            ],
+            [
+              "lifelong learner",
+              "/ˈlaɪflɔːŋ ˈlɜːrnər/",
+              "Aprendiz contínuo, alguém que nunca para de estudar"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: aplique a regra 70/30 na sua rotina semanal — 70% de consumo prazeroso de conteúdos que você já ama em inglês e 30% de prática ativa focada em falar, escrever e lapidar pontos específicos."
+        }
+      ]
+    },
+    {
+      "id": "l60-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "plateau",
+          "ipa": "/plæˈtoʊ/",
+          "pt": "platô, período de estabilidade sem avanço visível"
+        },
+        {
+          "en": "active recall",
+          "ipa": "/ˈæktɪv ˈriːkɔːl/",
+          "pt": "recordação ativa (testar a memória sem consultar)"
+        },
+        {
+          "en": "shadowing",
+          "ipa": "/ˈʃædoʊɪŋ/",
+          "pt": "técnica de repetir a fala nativa em tempo real copiando ritmo e entonação"
+        },
+        {
+          "en": "self-directed",
+          "ipa": "/ˌsɛlf dɪˈrɛktɪd/",
+          "pt": "autodirigido, conduzido de forma autônoma"
+        },
+        {
+          "en": "articulate",
+          "ipa": "/ɑːrˈtɪkjəlɪt/",
+          "pt": "articulado, que se expressa com clareza"
+        },
+        {
+          "en": "fluency",
+          "ipa": "/ˈfluːənsi/",
+          "pt": "fluência, naturalidade e fluxo na comunicação"
+        },
+        {
+          "en": "milestone",
+          "ipa": "/ˈmaɪlstoʊn/",
+          "pt": "marco importante de uma jornada"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "plateau (/plæˈtoʊ/) = platô, período de estabilidade sem avanço visível",
+            "active recall (/ˈæktɪv ˈriːkɔːl/) = recordação ativa (testar a memória sem consultar)",
+            "shadowing (/ˈʃædoʊɪŋ/) = técnica de repetir a fala nativa em tempo real copiando ritmo e entonação",
+            "self-directed (/ˌsɛlf dɪˈrɛktɪd/) = autodirigido, conduzido de forma autônoma",
+            "articulate (/ɑːrˈtɪkjəlɪt/) = articulado, que se expressa com clareza",
+            "fluency (/ˈfluːənsi/) = fluência, naturalidade e fluxo na comunicação",
+            "milestone (/ˈmaɪlstoʊn/) = marco importante de uma jornada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l60-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Superando o platô avançado",
+          "en": "To break through an advanced plateau, immerse yourself in challenging content daily.",
+          "ipa": "/tə breɪk θruː ən ədˈvænst plæˈtoʊ, ɪˈmɜːrs jʊrˈsɛlf ɪn ˈtʃælɪndʒɪŋ ˈkɑːntɛnt ˈdeɪli/",
+          "pt": "Para romper um platô avançado, mergulhe em conteúdos desafiadores todos os dias.",
+          "tokens": [
+            "To break through",
+            "an advanced plateau,",
+            "immerse yourself in",
+            "challenging content",
+            "daily."
+          ]
+        },
+        {
+          "context": "Prática ativa de fala",
+          "en": "Recording short voice notes helps you articulate complex thoughts more smoothly.",
+          "ipa": "/rɪˈkɔːrdɪŋ ʃɔːrt vɔɪs noʊts hɛlps ju ɑːrˈtɪkjəleɪt ˈkɑːmplɛks θɔːts mɔːr ˈsmuːðli/",
+          "pt": "Gravar áudios curtos ajuda você a articular pensamentos complexos com mais fluidez.",
+          "tokens": [
+            "Recording short voice notes",
+            "helps you articulate",
+            "complex thoughts",
+            "more smoothly."
+          ]
+        },
+        {
+          "context": "Mentalidade de aprendizado contínuo",
+          "en": "Even fluent speakers stay curious so their skills never get rusty.",
+          "ipa": "/ˈiːvən ˈfluːənt ˈspiːkərz steɪ ˈkjʊriəs soʊ ðɛr skɪlz ˈnɛvər ɡɛt ˈrʌsti/",
+          "pt": "Mesmo falantes fluentes permanecem curiosos para que suas habilidades nunca enferrujem.",
+          "tokens": [
+            "Even fluent speakers",
+            "stay curious",
+            "so their skills",
+            "never get rusty."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l60-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Conversa entre dois alunos celebrando a conclusão do curso C1 e planejando os próximos passos.",
+        "lines": [
+          {
+            "speaker": "Camila",
+            "en": "I can't believe we've reached Lesson 60! Looking back, reaching C1 feels like a huge milestone.",
+            "ipa": "/aɪ kænt bɪˈliːv wiːv riːtʃt ˈlɛsən ˈsɪksti! ˈlʊkɪŋ bæk, ˈriːtʃɪŋ siː wʌn fiːlz laɪk ə hjuːdʒ ˈmaɪlstoʊn/",
+            "pt": "Nem acredito que chegamos à Aula 60! Olhando para trás, alcançar o C1 parece um marco enorme."
+          },
+          {
+            "speaker": "Gabriel",
+            "en": "Definitely. Now my goal is to sharpen my skills with podcasts and a weekly book club.",
+            "ipa": "/ˈdɛfənətli. naʊ maɪ ɡoʊl ɪz tə ˈʃɑːrpən maɪ skɪlz wɪð ˈpɑːdkæsts ænd ə ˈwiːkli bʊk klʌb/",
+            "pt": "Com certeza. Agora minha meta é aprimorar minhas habilidades com podcasts e um clube do livro semanal."
+          },
+          {
+            "speaker": "Camila",
+            "en": "Smart plan. Picking up nuances in real conversations is the best part of being a lifelong learner.",
+            "ipa": "/smɑːrt plæn. ˈpɪkɪŋ ʌp ˈnuːɑːnsɪz ɪn rɪl ˌkɑːnvərˈseɪʃənz ɪz ðə bɛst pɑːrt əv ˈbiːɪŋ ə ˈlaɪflɔːŋ ˈlɜːrnər/",
+            "pt": "Ótimo plano. Captar nuances em conversas reais é a melhor parte de ser um aprendiz contínuo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l60-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: O Inglês Como Ferramenta Global, Não Exclusiva",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hoje, a maioria das conversas em inglês no mundo acontece entre falantes não nativos de diferentes países — de engenheiros em Berlim a pesquisadores em Tóquio e executivos em São Paulo. Ter sotaque brasileiro não é um defeito: clareza, ritmo natural, escuta atenta e sensibilidade cultural valem muito mais do que tentar apagar sua identidade. Parabéns por concluir esta jornada até o C1 — o inglês agora é seu espaço de trabalho, criação e descoberta."
+        }
+      ]
+    },
+    {
+      "id": "l60-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l60-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "plateau",
+        "promptIpa": "/plæˈtoʊ/",
+        "options": [
+          "platô, período de estabilidade sem avanço visível",
+          "técnica de repetir a fala nativa em tempo real copiando ritmo e entonação",
+          "autodirigido, conduzido de forma autônoma",
+          "articulado, que se expressa com clareza"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “plateau” (/plæˈtoʊ/) significa “platô, período de estabilidade sem avanço visível”.",
+        "feedbackWrong": "A resposta correta é “platô, período de estabilidade sem avanço visível”. Revise “plateau” (/plæˈtoʊ/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l60-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l60-q2",
+        "mode": "choice",
+        "question": "Como dizer “recordação ativa (testar a memória sem consultar)” em inglês?",
+        "options": [
+          "self-directed",
+          "plateau",
+          "active recall",
+          "fluency"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “active recall” (/ˈæktɪv ˈriːkɔːl/) é a forma natural para “recordação ativa (testar a memória sem consultar)”.",
+        "feedbackWrong": "A forma correta é “active recall” (/ˈæktɪv ˈriːkɔːl/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l60-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l60-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "To break through an advanced plateau, immerse yourself in challenging content daily.",
+        "promptIpa": "/tə breɪk θruː ən ədˈvænst plæˈtoʊ, ɪˈmɜːrs jʊrˈsɛlf ɪn ˈtʃælɪndʒɪŋ ˈkɑːntɛnt ˈdeɪli/",
+        "options": [
+          "Para romper um platô avançado, mergulhe em conteúdos desafiadores todos os dias.",
+          "recordação ativa (testar a memória sem consultar)",
+          "platô, período de estabilidade sem avanço visível",
+          "técnica de repetir a fala nativa em tempo real copiando ritmo e entonação"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “To break through an advanced plateau, immerse yourself in challenging content daily.” — “Para romper um platô avançado, mergulhe em conteúdos desafiadores todos os dias.”.",
+        "feedbackWrong": "O áudio disse “To break through an advanced plateau, immerse yourself in challenging content daily.”, que significa “Para romper um platô avançado, mergulhe em conteúdos desafiadores todos os dias.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l60-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l60-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "To break through an advanced plateau, immerse yourself in challenging content daily.",
+        "promptIpa": "/tə breɪk θruː ən ədˈvænst plæˈtoʊ, ɪˈmɜːrs jʊrˈsɛlf ɪn ˈtʃælɪndʒɪŋ ˈkɑːntɛnt ˈdeɪli/",
+        "promptPt": "Para romper um platô avançado, mergulhe em conteúdos desafiadores todos os dias.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "To break through",
+          "an advanced plateau,",
+          "immerse yourself in",
+          "challenging content",
+          "daily."
+        ],
+        "builderShuffled": [
+          "To break through",
+          "daily.",
+          "immerse yourself in",
+          "an advanced plateau,",
+          "challenging content"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “To break through an advanced plateau, immerse yourself in challenging content daily.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “To break through an advanced plateau, immerse yourself in challenging content daily.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l60-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "plateau",
+          "ipa": "/plæˈtoʊ/",
+          "pt": "platô, período de estabilidade sem avanço visível"
+        },
+        {
+          "en": "active recall",
+          "ipa": "/ˈæktɪv ˈriːkɔːl/",
+          "pt": "recordação ativa (testar a memória sem consultar)"
+        },
+        {
+          "en": "shadowing",
+          "ipa": "/ˈʃædoʊɪŋ/",
+          "pt": "técnica de repetir a fala nativa em tempo real copiando ritmo e entonação"
+        },
+        {
+          "en": "self-directed",
+          "ipa": "/ˌsɛlf dɪˈrɛktɪd/",
+          "pt": "autodirigido, conduzido de forma autônoma"
+        },
+        {
+          "en": "articulate",
+          "ipa": "/ɑːrˈtɪkjəlɪt/",
+          "pt": "articulado, que se expressa com clareza"
+        },
+        {
+          "en": "fluency",
+          "ipa": "/ˈfluːənsi/",
+          "pt": "fluência, naturalidade e fluxo na comunicação"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Mantendo e Expandindo a Fluência no Nível C1",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No estágio C1, o maior risco não é a falta de gramática, e sim a estagnação (o chamado \"platô avançado\"), quando você já consegue se comunicar bem e para de notar novas nuances. A chave para continuar evoluindo sem depender de aulas formais é combinar input autêntico e exigente (podcasts de debate, livros de não ficção, documentários sem legenda) com output ativo e deliberado (escrever resumos, gravar áudios de dois minutos sobre notícias e revisar expressões em contexto)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "hit a plateau",
+              "/hɪt ə plæˈtoʊ/",
+              "Atingir um platô, estagnar temporariamente no progresso"
+            ],
+            [
+              "immerse yourself in",
+              "/ɪˈmɜːrs jʊrˈsɛlf ɪn/",
+              "Mergulhar profundamente em algo (imersão ativa no idioma)"
+            ],
+            [
+              "sharpen your skills",
+              "/ˈʃɑːrpən jʊr skɪlz/",
+              "Afiar, aprimorar suas habilidades continuamente"
+            ],
+            [
+              "pick up nuances",
+              "/pɪk ʌp ˈnuːɑːnsɪz/",
+              "Captar nuances naturalmente pelo contato real com a língua"
+            ],
+            [
+              "articulate your thoughts",
+              "/ɑːrˈtɪkjəleɪt jʊr θɔːts/",
+              "Articular suas ideias com clareza e precisão"
+            ],
+            [
+              "stay rusty / get rusty",
+              "/ɡɛt ˈrʌsti/",
+              "Enferrujar por falta de prática regular"
+            ],
+            [
+              "lifelong learner",
+              "/ˈlaɪflɔːŋ ˈlɜːrnər/",
+              "Aprendiz contínuo, alguém que nunca para de estudar"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: aplique a regra 70/30 na sua rotina semanal — 70% de consumo prazeroso de conteúdos que você já ama em inglês e 30% de prática ativa focada em falar, escrever e lapidar pontos específicos."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "plateau (/plæˈtoʊ/) = platô, período de estabilidade sem avanço visível",
+            "active recall (/ˈæktɪv ˈriːkɔːl/) = recordação ativa (testar a memória sem consultar)",
+            "shadowing (/ˈʃædoʊɪŋ/) = técnica de repetir a fala nativa em tempo real copiando ritmo e entonação",
+            "self-directed (/ˌsɛlf dɪˈrɛktɪd/) = autodirigido, conduzido de forma autônoma",
+            "articulate (/ɑːrˈtɪkjəlɪt/) = articulado, que se expressa com clareza",
+            "fluency (/ˈfluːənsi/) = fluência, naturalidade e fluxo na comunicação",
+            "milestone (/ˈmaɪlstoʊn/) = marco importante de uma jornada"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: O Inglês Como Ferramenta Global, Não Exclusiva",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hoje, a maioria das conversas em inglês no mundo acontece entre falantes não nativos de diferentes países — de engenheiros em Berlim a pesquisadores em Tóquio e executivos em São Paulo. Ter sotaque brasileiro não é um defeito: clareza, ritmo natural, escuta atenta e sensibilidade cultural valem muito mais do que tentar apagar sua identidade. Parabéns por concluir esta jornada até o C1 — o inglês agora é seu espaço de trabalho, criação e descoberta."
+        }
+      ]
+    }
+  ]
+}

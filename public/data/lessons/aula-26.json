@@ -1,0 +1,501 @@
+{
+  "id": 26,
+  "slug": "aula-26",
+  "moduleId": 5,
+  "moduleTitle": "Present Perfect, Conexão Passado–Presente e Modais",
+  "cefr": "B1",
+  "title": "Present Perfect vs. Past Simple: Quando Usar Cada Um",
+  "summary": "Nesta aula, você vai dominar a diferença prática entre o Present Perfect e o Past Simple para contar histórias com precisão. Saber alternar entre esses dois tempos verbais é o passo que mais eleva a clareza do seu inglês no nível intermediário.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "so far",
+      "ipa": "/soʊ fɑːr/",
+      "pt": "até agora"
+    },
+    {
+      "en": "recently",
+      "ipa": "/ˈriːsəntli/",
+      "pt": "recentemente"
+    },
+    {
+      "en": "last month",
+      "ipa": "/læst mʌnθ/",
+      "pt": "mês passado"
+    },
+    {
+      "en": "a couple of days ago",
+      "ipa": "/ə ˈkʌpəl əv deɪz əˈɡoʊ/",
+      "pt": "há alguns dias"
+    },
+    {
+      "en": "this week",
+      "ipa": "/ðɪs wiːk/",
+      "pt": "esta semana"
+    },
+    {
+      "en": "in the past",
+      "ipa": "/ɪn ðə pæst/",
+      "pt": "no passado"
+    },
+    {
+      "en": "back then",
+      "ipa": "/bæk ðɛn/",
+      "pt": "naquela época"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l26-abertura",
+      "kind": "abertura",
+      "title": "Aula 26: Present Perfect vs. Past Simple: Quando Usar Cada Um",
+      "lead": "Nesta aula, você vai dominar a diferença prática entre o Present Perfect e o Past Simple para contar histórias com precisão. Saber alternar entre esses dois tempos verbais é o passo que mais eleva a clareza do seu inglês no nível intermediário.",
+      "previewItems": [
+        {
+          "en": "so far",
+          "ipa": "/soʊ fɑːr/",
+          "pt": "até agora"
+        },
+        {
+          "en": "recently",
+          "ipa": "/ˈriːsəntli/",
+          "pt": "recentemente"
+        },
+        {
+          "en": "last month",
+          "ipa": "/læst mʌnθ/",
+          "pt": "mês passado"
+        },
+        {
+          "en": "a couple of days ago",
+          "ipa": "/ə ˈkʌpəl əv deɪz əˈɡoʊ/",
+          "pt": "há alguns dias"
+        },
+        {
+          "en": "this week",
+          "ipa": "/ðɪs wiːk/",
+          "pt": "esta semana"
+        },
+        {
+          "en": "in the past",
+          "ipa": "/ɪn ðə pæst/",
+          "pt": "no passado"
+        }
+      ]
+    },
+    {
+      "id": "l26-sec-1",
+      "kind": "tabela",
+      "title": "Tempo Indefinido (Conexão com Hoje) vs. Tempo Fechado",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A regra de ouro é simples: se você menciona ou tem em mente um momento específico que já acabou (como yesterday, last year, in 2022 ou two hours ago), use o Past Simple. Se o tempo não foi especificado, ou se o período ainda está aberto (como today, this week, so far), use o Present Perfect. Para brasileiros, ajuda lembrar que o Present Perfect \"abre a porta\" da conversa e o Past Simple conta os detalhes do dia específico."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I've lost my keys.",
+              "/aɪv lɔːst maɪ kiːz/",
+              "Perdi minhas chaves. (o resultado importa agora: estou sem elas)"
+            ],
+            [
+              "I lost my keys yesterday.",
+              "/aɪ lɔːst maɪ kiːz ˈjɛstərdeɪ/",
+              "Perdi minhas chaves ontem. (momento fechado no passado)"
+            ],
+            [
+              "Have you read this book?",
+              "/hæv juː rɛd ðɪs bʊk/",
+              "Você já leu este livro? (experiência sem data definida)"
+            ],
+            [
+              "When did you read it?",
+              "/wɛn dɪd juː riːd ɪt/",
+              "Quando você leu? (perguntas com When exigem Past Simple)"
+            ],
+            [
+              "She has lived here for years.",
+              "/ʃiː hæz lɪvd hɪər fɔːr jɪərz/",
+              "Ela mora aqui há anos. (continua morando até hoje)"
+            ],
+            [
+              "She lived there in 2019.",
+              "/ʃiː lɪvd ðɛər ɪn ˈtwɛnti naɪnˈtiːn/",
+              "Ela morou lá em 2019. (fato totalmente encerrado)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: sempre que a pergunta começar com When...? ou What time...?, use automaticamente o Past Simple (When did you arrive?), nunca o Present Perfect, porque essas perguntas pedem um ponto fechado no passado."
+        }
+      ]
+    },
+    {
+      "id": "l26-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "so far",
+          "ipa": "/soʊ fɑːr/",
+          "pt": "até agora"
+        },
+        {
+          "en": "recently",
+          "ipa": "/ˈriːsəntli/",
+          "pt": "recentemente"
+        },
+        {
+          "en": "last month",
+          "ipa": "/læst mʌnθ/",
+          "pt": "mês passado"
+        },
+        {
+          "en": "a couple of days ago",
+          "ipa": "/ə ˈkʌpəl əv deɪz əˈɡoʊ/",
+          "pt": "há alguns dias"
+        },
+        {
+          "en": "this week",
+          "ipa": "/ðɪs wiːk/",
+          "pt": "esta semana"
+        },
+        {
+          "en": "in the past",
+          "ipa": "/ɪn ðə pæst/",
+          "pt": "no passado"
+        },
+        {
+          "en": "back then",
+          "ipa": "/bæk ðɛn/",
+          "pt": "naquela época"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "so far (/soʊ fɑːr/) = até agora",
+            "recently (/ˈriːsəntli/) = recentemente",
+            "last month (/læst mʌnθ/) = mês passado",
+            "a couple of days ago (/ə ˈkʌpəl əv deɪz əˈɡoʊ/) = há alguns dias",
+            "this week (/ðɪs wiːk/) = esta semana",
+            "in the past (/ɪn ðə pæst/) = no passado",
+            "back then (/bæk ðɛn/) = naquela época"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l26-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Resultado relevante agora",
+          "en": "I've lost my badge, so I can't get in.",
+          "ipa": "/aɪv lɔːst maɪ bædʒ soʊ aɪ kænt ɡɛt ɪn/",
+          "pt": "Perdi meu crachá, então não consigo entrar.",
+          "tokens": [
+            "I've lost",
+            "my badge,",
+            "so I",
+            "can't",
+            "get in."
+          ]
+        },
+        {
+          "context": "Evento em data fechada",
+          "en": "We visited Rome three years ago.",
+          "ipa": "/wiː ˈvɪzɪtɪd roʊm θriː jɪərz əˈɡoʊ/",
+          "pt": "Nós visitamos Roma há três anos.",
+          "tokens": [
+            "We",
+            "visited",
+            "Rome",
+            "three years",
+            "ago."
+          ]
+        },
+        {
+          "context": "Pergunta com tempo específico",
+          "en": "When did you start learning English?",
+          "ipa": "/wɛn dɪd juː stɑːrt ˈlɜːrnɪŋ ˈɪŋɡlɪʃ/",
+          "pt": "Quando você começou a aprender inglês?",
+          "tokens": [
+            "When",
+            "did you",
+            "start",
+            "learning",
+            "English?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l26-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Amigos falando sobre um restaurante novo no bairro",
+        "lines": [
+          {
+            "speaker": "Mia",
+            "en": "Have you been to that new ramen place downtown?",
+            "ipa": "/hæv juː bɪn tuː ðæt nuː ˈrɑːmən pleɪs ˌdaʊnˈtaʊn/",
+            "pt": "Você já foi naquele novo restaurante de lámen no centro?"
+          },
+          {
+            "speaker": "Daniel",
+            "en": "Yeah, I went there last Friday with my sister.",
+            "ipa": "/jæ aɪ wɛnt ðɛər læst ˈfraɪdeɪ wɪð maɪ ˈsɪstər/",
+            "pt": "Sim, eu fui lá na sexta-feira passada com a minha irmã."
+          },
+          {
+            "speaker": "Mia",
+            "en": "Really? How was the food?",
+            "ipa": "/ˈrɪəli haʊ wʌz ðə fuːd/",
+            "pt": "Sério? Como estava a comida?"
+          },
+          {
+            "speaker": "Daniel",
+            "en": "It was delicious! I've recommended it to everyone this week.",
+            "ipa": "/ɪt wʌz dɪˈlɪʃəs aɪv ˌrɛkəˈmɛndɪd ɪt tuː ˈɛvriwʌn ðɪs wiːk/",
+            "pt": "Estava deliciosa! Já recomendei para todo mundo esta semana."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l26-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Diferenças Sutis entre Inglês Americano e Britânico",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No inglês britânico, o Present Perfect é usado de forma bastante rigorosa para eventos muito recentes com efeito no presente, como \"I've just eaten\" ou \"Did you see that? / Have you seen that?\". Já no inglês americano falado do dia a dia, é muito comum ouvir o Past Simple com palavras como just ou already (\"I just ate\", \"Did you eat yet?\"), embora ambas as formas sejam perfeitamente compreendidas nos dois países."
+        }
+      ]
+    },
+    {
+      "id": "l26-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l26-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "so far",
+        "promptIpa": "/soʊ fɑːr/",
+        "options": [
+          "esta semana",
+          "recentemente",
+          "até agora",
+          "mês passado"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! “so far” (/soʊ fɑːr/) significa “até agora”.",
+        "feedbackWrong": "A resposta correta é “até agora”. Revise “so far” (/soʊ fɑːr/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l26-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l26-q2",
+        "mode": "choice",
+        "question": "Como dizer “recentemente” em inglês?",
+        "options": [
+          "in the past",
+          "back then",
+          "a couple of days ago",
+          "recently"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “recently” (/ˈriːsəntli/) é a forma natural para “recentemente”.",
+        "feedbackWrong": "A forma correta é “recently” (/ˈriːsəntli/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l26-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l26-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I've lost my badge, so I can't get in.",
+        "promptIpa": "/aɪv lɔːst maɪ bædʒ soʊ aɪ kænt ɡɛt ɪn/",
+        "options": [
+          "Perdi meu crachá, então não consigo entrar.",
+          "mês passado",
+          "há alguns dias",
+          "Quando você começou a aprender inglês?"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I've lost my badge, so I can't get in.” — “Perdi meu crachá, então não consigo entrar.”.",
+        "feedbackWrong": "O áudio disse “I've lost my badge, so I can't get in.”, que significa “Perdi meu crachá, então não consigo entrar.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l26-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l26-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I've lost my badge, so I can't get in.",
+        "promptIpa": "/aɪv lɔːst maɪ bædʒ soʊ aɪ kænt ɡɛt ɪn/",
+        "promptPt": "Perdi meu crachá, então não consigo entrar.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I've lost",
+          "my badge,",
+          "so I",
+          "can't",
+          "get in."
+        ],
+        "builderShuffled": [
+          "so I",
+          "my badge,",
+          "I've lost",
+          "get in.",
+          "can't"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I've lost my badge, so I can't get in.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I've lost my badge, so I can't get in.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l26-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "so far",
+          "ipa": "/soʊ fɑːr/",
+          "pt": "até agora"
+        },
+        {
+          "en": "recently",
+          "ipa": "/ˈriːsəntli/",
+          "pt": "recentemente"
+        },
+        {
+          "en": "last month",
+          "ipa": "/læst mʌnθ/",
+          "pt": "mês passado"
+        },
+        {
+          "en": "a couple of days ago",
+          "ipa": "/ə ˈkʌpəl əv deɪz əˈɡoʊ/",
+          "pt": "há alguns dias"
+        },
+        {
+          "en": "this week",
+          "ipa": "/ðɪs wiːk/",
+          "pt": "esta semana"
+        },
+        {
+          "en": "in the past",
+          "ipa": "/ɪn ðə pæst/",
+          "pt": "no passado"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Tempo Indefinido (Conexão com Hoje) vs. Tempo Fechado",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A regra de ouro é simples: se você menciona ou tem em mente um momento específico que já acabou (como yesterday, last year, in 2022 ou two hours ago), use o Past Simple. Se o tempo não foi especificado, ou se o período ainda está aberto (como today, this week, so far), use o Present Perfect. Para brasileiros, ajuda lembrar que o Present Perfect \"abre a porta\" da conversa e o Past Simple conta os detalhes do dia específico."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I've lost my keys.",
+              "/aɪv lɔːst maɪ kiːz/",
+              "Perdi minhas chaves. (o resultado importa agora: estou sem elas)"
+            ],
+            [
+              "I lost my keys yesterday.",
+              "/aɪ lɔːst maɪ kiːz ˈjɛstərdeɪ/",
+              "Perdi minhas chaves ontem. (momento fechado no passado)"
+            ],
+            [
+              "Have you read this book?",
+              "/hæv juː rɛd ðɪs bʊk/",
+              "Você já leu este livro? (experiência sem data definida)"
+            ],
+            [
+              "When did you read it?",
+              "/wɛn dɪd juː riːd ɪt/",
+              "Quando você leu? (perguntas com When exigem Past Simple)"
+            ],
+            [
+              "She has lived here for years.",
+              "/ʃiː hæz lɪvd hɪər fɔːr jɪərz/",
+              "Ela mora aqui há anos. (continua morando até hoje)"
+            ],
+            [
+              "She lived there in 2019.",
+              "/ʃiː lɪvd ðɛər ɪn ˈtwɛnti naɪnˈtiːn/",
+              "Ela morou lá em 2019. (fato totalmente encerrado)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: sempre que a pergunta começar com When...? ou What time...?, use automaticamente o Past Simple (When did you arrive?), nunca o Present Perfect, porque essas perguntas pedem um ponto fechado no passado."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "so far (/soʊ fɑːr/) = até agora",
+            "recently (/ˈriːsəntli/) = recentemente",
+            "last month (/læst mʌnθ/) = mês passado",
+            "a couple of days ago (/ə ˈkʌpəl əv deɪz əˈɡoʊ/) = há alguns dias",
+            "this week (/ðɪs wiːk/) = esta semana",
+            "in the past (/ɪn ðə pæst/) = no passado",
+            "back then (/bæk ðɛn/) = naquela época"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Diferenças Sutis entre Inglês Americano e Britânico",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No inglês britânico, o Present Perfect é usado de forma bastante rigorosa para eventos muito recentes com efeito no presente, como \"I've just eaten\" ou \"Did you see that? / Have you seen that?\". Já no inglês americano falado do dia a dia, é muito comum ouvir o Past Simple com palavras como just ou already (\"I just ate\", \"Did you eat yet?\"), embora ambas as formas sejam perfeitamente compreendidas nos dois países."
+        }
+      ]
+    }
+  ]
+}

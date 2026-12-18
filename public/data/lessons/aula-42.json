@@ -1,0 +1,500 @@
+{
+  "id": 42,
+  "slug": "aula-42",
+  "moduleId": 7,
+  "moduleTitle": "Phrasal Verbs, Voz Passiva e Discurso Indireto",
+  "cefr": "B2",
+  "title": "Causative (Have / Get Something Done) no Cotidiano",
+  "summary": "Nesta aula, você vai aprender a usar a estrutura causativa (have/get something done) para dizer que você contratou ou pediu a outra pessoa para realizar um serviço. Essa é uma das formas mais idiomáticas do inglês cotidiano e evita mal-entendidos engraçados na tradução literal do português.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "repair",
+      "ipa": "/rɪˈpɛr/",
+      "pt": "consertar, reparar"
+    },
+    {
+      "en": "service",
+      "ipa": "/ˈsɜːrvɪs/",
+      "pt": "fazer revisão técnica (de veículo ou equipamento)"
+    },
+    {
+      "en": "tailor",
+      "ipa": "/ˈteɪlər/",
+      "pt": "ajustar roupa sob medida"
+    },
+    {
+      "en": "renew",
+      "ipa": "/rɪˈnjuː/",
+      "pt": "renovar (documento ou assinatura)"
+    },
+    {
+      "en": "deliver",
+      "ipa": "/dɪˈlɪvər/",
+      "pt": "entregar"
+    },
+    {
+      "en": "inspect",
+      "ipa": "/ɪnˈspɛkt/",
+      "pt": "inspecionar, vistoriar"
+    },
+    {
+      "en": "install",
+      "ipa": "/ɪnˈstɔːl/",
+      "pt": "instalar"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l42-abertura",
+      "kind": "abertura",
+      "title": "Aula 42: Causative (Have / Get Something Done) no Cotidiano",
+      "lead": "Nesta aula, você vai aprender a usar a estrutura causativa (have/get something done) para dizer que você contratou ou pediu a outra pessoa para realizar um serviço. Essa é uma das formas mais idiomáticas do inglês cotidiano e evita mal-entendidos engraçados na tradução literal do português.",
+      "previewItems": [
+        {
+          "en": "repair",
+          "ipa": "/rɪˈpɛr/",
+          "pt": "consertar, reparar"
+        },
+        {
+          "en": "service",
+          "ipa": "/ˈsɜːrvɪs/",
+          "pt": "fazer revisão técnica (de veículo ou equipamento)"
+        },
+        {
+          "en": "tailor",
+          "ipa": "/ˈteɪlər/",
+          "pt": "ajustar roupa sob medida"
+        },
+        {
+          "en": "renew",
+          "ipa": "/rɪˈnjuː/",
+          "pt": "renovar (documento ou assinatura)"
+        },
+        {
+          "en": "deliver",
+          "ipa": "/dɪˈlɪvər/",
+          "pt": "entregar"
+        },
+        {
+          "en": "inspect",
+          "ipa": "/ɪnˈspɛkt/",
+          "pt": "inspecionar, vistoriar"
+        }
+      ]
+    },
+    {
+      "id": "l42-sec-1",
+      "kind": "tabela",
+      "title": "Como Falar de Serviços Feitos por Terceiros",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em português, dizemos \"Cortei o cabelo\" ou \"Consertei o carro\" mesmo quando outra pessoa fez o trabalho. Em inglês, dizer \"I cut my hair\" significa que você mesmo pegou a tesoura. Para indicar que um profissional realizou o serviço para você, use a estrutura: have/get + objeto + particípio passado (I had my hair cut; I got my car fixed). \"Have\" é neutro e funciona em qualquer contexto; \"get\" é um pouco mais informal e muito comum na fala diária."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "have my hair cut",
+              "/hæv maɪ hɛr kʌt/",
+              "cortar o cabelo no salão (neutro)"
+            ],
+            [
+              "get my car fixed",
+              "/ɡɛt maɪ kɑːr fɪkst/",
+              "mandar consertar o carro (cotidiano)"
+            ],
+            [
+              "had the contract reviewed",
+              "/hæd ðə ˈkɑːntrækt rɪˈvjuːd/",
+              "mandei revisar o contrato (profissional)"
+            ],
+            [
+              "getting the house painted",
+              "/ˈɡɛtɪŋ ðə haʊs ˈpeɪntɪd/",
+              "mandando pintar a casa (em andamento)"
+            ],
+            [
+              "need to get it translated",
+              "/niːd tuː ɡɛt ɪt trænsˈleɪtɪd/",
+              "preciso mandar traduzir isso"
+            ],
+            [
+              "had my wallet stolen",
+              "/hæd maɪ ˈwɑːlɪt ˈstoʊlən/",
+              "tive minha carteira roubada (evento indesejado)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Note a ordem fixa: o objeto sempre vem antes do particípio passado. Dizer \"I had fixed my car\" significa Past Perfect (eu mesmo tinha consertado), enquanto \"I had my car fixed\" significa que o mecânico consertou."
+        }
+      ]
+    },
+    {
+      "id": "l42-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "repair",
+          "ipa": "/rɪˈpɛr/",
+          "pt": "consertar, reparar"
+        },
+        {
+          "en": "service",
+          "ipa": "/ˈsɜːrvɪs/",
+          "pt": "fazer revisão técnica (de veículo ou equipamento)"
+        },
+        {
+          "en": "tailor",
+          "ipa": "/ˈteɪlər/",
+          "pt": "ajustar roupa sob medida"
+        },
+        {
+          "en": "renew",
+          "ipa": "/rɪˈnjuː/",
+          "pt": "renovar (documento ou assinatura)"
+        },
+        {
+          "en": "deliver",
+          "ipa": "/dɪˈlɪvər/",
+          "pt": "entregar"
+        },
+        {
+          "en": "inspect",
+          "ipa": "/ɪnˈspɛkt/",
+          "pt": "inspecionar, vistoriar"
+        },
+        {
+          "en": "install",
+          "ipa": "/ɪnˈstɔːl/",
+          "pt": "instalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "repair (/rɪˈpɛr/) = consertar, reparar",
+            "service (/ˈsɜːrvɪs/) = fazer revisão técnica (de veículo ou equipamento)",
+            "tailor (/ˈteɪlər/) = ajustar roupa sob medida",
+            "renew (/rɪˈnjuː/) = renovar (documento ou assinatura)",
+            "deliver (/dɪˈlɪvər/) = entregar",
+            "inspect (/ɪnˈspɛkt/) = inspecionar, vistoriar",
+            "install (/ɪnˈstɔːl/) = instalar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l42-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Manutenção do carro",
+          "en": "I need to get my car serviced before the road trip.",
+          "ipa": "/aɪ niːd tuː ɡɛt maɪ kɑːr ˈsɜːrvɪst bɪˈfɔːr ðə roʊd trɪp/",
+          "pt": "Preciso levar meu carro para revisão antes da viagem de estrada.",
+          "tokens": [
+            "I need to",
+            "get my car",
+            "serviced",
+            "before",
+            "the road trip."
+          ]
+        },
+        {
+          "context": "Ambiente jurídico e empresarial",
+          "en": "We had the contract reviewed by our legal team.",
+          "ipa": "/wiː hæd ðə ˈkɑːntrækt rɪˈvjuːd baɪ ˈaʊər ˈliːɡəl tiːm/",
+          "pt": "Mandamos revisar o contrato pela nossa equipe jurídica.",
+          "tokens": [
+            "We had",
+            "the contract",
+            "reviewed",
+            "by our",
+            "legal team."
+          ]
+        },
+        {
+          "context": "Reforma em casa",
+          "en": "They are getting their kitchen remodeled this month.",
+          "ipa": "/ðeɪ ɑːr ˈɡɛtɪŋ ðɛr ˈkɪtʃən riːˈmɑːdəld ðɪs mʌnθ/",
+          "pt": "Eles estão reformando a cozinha (com profissionais) este mês.",
+          "tokens": [
+            "They are getting",
+            "their kitchen",
+            "remodeled",
+            "this month."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l42-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Dois amigos conversam sobre preparativos antes de uma viagem internacional.",
+        "lines": [
+          {
+            "speaker": "Sofia",
+            "en": "Love your hair! Did you just have it cut?",
+            "ipa": "/lʌv jʊr hɛr dɪd juː dʒʌst hæv ɪt kʌt/",
+            "pt": "Adorei seu cabelo! Você acabou de cortar?"
+          },
+          {
+            "speaker": "Tom",
+            "en": "Thanks! Yes, I also got my passport renewed yesterday.",
+            "ipa": "/θæŋks jɛs aɪ ˈɔːlsoʊ ɡɑːt maɪ ˈpæspɔːrt rɪˈnjuːd ˈjɛstərdeɪ/",
+            "pt": "Obrigado! Sim, eu também renovei meu passaporte ontem."
+          },
+          {
+            "speaker": "Sofia",
+            "en": "Smart move. Are you having your suit tailored for the conference too?",
+            "ipa": "/smɑːrt muːv ɑːr juː ˈhævɪŋ jʊr suːt ˈteɪlərd fɔːr ðə ˈkɑːnfərəns tuː/",
+            "pt": "Boa ideia. Você vai mandar ajustar seu terno para a conferência também?"
+          },
+          {
+            "speaker": "Tom",
+            "en": "Already done — I'm picking it up this afternoon.",
+            "ipa": "/ɔːlˈrɛdi dʌn aɪm ˈpɪkɪŋ ɪt ʌp ðɪs ˌæftərˈnuːn/",
+            "pt": "Já está feito — vou buscá-lo hoje à tarde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l42-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"Have Something Done\" para Imprevistos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Além de serviços contratados, os nativos usam \"have + objeto + particípio\" para relatar acidentes ou prejuízos que sofreram sem querer, como \"He had his flight canceled\" ou \"She had her bike stolen\". Essa construção coloca o foco na pessoa afetada pelo ocorrido e é muito mais natural do que traduzir palavra por palavra do português."
+        }
+      ]
+    },
+    {
+      "id": "l42-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l42-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "repair",
+        "promptIpa": "/rɪˈpɛr/",
+        "options": [
+          "entregar",
+          "inspecionar, vistoriar",
+          "consertar, reparar",
+          "instalar"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! “repair” (/rɪˈpɛr/) significa “consertar, reparar”.",
+        "feedbackWrong": "A resposta correta é “consertar, reparar”. Revise “repair” (/rɪˈpɛr/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l42-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l42-q2",
+        "mode": "choice",
+        "question": "Como dizer “fazer revisão técnica (de veículo ou equipamento)” em inglês?",
+        "options": [
+          "repair",
+          "service",
+          "renew",
+          "deliver"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Exato! “service” (/ˈsɜːrvɪs/) é a forma natural para “fazer revisão técnica (de veículo ou equipamento)”.",
+        "feedbackWrong": "A forma correta é “service” (/ˈsɜːrvɪs/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l42-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l42-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I need to get my car serviced before the road trip.",
+        "promptIpa": "/aɪ niːd tuː ɡɛt maɪ kɑːr ˈsɜːrvɪst bɪˈfɔːr ðə roʊd trɪp/",
+        "options": [
+          "Preciso levar meu carro para revisão antes da viagem de estrada.",
+          "fazer revisão técnica (de veículo ou equipamento)",
+          "consertar, reparar",
+          "entregar"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I need to get my car serviced before the road trip.” — “Preciso levar meu carro para revisão antes da viagem de estrada.”.",
+        "feedbackWrong": "O áudio disse “I need to get my car serviced before the road trip.”, que significa “Preciso levar meu carro para revisão antes da viagem de estrada.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l42-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l42-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I need to get my car serviced before the road trip.",
+        "promptIpa": "/aɪ niːd tuː ɡɛt maɪ kɑːr ˈsɜːrvɪst bɪˈfɔːr ðə roʊd trɪp/",
+        "promptPt": "Preciso levar meu carro para revisão antes da viagem de estrada.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I need to",
+          "get my car",
+          "serviced",
+          "before",
+          "the road trip."
+        ],
+        "builderShuffled": [
+          "serviced",
+          "before",
+          "the road trip.",
+          "get my car",
+          "I need to"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I need to get my car serviced before the road trip.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I need to get my car serviced before the road trip.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l42-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "repair",
+          "ipa": "/rɪˈpɛr/",
+          "pt": "consertar, reparar"
+        },
+        {
+          "en": "service",
+          "ipa": "/ˈsɜːrvɪs/",
+          "pt": "fazer revisão técnica (de veículo ou equipamento)"
+        },
+        {
+          "en": "tailor",
+          "ipa": "/ˈteɪlər/",
+          "pt": "ajustar roupa sob medida"
+        },
+        {
+          "en": "renew",
+          "ipa": "/rɪˈnjuː/",
+          "pt": "renovar (documento ou assinatura)"
+        },
+        {
+          "en": "deliver",
+          "ipa": "/dɪˈlɪvər/",
+          "pt": "entregar"
+        },
+        {
+          "en": "inspect",
+          "ipa": "/ɪnˈspɛkt/",
+          "pt": "inspecionar, vistoriar"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Falar de Serviços Feitos por Terceiros",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em português, dizemos \"Cortei o cabelo\" ou \"Consertei o carro\" mesmo quando outra pessoa fez o trabalho. Em inglês, dizer \"I cut my hair\" significa que você mesmo pegou a tesoura. Para indicar que um profissional realizou o serviço para você, use a estrutura: have/get + objeto + particípio passado (I had my hair cut; I got my car fixed). \"Have\" é neutro e funciona em qualquer contexto; \"get\" é um pouco mais informal e muito comum na fala diária."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "have my hair cut",
+              "/hæv maɪ hɛr kʌt/",
+              "cortar o cabelo no salão (neutro)"
+            ],
+            [
+              "get my car fixed",
+              "/ɡɛt maɪ kɑːr fɪkst/",
+              "mandar consertar o carro (cotidiano)"
+            ],
+            [
+              "had the contract reviewed",
+              "/hæd ðə ˈkɑːntrækt rɪˈvjuːd/",
+              "mandei revisar o contrato (profissional)"
+            ],
+            [
+              "getting the house painted",
+              "/ˈɡɛtɪŋ ðə haʊs ˈpeɪntɪd/",
+              "mandando pintar a casa (em andamento)"
+            ],
+            [
+              "need to get it translated",
+              "/niːd tuː ɡɛt ɪt trænsˈleɪtɪd/",
+              "preciso mandar traduzir isso"
+            ],
+            [
+              "had my wallet stolen",
+              "/hæd maɪ ˈwɑːlɪt ˈstoʊlən/",
+              "tive minha carteira roubada (evento indesejado)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Note a ordem fixa: o objeto sempre vem antes do particípio passado. Dizer \"I had fixed my car\" significa Past Perfect (eu mesmo tinha consertado), enquanto \"I had my car fixed\" significa que o mecânico consertou."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "repair (/rɪˈpɛr/) = consertar, reparar",
+            "service (/ˈsɜːrvɪs/) = fazer revisão técnica (de veículo ou equipamento)",
+            "tailor (/ˈteɪlər/) = ajustar roupa sob medida",
+            "renew (/rɪˈnjuː/) = renovar (documento ou assinatura)",
+            "deliver (/dɪˈlɪvər/) = entregar",
+            "inspect (/ɪnˈspɛkt/) = inspecionar, vistoriar",
+            "install (/ɪnˈstɔːl/) = instalar"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"Have Something Done\" para Imprevistos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Além de serviços contratados, os nativos usam \"have + objeto + particípio\" para relatar acidentes ou prejuízos que sofreram sem querer, como \"He had his flight canceled\" ou \"She had her bike stolen\". Essa construção coloca o foco na pessoa afetada pelo ocorrido e é muito mais natural do que traduzir palavra por palavra do português."
+        }
+      ]
+    }
+  ]
+}

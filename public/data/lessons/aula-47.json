@@ -1,0 +1,507 @@
+{
+  "id": 47,
+  "slug": "aula-47",
+  "moduleId": 8,
+  "moduleTitle": "Inglês Profissional, Reuniões e Negociação",
+  "cefr": "B2",
+  "title": "Entrevistas de Emprego e Método STAR",
+  "summary": "Nesta aula, você vai aprender a responder perguntas comportamentais em entrevistas de emprego em inglês usando o método STAR e verbos de ação de alto impacto. Essa estrutura transforma experiências reais em respostas objetivas, memoráveis e convincentes.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "streamline",
+      "ipa": "/ˈstriːmlaɪn/",
+      "pt": "otimizar, tornar mais eficiente"
+    },
+    {
+      "en": "spearhead",
+      "ipa": "/ˈspɪrhɛd/",
+      "pt": "liderar, encabeçar uma iniciativa"
+    },
+    {
+      "en": "troubleshoot",
+      "ipa": "/ˈtrʌbəlʃuːt/",
+      "pt": "diagnosticar e resolver problemas"
+    },
+    {
+      "en": "cross-functional",
+      "ipa": "/ˌkrɔːs ˈfʌŋkʃənəl/",
+      "pt": "multidisciplinar, entre diferentes áreas"
+    },
+    {
+      "en": "track record",
+      "ipa": "/træk ˈrɛkərd/",
+      "pt": "histórico comprovado de resultados"
+    },
+    {
+      "en": "hands-on",
+      "ipa": "/ˌhændz ˈɑːn/",
+      "pt": "prático, que coloca a mão na massa"
+    },
+    {
+      "en": "stakeholder",
+      "ipa": "/ˈsteɪkˌhoʊldər/",
+      "pt": "parte interessada no projeto"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l47-abertura",
+      "kind": "abertura",
+      "title": "Aula 47: Entrevistas de Emprego e Método STAR",
+      "lead": "Nesta aula, você vai aprender a responder perguntas comportamentais em entrevistas de emprego em inglês usando o método STAR e verbos de ação de alto impacto. Essa estrutura transforma experiências reais em respostas objetivas, memoráveis e convincentes.",
+      "previewItems": [
+        {
+          "en": "streamline",
+          "ipa": "/ˈstriːmlaɪn/",
+          "pt": "otimizar, tornar mais eficiente"
+        },
+        {
+          "en": "spearhead",
+          "ipa": "/ˈspɪrhɛd/",
+          "pt": "liderar, encabeçar uma iniciativa"
+        },
+        {
+          "en": "troubleshoot",
+          "ipa": "/ˈtrʌbəlʃuːt/",
+          "pt": "diagnosticar e resolver problemas"
+        },
+        {
+          "en": "cross-functional",
+          "ipa": "/ˌkrɔːs ˈfʌŋkʃənəl/",
+          "pt": "multidisciplinar, entre diferentes áreas"
+        },
+        {
+          "en": "track record",
+          "ipa": "/træk ˈrɛkərd/",
+          "pt": "histórico comprovado de resultados"
+        },
+        {
+          "en": "hands-on",
+          "ipa": "/ˌhændz ˈɑːn/",
+          "pt": "prático, que coloca a mão na massa"
+        }
+      ]
+    },
+    {
+      "id": "l47-sec-1",
+      "kind": "tabela",
+      "title": "Estruturando Respostas com o Método STAR",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando o recrutador começa uma pergunta com \"Tell me about a time when...\", ele espera uma história concreta, não uma resposta genérica. O método STAR organiza sua fala em quatro etapas: Situation (contexto breve), Task (seu desafio ou responsabilidade), Action (o que você fez usando \"I\", não apenas \"we\") e Result (o resultado mensurável alcançado). Use o Past Simple para descrever suas ações e destaque números sempre que possível."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "In my previous role",
+              "/ɪn maɪ ˈpriːviəs roʊl/",
+              "No meu cargo anterior (abrir Situation)"
+            ],
+            [
+              "My main responsibility was to",
+              "/maɪ meɪn rɪˌspɑːnsəˈbɪləti wʌz tuː/",
+              "Minha principal responsabilidade era (Task)"
+            ],
+            [
+              "I took the initiative to",
+              "/aɪ tʊk ði ɪˈnɪʃətɪv tuː/",
+              "Eu tomei a iniciativa de (Action)"
+            ],
+            [
+              "I streamlined the process",
+              "/aɪ ˈstriːmlaɪnd ðə ˈprɑːsɛs/",
+              "Eu otimizei / simplifiquei o processo (Action)"
+            ],
+            [
+              "As a result, we reduced costs by 20%",
+              "/æz ə rɪˈzʌlt wiː rɪˈduːst kɔːsts baɪ ˈtwɛnti pərˈsɛnt/",
+              "Como resultado, reduzimos custos em 20% (Result)"
+            ],
+            [
+              "What I learned from that was",
+              "/wʌt aɪ lɜːrnd frʌm ðæt wʌz/",
+              "O que aprendi com isso foi (fechamento reflexivo)"
+            ],
+            [
+              "I'm particularly excited about",
+              "/aɪm pərˈtɪkjələrli ɪkˈsaɪtɪd əˈbaʊt/",
+              "Estou especialmente empolgado com (interesse na vaga)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Um erro comum de brasileiros é dizer \"we did\" o tempo todo por modéstia. Em entrevistas internacionais, o recrutador precisa saber exatamente qual foi a sua contribuição individual: diga \"Working with the team, I designed...\" ou \"I led...\"."
+        }
+      ]
+    },
+    {
+      "id": "l47-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "streamline",
+          "ipa": "/ˈstriːmlaɪn/",
+          "pt": "otimizar, tornar mais eficiente"
+        },
+        {
+          "en": "spearhead",
+          "ipa": "/ˈspɪrhɛd/",
+          "pt": "liderar, encabeçar uma iniciativa"
+        },
+        {
+          "en": "troubleshoot",
+          "ipa": "/ˈtrʌbəlʃuːt/",
+          "pt": "diagnosticar e resolver problemas"
+        },
+        {
+          "en": "cross-functional",
+          "ipa": "/ˌkrɔːs ˈfʌŋkʃənəl/",
+          "pt": "multidisciplinar, entre diferentes áreas"
+        },
+        {
+          "en": "track record",
+          "ipa": "/træk ˈrɛkərd/",
+          "pt": "histórico comprovado de resultados"
+        },
+        {
+          "en": "hands-on",
+          "ipa": "/ˌhændz ˈɑːn/",
+          "pt": "prático, que coloca a mão na massa"
+        },
+        {
+          "en": "stakeholder",
+          "ipa": "/ˈsteɪkˌhoʊldər/",
+          "pt": "parte interessada no projeto"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "streamline (/ˈstriːmlaɪn/) = otimizar, tornar mais eficiente",
+            "spearhead (/ˈspɪrhɛd/) = liderar, encabeçar uma iniciativa",
+            "troubleshoot (/ˈtrʌbəlʃuːt/) = diagnosticar e resolver problemas",
+            "cross-functional (/ˌkrɔːs ˈfʌŋkʃənəl/) = multidisciplinar, entre diferentes áreas",
+            "track record (/træk ˈrɛkərd/) = histórico comprovado de resultados",
+            "hands-on (/ˌhændz ˈɑːn/) = prático, que coloca a mão na massa",
+            "stakeholder (/ˈsteɪkˌhoʊldər/) = parte interessada no projeto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l47-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Etapa Action do método STAR",
+          "en": "I took the initiative to streamline our weekly reporting process.",
+          "ipa": "/aɪ tʊk ði ɪˈnɪʃətɪv tuː ˈstriːmlaɪn ˈaʊər ˈwiːkli rɪˈpɔːrtɪŋ ˈprɑːsɛs/",
+          "pt": "Eu tomei a iniciativa de otimizar nosso processo semanal de relatórios.",
+          "tokens": [
+            "I took the initiative",
+            "to streamline",
+            "our weekly",
+            "reporting process."
+          ]
+        },
+        {
+          "context": "Etapa Result com métrica",
+          "en": "As a result, we cut response times by 35%.",
+          "ipa": "/æz ə rɪˈzʌlt wiː kʌt rɪˈspɑːns taɪmz baɪ ˈθɜːrti faɪv pərˈsɛnt/",
+          "pt": "Como resultado, reduzimos o tempo de resposta em 35%.",
+          "tokens": [
+            "As a result,",
+            "we cut",
+            "response times",
+            "by 35%."
+          ]
+        },
+        {
+          "context": "Demonstrando interesse na vaga",
+          "en": "I'm particularly excited about working with a cross-functional team.",
+          "ipa": "/aɪm pərˈtɪkjələrli ɪkˈsaɪtɪd əˈbaʊt ˈwɜːrkɪŋ wɪð ə ˌkrɔːs ˈfʌŋkʃənəl tiːm/",
+          "pt": "Estou especialmente empolgado em trabalhar com uma equipe multidisciplinar.",
+          "tokens": [
+            "I'm particularly",
+            "excited about",
+            "working with",
+            "a cross-functional",
+            "team."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l47-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Entrevista de emprego em inglês para uma vaga de gerente de projetos.",
+        "lines": [
+          {
+            "speaker": "Interviewer",
+            "en": "Tell me about a time when you had to solve a major bottleneck.",
+            "ipa": "/tɛl miː əˈbaʊt ə taɪm wɛn juː hæd tuː sɑːlv ə ˈmeɪdʒər ˈbɑːtəlnɛk/",
+            "pt": "Conte-me sobre uma vez em que você precisou resolver um grande gargalo."
+          },
+          {
+            "speaker": "Gabriel",
+            "en": "In my previous role, client onboarding was taking three weeks because approvals were manual.",
+            "ipa": "/ɪn maɪ ˈpriːviəs roʊl ˈklaɪənt ˈɑːnbɔːrdɪŋ wʌz ˈteɪkɪŋ θriː wiːks bɪˈkɔːz əˈpruːvəlz wɜːr ˈmænjuəl/",
+            "pt": "No meu cargo anterior, o onboarding de clientes levava três semanas porque as aprovações eram manuais."
+          },
+          {
+            "speaker": "Gabriel",
+            "en": "I spearheaded a new workflow with engineering and automated the handoff steps.",
+            "ipa": "/aɪ ˈspɪrhɛdɪd ə nuː ˈwɜːrkfloʊ wɪð ˌɛndʒəˈnɪrɪŋ ænd ˈɔːtəmeɪtɪd ðə ˈhændɔːf stɛps/",
+            "pt": "Eu liderei um novo fluxo de trabalho com a engenharia e automatizei as etapas de passagem."
+          },
+          {
+            "speaker": "Gabriel",
+            "en": "As a result, we cut onboarding time in half and boosted client satisfaction.",
+            "ipa": "/æz ə rɪˈzʌlt wiː kʌt ˈɑːnbɔːrdɪŋ taɪm ɪn hæf ænd ˈbuːstɪd ˈklaɪənt ˌsætɪsˈfækʃən/",
+            "pt": "Como resultado, reduzimos o tempo de onboarding pela metade e aumentamos a satisfação dos clientes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l47-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Modéstia Excessiva vs. Confiança Baseada em Fatos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Brasil, falar abertamente das próprias conquistas às vezes soa como arrogância, mas em processos seletivos nos EUA, Canadá e Europa, apresentar resultados concretos é esperado e bem-visto. A chave para soar confiante sem parecer presunçoso é deixar os fatos e métricas falarem por você (\"I cut onboarding time in half\") e sempre preparar duas ou três perguntas inteligentes para fazer ao entrevistador no final."
+        }
+      ]
+    },
+    {
+      "id": "l47-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l47-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "streamline",
+        "promptIpa": "/ˈstriːmlaɪn/",
+        "options": [
+          "histórico comprovado de resultados",
+          "otimizar, tornar mais eficiente",
+          "liderar, encabeçar uma iniciativa",
+          "multidisciplinar, entre diferentes áreas"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “streamline” (/ˈstriːmlaɪn/) significa “otimizar, tornar mais eficiente”.",
+        "feedbackWrong": "A resposta correta é “otimizar, tornar mais eficiente”. Revise “streamline” (/ˈstriːmlaɪn/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l47-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l47-q2",
+        "mode": "choice",
+        "question": "Como dizer “liderar, encabeçar uma iniciativa” em inglês?",
+        "options": [
+          "spearhead",
+          "cross-functional",
+          "stakeholder",
+          "track record"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “spearhead” (/ˈspɪrhɛd/) é a forma natural para “liderar, encabeçar uma iniciativa”.",
+        "feedbackWrong": "A forma correta é “spearhead” (/ˈspɪrhɛd/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l47-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l47-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I took the initiative to streamline our weekly reporting process.",
+        "promptIpa": "/aɪ tʊk ði ɪˈnɪʃətɪv tuː ˈstriːmlaɪn ˈaʊər ˈwiːkli rɪˈpɔːrtɪŋ ˈprɑːsɛs/",
+        "options": [
+          "Como resultado, reduzimos o tempo de resposta em 35%.",
+          "otimizar, tornar mais eficiente",
+          "histórico comprovado de resultados",
+          "Eu tomei a iniciativa de otimizar nosso processo semanal de relatórios."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I took the initiative to streamline our weekly reporting process.” — “Eu tomei a iniciativa de otimizar nosso processo semanal de relatórios.”.",
+        "feedbackWrong": "O áudio disse “I took the initiative to streamline our weekly reporting process.”, que significa “Eu tomei a iniciativa de otimizar nosso processo semanal de relatórios.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l47-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l47-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I took the initiative to streamline our weekly reporting process.",
+        "promptIpa": "/aɪ tʊk ði ɪˈnɪʃətɪv tuː ˈstriːmlaɪn ˈaʊər ˈwiːkli rɪˈpɔːrtɪŋ ˈprɑːsɛs/",
+        "promptPt": "Eu tomei a iniciativa de otimizar nosso processo semanal de relatórios.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I took the initiative",
+          "to streamline",
+          "our weekly",
+          "reporting process."
+        ],
+        "builderShuffled": [
+          "to streamline",
+          "reporting process.",
+          "I took the initiative",
+          "our weekly"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I took the initiative to streamline our weekly reporting process.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I took the initiative to streamline our weekly reporting process.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l47-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "streamline",
+          "ipa": "/ˈstriːmlaɪn/",
+          "pt": "otimizar, tornar mais eficiente"
+        },
+        {
+          "en": "spearhead",
+          "ipa": "/ˈspɪrhɛd/",
+          "pt": "liderar, encabeçar uma iniciativa"
+        },
+        {
+          "en": "troubleshoot",
+          "ipa": "/ˈtrʌbəlʃuːt/",
+          "pt": "diagnosticar e resolver problemas"
+        },
+        {
+          "en": "cross-functional",
+          "ipa": "/ˌkrɔːs ˈfʌŋkʃənəl/",
+          "pt": "multidisciplinar, entre diferentes áreas"
+        },
+        {
+          "en": "track record",
+          "ipa": "/træk ˈrɛkərd/",
+          "pt": "histórico comprovado de resultados"
+        },
+        {
+          "en": "hands-on",
+          "ipa": "/ˌhændz ˈɑːn/",
+          "pt": "prático, que coloca a mão na massa"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Estruturando Respostas com o Método STAR",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando o recrutador começa uma pergunta com \"Tell me about a time when...\", ele espera uma história concreta, não uma resposta genérica. O método STAR organiza sua fala em quatro etapas: Situation (contexto breve), Task (seu desafio ou responsabilidade), Action (o que você fez usando \"I\", não apenas \"we\") e Result (o resultado mensurável alcançado). Use o Past Simple para descrever suas ações e destaque números sempre que possível."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "In my previous role",
+              "/ɪn maɪ ˈpriːviəs roʊl/",
+              "No meu cargo anterior (abrir Situation)"
+            ],
+            [
+              "My main responsibility was to",
+              "/maɪ meɪn rɪˌspɑːnsəˈbɪləti wʌz tuː/",
+              "Minha principal responsabilidade era (Task)"
+            ],
+            [
+              "I took the initiative to",
+              "/aɪ tʊk ði ɪˈnɪʃətɪv tuː/",
+              "Eu tomei a iniciativa de (Action)"
+            ],
+            [
+              "I streamlined the process",
+              "/aɪ ˈstriːmlaɪnd ðə ˈprɑːsɛs/",
+              "Eu otimizei / simplifiquei o processo (Action)"
+            ],
+            [
+              "As a result, we reduced costs by 20%",
+              "/æz ə rɪˈzʌlt wiː rɪˈduːst kɔːsts baɪ ˈtwɛnti pərˈsɛnt/",
+              "Como resultado, reduzimos custos em 20% (Result)"
+            ],
+            [
+              "What I learned from that was",
+              "/wʌt aɪ lɜːrnd frʌm ðæt wʌz/",
+              "O que aprendi com isso foi (fechamento reflexivo)"
+            ],
+            [
+              "I'm particularly excited about",
+              "/aɪm pərˈtɪkjələrli ɪkˈsaɪtɪd əˈbaʊt/",
+              "Estou especialmente empolgado com (interesse na vaga)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Um erro comum de brasileiros é dizer \"we did\" o tempo todo por modéstia. Em entrevistas internacionais, o recrutador precisa saber exatamente qual foi a sua contribuição individual: diga \"Working with the team, I designed...\" ou \"I led...\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "streamline (/ˈstriːmlaɪn/) = otimizar, tornar mais eficiente",
+            "spearhead (/ˈspɪrhɛd/) = liderar, encabeçar uma iniciativa",
+            "troubleshoot (/ˈtrʌbəlʃuːt/) = diagnosticar e resolver problemas",
+            "cross-functional (/ˌkrɔːs ˈfʌŋkʃənəl/) = multidisciplinar, entre diferentes áreas",
+            "track record (/træk ˈrɛkərd/) = histórico comprovado de resultados",
+            "hands-on (/ˌhændz ˈɑːn/) = prático, que coloca a mão na massa",
+            "stakeholder (/ˈsteɪkˌhoʊldər/) = parte interessada no projeto"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Modéstia Excessiva vs. Confiança Baseada em Fatos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Brasil, falar abertamente das próprias conquistas às vezes soa como arrogância, mas em processos seletivos nos EUA, Canadá e Europa, apresentar resultados concretos é esperado e bem-visto. A chave para soar confiante sem parecer presunçoso é deixar os fatos e métricas falarem por você (\"I cut onboarding time in half\") e sempre preparar duas ou três perguntas inteligentes para fazer ao entrevistador no final."
+        }
+      ]
+    }
+  ]
+}

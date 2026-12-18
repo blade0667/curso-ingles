@@ -1,0 +1,499 @@
+{
+  "id": 41,
+  "slug": "aula-41",
+  "moduleId": 7,
+  "moduleTitle": "Phrasal Verbs, Voz Passiva e Discurso Indireto",
+  "cefr": "B2",
+  "title": "Past Perfect: Organizando Eventos Anteriores no Passado",
+  "summary": "Nesta aula, você vai aprender a usar o Past Perfect para deixar claro qual evento aconteceu primeiro quando conta uma história com várias ações no passado. Dominar essa linha do tempo evita confusões narrativas e eleva imediatamente a clareza do seu inglês.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "by the time",
+      "ipa": "/baɪ ðə taɪm/",
+      "pt": "no momento em que, quando finalmente"
+    },
+    {
+      "en": "previously",
+      "ipa": "/ˈpriːviəsli/",
+      "pt": "anteriormente, antes disso"
+    },
+    {
+      "en": "realize",
+      "ipa": "/ˈriːəlaɪz/",
+      "pt": "perceber, dar-se conta"
+    },
+    {
+      "en": "notice",
+      "ipa": "/ˈnoʊtɪs/",
+      "pt": "notar, reparar"
+    },
+    {
+      "en": "run out of",
+      "ipa": "/rʌn aʊt ʌv/",
+      "pt": "ficar sem, esgotar o estoque de"
+    },
+    {
+      "en": "lock out",
+      "ipa": "/lɑːk aʊt/",
+      "pt": "trancar do lado de fora"
+    },
+    {
+      "en": "settle in",
+      "ipa": "/ˈsɛtəl ɪn/",
+      "pt": "acomodar-se, adaptar-se a um lugar"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l41-abertura",
+      "kind": "abertura",
+      "title": "Aula 41: Past Perfect: Organizando Eventos Anteriores no Passado",
+      "lead": "Nesta aula, você vai aprender a usar o Past Perfect para deixar claro qual evento aconteceu primeiro quando conta uma história com várias ações no passado. Dominar essa linha do tempo evita confusões narrativas e eleva imediatamente a clareza do seu inglês.",
+      "previewItems": [
+        {
+          "en": "by the time",
+          "ipa": "/baɪ ðə taɪm/",
+          "pt": "no momento em que, quando finalmente"
+        },
+        {
+          "en": "previously",
+          "ipa": "/ˈpriːviəsli/",
+          "pt": "anteriormente, antes disso"
+        },
+        {
+          "en": "realize",
+          "ipa": "/ˈriːəlaɪz/",
+          "pt": "perceber, dar-se conta"
+        },
+        {
+          "en": "notice",
+          "ipa": "/ˈnoʊtɪs/",
+          "pt": "notar, reparar"
+        },
+        {
+          "en": "run out of",
+          "ipa": "/rʌn aʊt ʌv/",
+          "pt": "ficar sem, esgotar o estoque de"
+        },
+        {
+          "en": "lock out",
+          "ipa": "/lɑːk aʊt/",
+          "pt": "trancar do lado de fora"
+        }
+      ]
+    },
+    {
+      "id": "l41-sec-1",
+      "kind": "tabela",
+      "title": "O \"Passado do Passado\" na Linha do Tempo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Past Perfect é formado por \"had + particípio passado\" e serve para marcar uma ação que já estava concluída antes de outro momento no passado (geralmente expresso no Past Simple). Pense nele como um flashback organizado: primeiro aconteceu a ação no Past Perfect, depois aconteceu a ação no Past Simple. Ele aparece com muita frequência junto de marcadores como \"by the time\", \"already\", \"before\", \"after\" e \"never... before\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "had already left",
+              "/hæd ɔːlˈrɛdi lɛft/",
+              "já tinha saído (antes de outro evento)"
+            ],
+            [
+              "had never seen",
+              "/hæd ˈnɛvər siːn/",
+              "nunca tinha visto (experiência anterior)"
+            ],
+            [
+              "by the time we arrived",
+              "/baɪ ðə taɪm wiː əˈraɪvd/",
+              "quando chegamos (gatilho clássico do past perfect)"
+            ],
+            [
+              "had just finished",
+              "/hæd dʒʌst ˈfɪnɪʃt/",
+              "tinha acabado de terminar"
+            ],
+            [
+              "hadn't realized",
+              "/ˈhædənt ˈriːəlaɪzd/",
+              "não tinha percebido"
+            ],
+            [
+              "had been waiting",
+              "/hæd bɪn ˈweɪtɪŋ/",
+              "estava esperando há algum tempo (duração anterior)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Não é necessário usar o Past Perfect para qualquer evento antigo: use-o apenas quando houver dois pontos no passado e você precisar deixar clara a ordem entre eles."
+        }
+      ]
+    },
+    {
+      "id": "l41-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "by the time",
+          "ipa": "/baɪ ðə taɪm/",
+          "pt": "no momento em que, quando finalmente"
+        },
+        {
+          "en": "previously",
+          "ipa": "/ˈpriːviəsli/",
+          "pt": "anteriormente, antes disso"
+        },
+        {
+          "en": "realize",
+          "ipa": "/ˈriːəlaɪz/",
+          "pt": "perceber, dar-se conta"
+        },
+        {
+          "en": "notice",
+          "ipa": "/ˈnoʊtɪs/",
+          "pt": "notar, reparar"
+        },
+        {
+          "en": "run out of",
+          "ipa": "/rʌn aʊt ʌv/",
+          "pt": "ficar sem, esgotar o estoque de"
+        },
+        {
+          "en": "lock out",
+          "ipa": "/lɑːk aʊt/",
+          "pt": "trancar do lado de fora"
+        },
+        {
+          "en": "settle in",
+          "ipa": "/ˈsɛtəl ɪn/",
+          "pt": "acomodar-se, adaptar-se a um lugar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "by the time (/baɪ ðə taɪm/) = no momento em que, quando finalmente",
+            "previously (/ˈpriːviəsli/) = anteriormente, antes disso",
+            "realize (/ˈriːəlaɪz/) = perceber, dar-se conta",
+            "notice (/ˈnoʊtɪs/) = notar, reparar",
+            "run out of (/rʌn aʊt ʌv/) = ficar sem, esgotar o estoque de",
+            "lock out (/lɑːk aʊt/) = trancar do lado de fora",
+            "settle in (/ˈsɛtəl ɪn/) = acomodar-se, adaptar-se a um lugar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l41-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Chegando atrasado a um evento",
+          "en": "By the time we arrived, the keynote had already started.",
+          "ipa": "/baɪ ðə taɪm wiː əˈraɪvd ðə ˈkiːnoʊt hæd ɔːlˈrɛdi ˈstɑːrtɪd/",
+          "pt": "Quando chegamos, a palestra principal já tinha começado.",
+          "tokens": [
+            "By the time",
+            "we arrived,",
+            "the keynote",
+            "had already",
+            "started."
+          ]
+        },
+        {
+          "context": "Experiência anterior",
+          "en": "She had never lived abroad before moving to Toronto.",
+          "ipa": "/ʃiː hæd ˈnɛvər lɪvd əˈbrɔːd bɪˈfɔːr ˈmuːvɪŋ tuː təˈrɑːntoʊ/",
+          "pt": "Ela nunca tinha morado no exterior antes de se mudar para Toronto.",
+          "tokens": [
+            "She had never",
+            "lived abroad",
+            "before moving",
+            "to Toronto."
+          ]
+        },
+        {
+          "context": "Imprevisto no dia a dia",
+          "en": "I realized I had left my badge at home.",
+          "ipa": "/aɪ ˈriːəlaɪzd aɪ hæd lɛft maɪ bædʒ æt hoʊm/",
+          "pt": "Eu percebi que tinha deixado meu crachá em casa.",
+          "tokens": [
+            "I realized",
+            "I had left",
+            "my badge",
+            "at home."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l41-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Uma colega conta como foi sua primeira manhã em um escritório novo.",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "en": "How did your first day at the new branch go?",
+            "ipa": "/haʊ dɪd jʊr fɜːrst deɪ æt ðə nuː bræntʃ ɡoʊ/",
+            "pt": "Como foi seu primeiro dia na filial nova?"
+          },
+          {
+            "speaker": "Pedro",
+            "en": "Pretty well, though I hadn't realized how busy the subway was.",
+            "ipa": "/ˈprɪti wɛl ðoʊ aɪ ˈhædənt ˈriːəlaɪzd haʊ ˈbɪzi ðə ˈsʌbweɪ wʌz/",
+            "pt": "Muito bem, embora eu não tivesse percebido o quanto o metrô ficava cheio."
+          },
+          {
+            "speaker": "Elena",
+            "en": "Oh no! Had the welcome meeting already begun when you got there?",
+            "ipa": "/oʊ noʊ hæd ðə ˈwɛlkəm ˈmiːtɪŋ ɔːlˈrɛdi bɪˈɡʌn wɛn juː ɡɑːt ðɛr/",
+            "pt": "Ah não! A reunião de boas-vindas já tinha começado quando você chegou lá?"
+          },
+          {
+            "speaker": "Pedro",
+            "en": "Luckily, they had just finished setting up the projector, so I made it on time.",
+            "ipa": "/ˈlʌkɪli ðeɪ hæd dʒʌst ˈfɪnɪʃt ˈsɛtɪŋ ʌp ðə prəˈdʒɛktər soʊ aɪ meɪd ɪt ɑːn taɪm/",
+            "pt": "Por sorte, eles tinham acabado de configurar o projetor, então cheguei a tempo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l41-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Contração \"'d\" no Ritmo da Conversa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na fala natural, falantes nativos quase sempre contraem \"had\" para \"'d\" (I'd, she'd, we'd, they'd), o mesmo som da contração de \"would\". O contexto resolve a dúvida na hora: se o verbo seguinte está no particípio passado (\"I'd finished\"), é \"had\"; se está na forma base (\"I'd finish\"), é \"would\". Treinar o ouvido para essa diferença rápida faz grande diferença ao assistir a séries e podcasts."
+        }
+      ]
+    },
+    {
+      "id": "l41-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l41-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "by the time",
+        "promptIpa": "/baɪ ðə taɪm/",
+        "options": [
+          "anteriormente, antes disso",
+          "notar, reparar",
+          "trancar do lado de fora",
+          "no momento em que, quando finalmente"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “by the time” (/baɪ ðə taɪm/) significa “no momento em que, quando finalmente”.",
+        "feedbackWrong": "A resposta correta é “no momento em que, quando finalmente”. Revise “by the time” (/baɪ ðə taɪm/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l41-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l41-q2",
+        "mode": "choice",
+        "question": "Como dizer “anteriormente, antes disso” em inglês?",
+        "options": [
+          "by the time",
+          "realize",
+          "previously",
+          "lock out"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “previously” (/ˈpriːviəsli/) é a forma natural para “anteriormente, antes disso”.",
+        "feedbackWrong": "A forma correta é “previously” (/ˈpriːviəsli/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l41-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l41-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "By the time we arrived, the keynote had already started.",
+        "promptIpa": "/baɪ ðə taɪm wiː əˈraɪvd ðə ˈkiːnoʊt hæd ɔːlˈrɛdi ˈstɑːrtɪd/",
+        "options": [
+          "acomodar-se, adaptar-se a um lugar",
+          "perceber, dar-se conta",
+          "Quando chegamos, a palestra principal já tinha começado.",
+          "notar, reparar"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “By the time we arrived, the keynote had already started.” — “Quando chegamos, a palestra principal já tinha começado.”.",
+        "feedbackWrong": "O áudio disse “By the time we arrived, the keynote had already started.”, que significa “Quando chegamos, a palestra principal já tinha começado.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l41-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l41-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "By the time we arrived, the keynote had already started.",
+        "promptIpa": "/baɪ ðə taɪm wiː əˈraɪvd ðə ˈkiːnoʊt hæd ɔːlˈrɛdi ˈstɑːrtɪd/",
+        "promptPt": "Quando chegamos, a palestra principal já tinha começado.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "By the time",
+          "we arrived,",
+          "the keynote",
+          "had already",
+          "started."
+        ],
+        "builderShuffled": [
+          "the keynote",
+          "had already",
+          "we arrived,",
+          "By the time",
+          "started."
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “By the time we arrived, the keynote had already started.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “By the time we arrived, the keynote had already started.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l41-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "by the time",
+          "ipa": "/baɪ ðə taɪm/",
+          "pt": "no momento em que, quando finalmente"
+        },
+        {
+          "en": "previously",
+          "ipa": "/ˈpriːviəsli/",
+          "pt": "anteriormente, antes disso"
+        },
+        {
+          "en": "realize",
+          "ipa": "/ˈriːəlaɪz/",
+          "pt": "perceber, dar-se conta"
+        },
+        {
+          "en": "notice",
+          "ipa": "/ˈnoʊtɪs/",
+          "pt": "notar, reparar"
+        },
+        {
+          "en": "run out of",
+          "ipa": "/rʌn aʊt ʌv/",
+          "pt": "ficar sem, esgotar o estoque de"
+        },
+        {
+          "en": "lock out",
+          "ipa": "/lɑːk aʊt/",
+          "pt": "trancar do lado de fora"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "O \"Passado do Passado\" na Linha do Tempo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Past Perfect é formado por \"had + particípio passado\" e serve para marcar uma ação que já estava concluída antes de outro momento no passado (geralmente expresso no Past Simple). Pense nele como um flashback organizado: primeiro aconteceu a ação no Past Perfect, depois aconteceu a ação no Past Simple. Ele aparece com muita frequência junto de marcadores como \"by the time\", \"already\", \"before\", \"after\" e \"never... before\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "had already left",
+              "/hæd ɔːlˈrɛdi lɛft/",
+              "já tinha saído (antes de outro evento)"
+            ],
+            [
+              "had never seen",
+              "/hæd ˈnɛvər siːn/",
+              "nunca tinha visto (experiência anterior)"
+            ],
+            [
+              "by the time we arrived",
+              "/baɪ ðə taɪm wiː əˈraɪvd/",
+              "quando chegamos (gatilho clássico do past perfect)"
+            ],
+            [
+              "had just finished",
+              "/hæd dʒʌst ˈfɪnɪʃt/",
+              "tinha acabado de terminar"
+            ],
+            [
+              "hadn't realized",
+              "/ˈhædənt ˈriːəlaɪzd/",
+              "não tinha percebido"
+            ],
+            [
+              "had been waiting",
+              "/hæd bɪn ˈweɪtɪŋ/",
+              "estava esperando há algum tempo (duração anterior)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Não é necessário usar o Past Perfect para qualquer evento antigo: use-o apenas quando houver dois pontos no passado e você precisar deixar clara a ordem entre eles."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "by the time (/baɪ ðə taɪm/) = no momento em que, quando finalmente",
+            "previously (/ˈpriːviəsli/) = anteriormente, antes disso",
+            "realize (/ˈriːəlaɪz/) = perceber, dar-se conta",
+            "notice (/ˈnoʊtɪs/) = notar, reparar",
+            "run out of (/rʌn aʊt ʌv/) = ficar sem, esgotar o estoque de",
+            "lock out (/lɑːk aʊt/) = trancar do lado de fora",
+            "settle in (/ˈsɛtəl ɪn/) = acomodar-se, adaptar-se a um lugar"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Contração \"'d\" no Ritmo da Conversa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na fala natural, falantes nativos quase sempre contraem \"had\" para \"'d\" (I'd, she'd, we'd, they'd), o mesmo som da contração de \"would\". O contexto resolve a dúvida na hora: se o verbo seguinte está no particípio passado (\"I'd finished\"), é \"had\"; se está na forma base (\"I'd finish\"), é \"would\". Treinar o ouvido para essa diferença rápida faz grande diferença ao assistir a séries e podcasts."
+        }
+      ]
+    }
+  ]
+}

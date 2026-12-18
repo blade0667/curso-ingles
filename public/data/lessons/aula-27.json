@@ -1,0 +1,501 @@
+{
+  "id": 27,
+  "slug": "aula-27",
+  "moduleId": 5,
+  "moduleTitle": "Present Perfect, Conexão Passado–Presente e Modais",
+  "cefr": "B1",
+  "title": "Just, Already, Yet, For e Since",
+  "summary": "Nesta aula, você vai aprender a usar cinco palavras-chave que dão precisão de tempo às suas frases no Present Perfect. Elas ajudam você a dizer se algo acabou de acontecer, se já foi feito, se ainda está pendente ou há quanto tempo dura.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "deadline",
+      "ipa": "/ˈdɛdlaɪn/",
+      "pt": "prazo final"
+    },
+    {
+      "en": "update",
+      "ipa": "/ˈʌpdeɪt/",
+      "pt": "atualização"
+    },
+    {
+      "en": "pending",
+      "ipa": "/ˈpɛndɪŋ/",
+      "pt": "pendente"
+    },
+    {
+      "en": "for ages",
+      "ipa": "/fɔːr ˈeɪdʒɪz/",
+      "pt": "há séculos, há muito tempo"
+    },
+    {
+      "en": "since childhood",
+      "ipa": "/sɪns ˈtʃaɪldhʊd/",
+      "pt": "desde a infância"
+    },
+    {
+      "en": "ahead of schedule",
+      "ipa": "/əˈhɛd əv ˈskɛdʒuːl/",
+      "pt": "adiantado em relação ao cronograma"
+    },
+    {
+      "en": "catch up",
+      "ipa": "/kætʃ ʌp/",
+      "pt": "colocar o papo ou o trabalho em dia"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l27-abertura",
+      "kind": "abertura",
+      "title": "Aula 27: Just, Already, Yet, For e Since",
+      "lead": "Nesta aula, você vai aprender a usar cinco palavras-chave que dão precisão de tempo às suas frases no Present Perfect. Elas ajudam você a dizer se algo acabou de acontecer, se já foi feito, se ainda está pendente ou há quanto tempo dura.",
+      "previewItems": [
+        {
+          "en": "deadline",
+          "ipa": "/ˈdɛdlaɪn/",
+          "pt": "prazo final"
+        },
+        {
+          "en": "update",
+          "ipa": "/ˈʌpdeɪt/",
+          "pt": "atualização"
+        },
+        {
+          "en": "pending",
+          "ipa": "/ˈpɛndɪŋ/",
+          "pt": "pendente"
+        },
+        {
+          "en": "for ages",
+          "ipa": "/fɔːr ˈeɪdʒɪz/",
+          "pt": "há séculos, há muito tempo"
+        },
+        {
+          "en": "since childhood",
+          "ipa": "/sɪns ˈtʃaɪldhʊd/",
+          "pt": "desde a infância"
+        },
+        {
+          "en": "ahead of schedule",
+          "ipa": "/əˈhɛd əv ˈskɛdʒuːl/",
+          "pt": "adiantado em relação ao cronograma"
+        }
+      ]
+    },
+    {
+      "id": "l27-sec-1",
+      "kind": "tabela",
+      "title": "Marcadores de Tempo no Present Perfect",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cada marcador ocupa um lugar específico na frase e carrega uma nuance clara. Just (acabar de), already (já) e yet (ainda / já em perguntas) indicam o status de uma ação. Já for (por / há + duração) e since (desde + ponto inicial) mostram há quanto tempo uma situação continua verdadeira."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I've just finished the report.",
+              "/aɪv dʒʌst ˈfɪnɪʃt ðə rɪˈpɔːrt/",
+              "Acabei de terminar o relatório. (just vai antes do particípio)"
+            ],
+            [
+              "She has already sent the email.",
+              "/ʃiː hæz ɔːlˈrɛdi sɛnt ði ˈiːmeɪl/",
+              "Ela já enviou o e-mail. (already em frases afirmativas)"
+            ],
+            [
+              "Have you called him yet?",
+              "/hæv juː kɔːld hɪm jɛt/",
+              "Você já ligou para ele? (yet no final de perguntas)"
+            ],
+            [
+              "They haven't arrived yet.",
+              "/ðeɪ ˈhævənt əˈraɪvd jɛt/",
+              "Eles ainda não chegaram. (yet no final de negativas)"
+            ],
+            [
+              "We've known each other for ten years.",
+              "/wiːv noʊn iːtʃ ˈʌðər fɔːr tɛn jɪərz/",
+              "Nós nos conhecemos há dez anos. (for + quantidade de tempo)"
+            ],
+            [
+              "He's worked here since 2021.",
+              "/hiːz wɜːrkt hɪər sɪns ˈtwɛnti ˈtwɛnti wʌn/",
+              "Ele trabalha aqui desde 2021. (since + ponto de início)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: em português, usamos \"há\" para duração (\"moro aqui há 5 anos\") e às vezes esquecemos que em inglês não usamos have como \"há\". A tradução natural é sempre for para períodos contáveis (for two weeks, for a long time) e since para datas ou marcos (since Monday, since I was a kid)."
+        }
+      ]
+    },
+    {
+      "id": "l27-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "deadline",
+          "ipa": "/ˈdɛdlaɪn/",
+          "pt": "prazo final"
+        },
+        {
+          "en": "update",
+          "ipa": "/ˈʌpdeɪt/",
+          "pt": "atualização"
+        },
+        {
+          "en": "pending",
+          "ipa": "/ˈpɛndɪŋ/",
+          "pt": "pendente"
+        },
+        {
+          "en": "for ages",
+          "ipa": "/fɔːr ˈeɪdʒɪz/",
+          "pt": "há séculos, há muito tempo"
+        },
+        {
+          "en": "since childhood",
+          "ipa": "/sɪns ˈtʃaɪldhʊd/",
+          "pt": "desde a infância"
+        },
+        {
+          "en": "ahead of schedule",
+          "ipa": "/əˈhɛd əv ˈskɛdʒuːl/",
+          "pt": "adiantado em relação ao cronograma"
+        },
+        {
+          "en": "catch up",
+          "ipa": "/kætʃ ʌp/",
+          "pt": "colocar o papo ou o trabalho em dia"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "deadline (/ˈdɛdlaɪn/) = prazo final",
+            "update (/ˈʌpdeɪt/) = atualização",
+            "pending (/ˈpɛndɪŋ/) = pendente",
+            "for ages (/fɔːr ˈeɪdʒɪz/) = há séculos, há muito tempo",
+            "since childhood (/sɪns ˈtʃaɪldhʊd/) = desde a infância",
+            "ahead of schedule (/əˈhɛd əv ˈskɛdʒuːl/) = adiantado em relação ao cronograma",
+            "catch up (/kætʃ ʌp/) = colocar o papo ou o trabalho em dia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l27-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Ação recém-concluída",
+          "en": "I've just sent you the updated file.",
+          "ipa": "/aɪv dʒʌst sɛnt juː ði ʌpˈdeɪtɪd faɪl/",
+          "pt": "Acabei de te enviar o arquivo atualizado.",
+          "tokens": [
+            "I've just",
+            "sent you",
+            "the",
+            "updated",
+            "file."
+          ]
+        },
+        {
+          "context": "Checando pendência",
+          "en": "Has the client replied to our proposal yet?",
+          "ipa": "/hæz ðə ˈklaɪənt rɪˈplaɪd tuː ˈaʊər prəˈpoʊzəl jɛt/",
+          "pt": "O cliente já respondeu à nossa proposta?",
+          "tokens": [
+            "Has",
+            "the client",
+            "replied to",
+            "our proposal",
+            "yet?"
+          ]
+        },
+        {
+          "context": "Duração com since",
+          "en": "She has worked for this company since 2020.",
+          "ipa": "/ʃiː hæz wɜːrkt fɔːr ðɪs ˈkʌmpəni sɪns ˈtwɛnti ˈtwɛnti/",
+          "pt": "Ela trabalha para esta empresa desde 2020.",
+          "tokens": [
+            "She",
+            "has worked",
+            "for this",
+            "company",
+            "since 2020."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l27-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Acompanhamento rápido antes de uma reunião de equipe",
+        "lines": [
+          {
+            "speaker": "Rachel",
+            "en": "Have you had a chance to review the slides yet?",
+            "ipa": "/hæv juː hæd ə tʃæns tuː rɪˈvjuː ðə slaɪdz jɛt/",
+            "pt": "Você já teve a chance de revisar os slides?"
+          },
+          {
+            "speaker": "Pedro",
+            "en": "Yes, I've already checked them and fixed two typos.",
+            "ipa": "/jɛs aɪv ɔːlˈrɛdi tʃɛkt ðɛm ænd fɪkst tuː ˈtaɪpoʊz/",
+            "pt": "Sim, já conferi todos e corrigi dois erros de digitação."
+          },
+          {
+            "speaker": "Rachel",
+            "en": "Great! And what about Mark? He hasn't joined the call yet.",
+            "ipa": "/ɡreɪt ænd wʌt əˈbaʊt mɑːrk hiː ˈhæzənt dʒɔɪnd ðə kɔːl jɛt/",
+            "pt": "Ótimo! E o Mark? Ele ainda não entrou na chamada."
+          },
+          {
+            "speaker": "Pedro",
+            "en": "He's just messaged me—he'll be here in two minutes.",
+            "ipa": "/hiːz dʒʌst ˈmɛsɪdʒd miː hiːl biː hɪər ɪn tuː ˈmɪnɪts/",
+            "pt": "Ele acabou de me mandar mensagem — estará aqui em dois minutos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l27-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Cobrando Tarefas sem Soar Ríspido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em ambientes profissionais em inglês, perguntar \"Have you finished it yet?\" direto demais pode soar impaciente dependendo do tom de voz. Para soar colaborativo em e-mails ou reuniões, nativos costumam suavizar a frase dizendo \"Have you had a chance to look at this yet?\" (Você já teve a chance de dar uma olhada nisso?)."
+        }
+      ]
+    },
+    {
+      "id": "l27-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l27-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "deadline",
+        "promptIpa": "/ˈdɛdlaɪn/",
+        "options": [
+          "atualização",
+          "adiantado em relação ao cronograma",
+          "há séculos, há muito tempo",
+          "prazo final"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “deadline” (/ˈdɛdlaɪn/) significa “prazo final”.",
+        "feedbackWrong": "A resposta correta é “prazo final”. Revise “deadline” (/ˈdɛdlaɪn/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l27-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l27-q2",
+        "mode": "choice",
+        "question": "Como dizer “atualização” em inglês?",
+        "options": [
+          "update",
+          "catch up",
+          "ahead of schedule",
+          "pending"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “update” (/ˈʌpdeɪt/) é a forma natural para “atualização”.",
+        "feedbackWrong": "A forma correta é “update” (/ˈʌpdeɪt/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l27-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l27-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I've just sent you the updated file.",
+        "promptIpa": "/aɪv dʒʌst sɛnt juː ði ʌpˈdeɪtɪd faɪl/",
+        "options": [
+          "pendente",
+          "adiantado em relação ao cronograma",
+          "Acabei de te enviar o arquivo atualizado.",
+          "prazo final"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I've just sent you the updated file.” — “Acabei de te enviar o arquivo atualizado.”.",
+        "feedbackWrong": "O áudio disse “I've just sent you the updated file.”, que significa “Acabei de te enviar o arquivo atualizado.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l27-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l27-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I've just sent you the updated file.",
+        "promptIpa": "/aɪv dʒʌst sɛnt juː ði ʌpˈdeɪtɪd faɪl/",
+        "promptPt": "Acabei de te enviar o arquivo atualizado.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I've just",
+          "sent you",
+          "the",
+          "updated",
+          "file."
+        ],
+        "builderShuffled": [
+          "the",
+          "file.",
+          "sent you",
+          "I've just",
+          "updated"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I've just sent you the updated file.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I've just sent you the updated file.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l27-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "deadline",
+          "ipa": "/ˈdɛdlaɪn/",
+          "pt": "prazo final"
+        },
+        {
+          "en": "update",
+          "ipa": "/ˈʌpdeɪt/",
+          "pt": "atualização"
+        },
+        {
+          "en": "pending",
+          "ipa": "/ˈpɛndɪŋ/",
+          "pt": "pendente"
+        },
+        {
+          "en": "for ages",
+          "ipa": "/fɔːr ˈeɪdʒɪz/",
+          "pt": "há séculos, há muito tempo"
+        },
+        {
+          "en": "since childhood",
+          "ipa": "/sɪns ˈtʃaɪldhʊd/",
+          "pt": "desde a infância"
+        },
+        {
+          "en": "ahead of schedule",
+          "ipa": "/əˈhɛd əv ˈskɛdʒuːl/",
+          "pt": "adiantado em relação ao cronograma"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Marcadores de Tempo no Present Perfect",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cada marcador ocupa um lugar específico na frase e carrega uma nuance clara. Just (acabar de), already (já) e yet (ainda / já em perguntas) indicam o status de uma ação. Já for (por / há + duração) e since (desde + ponto inicial) mostram há quanto tempo uma situação continua verdadeira."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I've just finished the report.",
+              "/aɪv dʒʌst ˈfɪnɪʃt ðə rɪˈpɔːrt/",
+              "Acabei de terminar o relatório. (just vai antes do particípio)"
+            ],
+            [
+              "She has already sent the email.",
+              "/ʃiː hæz ɔːlˈrɛdi sɛnt ði ˈiːmeɪl/",
+              "Ela já enviou o e-mail. (already em frases afirmativas)"
+            ],
+            [
+              "Have you called him yet?",
+              "/hæv juː kɔːld hɪm jɛt/",
+              "Você já ligou para ele? (yet no final de perguntas)"
+            ],
+            [
+              "They haven't arrived yet.",
+              "/ðeɪ ˈhævənt əˈraɪvd jɛt/",
+              "Eles ainda não chegaram. (yet no final de negativas)"
+            ],
+            [
+              "We've known each other for ten years.",
+              "/wiːv noʊn iːtʃ ˈʌðər fɔːr tɛn jɪərz/",
+              "Nós nos conhecemos há dez anos. (for + quantidade de tempo)"
+            ],
+            [
+              "He's worked here since 2021.",
+              "/hiːz wɜːrkt hɪər sɪns ˈtwɛnti ˈtwɛnti wʌn/",
+              "Ele trabalha aqui desde 2021. (since + ponto de início)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: em português, usamos \"há\" para duração (\"moro aqui há 5 anos\") e às vezes esquecemos que em inglês não usamos have como \"há\". A tradução natural é sempre for para períodos contáveis (for two weeks, for a long time) e since para datas ou marcos (since Monday, since I was a kid)."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "deadline (/ˈdɛdlaɪn/) = prazo final",
+            "update (/ˈʌpdeɪt/) = atualização",
+            "pending (/ˈpɛndɪŋ/) = pendente",
+            "for ages (/fɔːr ˈeɪdʒɪz/) = há séculos, há muito tempo",
+            "since childhood (/sɪns ˈtʃaɪldhʊd/) = desde a infância",
+            "ahead of schedule (/əˈhɛd əv ˈskɛdʒuːl/) = adiantado em relação ao cronograma",
+            "catch up (/kætʃ ʌp/) = colocar o papo ou o trabalho em dia"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Cobrando Tarefas sem Soar Ríspido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em ambientes profissionais em inglês, perguntar \"Have you finished it yet?\" direto demais pode soar impaciente dependendo do tom de voz. Para soar colaborativo em e-mails ou reuniões, nativos costumam suavizar a frase dizendo \"Have you had a chance to look at this yet?\" (Você já teve a chance de dar uma olhada nisso?)."
+        }
+      ]
+    }
+  ]
+}

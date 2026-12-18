@@ -1,0 +1,510 @@
+{
+  "id": 43,
+  "slug": "aula-43",
+  "moduleId": 8,
+  "moduleTitle": "Inglês Profissional, Reuniões e Negociação",
+  "cefr": "B2",
+  "title": "E-mails Profissionais Claros e Diretos",
+  "summary": "Nesta aula, você vai aprender a estruturar e-mails profissionais em inglês que vão direto ao ponto sem perder a cordialidade. O objetivo é substituir fórmulas antiquadas por expressões modernas, claras e fáceis de responder.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "follow up",
+      "ipa": "/ˈfɑːloʊ ʌp/",
+      "pt": "dar retorno, acompanhar uma pendência"
+    },
+    {
+      "en": "attachment",
+      "ipa": "/əˈtætʃmənt/",
+      "pt": "anexo de e-mail"
+    },
+    {
+      "en": "loop in",
+      "ipa": "/luːp ɪn/",
+      "pt": "incluir alguém na conversa ou cópia"
+    },
+    {
+      "en": "heads-up",
+      "ipa": "/ˈhɛdz ʌp/",
+      "pt": "aviso prévio rápido"
+    },
+    {
+      "en": "action item",
+      "ipa": "/ˈækʃən ˈaɪtəm/",
+      "pt": "tarefa ou encaminhamento definido"
+    },
+    {
+      "en": "deadline",
+      "ipa": "/ˈdɛdlaɪn/",
+      "pt": "prazo final"
+    },
+    {
+      "en": "out of office",
+      "ipa": "/aʊt ʌv ˈɔːfɪs/",
+      "pt": "ausente do escritório (férias ou viagem)"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l43-abertura",
+      "kind": "abertura",
+      "title": "Aula 43: E-mails Profissionais Claros e Diretos",
+      "lead": "Nesta aula, você vai aprender a estruturar e-mails profissionais em inglês que vão direto ao ponto sem perder a cordialidade. O objetivo é substituir fórmulas antiquadas por expressões modernas, claras e fáceis de responder.",
+      "previewItems": [
+        {
+          "en": "follow up",
+          "ipa": "/ˈfɑːloʊ ʌp/",
+          "pt": "dar retorno, acompanhar uma pendência"
+        },
+        {
+          "en": "attachment",
+          "ipa": "/əˈtætʃmənt/",
+          "pt": "anexo de e-mail"
+        },
+        {
+          "en": "loop in",
+          "ipa": "/luːp ɪn/",
+          "pt": "incluir alguém na conversa ou cópia"
+        },
+        {
+          "en": "heads-up",
+          "ipa": "/ˈhɛdz ʌp/",
+          "pt": "aviso prévio rápido"
+        },
+        {
+          "en": "action item",
+          "ipa": "/ˈækʃən ˈaɪtəm/",
+          "pt": "tarefa ou encaminhamento definido"
+        },
+        {
+          "en": "deadline",
+          "ipa": "/ˈdɛdlaɪn/",
+          "pt": "prazo final"
+        }
+      ]
+    },
+    {
+      "id": "l43-sec-1",
+      "kind": "tabela",
+      "title": "Estrutura e Frases-Chave de E-mails Corporativos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um bom e-mail profissional em inglês segue quatro blocos curtos: saudação adequada, motivo do contato na primeira frase, pedido ou informação central com prazo claro e despedida alinhada ao nível de formalidade. Evite frases longas e rebuscadas traduzidas do português (\"Venho por meio deste...\"); prefira verbos ativos e pedidos específicos que facilitem a resposta do leitor."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I'm writing to follow up on",
+              "/aɪm ˈraɪtɪŋ tuː ˈfɑːloʊ ʌp ɑːn/",
+              "Escrevo para acompanhar / retomar (follow-up)"
+            ],
+            [
+              "Please find attached",
+              "/pliːz faɪnd əˈtætʃt/",
+              "Segue em anexo (formal)"
+            ],
+            [
+              "I've attached the file",
+              "/aɪv əˈtætʃt ðə faɪl/",
+              "Anexei o arquivo (moderno e natural)"
+            ],
+            [
+              "Could you please confirm",
+              "/kʊd juː pliːz kənˈfɜːrm/",
+              "Você poderia confirmar (pedido educado)"
+            ],
+            [
+              "Let me know if that works",
+              "/lɛt miː noʊ ɪf ðæt wɜːrks/",
+              "Me avise se isso funciona para você"
+            ],
+            [
+              "Thanks in advance",
+              "/θæŋks ɪn ədˈvæns/",
+              "Obrigado desde já"
+            ],
+            [
+              "Best regards",
+              "/bɛst rɪˈɡɑːrdz/",
+              "Atenciosamente (fechamento seguro e padrão)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Para brasileiros, um ajuste importante é o assunto do e-mail (subject line): seja específico e acionável, como \"Action required: Q3 budget approval by Friday\", em vez de títulos vagos como \"Budget\" ou \"Question\"."
+        }
+      ]
+    },
+    {
+      "id": "l43-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "follow up",
+          "ipa": "/ˈfɑːloʊ ʌp/",
+          "pt": "dar retorno, acompanhar uma pendência"
+        },
+        {
+          "en": "attachment",
+          "ipa": "/əˈtætʃmənt/",
+          "pt": "anexo de e-mail"
+        },
+        {
+          "en": "loop in",
+          "ipa": "/luːp ɪn/",
+          "pt": "incluir alguém na conversa ou cópia"
+        },
+        {
+          "en": "heads-up",
+          "ipa": "/ˈhɛdz ʌp/",
+          "pt": "aviso prévio rápido"
+        },
+        {
+          "en": "action item",
+          "ipa": "/ˈækʃən ˈaɪtəm/",
+          "pt": "tarefa ou encaminhamento definido"
+        },
+        {
+          "en": "deadline",
+          "ipa": "/ˈdɛdlaɪn/",
+          "pt": "prazo final"
+        },
+        {
+          "en": "out of office",
+          "ipa": "/aʊt ʌv ˈɔːfɪs/",
+          "pt": "ausente do escritório (férias ou viagem)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "follow up (/ˈfɑːloʊ ʌp/) = dar retorno, acompanhar uma pendência",
+            "attachment (/əˈtætʃmənt/) = anexo de e-mail",
+            "loop in (/luːp ɪn/) = incluir alguém na conversa ou cópia",
+            "heads-up (/ˈhɛdz ʌp/) = aviso prévio rápido",
+            "action item (/ˈækʃən ˈaɪtəm/) = tarefa ou encaminhamento definido",
+            "deadline (/ˈdɛdlaɪn/) = prazo final",
+            "out of office (/aʊt ʌv ˈɔːfɪs/) = ausente do escritório (férias ou viagem)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l43-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Acompanhamento por e-mail",
+          "en": "I'm writing to follow up on the proposal I sent Monday.",
+          "ipa": "/aɪm ˈraɪtɪŋ tuː ˈfɑːloʊ ʌp ɑːn ðə prəˈpoʊzəl aɪ sɛnt ˈmʌndeɪ/",
+          "pt": "Escrevo para acompanhar a proposta que enviei na segunda-feira.",
+          "tokens": [
+            "I'm writing to",
+            "follow up on",
+            "the proposal",
+            "I sent",
+            "Monday."
+          ]
+        },
+        {
+          "context": "Enviando documentos",
+          "en": "I've attached the updated budget for your review.",
+          "ipa": "/aɪv əˈtætʃt ði ʌpˈdeɪtɪd ˈbʌdʒɪt fɔːr jʊr rɪˈvjuː/",
+          "pt": "Anexei o orçamento atualizado para sua revisão.",
+          "tokens": [
+            "I've attached",
+            "the updated budget",
+            "for",
+            "your review."
+          ]
+        },
+        {
+          "context": "Confirmando agenda",
+          "en": "Could you please confirm whether Thursday at ten works?",
+          "ipa": "/kʊd juː pliːz kənˈfɜːrm ˈwɛðər ˈθɜːrzdeɪ æt tɛn wɜːrks/",
+          "pt": "Você poderia confirmar se quinta-feira às dez funciona?",
+          "tokens": [
+            "Could you please",
+            "confirm whether",
+            "Thursday",
+            "at ten",
+            "works?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l43-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Dois colegas revisam um e-mail antes de enviá-lo a um cliente estrangeiro.",
+        "lines": [
+          {
+            "speaker": "Marina",
+            "en": "Should I loop Sarah in on this email thread?",
+            "ipa": "/ʃʊd aɪ luːp ˈsɛrə ɪn ɑːn ðɪs ˈiːmeɪl θrɛd/",
+            "pt": "Devo incluir a Sarah nesta troca de e-mails?"
+          },
+          {
+            "speaker": "Kevin",
+            "en": "Yes, please. Also give her a quick heads-up about the Friday deadline.",
+            "ipa": "/jɛs pliːz ˈɔːlsoʊ ɡɪv hɜːr ə kwɪk ˈhɛdz ʌp əˈbaʊt ðə ˈfraɪdeɪ ˈdɛdlaɪn/",
+            "pt": "Sim, por favor. Também dê a ela um aviso rápido sobre o prazo de sexta."
+          },
+          {
+            "speaker": "Marina",
+            "en": "Got it. I've attached the final deck and listed the action items.",
+            "ipa": "/ɡɑːt ɪt aɪv əˈtætʃt ðə ˈfaɪnəl dɛk ænd ˈlɪstɪd ði ˈækʃən ˈaɪtəmz/",
+            "pt": "Entendido. Anexei a apresentação final e listei os encaminhamentos."
+          },
+          {
+            "speaker": "Kevin",
+            "en": "Looks super clear. Go ahead and send it.",
+            "ipa": "/lʊks ˈsuːpər klɪr ɡoʊ əˈhɛd ænd sɛnd ɪt/",
+            "pt": "Está super claro. Pode enviar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l43-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: O Tom Certo Entre EUA e Reino Unido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em empresas americanas, e-mails internos costumam começar direto com \"Hi Sarah,\" e terminar com \"Best,\" ou \"Thanks,\" mesmo com cargos mais altos. No Reino Unido, o tom inicial tende a ser ligeiramente mais polido (\"Dear\" ou \"Kind regards\") até se criar intimidade. Em ambos os países, evitar \"Please do the needful\" ou \"Dear Sir/Madam\" (quando você sabe o nome da pessoa) torna sua comunicação imediatamente mais profissional."
+        }
+      ]
+    },
+    {
+      "id": "l43-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l43-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "follow up",
+        "promptIpa": "/ˈfɑːloʊ ʌp/",
+        "options": [
+          "ausente do escritório (férias ou viagem)",
+          "dar retorno, acompanhar uma pendência",
+          "anexo de e-mail",
+          "aviso prévio rápido"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “follow up” (/ˈfɑːloʊ ʌp/) significa “dar retorno, acompanhar uma pendência”.",
+        "feedbackWrong": "A resposta correta é “dar retorno, acompanhar uma pendência”. Revise “follow up” (/ˈfɑːloʊ ʌp/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l43-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l43-q2",
+        "mode": "choice",
+        "question": "Como dizer “anexo de e-mail” em inglês?",
+        "options": [
+          "attachment",
+          "heads-up",
+          "loop in",
+          "out of office"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “attachment” (/əˈtætʃmənt/) é a forma natural para “anexo de e-mail”.",
+        "feedbackWrong": "A forma correta é “attachment” (/əˈtætʃmənt/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l43-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l43-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I'm writing to follow up on the proposal I sent Monday.",
+        "promptIpa": "/aɪm ˈraɪtɪŋ tuː ˈfɑːloʊ ʌp ɑːn ðə prəˈpoʊzəl aɪ sɛnt ˈmʌndeɪ/",
+        "options": [
+          "ausente do escritório (férias ou viagem)",
+          "dar retorno, acompanhar uma pendência",
+          "tarefa ou encaminhamento definido",
+          "Escrevo para acompanhar a proposta que enviei na segunda-feira."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I'm writing to follow up on the proposal I sent Monday.” — “Escrevo para acompanhar a proposta que enviei na segunda-feira.”.",
+        "feedbackWrong": "O áudio disse “I'm writing to follow up on the proposal I sent Monday.”, que significa “Escrevo para acompanhar a proposta que enviei na segunda-feira.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l43-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l43-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I'm writing to follow up on the proposal I sent Monday.",
+        "promptIpa": "/aɪm ˈraɪtɪŋ tuː ˈfɑːloʊ ʌp ɑːn ðə prəˈpoʊzəl aɪ sɛnt ˈmʌndeɪ/",
+        "promptPt": "Escrevo para acompanhar a proposta que enviei na segunda-feira.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I'm writing to",
+          "follow up on",
+          "the proposal",
+          "I sent",
+          "Monday."
+        ],
+        "builderShuffled": [
+          "I sent",
+          "I'm writing to",
+          "Monday.",
+          "the proposal",
+          "follow up on"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I'm writing to follow up on the proposal I sent Monday.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I'm writing to follow up on the proposal I sent Monday.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l43-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "follow up",
+          "ipa": "/ˈfɑːloʊ ʌp/",
+          "pt": "dar retorno, acompanhar uma pendência"
+        },
+        {
+          "en": "attachment",
+          "ipa": "/əˈtætʃmənt/",
+          "pt": "anexo de e-mail"
+        },
+        {
+          "en": "loop in",
+          "ipa": "/luːp ɪn/",
+          "pt": "incluir alguém na conversa ou cópia"
+        },
+        {
+          "en": "heads-up",
+          "ipa": "/ˈhɛdz ʌp/",
+          "pt": "aviso prévio rápido"
+        },
+        {
+          "en": "action item",
+          "ipa": "/ˈækʃən ˈaɪtəm/",
+          "pt": "tarefa ou encaminhamento definido"
+        },
+        {
+          "en": "deadline",
+          "ipa": "/ˈdɛdlaɪn/",
+          "pt": "prazo final"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Estrutura e Frases-Chave de E-mails Corporativos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um bom e-mail profissional em inglês segue quatro blocos curtos: saudação adequada, motivo do contato na primeira frase, pedido ou informação central com prazo claro e despedida alinhada ao nível de formalidade. Evite frases longas e rebuscadas traduzidas do português (\"Venho por meio deste...\"); prefira verbos ativos e pedidos específicos que facilitem a resposta do leitor."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I'm writing to follow up on",
+              "/aɪm ˈraɪtɪŋ tuː ˈfɑːloʊ ʌp ɑːn/",
+              "Escrevo para acompanhar / retomar (follow-up)"
+            ],
+            [
+              "Please find attached",
+              "/pliːz faɪnd əˈtætʃt/",
+              "Segue em anexo (formal)"
+            ],
+            [
+              "I've attached the file",
+              "/aɪv əˈtætʃt ðə faɪl/",
+              "Anexei o arquivo (moderno e natural)"
+            ],
+            [
+              "Could you please confirm",
+              "/kʊd juː pliːz kənˈfɜːrm/",
+              "Você poderia confirmar (pedido educado)"
+            ],
+            [
+              "Let me know if that works",
+              "/lɛt miː noʊ ɪf ðæt wɜːrks/",
+              "Me avise se isso funciona para você"
+            ],
+            [
+              "Thanks in advance",
+              "/θæŋks ɪn ədˈvæns/",
+              "Obrigado desde já"
+            ],
+            [
+              "Best regards",
+              "/bɛst rɪˈɡɑːrdz/",
+              "Atenciosamente (fechamento seguro e padrão)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Para brasileiros, um ajuste importante é o assunto do e-mail (subject line): seja específico e acionável, como \"Action required: Q3 budget approval by Friday\", em vez de títulos vagos como \"Budget\" ou \"Question\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "follow up (/ˈfɑːloʊ ʌp/) = dar retorno, acompanhar uma pendência",
+            "attachment (/əˈtætʃmənt/) = anexo de e-mail",
+            "loop in (/luːp ɪn/) = incluir alguém na conversa ou cópia",
+            "heads-up (/ˈhɛdz ʌp/) = aviso prévio rápido",
+            "action item (/ˈækʃən ˈaɪtəm/) = tarefa ou encaminhamento definido",
+            "deadline (/ˈdɛdlaɪn/) = prazo final",
+            "out of office (/aʊt ʌv ˈɔːfɪs/) = ausente do escritório (férias ou viagem)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: O Tom Certo Entre EUA e Reino Unido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em empresas americanas, e-mails internos costumam começar direto com \"Hi Sarah,\" e terminar com \"Best,\" ou \"Thanks,\" mesmo com cargos mais altos. No Reino Unido, o tom inicial tende a ser ligeiramente mais polido (\"Dear\" ou \"Kind regards\") até se criar intimidade. Em ambos os países, evitar \"Please do the needful\" ou \"Dear Sir/Madam\" (quando você sabe o nome da pessoa) torna sua comunicação imediatamente mais profissional."
+        }
+      ]
+    }
+  ]
+}

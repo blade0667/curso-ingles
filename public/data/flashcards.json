@@ -1,0 +1,3378 @@
+[
+  {
+    "id": "fc-01-1",
+    "lessonId": 1,
+    "moduleId": 1,
+    "en": "alphabet",
+    "ipa": "/ˈælfəbet/",
+    "pt": "alfabeto"
+  },
+  {
+    "id": "fc-01-2",
+    "lessonId": 1,
+    "moduleId": 1,
+    "en": "spelling",
+    "ipa": "/ˈspelɪŋ/",
+    "pt": "soletração"
+  },
+  {
+    "id": "fc-01-3",
+    "lessonId": 1,
+    "moduleId": 1,
+    "en": "first name",
+    "ipa": "/fɜːrst neɪm/",
+    "pt": "primeiro nome"
+  },
+  {
+    "id": "fc-01-4",
+    "lessonId": 1,
+    "moduleId": 1,
+    "en": "last name",
+    "ipa": "/læst neɪm/",
+    "pt": "sobrenome"
+  },
+  {
+    "id": "fc-01-5",
+    "lessonId": 1,
+    "moduleId": 1,
+    "en": "thank you",
+    "ipa": "/θæŋk juː/",
+    "pt": "obrigado / obrigada"
+  },
+  {
+    "id": "fc-01-6",
+    "lessonId": 1,
+    "moduleId": 1,
+    "en": "please",
+    "ipa": "/pliːz/",
+    "pt": "por favor"
+  },
+  {
+    "id": "fc-01-7",
+    "lessonId": 1,
+    "moduleId": 1,
+    "en": "see you later",
+    "ipa": "/siː juː ˈleɪtər/",
+    "pt": "até mais tarde"
+  },
+  {
+    "id": "fc-02-1",
+    "lessonId": 2,
+    "moduleId": 1,
+    "en": "engineer",
+    "ipa": "/ˌendʒɪˈnɪr/",
+    "pt": "engenheiro / engenheira"
+  },
+  {
+    "id": "fc-02-2",
+    "lessonId": 2,
+    "moduleId": 1,
+    "en": "teacher",
+    "ipa": "/ˈtiːtʃər/",
+    "pt": "professor / professora"
+  },
+  {
+    "id": "fc-02-3",
+    "lessonId": 2,
+    "moduleId": 1,
+    "en": "student",
+    "ipa": "/ˈstuːdənt/",
+    "pt": "estudante"
+  },
+  {
+    "id": "fc-02-4",
+    "lessonId": 2,
+    "moduleId": 1,
+    "en": "designer",
+    "ipa": "/dɪˈzaɪnər/",
+    "pt": "designer"
+  },
+  {
+    "id": "fc-02-5",
+    "lessonId": 2,
+    "moduleId": 1,
+    "en": "Brazilian",
+    "ipa": "/brəˈzɪliən/",
+    "pt": "brasileiro / brasileira"
+  },
+  {
+    "id": "fc-02-6",
+    "lessonId": 2,
+    "moduleId": 1,
+    "en": "hometown",
+    "ipa": "/ˈhoʊmtaʊn/",
+    "pt": "cidade natal"
+  },
+  {
+    "id": "fc-02-7",
+    "lessonId": 2,
+    "moduleId": 1,
+    "en": "tired",
+    "ipa": "/ˈtaɪərd/",
+    "pt": "cansado / cansada"
+  },
+  {
+    "id": "fc-03-1",
+    "lessonId": 3,
+    "moduleId": 1,
+    "en": "umbrella",
+    "ipa": "/ʌmˈbrelə/",
+    "pt": "guarda-chuva"
+  },
+  {
+    "id": "fc-03-2",
+    "lessonId": 3,
+    "moduleId": 1,
+    "en": "hour",
+    "ipa": "/ˈaʊər/",
+    "pt": "hora"
+  },
+  {
+    "id": "fc-03-3",
+    "lessonId": 3,
+    "moduleId": 1,
+    "en": "wallet",
+    "ipa": "/ˈwɑːlɪt/",
+    "pt": "carteira"
+  },
+  {
+    "id": "fc-03-4",
+    "lessonId": 3,
+    "moduleId": 1,
+    "en": "backpack",
+    "ipa": "/ˈbækpæk/",
+    "pt": "mochila"
+  },
+  {
+    "id": "fc-03-5",
+    "lessonId": 3,
+    "moduleId": 1,
+    "en": "keys",
+    "ipa": "/kiːz/",
+    "pt": "chaves"
+  },
+  {
+    "id": "fc-03-6",
+    "lessonId": 3,
+    "moduleId": 1,
+    "en": "children",
+    "ipa": "/ˈtʃɪldrən/",
+    "pt": "crianças"
+  },
+  {
+    "id": "fc-03-7",
+    "lessonId": 3,
+    "moduleId": 1,
+    "en": "people",
+    "ipa": "/ˈpiːpl/",
+    "pt": "pessoas"
+  },
+  {
+    "id": "fc-04-1",
+    "lessonId": 4,
+    "moduleId": 1,
+    "en": "notebook",
+    "ipa": "/ˈnoʊtbʊk/",
+    "pt": "caderno"
+  },
+  {
+    "id": "fc-04-2",
+    "lessonId": 4,
+    "moduleId": 1,
+    "en": "laptop",
+    "ipa": "/ˈlæptɑːp/",
+    "pt": "notebook / computador portátil"
+  },
+  {
+    "id": "fc-04-3",
+    "lessonId": 4,
+    "moduleId": 1,
+    "en": "charger",
+    "ipa": "/ˈtʃɑːrdʒər/",
+    "pt": "carregador"
+  },
+  {
+    "id": "fc-04-4",
+    "lessonId": 4,
+    "moduleId": 1,
+    "en": "headphones",
+    "ipa": "/ˈhedfoʊnz/",
+    "pt": "fones de ouvido"
+  },
+  {
+    "id": "fc-04-5",
+    "lessonId": 4,
+    "moduleId": 1,
+    "en": "glasses",
+    "ipa": "/ˈɡlæsɪz/",
+    "pt": "óculos"
+  },
+  {
+    "id": "fc-04-6",
+    "lessonId": 4,
+    "moduleId": 1,
+    "en": "bottle",
+    "ipa": "/ˈbɑːtl/",
+    "pt": "garrafa"
+  },
+  {
+    "id": "fc-04-7",
+    "lessonId": 4,
+    "moduleId": 1,
+    "en": "jacket",
+    "ipa": "/ˈdʒækɪt/",
+    "pt": "jaqueta"
+  },
+  {
+    "id": "fc-05-1",
+    "lessonId": 5,
+    "moduleId": 1,
+    "en": "schedule",
+    "ipa": "/ˈskedʒuːl/",
+    "pt": "agenda / horário"
+  },
+  {
+    "id": "fc-05-2",
+    "lessonId": 5,
+    "moduleId": 1,
+    "en": "appointment",
+    "ipa": "/əˈpɔɪntmənt/",
+    "pt": "compromisso / consulta marcada"
+  },
+  {
+    "id": "fc-05-3",
+    "lessonId": 5,
+    "moduleId": 1,
+    "en": "price",
+    "ipa": "/praɪs/",
+    "pt": "preço"
+  },
+  {
+    "id": "fc-05-4",
+    "lessonId": 5,
+    "moduleId": 1,
+    "en": "receipt",
+    "ipa": "/rɪˈsiːt/",
+    "pt": "recibo / nota fiscal"
+  },
+  {
+    "id": "fc-05-5",
+    "lessonId": 5,
+    "moduleId": 1,
+    "en": "midnight",
+    "ipa": "/ˈmɪdnaɪt/",
+    "pt": "meia-noite"
+  },
+  {
+    "id": "fc-05-6",
+    "lessonId": 5,
+    "moduleId": 1,
+    "en": "noon",
+    "ipa": "/nuːn/",
+    "pt": "meio-dia"
+  },
+  {
+    "id": "fc-05-7",
+    "lessonId": 5,
+    "moduleId": 1,
+    "en": "weekend",
+    "ipa": "/ˈwiːkend/",
+    "pt": "fim de semana"
+  },
+  {
+    "id": "fc-06-1",
+    "lessonId": 6,
+    "moduleId": 1,
+    "en": "menu",
+    "ipa": "/ˈmenjuː/",
+    "pt": "cardápio"
+  },
+  {
+    "id": "fc-06-2",
+    "lessonId": 6,
+    "moduleId": 1,
+    "en": "waiter",
+    "ipa": "/ˈweɪtər/",
+    "pt": "garçom"
+  },
+  {
+    "id": "fc-06-3",
+    "lessonId": 6,
+    "moduleId": 1,
+    "en": "sparkling water",
+    "ipa": "/ˈspɑːrklɪŋ ˈwɔːtər/",
+    "pt": "água com gás"
+  },
+  {
+    "id": "fc-06-4",
+    "lessonId": 6,
+    "moduleId": 1,
+    "en": "still water",
+    "ipa": "/stɪl ˈwɔːtər/",
+    "pt": "água sem gás"
+  },
+  {
+    "id": "fc-06-5",
+    "lessonId": 6,
+    "moduleId": 1,
+    "en": "napkin",
+    "ipa": "/ˈnæpkɪn/",
+    "pt": "guardanapo"
+  },
+  {
+    "id": "fc-06-6",
+    "lessonId": 6,
+    "moduleId": 1,
+    "en": "tip",
+    "ipa": "/tɪp/",
+    "pt": "gorjeta"
+  },
+  {
+    "id": "fc-06-7",
+    "lessonId": 6,
+    "moduleId": 1,
+    "en": "delicious",
+    "ipa": "/dɪˈlɪʃəs/",
+    "pt": "delicioso"
+  },
+  {
+    "id": "fc-07-1",
+    "lessonId": 7,
+    "moduleId": 2,
+    "en": "wake up",
+    "ipa": "/weɪk ʌp/",
+    "pt": "acordar"
+  },
+  {
+    "id": "fc-07-2",
+    "lessonId": 7,
+    "moduleId": 2,
+    "en": "have breakfast",
+    "ipa": "/hæv ˈbrekfəst/",
+    "pt": "tomar café da manhã"
+  },
+  {
+    "id": "fc-07-3",
+    "lessonId": 7,
+    "moduleId": 2,
+    "en": "commute",
+    "ipa": "/kəˈmjuːt/",
+    "pt": "deslocar-se para o trabalho"
+  },
+  {
+    "id": "fc-07-4",
+    "lessonId": 7,
+    "moduleId": 2,
+    "en": "work out",
+    "ipa": "/wɜːrk aʊt/",
+    "pt": "treinar / malhar"
+  },
+  {
+    "id": "fc-07-5",
+    "lessonId": 7,
+    "moduleId": 2,
+    "en": "cook dinner",
+    "ipa": "/kʊk ˈdɪnər/",
+    "pt": "fazer o jantar"
+  },
+  {
+    "id": "fc-07-6",
+    "lessonId": 7,
+    "moduleId": 2,
+    "en": "go to bed",
+    "ipa": "/ɡoʊ tə bed/",
+    "pt": "ir dormir"
+  },
+  {
+    "id": "fc-07-7",
+    "lessonId": 7,
+    "moduleId": 2,
+    "en": "routine",
+    "ipa": "/ruːˈtiːn/",
+    "pt": "rotina"
+  },
+  {
+    "id": "fc-08-1",
+    "lessonId": 8,
+    "moduleId": 2,
+    "en": "live",
+    "ipa": "/lɪv/",
+    "pt": "morar / viver"
+  },
+  {
+    "id": "fc-08-2",
+    "lessonId": 8,
+    "moduleId": 2,
+    "en": "speak",
+    "ipa": "/spiːk/",
+    "pt": "falar (idiomas)"
+  },
+  {
+    "id": "fc-08-3",
+    "lessonId": 8,
+    "moduleId": 2,
+    "en": "understand",
+    "ipa": "/ˌʌndərˈstænd/",
+    "pt": "entender"
+  },
+  {
+    "id": "fc-08-4",
+    "lessonId": 8,
+    "moduleId": 2,
+    "en": "need",
+    "ipa": "/niːd/",
+    "pt": "precisar"
+  },
+  {
+    "id": "fc-08-5",
+    "lessonId": 8,
+    "moduleId": 2,
+    "en": "drive",
+    "ipa": "/draɪv/",
+    "pt": "dirigir"
+  },
+  {
+    "id": "fc-08-6",
+    "lessonId": 8,
+    "moduleId": 2,
+    "en": "travel",
+    "ipa": "/ˈtrævəl/",
+    "pt": "viajar"
+  },
+  {
+    "id": "fc-08-7",
+    "lessonId": 8,
+    "moduleId": 2,
+    "en": "free time",
+    "ipa": "/friː taɪm/",
+    "pt": "tempo livre"
+  },
+  {
+    "id": "fc-09-1",
+    "lessonId": 9,
+    "moduleId": 2,
+    "en": "every day",
+    "ipa": "/ˈevri deɪ/",
+    "pt": "todos os dias"
+  },
+  {
+    "id": "fc-09-2",
+    "lessonId": 9,
+    "moduleId": 2,
+    "en": "once a month",
+    "ipa": "/wʌns ə mʌnθ/",
+    "pt": "uma vez por mês"
+  },
+  {
+    "id": "fc-09-3",
+    "lessonId": 9,
+    "moduleId": 2,
+    "en": "twice a week",
+    "ipa": "/twaɪs ə wiːk/",
+    "pt": "duas vezes por semana"
+  },
+  {
+    "id": "fc-09-4",
+    "lessonId": 9,
+    "moduleId": 2,
+    "en": "on weekdays",
+    "ipa": "/ɑːn ˈwiːkdeɪz/",
+    "pt": "em dias úteis"
+  },
+  {
+    "id": "fc-09-5",
+    "lessonId": 9,
+    "moduleId": 2,
+    "en": "early",
+    "ipa": "/ˈɜːrli/",
+    "pt": "cedo"
+  },
+  {
+    "id": "fc-09-6",
+    "lessonId": 9,
+    "moduleId": 2,
+    "en": "late",
+    "ipa": "/leɪt/",
+    "pt": "tarde / atrasado"
+  },
+  {
+    "id": "fc-09-7",
+    "lessonId": 9,
+    "moduleId": 2,
+    "en": "on time",
+    "ipa": "/ɑːn taɪm/",
+    "pt": "pontualmente / na hora certa"
+  },
+  {
+    "id": "fc-10-1",
+    "lessonId": 10,
+    "moduleId": 2,
+    "en": "right now",
+    "ipa": "/raɪt naʊ/",
+    "pt": "agora mesmo"
+  },
+  {
+    "id": "fc-10-2",
+    "lessonId": 10,
+    "moduleId": 2,
+    "en": "at the moment",
+    "ipa": "/æt ðə ˈmoʊmənt/",
+    "pt": "no momento"
+  },
+  {
+    "id": "fc-10-3",
+    "lessonId": 10,
+    "moduleId": 2,
+    "en": "wait",
+    "ipa": "/weɪt/",
+    "pt": "esperar"
+  },
+  {
+    "id": "fc-10-4",
+    "lessonId": 10,
+    "moduleId": 2,
+    "en": "listen",
+    "ipa": "/ˈlɪsən/",
+    "pt": "ouvir / escutar"
+  },
+  {
+    "id": "fc-10-5",
+    "lessonId": 10,
+    "moduleId": 2,
+    "en": "wear",
+    "ipa": "/wer/",
+    "pt": "vestir / estar usando (roupa)"
+  },
+  {
+    "id": "fc-10-6",
+    "lessonId": 10,
+    "moduleId": 2,
+    "en": "rain",
+    "ipa": "/reɪn/",
+    "pt": "chover"
+  },
+  {
+    "id": "fc-10-7",
+    "lessonId": 10,
+    "moduleId": 2,
+    "en": "focus",
+    "ipa": "/ˈfoʊkəs/",
+    "pt": "focar / concentrar-se"
+  },
+  {
+    "id": "fc-11-1",
+    "lessonId": 11,
+    "moduleId": 2,
+    "en": "neighborhood",
+    "ipa": "/ˈneɪbərhʊd/",
+    "pt": "bairro / vizinhança"
+  },
+  {
+    "id": "fc-11-2",
+    "lessonId": 11,
+    "moduleId": 2,
+    "en": "corner",
+    "ipa": "/ˈkɔːrnər/",
+    "pt": "esquina / canto"
+  },
+  {
+    "id": "fc-11-3",
+    "lessonId": 11,
+    "moduleId": 2,
+    "en": "pharmacy",
+    "ipa": "/ˈfɑːrməsi/",
+    "pt": "farmácia"
+  },
+  {
+    "id": "fc-11-4",
+    "lessonId": 11,
+    "moduleId": 2,
+    "en": "subway station",
+    "ipa": "/ˈsʌbweɪ ˈsteɪʃən/",
+    "pt": "estação de metrô"
+  },
+  {
+    "id": "fc-11-5",
+    "lessonId": 11,
+    "moduleId": 2,
+    "en": "desk",
+    "ipa": "/desk/",
+    "pt": "escrivaninha / mesa de trabalho"
+  },
+  {
+    "id": "fc-11-6",
+    "lessonId": 11,
+    "moduleId": 2,
+    "en": "shelf",
+    "ipa": "/ʃelf/",
+    "pt": "prateleira"
+  },
+  {
+    "id": "fc-11-7",
+    "lessonId": 11,
+    "moduleId": 2,
+    "en": "nearby",
+    "ipa": "/ˌnɪrˈbaɪ/",
+    "pt": "por perto / próximo"
+  },
+  {
+    "id": "fc-12-1",
+    "lessonId": 12,
+    "moduleId": 2,
+    "en": "parents",
+    "ipa": "/ˈperənts/",
+    "pt": "pais (pai e mãe)"
+  },
+  {
+    "id": "fc-12-2",
+    "lessonId": 12,
+    "moduleId": 2,
+    "en": "siblings",
+    "ipa": "/ˈsɪblɪŋz/",
+    "pt": "irmãos e irmãs"
+  },
+  {
+    "id": "fc-12-3",
+    "lessonId": 12,
+    "moduleId": 2,
+    "en": "cousin",
+    "ipa": "/ˈkʌzən/",
+    "pt": "primo / prima"
+  },
+  {
+    "id": "fc-12-4",
+    "lessonId": 12,
+    "moduleId": 2,
+    "en": "husband",
+    "ipa": "/ˈhʌzbənd/",
+    "pt": "marido"
+  },
+  {
+    "id": "fc-12-5",
+    "lessonId": 12,
+    "moduleId": 2,
+    "en": "wife",
+    "ipa": "/waɪf/",
+    "pt": "esposa"
+  },
+  {
+    "id": "fc-12-6",
+    "lessonId": 12,
+    "moduleId": 2,
+    "en": "curly hair",
+    "ipa": "/ˈkɜːrli her/",
+    "pt": "cabelo cacheado"
+  },
+  {
+    "id": "fc-12-7",
+    "lessonId": 12,
+    "moduleId": 2,
+    "en": "funny",
+    "ipa": "/ˈfʌni/",
+    "pt": "engraçado / divertido"
+  },
+  {
+    "id": "fc-13-1",
+    "lessonId": 13,
+    "moduleId": 3,
+    "en": "worked",
+    "ipa": "/wɜːrkt/",
+    "pt": "trabalhou"
+  },
+  {
+    "id": "fc-13-2",
+    "lessonId": 13,
+    "moduleId": 3,
+    "en": "watched",
+    "ipa": "/wɑːtʃt/",
+    "pt": "assistiu"
+  },
+  {
+    "id": "fc-13-3",
+    "lessonId": 13,
+    "moduleId": 3,
+    "en": "studied",
+    "ipa": "/ˈstʌdid/",
+    "pt": "estudou"
+  },
+  {
+    "id": "fc-13-4",
+    "lessonId": 13,
+    "moduleId": 3,
+    "en": "traveled",
+    "ipa": "/ˈtrævəld/",
+    "pt": "viajou"
+  },
+  {
+    "id": "fc-13-5",
+    "lessonId": 13,
+    "moduleId": 3,
+    "en": "started",
+    "ipa": "/ˈstɑːrtɪd/",
+    "pt": "começou"
+  },
+  {
+    "id": "fc-13-6",
+    "lessonId": 13,
+    "moduleId": 3,
+    "en": "decided",
+    "ipa": "/dɪˈsaɪdɪd/",
+    "pt": "decidiu"
+  },
+  {
+    "id": "fc-13-7",
+    "lessonId": 13,
+    "moduleId": 3,
+    "en": "yesterday",
+    "ipa": "/ˈjestərdeɪ/",
+    "pt": "ontem"
+  },
+  {
+    "id": "fc-14-1",
+    "lessonId": 14,
+    "moduleId": 3,
+    "en": "went",
+    "ipa": "/went/",
+    "pt": "foi, foram"
+  },
+  {
+    "id": "fc-14-2",
+    "lessonId": 14,
+    "moduleId": 3,
+    "en": "had",
+    "ipa": "/hæd/",
+    "pt": "teve, comeu, bebeu"
+  },
+  {
+    "id": "fc-14-3",
+    "lessonId": 14,
+    "moduleId": 3,
+    "en": "made",
+    "ipa": "/meɪd/",
+    "pt": "fez, preparou"
+  },
+  {
+    "id": "fc-14-4",
+    "lessonId": 14,
+    "moduleId": 3,
+    "en": "saw",
+    "ipa": "/sɔː/",
+    "pt": "viu"
+  },
+  {
+    "id": "fc-14-5",
+    "lessonId": 14,
+    "moduleId": 3,
+    "en": "bought",
+    "ipa": "/bɔːt/",
+    "pt": "comprou"
+  },
+  {
+    "id": "fc-14-6",
+    "lessonId": 14,
+    "moduleId": 3,
+    "en": "took",
+    "ipa": "/tʊk/",
+    "pt": "pegou, levou"
+  },
+  {
+    "id": "fc-14-7",
+    "lessonId": 14,
+    "moduleId": 3,
+    "en": "got",
+    "ipa": "/ɡɑːt/",
+    "pt": "conseguiu, recebeu, chegou"
+  },
+  {
+    "id": "fc-15-1",
+    "lessonId": 15,
+    "moduleId": 3,
+    "en": "did",
+    "ipa": "/dɪd/",
+    "pt": "auxiliar de passado para perguntas"
+  },
+  {
+    "id": "fc-15-2",
+    "lessonId": 15,
+    "moduleId": 3,
+    "en": "didn't",
+    "ipa": "/ˈdɪdənt/",
+    "pt": "não (auxiliar de passado para negativas)"
+  },
+  {
+    "id": "fc-15-3",
+    "lessonId": 15,
+    "moduleId": 3,
+    "en": "was",
+    "ipa": "/wʌz/",
+    "pt": "era, estava, foi (singular)"
+  },
+  {
+    "id": "fc-15-4",
+    "lessonId": 15,
+    "moduleId": 3,
+    "en": "were",
+    "ipa": "/wɜːr/",
+    "pt": "eram, estavam, foram (plural e you)"
+  },
+  {
+    "id": "fc-15-5",
+    "lessonId": 15,
+    "moduleId": 3,
+    "en": "wasn't",
+    "ipa": "/ˈwʌzənt/",
+    "pt": "não era, não estava"
+  },
+  {
+    "id": "fc-15-6",
+    "lessonId": 15,
+    "moduleId": 3,
+    "en": "weren't",
+    "ipa": "/wɜːrnt/",
+    "pt": "não eram, não estavam"
+  },
+  {
+    "id": "fc-15-7",
+    "lessonId": 15,
+    "moduleId": 3,
+    "en": "last night",
+    "ipa": "/læst naɪt/",
+    "pt": "ontem à noite"
+  },
+  {
+    "id": "fc-16-1",
+    "lessonId": 16,
+    "moduleId": 3,
+    "en": "while",
+    "ipa": "/waɪl/",
+    "pt": "enquanto"
+  },
+  {
+    "id": "fc-16-2",
+    "lessonId": 16,
+    "moduleId": 3,
+    "en": "when",
+    "ipa": "/wen/",
+    "pt": "quando"
+  },
+  {
+    "id": "fc-16-3",
+    "lessonId": 16,
+    "moduleId": 3,
+    "en": "suddenly",
+    "ipa": "/ˈsʌdənli/",
+    "pt": "de repente"
+  },
+  {
+    "id": "fc-16-4",
+    "lessonId": 16,
+    "moduleId": 3,
+    "en": "at that moment",
+    "ipa": "/æt ðæt ˈmoʊmənt/",
+    "pt": "naquele momento"
+  },
+  {
+    "id": "fc-16-5",
+    "lessonId": 16,
+    "moduleId": 3,
+    "en": "all morning",
+    "ipa": "/ɔːl ˈmɔːrnɪŋ/",
+    "pt": "a manhã inteira"
+  },
+  {
+    "id": "fc-16-6",
+    "lessonId": 16,
+    "moduleId": 3,
+    "en": "rang",
+    "ipa": "/ræŋ/",
+    "pt": "tocou (passado de ring)"
+  },
+  {
+    "id": "fc-16-7",
+    "lessonId": 16,
+    "moduleId": 3,
+    "en": "fell asleep",
+    "ipa": "/fel əˈsliːp/",
+    "pt": "pegou no sono"
+  },
+  {
+    "id": "fc-17-1",
+    "lessonId": 17,
+    "moduleId": 3,
+    "en": "used to",
+    "ipa": "/ˈjuːst tə/",
+    "pt": "costumava"
+  },
+  {
+    "id": "fc-17-2",
+    "lessonId": 17,
+    "moduleId": 3,
+    "en": "anymore",
+    "ipa": "/ˌeniˈmɔːr/",
+    "pt": "mais (em frases negativas)"
+  },
+  {
+    "id": "fc-17-3",
+    "lessonId": 17,
+    "moduleId": 3,
+    "en": "back then",
+    "ipa": "/bæk ðen/",
+    "pt": "naquela época"
+  },
+  {
+    "id": "fc-17-4",
+    "lessonId": 17,
+    "moduleId": 3,
+    "en": "as a kid",
+    "ipa": "/æz ə kɪd/",
+    "pt": "quando criança"
+  },
+  {
+    "id": "fc-17-5",
+    "lessonId": 17,
+    "moduleId": 3,
+    "en": "neighborhood",
+    "ipa": "/ˈneɪbərhʊd/",
+    "pt": "bairro, vizinhança"
+  },
+  {
+    "id": "fc-17-6",
+    "lessonId": 17,
+    "moduleId": 3,
+    "en": "habit",
+    "ipa": "/ˈhæbɪt/",
+    "pt": "hábito, costume"
+  },
+  {
+    "id": "fc-17-7",
+    "lessonId": 17,
+    "moduleId": 3,
+    "en": "change",
+    "ipa": "/tʃeɪndʒ/",
+    "pt": "mudar, mudança"
+  },
+  {
+    "id": "fc-18-1",
+    "lessonId": 18,
+    "moduleId": 3,
+    "en": "first of all",
+    "ipa": "/fɜːrst əv ɔːl/",
+    "pt": "antes de tudo, primeiro"
+  },
+  {
+    "id": "fc-18-2",
+    "lessonId": 18,
+    "moduleId": 3,
+    "en": "after that",
+    "ipa": "/ˈæftər ðæt/",
+    "pt": "depois disso"
+  },
+  {
+    "id": "fc-18-3",
+    "lessonId": 18,
+    "moduleId": 3,
+    "en": "later on",
+    "ipa": "/ˈleɪtər ɑːn/",
+    "pt": "mais tarde"
+  },
+  {
+    "id": "fc-18-4",
+    "lessonId": 18,
+    "moduleId": 3,
+    "en": "meanwhile",
+    "ipa": "/ˈmiːnwaɪl/",
+    "pt": "enquanto isso"
+  },
+  {
+    "id": "fc-18-5",
+    "lessonId": 18,
+    "moduleId": 3,
+    "en": "eventually",
+    "ipa": "/ɪˈventʃuəli/",
+    "pt": "por fim, acabou que"
+  },
+  {
+    "id": "fc-18-6",
+    "lessonId": 18,
+    "moduleId": 3,
+    "en": "in the end",
+    "ipa": "/ɪn ði end/",
+    "pt": "no final"
+  },
+  {
+    "id": "fc-18-7",
+    "lessonId": 18,
+    "moduleId": 3,
+    "en": "by the time",
+    "ipa": "/baɪ ðə taɪm/",
+    "pt": "quando, na hora em que"
+  },
+  {
+    "id": "fc-19-1",
+    "lessonId": 19,
+    "moduleId": 4,
+    "en": "going to",
+    "ipa": "/ˈɡoʊɪŋ tə/",
+    "pt": "ir fazer (plano ou intenção)"
+  },
+  {
+    "id": "fc-19-2",
+    "lessonId": 19,
+    "moduleId": 4,
+    "en": "gonna",
+    "ipa": "/ˈɡʌnə/",
+    "pt": "redução falada de going to"
+  },
+  {
+    "id": "fc-19-3",
+    "lessonId": 19,
+    "moduleId": 4,
+    "en": "will",
+    "ipa": "/wɪl/",
+    "pt": "auxiliar de futuro para decisões na hora e promessas"
+  },
+  {
+    "id": "fc-19-4",
+    "lessonId": 19,
+    "moduleId": 4,
+    "en": "won't",
+    "ipa": "/woʊnt/",
+    "pt": "não vai (forma negativa de will)"
+  },
+  {
+    "id": "fc-19-5",
+    "lessonId": 19,
+    "moduleId": 4,
+    "en": "promise",
+    "ipa": "/ˈprɑːmɪs/",
+    "pt": "prometer, promessa"
+  },
+  {
+    "id": "fc-19-6",
+    "lessonId": 19,
+    "moduleId": 4,
+    "en": "probably",
+    "ipa": "/ˈprɑːbəbli/",
+    "pt": "provavelmente"
+  },
+  {
+    "id": "fc-19-7",
+    "lessonId": 19,
+    "moduleId": 4,
+    "en": "soon",
+    "ipa": "/suːn/",
+    "pt": "em breve, logo"
+  },
+  {
+    "id": "fc-20-1",
+    "lessonId": 20,
+    "moduleId": 4,
+    "en": "tonight",
+    "ipa": "/təˈnaɪt/",
+    "pt": "hoje à noite"
+  },
+  {
+    "id": "fc-20-2",
+    "lessonId": 20,
+    "moduleId": 4,
+    "en": "tomorrow",
+    "ipa": "/təˈmɑːroʊ/",
+    "pt": "amanhã"
+  },
+  {
+    "id": "fc-20-3",
+    "lessonId": 20,
+    "moduleId": 4,
+    "en": "next week",
+    "ipa": "/nekst wiːk/",
+    "pt": "semana que vem"
+  },
+  {
+    "id": "fc-20-4",
+    "lessonId": 20,
+    "moduleId": 4,
+    "en": "appointment",
+    "ipa": "/əˈpɔɪntmənt/",
+    "pt": "consulta, horário marcado"
+  },
+  {
+    "id": "fc-20-5",
+    "lessonId": 20,
+    "moduleId": 4,
+    "en": "schedule",
+    "ipa": "/ˈskedʒuːl/",
+    "pt": "agenda, cronograma"
+  },
+  {
+    "id": "fc-20-6",
+    "lessonId": 20,
+    "moduleId": 4,
+    "en": "free",
+    "ipa": "/friː/",
+    "pt": "livre, disponível"
+  },
+  {
+    "id": "fc-20-7",
+    "lessonId": 20,
+    "moduleId": 4,
+    "en": "cancel",
+    "ipa": "/ˈkænsəl/",
+    "pt": "cancelar"
+  },
+  {
+    "id": "fc-21-1",
+    "lessonId": 21,
+    "moduleId": 4,
+    "en": "can",
+    "ipa": "/kæn/",
+    "pt": "poder, saber, conseguir (presente)"
+  },
+  {
+    "id": "fc-21-2",
+    "lessonId": 21,
+    "moduleId": 4,
+    "en": "can't",
+    "ipa": "/kænt/",
+    "pt": "não poder, não conseguir"
+  },
+  {
+    "id": "fc-21-3",
+    "lessonId": 21,
+    "moduleId": 4,
+    "en": "could",
+    "ipa": "/kʊd/",
+    "pt": "podia, conseguia, poderia"
+  },
+  {
+    "id": "fc-21-4",
+    "lessonId": 21,
+    "moduleId": 4,
+    "en": "couldn't",
+    "ipa": "/ˈkʊdənt/",
+    "pt": "não podia, não conseguiu"
+  },
+  {
+    "id": "fc-21-5",
+    "lessonId": 21,
+    "moduleId": 4,
+    "en": "be able to",
+    "ipa": "/biː ˈeɪbəl tə/",
+    "pt": "ser capaz de, conseguir"
+  },
+  {
+    "id": "fc-21-6",
+    "lessonId": 21,
+    "moduleId": 4,
+    "en": "manage to",
+    "ipa": "/ˈmænɪdʒ tə/",
+    "pt": "dar um jeito de, conseguir"
+  },
+  {
+    "id": "fc-21-7",
+    "lessonId": 21,
+    "moduleId": 4,
+    "en": "skill",
+    "ipa": "/skɪl/",
+    "pt": "habilidade"
+  },
+  {
+    "id": "fc-22-1",
+    "lessonId": 22,
+    "moduleId": 4,
+    "en": "have to",
+    "ipa": "/ˈhæf tə/",
+    "pt": "ter que"
+  },
+  {
+    "id": "fc-22-2",
+    "lessonId": 22,
+    "moduleId": 4,
+    "en": "don't have to",
+    "ipa": "/doʊnt ˈhæf tə/",
+    "pt": "não precisar"
+  },
+  {
+    "id": "fc-22-3",
+    "lessonId": 22,
+    "moduleId": 4,
+    "en": "must",
+    "ipa": "/mʌst/",
+    "pt": "dever (obrigação forte)"
+  },
+  {
+    "id": "fc-22-4",
+    "lessonId": 22,
+    "moduleId": 4,
+    "en": "mustn't",
+    "ipa": "/ˈmʌsənt/",
+    "pt": "não poder (proibição)"
+  },
+  {
+    "id": "fc-22-5",
+    "lessonId": 22,
+    "moduleId": 4,
+    "en": "should",
+    "ipa": "/ʃʊd/",
+    "pt": "deveria (conselho)"
+  },
+  {
+    "id": "fc-22-6",
+    "lessonId": 22,
+    "moduleId": 4,
+    "en": "shouldn't",
+    "ipa": "/ˈʃʊdənt/",
+    "pt": "não deveria"
+  },
+  {
+    "id": "fc-22-7",
+    "lessonId": 22,
+    "moduleId": 4,
+    "en": "rule",
+    "ipa": "/ruːl/",
+    "pt": "regra, norma"
+  },
+  {
+    "id": "fc-23-1",
+    "lessonId": 23,
+    "moduleId": 4,
+    "en": "many",
+    "ipa": "/ˈmeni/",
+    "pt": "muitos, muitas (contáveis)"
+  },
+  {
+    "id": "fc-23-2",
+    "lessonId": 23,
+    "moduleId": 4,
+    "en": "much",
+    "ipa": "/mʌtʃ/",
+    "pt": "muito, muita (incontáveis)"
+  },
+  {
+    "id": "fc-23-3",
+    "lessonId": 23,
+    "moduleId": 4,
+    "en": "a lot of",
+    "ipa": "/ə lɑːt əv/",
+    "pt": "muito, muitos (ambos)"
+  },
+  {
+    "id": "fc-23-4",
+    "lessonId": 23,
+    "moduleId": 4,
+    "en": "some",
+    "ipa": "/sʌm/",
+    "pt": "algum, um pouco de"
+  },
+  {
+    "id": "fc-23-5",
+    "lessonId": 23,
+    "moduleId": 4,
+    "en": "any",
+    "ipa": "/ˈeni/",
+    "pt": "algum, nenhum (perguntas e negativas)"
+  },
+  {
+    "id": "fc-23-6",
+    "lessonId": 23,
+    "moduleId": 4,
+    "en": "a few",
+    "ipa": "/ə fjuː/",
+    "pt": "alguns, poucos (contáveis)"
+  },
+  {
+    "id": "fc-23-7",
+    "lessonId": 23,
+    "moduleId": 4,
+    "en": "a little",
+    "ipa": "/ə ˈlɪtəl/",
+    "pt": "um pouco de (incontáveis)"
+  },
+  {
+    "id": "fc-23-8",
+    "lessonId": 23,
+    "moduleId": 4,
+    "en": "luggage",
+    "ipa": "/ˈlʌɡɪdʒ/",
+    "pt": "bagagem (incontável)"
+  },
+  {
+    "id": "fc-24-1",
+    "lessonId": 24,
+    "moduleId": 4,
+    "en": "boarding pass",
+    "ipa": "/ˈbɔːrdɪŋ pæs/",
+    "pt": "cartão de embarque"
+  },
+  {
+    "id": "fc-24-2",
+    "lessonId": 24,
+    "moduleId": 4,
+    "en": "gate",
+    "ipa": "/ɡeɪt/",
+    "pt": "portão de embarque"
+  },
+  {
+    "id": "fc-24-3",
+    "lessonId": 24,
+    "moduleId": 4,
+    "en": "carry-on",
+    "ipa": "/ˈkæri ɑːn/",
+    "pt": "bagagem de mão"
+  },
+  {
+    "id": "fc-24-4",
+    "lessonId": 24,
+    "moduleId": 4,
+    "en": "reservation",
+    "ipa": "/ˌrezərˈveɪʃən/",
+    "pt": "reserva"
+  },
+  {
+    "id": "fc-24-5",
+    "lessonId": 24,
+    "moduleId": 4,
+    "en": "key card",
+    "ipa": "/kiː kɑːrd/",
+    "pt": "cartão-chave do quarto"
+  },
+  {
+    "id": "fc-24-6",
+    "lessonId": 24,
+    "moduleId": 4,
+    "en": "straight ahead",
+    "ipa": "/streɪt əˈhed/",
+    "pt": "reto, em frente"
+  },
+  {
+    "id": "fc-24-7",
+    "lessonId": 24,
+    "moduleId": 4,
+    "en": "corner",
+    "ipa": "/ˈkɔːrnər/",
+    "pt": "esquina"
+  },
+  {
+    "id": "fc-24-8",
+    "lessonId": 24,
+    "moduleId": 4,
+    "en": "block",
+    "ipa": "/blɑːk/",
+    "pt": "quarteirão"
+  },
+  {
+    "id": "fc-25-1",
+    "lessonId": 25,
+    "moduleId": 5,
+    "en": "abroad",
+    "ipa": "/əˈbrɔːd/",
+    "pt": "no exterior"
+  },
+  {
+    "id": "fc-25-2",
+    "lessonId": 25,
+    "moduleId": 5,
+    "en": "bucket list",
+    "ipa": "/ˈbʌkɪt lɪst/",
+    "pt": "lista de desejos para realizar na vida"
+  },
+  {
+    "id": "fc-25-3",
+    "lessonId": 25,
+    "moduleId": 5,
+    "en": "memorable",
+    "ipa": "/ˈmɛmərəbəl/",
+    "pt": "memorável, inesquecível"
+  },
+  {
+    "id": "fc-25-4",
+    "lessonId": 25,
+    "moduleId": 5,
+    "en": "once in a lifetime",
+    "ipa": "/wʌns ɪn ə ˈlaɪftaɪm/",
+    "pt": "único na vida"
+  },
+  {
+    "id": "fc-25-5",
+    "lessonId": 25,
+    "moduleId": 5,
+    "en": "skydiving",
+    "ipa": "/ˈskaɪˌdaɪvɪŋ/",
+    "pt": "paraquedismo"
+  },
+  {
+    "id": "fc-25-6",
+    "lessonId": 25,
+    "moduleId": 5,
+    "en": "local cuisine",
+    "ipa": "/ˈloʊkəl kwɪˈziːn/",
+    "pt": "culinária local"
+  },
+  {
+    "id": "fc-25-7",
+    "lessonId": 25,
+    "moduleId": 5,
+    "en": "breathtaking",
+    "ipa": "/ˈbrɛθˌteɪkɪŋ/",
+    "pt": "de tirar o fôlego"
+  },
+  {
+    "id": "fc-26-1",
+    "lessonId": 26,
+    "moduleId": 5,
+    "en": "so far",
+    "ipa": "/soʊ fɑːr/",
+    "pt": "até agora"
+  },
+  {
+    "id": "fc-26-2",
+    "lessonId": 26,
+    "moduleId": 5,
+    "en": "recently",
+    "ipa": "/ˈriːsəntli/",
+    "pt": "recentemente"
+  },
+  {
+    "id": "fc-26-3",
+    "lessonId": 26,
+    "moduleId": 5,
+    "en": "last month",
+    "ipa": "/læst mʌnθ/",
+    "pt": "mês passado"
+  },
+  {
+    "id": "fc-26-4",
+    "lessonId": 26,
+    "moduleId": 5,
+    "en": "a couple of days ago",
+    "ipa": "/ə ˈkʌpəl əv deɪz əˈɡoʊ/",
+    "pt": "há alguns dias"
+  },
+  {
+    "id": "fc-26-5",
+    "lessonId": 26,
+    "moduleId": 5,
+    "en": "this week",
+    "ipa": "/ðɪs wiːk/",
+    "pt": "esta semana"
+  },
+  {
+    "id": "fc-26-6",
+    "lessonId": 26,
+    "moduleId": 5,
+    "en": "in the past",
+    "ipa": "/ɪn ðə pæst/",
+    "pt": "no passado"
+  },
+  {
+    "id": "fc-26-7",
+    "lessonId": 26,
+    "moduleId": 5,
+    "en": "back then",
+    "ipa": "/bæk ðɛn/",
+    "pt": "naquela época"
+  },
+  {
+    "id": "fc-27-1",
+    "lessonId": 27,
+    "moduleId": 5,
+    "en": "deadline",
+    "ipa": "/ˈdɛdlaɪn/",
+    "pt": "prazo final"
+  },
+  {
+    "id": "fc-27-2",
+    "lessonId": 27,
+    "moduleId": 5,
+    "en": "update",
+    "ipa": "/ˈʌpdeɪt/",
+    "pt": "atualização"
+  },
+  {
+    "id": "fc-27-3",
+    "lessonId": 27,
+    "moduleId": 5,
+    "en": "pending",
+    "ipa": "/ˈpɛndɪŋ/",
+    "pt": "pendente"
+  },
+  {
+    "id": "fc-27-4",
+    "lessonId": 27,
+    "moduleId": 5,
+    "en": "for ages",
+    "ipa": "/fɔːr ˈeɪdʒɪz/",
+    "pt": "há séculos, há muito tempo"
+  },
+  {
+    "id": "fc-27-5",
+    "lessonId": 27,
+    "moduleId": 5,
+    "en": "since childhood",
+    "ipa": "/sɪns ˈtʃaɪldhʊd/",
+    "pt": "desde a infância"
+  },
+  {
+    "id": "fc-27-6",
+    "lessonId": 27,
+    "moduleId": 5,
+    "en": "ahead of schedule",
+    "ipa": "/əˈhɛd əv ˈskɛdʒuːl/",
+    "pt": "adiantado em relação ao cronograma"
+  },
+  {
+    "id": "fc-27-7",
+    "lessonId": 27,
+    "moduleId": 5,
+    "en": "catch up",
+    "ipa": "/kætʃ ʌp/",
+    "pt": "colocar o papo ou o trabalho em dia"
+  },
+  {
+    "id": "fc-28-1",
+    "lessonId": 28,
+    "moduleId": 5,
+    "en": "lately",
+    "ipa": "/ˈleɪtli/",
+    "pt": "ultimamente"
+  },
+  {
+    "id": "fc-28-2",
+    "lessonId": 28,
+    "moduleId": 5,
+    "en": "all morning",
+    "ipa": "/ɔːl ˈmɔːrnɪŋ/",
+    "pt": "a manhã inteira"
+  },
+  {
+    "id": "fc-28-3",
+    "lessonId": 28,
+    "moduleId": 5,
+    "en": "non-stop",
+    "ipa": "/ˌnɑːnˈstɑːp/",
+    "pt": "sem parar"
+  },
+  {
+    "id": "fc-28-4",
+    "lessonId": 28,
+    "moduleId": 5,
+    "en": "exhausted",
+    "ipa": "/ɪɡˈzɔːstɪd/",
+    "pt": "exausto"
+  },
+  {
+    "id": "fc-28-5",
+    "lessonId": 28,
+    "moduleId": 5,
+    "en": "work out",
+    "ipa": "/wɜːrk aʊt/",
+    "pt": "treinar, malhar"
+  },
+  {
+    "id": "fc-28-6",
+    "lessonId": 28,
+    "moduleId": 5,
+    "en": "make progress",
+    "ipa": "/meɪk ˈprɑːɡrɛs/",
+    "pt": "fazer progresso"
+  },
+  {
+    "id": "fc-28-7",
+    "lessonId": 28,
+    "moduleId": 5,
+    "en": "keep up with",
+    "ipa": "/kiːp ʌp wɪð/",
+    "pt": "acompanhar, manter o ritmo"
+  },
+  {
+    "id": "fc-29-1",
+    "lessonId": 29,
+    "moduleId": 5,
+    "en": "clue",
+    "ipa": "/kluː/",
+    "pt": "pista, indício"
+  },
+  {
+    "id": "fc-29-2",
+    "lessonId": 29,
+    "moduleId": 5,
+    "en": "stuck in traffic",
+    "ipa": "/stʌk ɪn ˈtræfɪk/",
+    "pt": "preso no trânsito"
+  },
+  {
+    "id": "fc-29-3",
+    "lessonId": 29,
+    "moduleId": 5,
+    "en": "make sense",
+    "ipa": "/meɪk sɛns/",
+    "pt": "fazer sentido"
+  },
+  {
+    "id": "fc-29-4",
+    "lessonId": 29,
+    "moduleId": 5,
+    "en": "unlikely",
+    "ipa": "/ʌnˈlaɪkli/",
+    "pt": "improvável"
+  },
+  {
+    "id": "fc-29-5",
+    "lessonId": 29,
+    "moduleId": 5,
+    "en": "definitely",
+    "ipa": "/ˈdɛfɪnətli/",
+    "pt": "com certeza, definitivamente"
+  },
+  {
+    "id": "fc-29-6",
+    "lessonId": 29,
+    "moduleId": 5,
+    "en": "guess",
+    "ipa": "/ɡɛs/",
+    "pt": "palpite, supor"
+  },
+  {
+    "id": "fc-29-7",
+    "lessonId": 29,
+    "moduleId": 5,
+    "en": "misunderstand",
+    "ipa": "/ˌmɪsʌndərˈstænd/",
+    "pt": "entender mal"
+  },
+  {
+    "id": "fc-30-1",
+    "lessonId": 30,
+    "moduleId": 5,
+    "en": "avoid",
+    "ipa": "/əˈvɔɪd/",
+    "pt": "evitar"
+  },
+  {
+    "id": "fc-30-2",
+    "lessonId": 30,
+    "moduleId": 5,
+    "en": "afford",
+    "ipa": "/əˈfɔːrd/",
+    "pt": "ter condições financeiras de pagar"
+  },
+  {
+    "id": "fc-30-3",
+    "lessonId": 30,
+    "moduleId": 5,
+    "en": "give up",
+    "ipa": "/ɡɪv ʌp/",
+    "pt": "desistir, abandonar um hábito"
+  },
+  {
+    "id": "fc-30-4",
+    "lessonId": 30,
+    "moduleId": 5,
+    "en": "look forward to",
+    "ipa": "/lʊk ˈfɔːrwərd tuː/",
+    "pt": "estar ansioso por, aguardar com expectativa"
+  },
+  {
+    "id": "fc-30-5",
+    "lessonId": 30,
+    "moduleId": 5,
+    "en": "regret",
+    "ipa": "/rɪˈɡrɛt/",
+    "pt": "arrepender-se"
+  },
+  {
+    "id": "fc-30-6",
+    "lessonId": 30,
+    "moduleId": 5,
+    "en": "manage to",
+    "ipa": "/ˈmænɪdʒ tuː/",
+    "pt": "conseguir (com algum esforço)"
+  },
+  {
+    "id": "fc-30-7",
+    "lessonId": 30,
+    "moduleId": 5,
+    "en": "mind",
+    "ipa": "/maɪnd/",
+    "pt": "importar-se"
+  },
+  {
+    "id": "fc-31-1",
+    "lessonId": 31,
+    "moduleId": 6,
+    "en": "convenient",
+    "ipa": "/kənˈviːniənt/",
+    "pt": "prático, conveniente"
+  },
+  {
+    "id": "fc-31-2",
+    "lessonId": 31,
+    "moduleId": 6,
+    "en": "affordable",
+    "ipa": "/əˈfɔːrdəbəl/",
+    "pt": "acessível (de preço)"
+  },
+  {
+    "id": "fc-31-3",
+    "lessonId": 31,
+    "moduleId": 6,
+    "en": "reliable",
+    "ipa": "/rɪˈlaɪəbəl/",
+    "pt": "confiável"
+  },
+  {
+    "id": "fc-31-4",
+    "lessonId": 31,
+    "moduleId": 6,
+    "en": "crowded",
+    "ipa": "/ˈkraʊdɪd/",
+    "pt": "lotado"
+  },
+  {
+    "id": "fc-31-5",
+    "lessonId": 31,
+    "moduleId": 6,
+    "en": "far better",
+    "ipa": "/fɑːr ˈbɛtər/",
+    "pt": "muito melhor"
+  },
+  {
+    "id": "fc-31-6",
+    "lessonId": 31,
+    "moduleId": 6,
+    "en": "slightly cheaper",
+    "ipa": "/ˈslaɪtli ˈtʃiːpər/",
+    "pt": "ligeiramente mais barato"
+  },
+  {
+    "id": "fc-31-7",
+    "lessonId": 31,
+    "moduleId": 6,
+    "en": "by far",
+    "ipa": "/baɪ fɑːr/",
+    "pt": "de longe, disparado"
+  },
+  {
+    "id": "fc-32-1",
+    "lessonId": 32,
+    "moduleId": 6,
+    "en": "unless",
+    "ipa": "/ənˈlɛs/",
+    "pt": "a menos que, a não ser que"
+  },
+  {
+    "id": "fc-32-2",
+    "lessonId": 32,
+    "moduleId": 6,
+    "en": "as soon as",
+    "ipa": "/æz suːn æz/",
+    "pt": "assim que"
+  },
+  {
+    "id": "fc-32-3",
+    "lessonId": 32,
+    "moduleId": 6,
+    "en": "in case",
+    "ipa": "/ɪn keɪs/",
+    "pt": "caso, por precaução"
+  },
+  {
+    "id": "fc-32-4",
+    "lessonId": 32,
+    "moduleId": 6,
+    "en": "miss the flight",
+    "ipa": "/mɪs ðə flaɪt/",
+    "pt": "perder o voo"
+  },
+  {
+    "id": "fc-32-5",
+    "lessonId": 32,
+    "moduleId": 6,
+    "en": "reschedule",
+    "ipa": "/ˌriːˈskɛdʒuːl/",
+    "pt": "reagendar"
+  },
+  {
+    "id": "fc-32-6",
+    "lessonId": 32,
+    "moduleId": 6,
+    "en": "backup plan",
+    "ipa": "/ˈbækʌp plæn/",
+    "pt": "plano B, plano reserva"
+  },
+  {
+    "id": "fc-32-7",
+    "lessonId": 32,
+    "moduleId": 6,
+    "en": "run out of",
+    "ipa": "/rʌn aʊt əv/",
+    "pt": "ficar sem, acabar o estoque de"
+  },
+  {
+    "id": "fc-33-1",
+    "lessonId": 33,
+    "moduleId": 6,
+    "en": "remote work",
+    "ipa": "/rɪˈmoʊt wɜːrk/",
+    "pt": "trabalho remoto"
+  },
+  {
+    "id": "fc-33-2",
+    "lessonId": 33,
+    "moduleId": 6,
+    "en": "lottery",
+    "ipa": "/ˈlɑːtəri/",
+    "pt": "loteria"
+  },
+  {
+    "id": "fc-33-3",
+    "lessonId": 33,
+    "moduleId": 6,
+    "en": "turn down",
+    "ipa": "/tɜːrn daʊn/",
+    "pt": "recusar (uma oferta ou convite)"
+  },
+  {
+    "id": "fc-33-4",
+    "lessonId": 33,
+    "moduleId": 6,
+    "en": "dream job",
+    "ipa": "/driːm dʒɑːb/",
+    "pt": "emprego dos sonhos"
+  },
+  {
+    "id": "fc-33-5",
+    "lessonId": 33,
+    "moduleId": 6,
+    "en": "start from scratch",
+    "ipa": "/stɑːrt frʌm skrætʃ/",
+    "pt": "começar do zero"
+  },
+  {
+    "id": "fc-33-6",
+    "lessonId": 33,
+    "moduleId": 6,
+    "en": "take a sabbatical",
+    "ipa": "/teɪk ə səˈbætɪkəl/",
+    "pt": "tirar um período sabático"
+  },
+  {
+    "id": "fc-33-7",
+    "lessonId": 33,
+    "moduleId": 6,
+    "en": "in your shoes",
+    "ipa": "/ɪn jʊər ʃuːz/",
+    "pt": "no seu lugar"
+  },
+  {
+    "id": "fc-34-1",
+    "lessonId": 34,
+    "moduleId": 6,
+    "en": "neighborhood",
+    "ipa": "/ˈneɪbərhʊd/",
+    "pt": "bairro, vizinhança"
+  },
+  {
+    "id": "fc-34-2",
+    "lessonId": 34,
+    "moduleId": 6,
+    "en": "colleague",
+    "ipa": "/ˈkɑːliːɡ/",
+    "pt": "colega de trabalho"
+  },
+  {
+    "id": "fc-34-3",
+    "lessonId": 34,
+    "moduleId": 6,
+    "en": "gadget",
+    "ipa": "/ˈɡædʒɪt/",
+    "pt": "dispositivo, aparelho eletrônico"
+  },
+  {
+    "id": "fc-34-4",
+    "lessonId": 34,
+    "moduleId": 6,
+    "en": "recommend",
+    "ipa": "/ˌrɛkəˈmɛnd/",
+    "pt": "recomendar"
+  },
+  {
+    "id": "fc-34-5",
+    "lessonId": 34,
+    "moduleId": 6,
+    "en": "reliable source",
+    "ipa": "/rɪˈlaɪəbəl sɔːrs/",
+    "pt": "fonte confiável"
+  },
+  {
+    "id": "fc-34-6",
+    "lessonId": 34,
+    "moduleId": 6,
+    "en": "spot",
+    "ipa": "/spɑːt/",
+    "pt": "lugarzinho, ponto (informal)"
+  },
+  {
+    "id": "fc-34-7",
+    "lessonId": 34,
+    "moduleId": 6,
+    "en": "feature",
+    "ipa": "/ˈfiːtʃər/",
+    "pt": "recurso, funcionalidade"
+  },
+  {
+    "id": "fc-35-1",
+    "lessonId": 35,
+    "moduleId": 6,
+    "en": "polite",
+    "ipa": "/pəˈlaɪt/",
+    "pt": "educado, cortês"
+  },
+  {
+    "id": "fc-35-2",
+    "lessonId": 35,
+    "moduleId": 6,
+    "en": "excuse me",
+    "ipa": "/ɪkˈskjuːz miː/",
+    "pt": "com licença"
+  },
+  {
+    "id": "fc-35-3",
+    "lessonId": 35,
+    "moduleId": 6,
+    "en": "directions",
+    "ipa": "/dəˈrɛkʃənz/",
+    "pt": "direções, instruções de caminho"
+  },
+  {
+    "id": "fc-35-4",
+    "lessonId": 35,
+    "moduleId": 6,
+    "en": "confirm",
+    "ipa": "/kənˈfɜːrm/",
+    "pt": "confirmar"
+  },
+  {
+    "id": "fc-35-5",
+    "lessonId": 35,
+    "moduleId": 6,
+    "en": "wonder",
+    "ipa": "/ˈwʌndər/",
+    "pt": "perguntar-se, ficar imaginando"
+  },
+  {
+    "id": "fc-35-6",
+    "lessonId": 35,
+    "moduleId": 6,
+    "en": "straightforward",
+    "ipa": "/ˌstreɪtˈfɔːrwərd/",
+    "pt": "direto ao ponto, simples"
+  },
+  {
+    "id": "fc-35-7",
+    "lessonId": 35,
+    "moduleId": 6,
+    "en": "double-check",
+    "ipa": "/ˌdʌbəlˈtʃɛk/",
+    "pt": "conferir novamente"
+  },
+  {
+    "id": "fc-36-1",
+    "lessonId": 36,
+    "moduleId": 6,
+    "en": "small talk",
+    "ipa": "/smɔːl tɔːk/",
+    "pt": "conversa fiada, papo leve de abertura"
+  },
+  {
+    "id": "fc-36-2",
+    "lessonId": 36,
+    "moduleId": 6,
+    "en": "fair point",
+    "ipa": "/fɛər pɔɪnt/",
+    "pt": "ponto justo, bom argumento"
+  },
+  {
+    "id": "fc-36-3",
+    "lessonId": 36,
+    "moduleId": 6,
+    "en": "on the same page",
+    "ipa": "/ɑːn ðə seɪm peɪdʒ/",
+    "pt": "na mesma página, alinhados"
+  },
+  {
+    "id": "fc-36-4",
+    "lessonId": 36,
+    "moduleId": 6,
+    "en": "catch up",
+    "ipa": "/kætʃ ʌp/",
+    "pt": "colocar o papo em dia"
+  },
+  {
+    "id": "fc-36-5",
+    "lessonId": 36,
+    "moduleId": 6,
+    "en": "awkward silence",
+    "ipa": "/ˈɔːkwərd ˈsaɪləns/",
+    "pt": "silêncio constrangedor"
+  },
+  {
+    "id": "fc-36-6",
+    "lessonId": 36,
+    "moduleId": 6,
+    "en": "perspective",
+    "ipa": "/pərˈspɛktɪv/",
+    "pt": "perspectiva, ponto de vista"
+  },
+  {
+    "id": "fc-36-7",
+    "lessonId": 36,
+    "moduleId": 6,
+    "en": "take it easy",
+    "ipa": "/teɪk ɪt ˈiːzi/",
+    "pt": "ir com calma, relaxar"
+  },
+  {
+    "id": "fc-37-1",
+    "lessonId": 37,
+    "moduleId": 7,
+    "en": "figure out",
+    "ipa": "/ˈfɪɡjər aʊt/",
+    "pt": "descobrir, decifrar, resolver"
+  },
+  {
+    "id": "fc-37-2",
+    "lessonId": 37,
+    "moduleId": 7,
+    "en": "put off",
+    "ipa": "/pʊt ɔːf/",
+    "pt": "adiar, postergar"
+  },
+  {
+    "id": "fc-37-3",
+    "lessonId": 37,
+    "moduleId": 7,
+    "en": "call off",
+    "ipa": "/kɔːl ɔːf/",
+    "pt": "cancelar"
+  },
+  {
+    "id": "fc-37-4",
+    "lessonId": 37,
+    "moduleId": 7,
+    "en": "bring up",
+    "ipa": "/brɪŋ ʌp/",
+    "pt": "mencionar um assunto, trazer à tona"
+  },
+  {
+    "id": "fc-37-5",
+    "lessonId": 37,
+    "moduleId": 7,
+    "en": "look into",
+    "ipa": "/lʊk ˈɪntuː/",
+    "pt": "investigar, averiguar"
+  },
+  {
+    "id": "fc-37-6",
+    "lessonId": 37,
+    "moduleId": 7,
+    "en": "run into",
+    "ipa": "/rʌn ˈɪntuː/",
+    "pt": "encontrar por acaso, esbarrar em"
+  },
+  {
+    "id": "fc-37-7",
+    "lessonId": 37,
+    "moduleId": 7,
+    "en": "deal with",
+    "ipa": "/diːl wɪð/",
+    "pt": "lidar com, resolver"
+  },
+  {
+    "id": "fc-38-1",
+    "lessonId": 38,
+    "moduleId": 7,
+    "en": "announce",
+    "ipa": "/əˈnaʊns/",
+    "pt": "anunciar, divulgar oficialmente"
+  },
+  {
+    "id": "fc-38-2",
+    "lessonId": 38,
+    "moduleId": 7,
+    "en": "approve",
+    "ipa": "/əˈpruːv/",
+    "pt": "aprovar, autorizar"
+  },
+  {
+    "id": "fc-38-3",
+    "lessonId": 38,
+    "moduleId": 7,
+    "en": "manufacture",
+    "ipa": "/ˌmænjəˈfæktʃər/",
+    "pt": "fabricar, produzir em escala"
+  },
+  {
+    "id": "fc-38-4",
+    "lessonId": 38,
+    "moduleId": 7,
+    "en": "schedule",
+    "ipa": "/ˈskɛdʒuːl/",
+    "pt": "agendar, programar"
+  },
+  {
+    "id": "fc-38-5",
+    "lessonId": 38,
+    "moduleId": 7,
+    "en": "launch",
+    "ipa": "/lɔːntʃ/",
+    "pt": "lançar (produto ou campanha)"
+  },
+  {
+    "id": "fc-38-6",
+    "lessonId": 38,
+    "moduleId": 7,
+    "en": "postpone",
+    "ipa": "/poʊstˈpoʊn/",
+    "pt": "adiar"
+  },
+  {
+    "id": "fc-38-7",
+    "lessonId": 38,
+    "moduleId": 7,
+    "en": "release",
+    "ipa": "/rɪˈliːs/",
+    "pt": "liberar, publicar, lançar"
+  },
+  {
+    "id": "fc-39-1",
+    "lessonId": 39,
+    "moduleId": 7,
+    "en": "mention",
+    "ipa": "/ˈmɛnʃən/",
+    "pt": "mencionar, comentar brevemente"
+  },
+  {
+    "id": "fc-39-2",
+    "lessonId": 39,
+    "moduleId": 7,
+    "en": "explain",
+    "ipa": "/ɪkˈspleɪn/",
+    "pt": "explicar"
+  },
+  {
+    "id": "fc-39-3",
+    "lessonId": 39,
+    "moduleId": 7,
+    "en": "confirm",
+    "ipa": "/kənˈfɜːrm/",
+    "pt": "confirmar"
+  },
+  {
+    "id": "fc-39-4",
+    "lessonId": 39,
+    "moduleId": 7,
+    "en": "claim",
+    "ipa": "/kleɪm/",
+    "pt": "afirmar, alegar"
+  },
+  {
+    "id": "fc-39-5",
+    "lessonId": 39,
+    "moduleId": 7,
+    "en": "remind",
+    "ipa": "/rɪˈmaɪnd/",
+    "pt": "lembrar alguém de algo"
+  },
+  {
+    "id": "fc-39-6",
+    "lessonId": 39,
+    "moduleId": 7,
+    "en": "warn",
+    "ipa": "/wɔːrn/",
+    "pt": "avisar, alertar"
+  },
+  {
+    "id": "fc-39-7",
+    "lessonId": 39,
+    "moduleId": 7,
+    "en": "wonder",
+    "ipa": "/ˈwʌndər/",
+    "pt": "perguntar-se, ficar curioso sobre"
+  },
+  {
+    "id": "fc-40-1",
+    "lessonId": 40,
+    "moduleId": 7,
+    "en": "regret",
+    "ipa": "/rɪˈɡrɛt/",
+    "pt": "arrependimento, arrepender-se"
+  },
+  {
+    "id": "fc-40-2",
+    "lessonId": 40,
+    "moduleId": 7,
+    "en": "hindsight",
+    "ipa": "/ˈhaɪndsaɪt/",
+    "pt": "visão retrospectiva, perceber depois do fato"
+  },
+  {
+    "id": "fc-40-3",
+    "lessonId": 40,
+    "moduleId": 7,
+    "en": "miss out on",
+    "ipa": "/mɪs aʊt ɑːn/",
+    "pt": "perder uma boa oportunidade"
+  },
+  {
+    "id": "fc-40-4",
+    "lessonId": 40,
+    "moduleId": 7,
+    "en": "overlook",
+    "ipa": "/ˌoʊvərˈlʊk/",
+    "pt": "deixar passar, não perceber um detalhe"
+  },
+  {
+    "id": "fc-40-5",
+    "lessonId": 40,
+    "moduleId": 7,
+    "en": "back up",
+    "ipa": "/bæk ʌp/",
+    "pt": "fazer cópia de segurança"
+  },
+  {
+    "id": "fc-40-6",
+    "lessonId": 40,
+    "moduleId": 7,
+    "en": "double-check",
+    "ipa": "/ˌdʌbəl ˈtʃɛk/",
+    "pt": "conferir duas vezes"
+  },
+  {
+    "id": "fc-40-7",
+    "lessonId": 40,
+    "moduleId": 7,
+    "en": "turn out",
+    "ipa": "/tɜːrn aʊt/",
+    "pt": "acabar resultando em"
+  },
+  {
+    "id": "fc-41-1",
+    "lessonId": 41,
+    "moduleId": 7,
+    "en": "by the time",
+    "ipa": "/baɪ ðə taɪm/",
+    "pt": "no momento em que, quando finalmente"
+  },
+  {
+    "id": "fc-41-2",
+    "lessonId": 41,
+    "moduleId": 7,
+    "en": "previously",
+    "ipa": "/ˈpriːviəsli/",
+    "pt": "anteriormente, antes disso"
+  },
+  {
+    "id": "fc-41-3",
+    "lessonId": 41,
+    "moduleId": 7,
+    "en": "realize",
+    "ipa": "/ˈriːəlaɪz/",
+    "pt": "perceber, dar-se conta"
+  },
+  {
+    "id": "fc-41-4",
+    "lessonId": 41,
+    "moduleId": 7,
+    "en": "notice",
+    "ipa": "/ˈnoʊtɪs/",
+    "pt": "notar, reparar"
+  },
+  {
+    "id": "fc-41-5",
+    "lessonId": 41,
+    "moduleId": 7,
+    "en": "run out of",
+    "ipa": "/rʌn aʊt ʌv/",
+    "pt": "ficar sem, esgotar o estoque de"
+  },
+  {
+    "id": "fc-41-6",
+    "lessonId": 41,
+    "moduleId": 7,
+    "en": "lock out",
+    "ipa": "/lɑːk aʊt/",
+    "pt": "trancar do lado de fora"
+  },
+  {
+    "id": "fc-41-7",
+    "lessonId": 41,
+    "moduleId": 7,
+    "en": "settle in",
+    "ipa": "/ˈsɛtəl ɪn/",
+    "pt": "acomodar-se, adaptar-se a um lugar"
+  },
+  {
+    "id": "fc-42-1",
+    "lessonId": 42,
+    "moduleId": 7,
+    "en": "repair",
+    "ipa": "/rɪˈpɛr/",
+    "pt": "consertar, reparar"
+  },
+  {
+    "id": "fc-42-2",
+    "lessonId": 42,
+    "moduleId": 7,
+    "en": "service",
+    "ipa": "/ˈsɜːrvɪs/",
+    "pt": "fazer revisão técnica (de veículo ou equipamento)"
+  },
+  {
+    "id": "fc-42-3",
+    "lessonId": 42,
+    "moduleId": 7,
+    "en": "tailor",
+    "ipa": "/ˈteɪlər/",
+    "pt": "ajustar roupa sob medida"
+  },
+  {
+    "id": "fc-42-4",
+    "lessonId": 42,
+    "moduleId": 7,
+    "en": "renew",
+    "ipa": "/rɪˈnjuː/",
+    "pt": "renovar (documento ou assinatura)"
+  },
+  {
+    "id": "fc-42-5",
+    "lessonId": 42,
+    "moduleId": 7,
+    "en": "deliver",
+    "ipa": "/dɪˈlɪvər/",
+    "pt": "entregar"
+  },
+  {
+    "id": "fc-42-6",
+    "lessonId": 42,
+    "moduleId": 7,
+    "en": "inspect",
+    "ipa": "/ɪnˈspɛkt/",
+    "pt": "inspecionar, vistoriar"
+  },
+  {
+    "id": "fc-42-7",
+    "lessonId": 42,
+    "moduleId": 7,
+    "en": "install",
+    "ipa": "/ɪnˈstɔːl/",
+    "pt": "instalar"
+  },
+  {
+    "id": "fc-43-1",
+    "lessonId": 43,
+    "moduleId": 8,
+    "en": "follow up",
+    "ipa": "/ˈfɑːloʊ ʌp/",
+    "pt": "dar retorno, acompanhar uma pendência"
+  },
+  {
+    "id": "fc-43-2",
+    "lessonId": 43,
+    "moduleId": 8,
+    "en": "attachment",
+    "ipa": "/əˈtætʃmənt/",
+    "pt": "anexo de e-mail"
+  },
+  {
+    "id": "fc-43-3",
+    "lessonId": 43,
+    "moduleId": 8,
+    "en": "loop in",
+    "ipa": "/luːp ɪn/",
+    "pt": "incluir alguém na conversa ou cópia"
+  },
+  {
+    "id": "fc-43-4",
+    "lessonId": 43,
+    "moduleId": 8,
+    "en": "heads-up",
+    "ipa": "/ˈhɛdz ʌp/",
+    "pt": "aviso prévio rápido"
+  },
+  {
+    "id": "fc-43-5",
+    "lessonId": 43,
+    "moduleId": 8,
+    "en": "action item",
+    "ipa": "/ˈækʃən ˈaɪtəm/",
+    "pt": "tarefa ou encaminhamento definido"
+  },
+  {
+    "id": "fc-43-6",
+    "lessonId": 43,
+    "moduleId": 8,
+    "en": "deadline",
+    "ipa": "/ˈdɛdlaɪn/",
+    "pt": "prazo final"
+  },
+  {
+    "id": "fc-43-7",
+    "lessonId": 43,
+    "moduleId": 8,
+    "en": "out of office",
+    "ipa": "/aʊt ʌv ˈɔːfɪs/",
+    "pt": "ausente do escritório (férias ou viagem)"
+  },
+  {
+    "id": "fc-44-1",
+    "lessonId": 44,
+    "moduleId": 8,
+    "en": "agenda",
+    "ipa": "/əˈdʒɛndə/",
+    "pt": "pauta da reunião"
+  },
+  {
+    "id": "fc-44-2",
+    "lessonId": 44,
+    "moduleId": 8,
+    "en": "minutes",
+    "ipa": "/ˈmɪnɪts/",
+    "pt": "ata, registro escrito da reunião"
+  },
+  {
+    "id": "fc-44-3",
+    "lessonId": 44,
+    "moduleId": 8,
+    "en": "wrap up",
+    "ipa": "/ræp ʌp/",
+    "pt": "encerrar, finalizar a reunião"
+  },
+  {
+    "id": "fc-44-4",
+    "lessonId": 44,
+    "moduleId": 8,
+    "en": "on track",
+    "ipa": "/ɑːn træk/",
+    "pt": "dentro do prazo e do planejado"
+  },
+  {
+    "id": "fc-44-5",
+    "lessonId": 44,
+    "moduleId": 8,
+    "en": "takeaway",
+    "ipa": "/ˈteɪkəweɪ/",
+    "pt": "conclusão principal, ponto-chave"
+  },
+  {
+    "id": "fc-44-6",
+    "lessonId": 44,
+    "moduleId": 8,
+    "en": "align",
+    "ipa": "/əˈlaɪn/",
+    "pt": "alinhar expectativas ou decisões"
+  },
+  {
+    "id": "fc-44-7",
+    "lessonId": 44,
+    "moduleId": 8,
+    "en": "circle back",
+    "ipa": "/ˈsɜːrkəl bæk/",
+    "pt": "retomar um assunto mais tarde"
+  },
+  {
+    "id": "fc-45-1",
+    "lessonId": 45,
+    "moduleId": 8,
+    "en": "peak",
+    "ipa": "/piːk/",
+    "pt": "atingir o ponto máximo, pico"
+  },
+  {
+    "id": "fc-45-2",
+    "lessonId": 45,
+    "moduleId": 8,
+    "en": "plummet",
+    "ipa": "/ˈplʌmɪt/",
+    "pt": "despencar, cair bruscamente"
+  },
+  {
+    "id": "fc-45-3",
+    "lessonId": 45,
+    "moduleId": 8,
+    "en": "fluctuate",
+    "ipa": "/ˈflʌktʃueɪt/",
+    "pt": "oscilar, variar"
+  },
+  {
+    "id": "fc-45-4",
+    "lessonId": 45,
+    "moduleId": 8,
+    "en": "steady",
+    "ipa": "/ˈstɛdi/",
+    "pt": "constante, estável"
+  },
+  {
+    "id": "fc-45-5",
+    "lessonId": 45,
+    "moduleId": 8,
+    "en": "breakdown",
+    "ipa": "/ˈbreɪkdaʊn/",
+    "pt": "detalhamento, divisão por categorias"
+  },
+  {
+    "id": "fc-45-6",
+    "lessonId": 45,
+    "moduleId": 8,
+    "en": "forecast",
+    "ipa": "/ˈfɔːrkæst/",
+    "pt": "previsão, projeção"
+  },
+  {
+    "id": "fc-45-7",
+    "lessonId": 45,
+    "moduleId": 8,
+    "en": "benchmark",
+    "ipa": "/ˈbɛntʃmɑːrk/",
+    "pt": "referência de comparação no mercado"
+  },
+  {
+    "id": "fc-46-1",
+    "lessonId": 46,
+    "moduleId": 8,
+    "en": "compromise",
+    "ipa": "/ˈkɑːmprəmaɪz/",
+    "pt": "acordo mútuo, meio-termo (não é \"compromisso\")"
+  },
+  {
+    "id": "fc-46-2",
+    "lessonId": 46,
+    "moduleId": 8,
+    "en": "concession",
+    "ipa": "/kənˈsɛʃən/",
+    "pt": "concessão"
+  },
+  {
+    "id": "fc-46-3",
+    "lessonId": 46,
+    "moduleId": 8,
+    "en": "leverage",
+    "ipa": "/ˈlɛvərɪdʒ/",
+    "pt": "poder de barganha, vantagem estratégica"
+  },
+  {
+    "id": "fc-46-4",
+    "lessonId": 46,
+    "moduleId": 8,
+    "en": "terms",
+    "ipa": "/tɜːrmz/",
+    "pt": "termos, condições de contrato"
+  },
+  {
+    "id": "fc-46-5",
+    "lessonId": 46,
+    "moduleId": 8,
+    "en": "deal-breaker",
+    "ipa": "/ˈdiːl ˌbreɪkər/",
+    "pt": "ponto inegociável que impede o acordo"
+  },
+  {
+    "id": "fc-46-6",
+    "lessonId": 46,
+    "moduleId": 8,
+    "en": "counteroffer",
+    "ipa": "/ˈkaʊntərˌɔːfər/",
+    "pt": "contraproposta"
+  },
+  {
+    "id": "fc-46-7",
+    "lessonId": 46,
+    "moduleId": 8,
+    "en": "mutually beneficial",
+    "ipa": "/ˈmjuːtʃuəli ˌbɛnəˈfɪʃəl/",
+    "pt": "benéfico para ambos os lados"
+  },
+  {
+    "id": "fc-47-1",
+    "lessonId": 47,
+    "moduleId": 8,
+    "en": "streamline",
+    "ipa": "/ˈstriːmlaɪn/",
+    "pt": "otimizar, tornar mais eficiente"
+  },
+  {
+    "id": "fc-47-2",
+    "lessonId": 47,
+    "moduleId": 8,
+    "en": "spearhead",
+    "ipa": "/ˈspɪrhɛd/",
+    "pt": "liderar, encabeçar uma iniciativa"
+  },
+  {
+    "id": "fc-47-3",
+    "lessonId": 47,
+    "moduleId": 8,
+    "en": "troubleshoot",
+    "ipa": "/ˈtrʌbəlʃuːt/",
+    "pt": "diagnosticar e resolver problemas"
+  },
+  {
+    "id": "fc-47-4",
+    "lessonId": 47,
+    "moduleId": 8,
+    "en": "cross-functional",
+    "ipa": "/ˌkrɔːs ˈfʌŋkʃənəl/",
+    "pt": "multidisciplinar, entre diferentes áreas"
+  },
+  {
+    "id": "fc-47-5",
+    "lessonId": 47,
+    "moduleId": 8,
+    "en": "track record",
+    "ipa": "/træk ˈrɛkərd/",
+    "pt": "histórico comprovado de resultados"
+  },
+  {
+    "id": "fc-47-6",
+    "lessonId": 47,
+    "moduleId": 8,
+    "en": "hands-on",
+    "ipa": "/ˌhændz ˈɑːn/",
+    "pt": "prático, que coloca a mão na massa"
+  },
+  {
+    "id": "fc-47-7",
+    "lessonId": 47,
+    "moduleId": 8,
+    "en": "stakeholder",
+    "ipa": "/ˈsteɪkˌhoʊldər/",
+    "pt": "parte interessada no projeto"
+  },
+  {
+    "id": "fc-48-1",
+    "lessonId": 48,
+    "moduleId": 8,
+    "en": "constructive",
+    "ipa": "/kənˈstrʌktɪv/",
+    "pt": "construtivo, útil para melhoria"
+  },
+  {
+    "id": "fc-48-2",
+    "lessonId": 48,
+    "moduleId": 8,
+    "en": "flag",
+    "ipa": "/flæɡ/",
+    "pt": "sinalizar um risco ou problema com antecedência"
+  },
+  {
+    "id": "fc-48-3",
+    "lessonId": 48,
+    "moduleId": 8,
+    "en": "push back",
+    "ipa": "/pʊʃ bæk/",
+    "pt": "adiar um prazo ou questionar uma demanda"
+  },
+  {
+    "id": "fc-48-4",
+    "lessonId": 48,
+    "moduleId": 8,
+    "en": "bottleneck",
+    "ipa": "/ˈbɑːtəlnɛk/",
+    "pt": "gargalo que atrasa o processo"
+  },
+  {
+    "id": "fc-48-5",
+    "lessonId": 48,
+    "moduleId": 8,
+    "en": "bandwidth",
+    "ipa": "/ˈbændwɪdθ/",
+    "pt": "disponibilidade de tempo ou capacidade atual"
+  },
+  {
+    "id": "fc-48-6",
+    "lessonId": 48,
+    "moduleId": 8,
+    "en": "accountability",
+    "ipa": "/əˌkaʊntəˈbɪləti/",
+    "pt": "responsabilidade assumida por resultados"
+  },
+  {
+    "id": "fc-48-7",
+    "lessonId": 48,
+    "moduleId": 8,
+    "en": "de-escalate",
+    "ipa": "/ˌdiː ˈɛskəleɪt/",
+    "pt": "acalmar, reduzir a tensão de um conflito"
+  },
+  {
+    "id": "fc-49-1",
+    "lessonId": 49,
+    "moduleId": 9,
+    "en": "hindsight",
+    "ipa": "/ˈhaɪndsaɪt/",
+    "pt": "visão retrospectiva, \"depois que já aconteceu\""
+  },
+  {
+    "id": "fc-49-2",
+    "lessonId": 49,
+    "moduleId": 9,
+    "en": "turning point",
+    "ipa": "/ˈtɜːrnɪŋ pɔɪnt/",
+    "pt": "ponto de virada"
+  },
+  {
+    "id": "fc-49-3",
+    "lessonId": 49,
+    "moduleId": 9,
+    "en": "ripple effect",
+    "ipa": "/ˈrɪpəl ɪˈfɛkt/",
+    "pt": "efeito cascata, repercussão em cadeia"
+  },
+  {
+    "id": "fc-49-4",
+    "lessonId": 49,
+    "moduleId": 9,
+    "en": "long-term consequence",
+    "ipa": "/lɔːŋ tɜːrm ˈkɑːnsəkwɛns/",
+    "pt": "consequência de longo prazo"
+  },
+  {
+    "id": "fc-49-5",
+    "lessonId": 49,
+    "moduleId": 9,
+    "en": "missed opportunity",
+    "ipa": "/mɪst ˌɑːpərˈtuːnəti/",
+    "pt": "oportunidade perdida"
+  },
+  {
+    "id": "fc-49-6",
+    "lessonId": 49,
+    "moduleId": 9,
+    "en": "in retrospect",
+    "ipa": "/ɪn ˈrɛtrəspɛkt/",
+    "pt": "em retrospecto, olhando para trás"
+  },
+  {
+    "id": "fc-49-7",
+    "lessonId": 49,
+    "moduleId": 9,
+    "en": "otherwise",
+    "ipa": "/ˈʌðərwaɪz/",
+    "pt": "caso contrário, do contrário"
+  },
+  {
+    "id": "fc-50-1",
+    "lessonId": 50,
+    "moduleId": 9,
+    "en": "seldom",
+    "ipa": "/ˈsɛldəm/",
+    "pt": "raramente, poucas vezes"
+  },
+  {
+    "id": "fc-50-2",
+    "lessonId": 50,
+    "moduleId": 9,
+    "en": "under no circumstances",
+    "ipa": "/ˈʌndər noʊ ˈsɜːrkəmstænsɪz/",
+    "pt": "sob nenhuma circunstância, em hipótese alguma"
+  },
+  {
+    "id": "fc-50-3",
+    "lessonId": 50,
+    "moduleId": 9,
+    "en": "no sooner... than",
+    "ipa": "/noʊ ˈsuːnər ðæn/",
+    "pt": "mal... e logo, assim que"
+  },
+  {
+    "id": "fc-50-4",
+    "lessonId": 50,
+    "moduleId": 9,
+    "en": "scarcely",
+    "ipa": "/ˈskɛrsli/",
+    "pt": "mal, quase não"
+  },
+  {
+    "id": "fc-50-5",
+    "lessonId": 50,
+    "moduleId": 9,
+    "en": "on no account",
+    "ipa": "/ɑːn noʊ əˈkaʊnt/",
+    "pt": "de maneira alguma"
+  },
+  {
+    "id": "fc-50-6",
+    "lessonId": 50,
+    "moduleId": 9,
+    "en": "not until",
+    "ipa": "/nɑːt ʌnˈtɪl/",
+    "pt": "somente quando, não antes de"
+  },
+  {
+    "id": "fc-50-7",
+    "lessonId": 50,
+    "moduleId": 9,
+    "en": "compelling",
+    "ipa": "/kəmˈpɛlɪŋ/",
+    "pt": "convincente, envolvente"
+  },
+  {
+    "id": "fc-51-1",
+    "lessonId": 51,
+    "moduleId": 9,
+    "en": "bottleneck",
+    "ipa": "/ˈbɑːtəlnɛk/",
+    "pt": "gargalo, ponto de estrangulamento"
+  },
+  {
+    "id": "fc-51-2",
+    "lessonId": 51,
+    "moduleId": 9,
+    "en": "root cause",
+    "ipa": "/ruːt kɔːz/",
+    "pt": "causa raiz"
+  },
+  {
+    "id": "fc-51-3",
+    "lessonId": 51,
+    "moduleId": 9,
+    "en": "takeaway",
+    "ipa": "/ˈteɪkəweɪ/",
+    "pt": "conclusão principal, ponto-chave"
+  },
+  {
+    "id": "fc-51-4",
+    "lessonId": 51,
+    "moduleId": 9,
+    "en": "clarify",
+    "ipa": "/ˈklærəfaɪ/",
+    "pt": "esclarecer, deixar claro"
+  },
+  {
+    "id": "fc-51-5",
+    "lessonId": 51,
+    "moduleId": 9,
+    "en": "prioritize",
+    "ipa": "/praɪˈɔːrətaɪz/",
+    "pt": "priorizar"
+  },
+  {
+    "id": "fc-51-6",
+    "lessonId": 51,
+    "moduleId": 9,
+    "en": "misconception",
+    "ipa": "/ˌmɪskənˈsɛpʃən/",
+    "pt": "equívoco, ideia errada"
+  },
+  {
+    "id": "fc-51-7",
+    "lessonId": 51,
+    "moduleId": 9,
+    "en": "bottom line",
+    "ipa": "/ˈbɑːtəm laɪn/",
+    "pt": "ponto essencial, resultado final"
+  },
+  {
+    "id": "fc-52-1",
+    "lessonId": 52,
+    "moduleId": 9,
+    "en": "overlook",
+    "ipa": "/ˌoʊvərˈlʊk/",
+    "pt": "deixar passar, não perceber"
+  },
+  {
+    "id": "fc-52-2",
+    "lessonId": 52,
+    "moduleId": 9,
+    "en": "jump to conclusions",
+    "ipa": "/dʒʌmp tə kənˈkluːʒənz/",
+    "pt": "tirar conclusões precipitadas"
+  },
+  {
+    "id": "fc-52-3",
+    "lessonId": 52,
+    "moduleId": 9,
+    "en": "in hindsight",
+    "ipa": "/ɪn ˈhaɪndsaɪt/",
+    "pt": "olhando para trás, depois do ocorrido"
+  },
+  {
+    "id": "fc-52-4",
+    "lessonId": 52,
+    "moduleId": 9,
+    "en": "double-check",
+    "ipa": "/ˌdʌbəlˈtʃɛk/",
+    "pt": "conferir duas vezes, revisar"
+  },
+  {
+    "id": "fc-52-5",
+    "lessonId": 52,
+    "moduleId": 9,
+    "en": "plausible",
+    "ipa": "/ˈplɔːzəbəl/",
+    "pt": "plausível, verossímil"
+  },
+  {
+    "id": "fc-52-6",
+    "lessonId": 52,
+    "moduleId": 9,
+    "en": "oversight",
+    "ipa": "/ˈoʊvərsaɪt/",
+    "pt": "descuido, lapso involuntário"
+  },
+  {
+    "id": "fc-52-7",
+    "lessonId": 52,
+    "moduleId": 9,
+    "en": "regret",
+    "ipa": "/rɪˈɡrɛt/",
+    "pt": "arrependimento, lamentar"
+  },
+  {
+    "id": "fc-53-1",
+    "lessonId": 53,
+    "moduleId": 9,
+    "en": "albeit",
+    "ipa": "/ɔːlˈbiːɪt/",
+    "pt": "embora, ainda que (seguido de frase curta sem verbo)"
+  },
+  {
+    "id": "fc-53-2",
+    "lessonId": 53,
+    "moduleId": 9,
+    "en": "whereas",
+    "ipa": "/wɛrˈæz/",
+    "pt": "enquanto, ao passo que (para contrastar)"
+  },
+  {
+    "id": "fc-53-3",
+    "lessonId": 53,
+    "moduleId": 9,
+    "en": "nevertheless",
+    "ipa": "/ˌnɛvərðəˈlɛs/",
+    "pt": "não obstante, ainda assim"
+  },
+  {
+    "id": "fc-53-4",
+    "lessonId": 53,
+    "moduleId": 9,
+    "en": "nonetheless",
+    "ipa": "/ˌnʌnðəˈlɛs/",
+    "pt": "ainda assim, contudo"
+  },
+  {
+    "id": "fc-53-5",
+    "lessonId": 53,
+    "moduleId": 9,
+    "en": "owing to",
+    "ipa": "/ˈoʊɪŋ tuː/",
+    "pt": "devido a, em razão de"
+  },
+  {
+    "id": "fc-53-6",
+    "lessonId": 53,
+    "moduleId": 9,
+    "en": "on the contrary",
+    "ipa": "/ɑːn ðə ˈkɑːntrɛri/",
+    "pt": "pelo contrário (refuta algo dito antes)"
+  },
+  {
+    "id": "fc-53-7",
+    "lessonId": 53,
+    "moduleId": 9,
+    "en": "conversely",
+    "ipa": "/kənˈvɜːrsli/",
+    "pt": "inversamente, por outro lado"
+  },
+  {
+    "id": "fc-54-1",
+    "lessonId": 54,
+    "moduleId": 9,
+    "en": "comprehensive",
+    "ipa": "/ˌkɑːmprɪˈhɛnsɪv/",
+    "pt": "abrangente, completo (falso cognato de \"compreensivo\")"
+  },
+  {
+    "id": "fc-54-2",
+    "lessonId": 54,
+    "moduleId": 9,
+    "en": "eventually",
+    "ipa": "/ɪˈvɛntʃuəli/",
+    "pt": "finalmente, no fim das contas (falso cognato de \"eventualmente\")"
+  },
+  {
+    "id": "fc-54-3",
+    "lessonId": 54,
+    "moduleId": 9,
+    "en": "intend",
+    "ipa": "/ɪnˈtɛnd/",
+    "pt": "pretender, ter a intenção de (diferente de \"pretend\" = fingir)"
+  },
+  {
+    "id": "fc-54-4",
+    "lessonId": 54,
+    "moduleId": 9,
+    "en": "resume",
+    "ipa": "/rɪˈzuːm/",
+    "pt": "retomar, recomeçar (diferente de \"summarize\" = resumir)"
+  },
+  {
+    "id": "fc-54-5",
+    "lessonId": 54,
+    "moduleId": 9,
+    "en": "compelling case",
+    "ipa": "/kəmˈpɛlɪŋ keɪs/",
+    "pt": "argumento convincente, defesa sólida"
+  },
+  {
+    "id": "fc-54-6",
+    "lessonId": 54,
+    "moduleId": 9,
+    "en": "deeply rooted",
+    "ipa": "/ˈdiːpli ˈruːtɪd/",
+    "pt": "profundamente enraizado"
+  },
+  {
+    "id": "fc-54-7",
+    "lessonId": 54,
+    "moduleId": 9,
+    "en": "viable alternative",
+    "ipa": "/ˈvaɪəbəl ɔːlˈtɜːrnətɪv/",
+    "pt": "alternativa viável"
+  },
+  {
+    "id": "fc-55-1",
+    "lessonId": 55,
+    "moduleId": 10,
+    "en": "connected speech",
+    "ipa": "/kəˈnɛktɪd spiːtʃ/",
+    "pt": "fala conectada, encadeamento sonoro"
+  },
+  {
+    "id": "fc-55-2",
+    "lessonId": 55,
+    "moduleId": 10,
+    "en": "linking",
+    "ipa": "/ˈlɪŋkɪŋ/",
+    "pt": "ligação entre sons de palavras vizinhas"
+  },
+  {
+    "id": "fc-55-3",
+    "lessonId": 55,
+    "moduleId": 10,
+    "en": "elision",
+    "ipa": "/ɪˈlɪʒən/",
+    "pt": "elisão, omissão de um som na fala rápida"
+  },
+  {
+    "id": "fc-55-4",
+    "lessonId": 55,
+    "moduleId": 10,
+    "en": "flap T",
+    "ipa": "/flæp tiː/",
+    "pt": "som vibrante breve do T entre vogais (como \"r\" de \"caro\")"
+  },
+  {
+    "id": "fc-55-5",
+    "lessonId": 55,
+    "moduleId": 10,
+    "en": "schwa",
+    "ipa": "/ʃwɑː/",
+    "pt": "vogal neutra e átona /ə/, o som mais comum do inglês"
+  },
+  {
+    "id": "fc-55-6",
+    "lessonId": 55,
+    "moduleId": 10,
+    "en": "stress-timed",
+    "ipa": "/strɛs taɪmd/",
+    "pt": "ritmo acentual (tempo controlado pelas sílabas tônicas)"
+  },
+  {
+    "id": "fc-55-7",
+    "lessonId": 55,
+    "moduleId": 10,
+    "en": "assimilation",
+    "ipa": "/əˌsɪməˈleɪʃən/",
+    "pt": "assimilação, adaptação de um som ao som vizinho"
+  },
+  {
+    "id": "fc-56-1",
+    "lessonId": 56,
+    "moduleId": 10,
+    "en": "colloquial",
+    "ipa": "/kəˈloʊkwiəl/",
+    "pt": "coloquial, próprio da fala cotidiana"
+  },
+  {
+    "id": "fc-56-2",
+    "lessonId": 56,
+    "moduleId": 10,
+    "en": "register",
+    "ipa": "/ˈrɛdʒɪstər/",
+    "pt": "registro linguístico (grau de formalidade)"
+  },
+  {
+    "id": "fc-56-3",
+    "lessonId": 56,
+    "moduleId": 10,
+    "en": "dunno",
+    "ipa": "/dəˈnoʊ/",
+    "pt": "não sei (redução informal de \"don't know\")"
+  },
+  {
+    "id": "fc-56-4",
+    "lessonId": 56,
+    "moduleId": 10,
+    "en": "out of here (outta here)",
+    "ipa": "/ˈaʊɾə hɪr/",
+    "pt": "saindo daqui, indo embora"
+  },
+  {
+    "id": "fc-56-5",
+    "lessonId": 56,
+    "moduleId": 10,
+    "en": "give me (gimme)",
+    "ipa": "/ˈɡɪmi/",
+    "pt": "me dá, me passe (fala bem informal)"
+  },
+  {
+    "id": "fc-56-6",
+    "lessonId": 56,
+    "moduleId": 10,
+    "en": "a lot of (lotta)",
+    "ipa": "/ˈlɑːɾə/",
+    "pt": "muito, um monte de"
+  },
+  {
+    "id": "fc-56-7",
+    "lessonId": 56,
+    "moduleId": 10,
+    "en": "hedge",
+    "ipa": "/hɛdʒ/",
+    "pt": "atenuador de discurso (como \"kinda\", \"sorta\")"
+  },
+  {
+    "id": "fc-57-1",
+    "lessonId": 57,
+    "moduleId": 10,
+    "en": "touch base",
+    "ipa": "/tʌtʃ beɪs/",
+    "pt": "fazer um contato rápido para alinhar novidades"
+  },
+  {
+    "id": "fc-57-2",
+    "lessonId": 57,
+    "moduleId": 10,
+    "en": "think outside the box",
+    "ipa": "/θɪŋk ˌaʊtˈsaɪd ðə bɑːks/",
+    "pt": "pensar fora da caixa, buscar solução criativa"
+  },
+  {
+    "id": "fc-57-3",
+    "lessonId": 57,
+    "moduleId": 10,
+    "en": "in a nutshell",
+    "ipa": "/ɪn ə ˈnʌtʃɛl/",
+    "pt": "em resumo, em poucas palavras"
+  },
+  {
+    "id": "fc-57-4",
+    "lessonId": 57,
+    "moduleId": 10,
+    "en": "call it a day",
+    "ipa": "/kɔːl ɪt ə deɪ/",
+    "pt": "encerrar o expediente, dar o trabalho por terminado"
+  },
+  {
+    "id": "fc-57-5",
+    "lessonId": 57,
+    "moduleId": 10,
+    "en": "break the ice",
+    "ipa": "/breɪk ði aɪs/",
+    "pt": "quebrar o gelo, iniciar a conversa"
+  },
+  {
+    "id": "fc-57-6",
+    "lessonId": 57,
+    "moduleId": 10,
+    "en": "up in the air",
+    "ipa": "/ʌp ɪn ði ɛr/",
+    "pt": "em aberto, ainda sem definição"
+  },
+  {
+    "id": "fc-57-7",
+    "lessonId": 57,
+    "moduleId": 10,
+    "en": "take it with a grain of salt",
+    "ipa": "/teɪk ɪt wɪð ə ɡreɪn əv sɔːlt/",
+    "pt": "encarar com cautela, sem acreditar cegamente"
+  },
+  {
+    "id": "fc-58-1",
+    "lessonId": 58,
+    "moduleId": 10,
+    "en": "understatement",
+    "ipa": "/ˌʌndərˈsteɪtmənt/",
+    "pt": "minimização intencional, eufemismo contido"
+  },
+  {
+    "id": "fc-58-2",
+    "lessonId": 58,
+    "moduleId": 10,
+    "en": "dry humor",
+    "ipa": "/draɪ ˈhjuːmər/",
+    "pt": "humor seco, entregue com expressão séria"
+  },
+  {
+    "id": "fc-58-3",
+    "lessonId": 58,
+    "moduleId": 10,
+    "en": "deadpan",
+    "ipa": "/ˈdɛdpæn/",
+    "pt": "inexpressivo, cara séria ao fazer piada"
+  },
+  {
+    "id": "fc-58-4",
+    "lessonId": 58,
+    "moduleId": 10,
+    "en": "self-deprecating",
+    "ipa": "/ˌsɛlfˈdɛprəkeɪtɪŋ/",
+    "pt": "autodepreciativo (rir de si mesmo com leveza)"
+  },
+  {
+    "id": "fc-58-5",
+    "lessonId": 58,
+    "moduleId": 10,
+    "en": "subtle",
+    "ipa": "/ˈsʌtəl/",
+    "pt": "sutil, discreto (note que o \"b\" é mudo)"
+  },
+  {
+    "id": "fc-58-6",
+    "lessonId": 58,
+    "moduleId": 10,
+    "en": "tongue-in-cheek",
+    "ipa": "/ˌtʌŋ ɪn ˈtʃiːk/",
+    "pt": "irônico em tom de brincadeira, sem seriedade literal"
+  },
+  {
+    "id": "fc-58-7",
+    "lessonId": 58,
+    "moduleId": 10,
+    "en": "read between the lines",
+    "ipa": "/riːd bɪˈtwiːn ðə laɪnz/",
+    "pt": "ler nas entrelinhas"
+  },
+  {
+    "id": "fc-59-1",
+    "lessonId": 59,
+    "moduleId": 10,
+    "en": "counterargument",
+    "ipa": "/ˈkaʊntərˌɑːrɡjumənt/",
+    "pt": "contra-argumento"
+  },
+  {
+    "id": "fc-59-2",
+    "lessonId": 59,
+    "moduleId": 10,
+    "en": "concede",
+    "ipa": "/kənˈsiːd/",
+    "pt": "conceder, admitir um ponto do outro lado"
+  },
+  {
+    "id": "fc-59-3",
+    "lessonId": 59,
+    "moduleId": 10,
+    "en": "premise",
+    "ipa": "/ˈprɛmɪs/",
+    "pt": "premissa, ponto de partida de um raciocínio"
+  },
+  {
+    "id": "fc-59-4",
+    "lessonId": 59,
+    "moduleId": 10,
+    "en": "fallacy",
+    "ipa": "/ˈfæləsi/",
+    "pt": "falácia, erro de lógica"
+  },
+  {
+    "id": "fc-59-5",
+    "lessonId": 59,
+    "moduleId": 10,
+    "en": "nuance",
+    "ipa": "/ˈnuːɑːns/",
+    "pt": "nuance, diferença sutil de sentido"
+  },
+  {
+    "id": "fc-59-6",
+    "lessonId": 59,
+    "moduleId": 10,
+    "en": "substantiate",
+    "ipa": "/səbˈstænʃieɪt/",
+    "pt": "fundamentar, comprovar com evidências"
+  },
+  {
+    "id": "fc-59-7",
+    "lessonId": 59,
+    "moduleId": 10,
+    "en": "compelling",
+    "ipa": "/kəmˈpɛlɪŋ/",
+    "pt": "convincente, persuasivo"
+  },
+  {
+    "id": "fc-60-1",
+    "lessonId": 60,
+    "moduleId": 10,
+    "en": "plateau",
+    "ipa": "/plæˈtoʊ/",
+    "pt": "platô, período de estabilidade sem avanço visível"
+  },
+  {
+    "id": "fc-60-2",
+    "lessonId": 60,
+    "moduleId": 10,
+    "en": "active recall",
+    "ipa": "/ˈæktɪv ˈriːkɔːl/",
+    "pt": "recordação ativa (testar a memória sem consultar)"
+  },
+  {
+    "id": "fc-60-3",
+    "lessonId": 60,
+    "moduleId": 10,
+    "en": "shadowing",
+    "ipa": "/ˈʃædoʊɪŋ/",
+    "pt": "técnica de repetir a fala nativa em tempo real copiando ritmo e entonação"
+  },
+  {
+    "id": "fc-60-4",
+    "lessonId": 60,
+    "moduleId": 10,
+    "en": "self-directed",
+    "ipa": "/ˌsɛlf dɪˈrɛktɪd/",
+    "pt": "autodirigido, conduzido de forma autônoma"
+  },
+  {
+    "id": "fc-60-5",
+    "lessonId": 60,
+    "moduleId": 10,
+    "en": "articulate",
+    "ipa": "/ɑːrˈtɪkjəlɪt/",
+    "pt": "articulado, que se expressa com clareza"
+  },
+  {
+    "id": "fc-60-6",
+    "lessonId": 60,
+    "moduleId": 10,
+    "en": "fluency",
+    "ipa": "/ˈfluːənsi/",
+    "pt": "fluência, naturalidade e fluxo na comunicação"
+  },
+  {
+    "id": "fc-60-7",
+    "lessonId": 60,
+    "moduleId": 10,
+    "en": "milestone",
+    "ipa": "/ˈmaɪlstoʊn/",
+    "pt": "marco importante de uma jornada"
+  }
+]

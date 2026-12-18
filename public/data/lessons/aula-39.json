@@ -1,0 +1,507 @@
+{
+  "id": 39,
+  "slug": "aula-39",
+  "moduleId": 7,
+  "moduleTitle": "Phrasal Verbs, Voz Passiva e Discurso Indireto",
+  "cefr": "B2",
+  "title": "Discurso Indireto (Reported Speech) e Mudança de Tempos",
+  "summary": "Nesta aula, você vai aprender a relatar o que outra pessoa disse, pediu ou perguntou usando o discurso indireto em inglês. Com esse domínio, você consegue resumir reuniões, repassar recados e contar histórias com precisão e fluidez.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "mention",
+      "ipa": "/ˈmɛnʃən/",
+      "pt": "mencionar, comentar brevemente"
+    },
+    {
+      "en": "explain",
+      "ipa": "/ɪkˈspleɪn/",
+      "pt": "explicar"
+    },
+    {
+      "en": "confirm",
+      "ipa": "/kənˈfɜːrm/",
+      "pt": "confirmar"
+    },
+    {
+      "en": "claim",
+      "ipa": "/kleɪm/",
+      "pt": "afirmar, alegar"
+    },
+    {
+      "en": "remind",
+      "ipa": "/rɪˈmaɪnd/",
+      "pt": "lembrar alguém de algo"
+    },
+    {
+      "en": "warn",
+      "ipa": "/wɔːrn/",
+      "pt": "avisar, alertar"
+    },
+    {
+      "en": "wonder",
+      "ipa": "/ˈwʌndər/",
+      "pt": "perguntar-se, ficar curioso sobre"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l39-abertura",
+      "kind": "abertura",
+      "title": "Aula 39: Discurso Indireto (Reported Speech) e Mudança de Tempos",
+      "lead": "Nesta aula, você vai aprender a relatar o que outra pessoa disse, pediu ou perguntou usando o discurso indireto em inglês. Com esse domínio, você consegue resumir reuniões, repassar recados e contar histórias com precisão e fluidez.",
+      "previewItems": [
+        {
+          "en": "mention",
+          "ipa": "/ˈmɛnʃən/",
+          "pt": "mencionar, comentar brevemente"
+        },
+        {
+          "en": "explain",
+          "ipa": "/ɪkˈspleɪn/",
+          "pt": "explicar"
+        },
+        {
+          "en": "confirm",
+          "ipa": "/kənˈfɜːrm/",
+          "pt": "confirmar"
+        },
+        {
+          "en": "claim",
+          "ipa": "/kleɪm/",
+          "pt": "afirmar, alegar"
+        },
+        {
+          "en": "remind",
+          "ipa": "/rɪˈmaɪnd/",
+          "pt": "lembrar alguém de algo"
+        },
+        {
+          "en": "warn",
+          "ipa": "/wɔːrn/",
+          "pt": "avisar, alertar"
+        }
+      ]
+    },
+    {
+      "id": "l39-sec-1",
+      "kind": "tabela",
+      "title": "Como Recuar os Tempos Verbais e Adaptar Referências",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando relatamos uma fala do passado usando verbos como \"said\", \"told\" ou \"asked\", o tempo verbal da frase original normalmente recua um passo no passado (processo chamado de backshift): presente vira passado, passado simples vira past perfect e \"will\" vira \"would\". Além disso, pronomes e marcadores de tempo também mudam de perspectiva (\"today\" vira \"that day\", \"tomorrow\" vira \"the next day\"). Lembre-se da diferença essencial: \"tell\" exige um ouvinte logo depois (She told me...), enquanto \"say\" não exige (She said that...)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "She said she was busy",
+              "/ʃiː sɛd ʃiː wʌz ˈbɪzi/",
+              "Ela disse que estava ocupada (presente para passado)"
+            ],
+            [
+              "He told me he had left",
+              "/hiː toʊld miː hiː hæd lɛft/",
+              "Ele me disse que tinha saído (passado para past perfect)"
+            ],
+            [
+              "They said they would call",
+              "/ðeɪ sɛd ðeɪ wʊd kɔːl/",
+              "Eles disseram que ligariam (will para would)"
+            ],
+            [
+              "She said she could help",
+              "/ʃiː sɛd ʃiː kʊd hɛlp/",
+              "Ela disse que podia ajudar (can para could)"
+            ],
+            [
+              "He asked if I was ready",
+              "/hiː æskt ɪf aɪ wʌz ˈrɛdi/",
+              "Ele perguntou se eu estava pronto (pergunta de sim/não)"
+            ],
+            [
+              "She asked where we lived",
+              "/ʃiː æskt wɛr wiː lɪvd/",
+              "Ela perguntou onde morávamos (ordem afirmativa)"
+            ],
+            [
+              "He told us to wait",
+              "/hiː toʊld ʌs tuː weɪt/",
+              "Ele nos disse para esperar (comandos com to + verbo)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Em perguntas indiretas, não use auxiliares como \"do\" ou \"did\" e mantenha a ordem de frase afirmativa: diga \"He asked where the office was\", e nunca \"He asked where was the office\"."
+        }
+      ]
+    },
+    {
+      "id": "l39-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "mention",
+          "ipa": "/ˈmɛnʃən/",
+          "pt": "mencionar, comentar brevemente"
+        },
+        {
+          "en": "explain",
+          "ipa": "/ɪkˈspleɪn/",
+          "pt": "explicar"
+        },
+        {
+          "en": "confirm",
+          "ipa": "/kənˈfɜːrm/",
+          "pt": "confirmar"
+        },
+        {
+          "en": "claim",
+          "ipa": "/kleɪm/",
+          "pt": "afirmar, alegar"
+        },
+        {
+          "en": "remind",
+          "ipa": "/rɪˈmaɪnd/",
+          "pt": "lembrar alguém de algo"
+        },
+        {
+          "en": "warn",
+          "ipa": "/wɔːrn/",
+          "pt": "avisar, alertar"
+        },
+        {
+          "en": "wonder",
+          "ipa": "/ˈwʌndər/",
+          "pt": "perguntar-se, ficar curioso sobre"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "mention (/ˈmɛnʃən/) = mencionar, comentar brevemente",
+            "explain (/ɪkˈspleɪn/) = explicar",
+            "confirm (/kənˈfɜːrm/) = confirmar",
+            "claim (/kleɪm/) = afirmar, alegar",
+            "remind (/rɪˈmaɪnd/) = lembrar alguém de algo",
+            "warn (/wɔːrn/) = avisar, alertar",
+            "wonder (/ˈwʌndər/) = perguntar-se, ficar curioso sobre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l39-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Repassando um recado",
+          "en": "She told me she would send the contract today.",
+          "ipa": "/ʃiː toʊld miː ʃiː wʊd sɛnd ðə ˈkɑːntrækt təˈdeɪ/",
+          "pt": "Ela me disse que enviaria o contrato hoje.",
+          "tokens": [
+            "She told me",
+            "she would send",
+            "the contract",
+            "today."
+          ]
+        },
+        {
+          "context": "Resumindo uma conversa",
+          "en": "He asked if we had received the updated schedule.",
+          "ipa": "/hiː æskt ɪf wiː hæd rɪˈsiːvd ði ʌpˈdeɪtɪd ˈskɛdʒuːl/",
+          "pt": "Ele perguntou se tínhamos recebido o cronograma atualizado.",
+          "tokens": [
+            "He asked",
+            "if we had",
+            "received",
+            "the updated",
+            "schedule."
+          ]
+        },
+        {
+          "context": "Instrução de equipe",
+          "en": "The manager reminded us to back up our files.",
+          "ipa": "/ðə ˈmænɪdʒər rɪˈmaɪndɪd ʌs tuː bæk ʌp ˈaʊər faɪlz/",
+          "pt": "O gerente nos lembrou de fazer backup dos nossos arquivos.",
+          "tokens": [
+            "The manager",
+            "reminded us",
+            "to back up",
+            "our files."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l39-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Dois colegas conversam depois que um deles falou com o diretor.",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "en": "Did you talk to Mark about the travel budget?",
+            "ipa": "/dɪd juː tɔːk tuː mɑːrk əˈbaʊt ðə ˈtrævəl ˈbʌdʒɪt/",
+            "pt": "Você falou com o Mark sobre o orçamento de viagem?"
+          },
+          {
+            "speaker": "Claire",
+            "en": "Yes. He said he had already reviewed our request.",
+            "ipa": "/jɛs hiː sɛd hiː hæd ɔːlˈrɛdi rɪˈvjuːd ˈaʊər rɪˈkwɛst/",
+            "pt": "Sim. Ele disse que já tinha revisado o nosso pedido."
+          },
+          {
+            "speaker": "Rafael",
+            "en": "Great! Did he mention when we would get an answer?",
+            "ipa": "/ɡreɪt dɪd hiː ˈmɛnʃən wɛn wiː wʊd ɡɛt ən ˈænsər/",
+            "pt": "Ótimo! Ele mencionou quando receberíamos uma resposta?"
+          },
+          {
+            "speaker": "Claire",
+            "en": "He told me to check my inbox by noon tomorrow.",
+            "ipa": "/hiː toʊld miː tuː tʃɛk maɪ ˈɪnbɑːks baɪ nuːn təˈmɑːroʊ/",
+            "pt": "Ele me disse para checar minha caixa de entrada até o meio-dia de amanhã."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l39-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Quando Não Recuar o Tempo Verbal",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na fala cotidiana moderna, tanto nos EUA quanto no Reino Unido, se o fato relatado ainda é verdadeiro no momento presente, muitos nativos dispensam o recuo verbal. Por exemplo, se sua colega acabou de dizer \"I live in Austin\", é perfeitamente natural relatar \"She said she lives in Austin\". Já em exames internacionais e relatórios formais, aplicar o recuo completo garante segurança total."
+        }
+      ]
+    },
+    {
+      "id": "l39-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l39-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "mention",
+        "promptIpa": "/ˈmɛnʃən/",
+        "options": [
+          "lembrar alguém de algo",
+          "perguntar-se, ficar curioso sobre",
+          "mencionar, comentar brevemente",
+          "confirmar"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! “mention” (/ˈmɛnʃən/) significa “mencionar, comentar brevemente”.",
+        "feedbackWrong": "A resposta correta é “mencionar, comentar brevemente”. Revise “mention” (/ˈmɛnʃən/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l39-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l39-q2",
+        "mode": "choice",
+        "question": "Como dizer “explicar” em inglês?",
+        "options": [
+          "warn",
+          "claim",
+          "wonder",
+          "explain"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “explain” (/ɪkˈspleɪn/) é a forma natural para “explicar”.",
+        "feedbackWrong": "A forma correta é “explain” (/ɪkˈspleɪn/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l39-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l39-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "She told me she would send the contract today.",
+        "promptIpa": "/ʃiː toʊld miː ʃiː wʊd sɛnd ðə ˈkɑːntrækt təˈdeɪ/",
+        "options": [
+          "Ela me disse que enviaria o contrato hoje.",
+          "afirmar, alegar",
+          "explicar",
+          "confirmar"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “She told me she would send the contract today.” — “Ela me disse que enviaria o contrato hoje.”.",
+        "feedbackWrong": "O áudio disse “She told me she would send the contract today.”, que significa “Ela me disse que enviaria o contrato hoje.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l39-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l39-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "She told me she would send the contract today.",
+        "promptIpa": "/ʃiː toʊld miː ʃiː wʊd sɛnd ðə ˈkɑːntrækt təˈdeɪ/",
+        "promptPt": "Ela me disse que enviaria o contrato hoje.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "She told me",
+          "she would send",
+          "the contract",
+          "today."
+        ],
+        "builderShuffled": [
+          "she would send",
+          "the contract",
+          "today.",
+          "She told me"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “She told me she would send the contract today.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “She told me she would send the contract today.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l39-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "mention",
+          "ipa": "/ˈmɛnʃən/",
+          "pt": "mencionar, comentar brevemente"
+        },
+        {
+          "en": "explain",
+          "ipa": "/ɪkˈspleɪn/",
+          "pt": "explicar"
+        },
+        {
+          "en": "confirm",
+          "ipa": "/kənˈfɜːrm/",
+          "pt": "confirmar"
+        },
+        {
+          "en": "claim",
+          "ipa": "/kleɪm/",
+          "pt": "afirmar, alegar"
+        },
+        {
+          "en": "remind",
+          "ipa": "/rɪˈmaɪnd/",
+          "pt": "lembrar alguém de algo"
+        },
+        {
+          "en": "warn",
+          "ipa": "/wɔːrn/",
+          "pt": "avisar, alertar"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Recuar os Tempos Verbais e Adaptar Referências",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando relatamos uma fala do passado usando verbos como \"said\", \"told\" ou \"asked\", o tempo verbal da frase original normalmente recua um passo no passado (processo chamado de backshift): presente vira passado, passado simples vira past perfect e \"will\" vira \"would\". Além disso, pronomes e marcadores de tempo também mudam de perspectiva (\"today\" vira \"that day\", \"tomorrow\" vira \"the next day\"). Lembre-se da diferença essencial: \"tell\" exige um ouvinte logo depois (She told me...), enquanto \"say\" não exige (She said that...)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "She said she was busy",
+              "/ʃiː sɛd ʃiː wʌz ˈbɪzi/",
+              "Ela disse que estava ocupada (presente para passado)"
+            ],
+            [
+              "He told me he had left",
+              "/hiː toʊld miː hiː hæd lɛft/",
+              "Ele me disse que tinha saído (passado para past perfect)"
+            ],
+            [
+              "They said they would call",
+              "/ðeɪ sɛd ðeɪ wʊd kɔːl/",
+              "Eles disseram que ligariam (will para would)"
+            ],
+            [
+              "She said she could help",
+              "/ʃiː sɛd ʃiː kʊd hɛlp/",
+              "Ela disse que podia ajudar (can para could)"
+            ],
+            [
+              "He asked if I was ready",
+              "/hiː æskt ɪf aɪ wʌz ˈrɛdi/",
+              "Ele perguntou se eu estava pronto (pergunta de sim/não)"
+            ],
+            [
+              "She asked where we lived",
+              "/ʃiː æskt wɛr wiː lɪvd/",
+              "Ela perguntou onde morávamos (ordem afirmativa)"
+            ],
+            [
+              "He told us to wait",
+              "/hiː toʊld ʌs tuː weɪt/",
+              "Ele nos disse para esperar (comandos com to + verbo)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Em perguntas indiretas, não use auxiliares como \"do\" ou \"did\" e mantenha a ordem de frase afirmativa: diga \"He asked where the office was\", e nunca \"He asked where was the office\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "mention (/ˈmɛnʃən/) = mencionar, comentar brevemente",
+            "explain (/ɪkˈspleɪn/) = explicar",
+            "confirm (/kənˈfɜːrm/) = confirmar",
+            "claim (/kleɪm/) = afirmar, alegar",
+            "remind (/rɪˈmaɪnd/) = lembrar alguém de algo",
+            "warn (/wɔːrn/) = avisar, alertar",
+            "wonder (/ˈwʌndər/) = perguntar-se, ficar curioso sobre"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Quando Não Recuar o Tempo Verbal",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na fala cotidiana moderna, tanto nos EUA quanto no Reino Unido, se o fato relatado ainda é verdadeiro no momento presente, muitos nativos dispensam o recuo verbal. Por exemplo, se sua colega acabou de dizer \"I live in Austin\", é perfeitamente natural relatar \"She said she lives in Austin\". Já em exames internacionais e relatórios formais, aplicar o recuo completo garante segurança total."
+        }
+      ]
+    }
+  ]
+}

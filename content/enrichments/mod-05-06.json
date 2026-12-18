@@ -1,0 +1,644 @@
+{
+  "25": {
+    "examples": [
+      {
+        "context": "Pergunta em conversa casual",
+        "en": "Have you ever been to Japan?",
+        "ipa": "/hæv juː ˈɛvər bɪn tuː dʒəˈpæn/",
+        "pt": "Você já foi ao Japão?",
+        "tokens": ["Have", "you", "ever", "been to", "Japan?"]
+      },
+      {
+        "context": "Falando de comida nova",
+        "en": "I have never tried authentic Thai curry.",
+        "ipa": "/aɪ hæv ˈnɛvər traɪd ɔːˈθɛntɪk taɪ ˈkɜːri/",
+        "pt": "Eu nunca experimentei curry tailandês autêntico.",
+        "tokens": ["I", "have never", "tried", "authentic", "Thai curry."]
+      },
+      {
+        "context": "Compartilhando conquistas",
+        "en": "She has run two marathons in her life.",
+        "ipa": "/ʃiː hæz rʌn tuː ˈmærəθɑːnz ɪn hɜːr laɪf/",
+        "pt": "Ela já correu duas maratonas na vida.",
+        "tokens": ["She", "has run", "two marathons", "in her", "life."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois colegas conversando sobre viagens durante o intervalo do café",
+      "lines": [
+        {
+          "speaker": "Lucas",
+          "en": "Have you ever traveled solo abroad?",
+          "ipa": "/hæv juː ˈɛvər ˈtrævəld ˈsoʊloʊ əˈbrɔːd/",
+          "pt": "Você já viajou sozinha para o exterior?"
+        },
+        {
+          "speaker": "Claire",
+          "en": "Yes, I have! I've been to Portugal and Ireland on my own.",
+          "ipa": "/jɛs aɪ hæv aɪv bɪn tuː ˈpɔːrtʃəɡəl ænd ˈaɪərlənd ɑːn maɪ oʊn/",
+          "pt": "Sim, já viajei! Já fui para Portugal e Irlanda por conta própria."
+        },
+        {
+          "speaker": "Lucas",
+          "en": "That's awesome. I've never done that, but it's on my bucket list.",
+          "ipa": "/ðæts ˈɔːsəm aɪv ˈnɛvər dʌn ðæt bʌt ɪts ɑːn maɪ ˈbʌkɪt lɪst/",
+          "pt": "Que demais. Eu nunca fiz isso, mas está na minha lista de desejos."
+        },
+        {
+          "speaker": "Claire",
+          "en": "You should try it once! It's a truly memorable experience.",
+          "ipa": "/juː ʃʊd traɪ ɪt wʌns ɪts ə ˈtruːli ˈmɛmərəbəl ɪkˈspɪəriəns/",
+          "pt": "Você deveria tentar uma vez! É uma experiência realmente memorável."
+        }
+      ]
+    }
+  },
+  "26": {
+    "examples": [
+      {
+        "context": "Resultado relevante agora",
+        "en": "I've lost my badge, so I can't get in.",
+        "ipa": "/aɪv lɔːst maɪ bædʒ soʊ aɪ kænt ɡɛt ɪn/",
+        "pt": "Perdi meu crachá, então não consigo entrar.",
+        "tokens": ["I've lost", "my badge,", "so I", "can't", "get in."]
+      },
+      {
+        "context": "Evento em data fechada",
+        "en": "We visited Rome three years ago.",
+        "ipa": "/wiː ˈvɪzɪtɪd roʊm θriː jɪərz əˈɡoʊ/",
+        "pt": "Nós visitamos Roma há três anos.",
+        "tokens": ["We", "visited", "Rome", "three years", "ago."]
+      },
+      {
+        "context": "Pergunta com tempo específico",
+        "en": "When did you start learning English?",
+        "ipa": "/wɛn dɪd juː stɑːrt ˈlɜːrnɪŋ ˈɪŋɡlɪʃ/",
+        "pt": "Quando você começou a aprender inglês?",
+        "tokens": ["When", "did you", "start", "learning", "English?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Amigos falando sobre um restaurante novo no bairro",
+      "lines": [
+        {
+          "speaker": "Mia",
+          "en": "Have you been to that new ramen place downtown?",
+          "ipa": "/hæv juː bɪn tuː ðæt nuː ˈrɑːmən pleɪs ˌdaʊnˈtaʊn/",
+          "pt": "Você já foi naquele novo restaurante de lámen no centro?"
+        },
+        {
+          "speaker": "Daniel",
+          "en": "Yeah, I went there last Friday with my sister.",
+          "ipa": "/jæ aɪ wɛnt ðɛər læst ˈfraɪdeɪ wɪð maɪ ˈsɪstər/",
+          "pt": "Sim, eu fui lá na sexta-feira passada com a minha irmã."
+        },
+        {
+          "speaker": "Mia",
+          "en": "Really? How was the food?",
+          "ipa": "/ˈrɪəli haʊ wʌz ðə fuːd/",
+          "pt": "Sério? Como estava a comida?"
+        },
+        {
+          "speaker": "Daniel",
+          "en": "It was delicious! I've recommended it to everyone this week.",
+          "ipa": "/ɪt wʌz dɪˈlɪʃəs aɪv ˌrɛkəˈmɛndɪd ɪt tuː ˈɛvriwʌn ðɪs wiːk/",
+          "pt": "Estava deliciosa! Já recomendei para todo mundo esta semana."
+        }
+      ]
+    }
+  },
+  "27": {
+    "examples": [
+      {
+        "context": "Ação recém-concluída",
+        "en": "I've just sent you the updated file.",
+        "ipa": "/aɪv dʒʌst sɛnt juː ði ʌpˈdeɪtɪd faɪl/",
+        "pt": "Acabei de te enviar o arquivo atualizado.",
+        "tokens": ["I've just", "sent you", "the", "updated", "file."]
+      },
+      {
+        "context": "Checando pendência",
+        "en": "Has the client replied to our proposal yet?",
+        "ipa": "/hæz ðə ˈklaɪənt rɪˈplaɪd tuː ˈaʊər prəˈpoʊzəl jɛt/",
+        "pt": "O cliente já respondeu à nossa proposta?",
+        "tokens": ["Has", "the client", "replied to", "our proposal", "yet?"]
+      },
+      {
+        "context": "Duração com since",
+        "en": "She has worked for this company since 2020.",
+        "ipa": "/ʃiː hæz wɜːrkt fɔːr ðɪs ˈkʌmpəni sɪns ˈtwɛnti ˈtwɛnti/",
+        "pt": "Ela trabalha para esta empresa desde 2020.",
+        "tokens": ["She", "has worked", "for this", "company", "since 2020."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Acompanhamento rápido antes de uma reunião de equipe",
+      "lines": [
+        {
+          "speaker": "Rachel",
+          "en": "Have you had a chance to review the slides yet?",
+          "ipa": "/hæv juː hæd ə tʃæns tuː rɪˈvjuː ðə slaɪdz jɛt/",
+          "pt": "Você já teve a chance de revisar os slides?"
+        },
+        {
+          "speaker": "Pedro",
+          "en": "Yes, I've already checked them and fixed two typos.",
+          "ipa": "/jɛs aɪv ɔːlˈrɛdi tʃɛkt ðɛm ænd fɪkst tuː ˈtaɪpoʊz/",
+          "pt": "Sim, já conferi todos e corrigi dois erros de digitação."
+        },
+        {
+          "speaker": "Rachel",
+          "en": "Great! And what about Mark? He hasn't joined the call yet.",
+          "ipa": "/ɡreɪt ænd wʌt əˈbaʊt mɑːrk hiː ˈhæzənt dʒɔɪnd ðə kɔːl jɛt/",
+          "pt": "Ótimo! E o Mark? Ele ainda não entrou na chamada."
+        },
+        {
+          "speaker": "Pedro",
+          "en": "He's just messaged me—he'll be here in two minutes.",
+          "ipa": "/hiːz dʒʌst ˈmɛsɪdʒd miː hiːl biː hɪər ɪn tuː ˈmɪnɪts/",
+          "pt": "Ele acabou de me mandar mensagem — estará aqui em dois minutos."
+        }
+      ]
+    }
+  },
+  "28": {
+    "examples": [
+      {
+        "context": "Duração de atividade em curso",
+        "en": "We've been waiting for the bus for twenty minutes.",
+        "ipa": "/wiːv bɪn ˈweɪtɪŋ fɔːr ðə bʌs fɔːr ˈtwɛnti ˈmɪnɪts/",
+        "pt": "Estamos esperando o ônibus há vinte minutos.",
+        "tokens": ["We've been", "waiting", "for the bus", "for", "twenty minutes."]
+      },
+      {
+        "context": "Hábito recente",
+        "en": "He's been learning to play the guitar lately.",
+        "ipa": "/hiːz bɪn ˈlɜːrnɪŋ tuː pleɪ ðə ɡɪˈtɑːr ˈleɪtli/",
+        "pt": "Ele tem aprendido a tocar violão ultimamente.",
+        "tokens": ["He's been", "learning to", "play", "the guitar", "lately."]
+      },
+      {
+        "context": "Evidência visível no presente",
+        "en": "Your hands are dirty; have you been gardening?",
+        "ipa": "/jʊər hændz ɑːr ˈdɜːrti hæv juː bɪn ˈɡɑːrdənɪŋ/",
+        "pt": "Suas mãos estão sujas; você estava mexendo no jardim?",
+        "tokens": ["Your hands", "are dirty;", "have you", "been", "gardening?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Reencontro de amigos em uma cafeteria",
+      "lines": [
+        {
+          "speaker": "Hannah",
+          "en": "Hey! Long time no see. What have you been up to?",
+          "ipa": "/heɪ lɔːŋ taɪm noʊ siː wʌt hæv juː bɪn ʌp tuː/",
+          "pt": "Oi! Quanto tempo! O que você anda fazendo?"
+        },
+        {
+          "speaker": "Bruno",
+          "en": "I've been working non-stop on a new mobile app since March.",
+          "ipa": "/aɪv bɪn ˈwɜːrkɪŋ ˌnɑːnˈstɑːp ɑːn ə nuː ˈmoʊbəl æp sɪns mɑːrtʃ/",
+          "pt": "Tenho trabalhado sem parar em um novo aplicativo desde março."
+        },
+        {
+          "speaker": "Hannah",
+          "en": "No wonder you look exhausted! Have you been getting enough sleep?",
+          "ipa": "/noʊ ˈwʌndər juː lʊk ɪɡˈzɔːstɪd hæv juː bɪn ˈɡɛtɪŋ ɪˈnʌf sliːp/",
+          "pt": "Não admira que você pareça exausto! Você tem dormido o suficiente?"
+        },
+        {
+          "speaker": "Bruno",
+          "en": "Honestly, not really, but we're finally making great progress.",
+          "ipa": "/ˈɑːnɪstli nɑːt ˈrɪəli bʌt wɪər ˈfaɪnəli ˈmeɪkɪŋ ɡreɪt ˈprɑːɡrɛs/",
+          "pt": "Sinceramente, não muito, mas finalmente estamos fazendo um ótimo progresso."
+        }
+      ]
+    }
+  },
+  "29": {
+    "examples": [
+      {
+        "context": "Dedução lógica com alta certeza",
+        "en": "The lights are on, so they must be home.",
+        "ipa": "/ðə laɪts ɑːr ɑːn soʊ ðeɪ mʌst biː hoʊm/",
+        "pt": "As luzes estão acesas, então eles devem estar em casa.",
+        "tokens": ["The lights", "are on,", "so they", "must be", "home."]
+      },
+      {
+        "context": "Impossibilidade lógica",
+        "en": "That can't be Sarah—she is in Canada today.",
+        "ipa": "/ðæt kænt biː ˈsɛərə ʃiː ɪz ɪn ˈkænədə təˈdeɪ/",
+        "pt": "Aquela não pode ser a Sarah — ela está no Canadá hoje.",
+        "tokens": ["That", "can't be", "Sarah—she", "is in", "Canada today."]
+      },
+      {
+        "context": "Hipótese aberta",
+        "en": "He might be running late because of the rain.",
+        "ipa": "/hiː maɪt biː ˈrʌnɪŋ leɪt bɪˈkɔːz əv ðə reɪn/",
+        "pt": "Ele pode estar atrasado por causa da chuva.",
+        "tokens": ["He", "might be", "running late", "because of", "the rain."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Colegas tentando descobrir por que um convidado ainda não chegou",
+      "lines": [
+        {
+          "speaker": "Olivia",
+          "en": "David isn't answering his phone. Where could he be?",
+          "ipa": "/ˈdeɪvɪd ˈɪzənt ˈænsərɪŋ hɪz foʊn wɛər kʊd hiː biː/",
+          "pt": "O David não está atendendo o telefone. Onde ele poderia estar?"
+        },
+        {
+          "speaker": "Tom",
+          "en": "He might be stuck in traffic on the highway.",
+          "ipa": "/hiː maɪt biː stʌk ɪn ˈtræfɪk ɑːn ðə ˈhaɪweɪ/",
+          "pt": "Ele pode estar preso no trânsito na rodovia."
+        },
+        {
+          "speaker": "Olivia",
+          "en": "Wait, his laptop is still on his desk, so he can't have gone far.",
+          "ipa": "/weɪt hɪz ˈlæptɑːp ɪz stɪl ɑːn hɪz dɛsk soʊ hiː kænt hæv ɡɔːn fɑːr/",
+          "pt": "Espera, o notebook dele ainda está na mesa, então ele não pode ter ido longe."
+        },
+        {
+          "speaker": "Tom",
+          "en": "True! He must be grabbing a coffee downstairs.",
+          "ipa": "/truː hiː mʌst biː ˈɡræbɪŋ ə ˈkɔːfi ˌdaʊnˈstɛərz/",
+          "pt": "Verdade! Ele deve estar pegando um café lá embaixo."
+        }
+      ]
+    }
+  },
+  "30": {
+    "examples": [
+      {
+        "context": "Interrompendo um hábito",
+        "en": "She stopped drinking soda two months ago.",
+        "ipa": "/ʃiː stɑːpt ˈdrɪŋkɪŋ ˈsoʊdə tuː mʌnθs əˈɡoʊ/",
+        "pt": "Ela parou de tomar refrigerante há dois meses.",
+        "tokens": ["She", "stopped", "drinking soda", "two months", "ago."]
+      },
+      {
+        "context": "Lembrando de uma tarefa futura",
+        "en": "Please remember to send the invoice before noon.",
+        "ipa": "/pliːz rɪˈmɛmbər tuː sɛnd ði ˈɪnvɔɪs bɪˈfɔːr nuːn/",
+        "pt": "Por favor, lembre-se de enviar a fatura antes do meio-dia.",
+        "tokens": ["Please", "remember to", "send", "the invoice", "before noon."]
+      },
+      {
+        "context": "Testando uma solução prática",
+        "en": "If the app freezes, try clearing the cache.",
+        "ipa": "/ɪf ði æp ˈfriːzɪz traɪ ˈklɪərɪŋ ðə kæʃ/",
+        "pt": "Se o aplicativo travar, experimente limpar o cache.",
+        "tokens": ["If the app", "freezes,", "try", "clearing", "the cache."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois amigos voltando de uma viagem de carro",
+      "lines": [
+        {
+          "speaker": "Sofia",
+          "en": "Did you remember to lock the back door before we left?",
+          "ipa": "/dɪd juː rɪˈmɛmbər tuː lɑːk ðə bæk dɔːr bɪˈfɔːr wiː lɛft/",
+          "pt": "Você lembrou de trancar a porta dos fundos antes de sairmos?"
+        },
+        {
+          "speaker": "Alex",
+          "en": "Relax, I clearly remember locking it right after breakfast.",
+          "ipa": "/rɪˈlæks aɪ ˈklɪərli rɪˈmɛmbər ˈlɑːkɪŋ ɪt raɪt ˈæftər ˈbrɛkfəst/",
+          "pt": "Relaxa, eu me lembro claramente de tê-la trancado logo depois do café."
+        },
+        {
+          "speaker": "Sofia",
+          "en": "Good! By the way, do you mind stopping to get some water?",
+          "ipa": "/ɡʊd baɪ ðə weɪ duː juː maɪnd ˈstɑːpɪŋ tuː ɡɛt sʌm ˈwɔːtər/",
+          "pt": "Ótimo! A propósito, você se importa de parar para comprar água?"
+        },
+        {
+          "speaker": "Alex",
+          "en": "Not at all. I'm looking forward to stretching my legs anyway.",
+          "ipa": "/nɑːt æt ɔːl aɪm ˈlʊkɪŋ ˈfɔːrwərd tuː ˈstrɛtʃɪŋ maɪ lɛɡz ˈɛniweɪ/",
+          "pt": "De jeito nenhum. Estou ansioso para esticar as pernas mesmo."
+        }
+      ]
+    }
+  },
+  "31": {
+    "examples": [
+      {
+        "context": "Comparativo reforçado",
+        "en": "Working from home is much quieter than the office.",
+        "ipa": "/ˈwɜːrkɪŋ frʌm hoʊm ɪz mʌtʃ ˈkwaɪətər ðæn ði ˈɔːfɪs/",
+        "pt": "Trabalhar de casa é muito mais silencioso que o escritório.",
+        "tokens": ["Working from home", "is", "much quieter", "than", "the office."]
+      },
+      {
+        "context": "Estrutura not as... as",
+        "en": "This neighborhood isn't as crowded as downtown.",
+        "ipa": "/ðɪs ˈneɪbərhʊd ˈɪzənt æz ˈkraʊdɪd æz ˌdaʊnˈtaʊn/",
+        "pt": "Este bairro não é tão lotado quanto o centro.",
+        "tokens": ["This neighborhood", "isn't", "as crowded", "as", "downtown."]
+      },
+      {
+        "context": "Superlativo com destaque",
+        "en": "That was by far the best concert I've ever seen.",
+        "ipa": "/ðæt wʌz baɪ fɑːr ðə bɛst ˈkɑːnsərt aɪv ˈɛvər siːn/",
+        "pt": "Aquele foi de longe o melhor show que eu já vi.",
+        "tokens": ["That was", "by far", "the best concert", "I've ever", "seen."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Escolhendo entre dois hotéis para uma viagem de fim de semana",
+      "lines": [
+        {
+          "speaker": "Elena",
+          "en": "Which hotel looks better to you, the downtown one or the seaside one?",
+          "ipa": "/wɪtʃ hoʊˈtɛl lʊks ˈbɛtər tuː juː ðə ˌdaʊnˈtaʊn wʌn ɔːr ðə ˈsiːsaɪd wʌn/",
+          "pt": "Qual hotel parece melhor para você, o do centro ou o da beira-mar?"
+        },
+        {
+          "speaker": "Ben",
+          "en": "The downtown hotel is slightly cheaper and much more convenient.",
+          "ipa": "/ðə ˌdaʊnˈtaʊn hoʊˈtɛl ɪz ˈslaɪtli ˈtʃiːpər ænd mʌtʃ mɔːr kənˈviːniənt/",
+          "pt": "O hotel do centro é ligeiramente mais barato e muito mais prático."
+        },
+        {
+          "speaker": "Elena",
+          "en": "True, though the rooms aren't as spacious as the seaside one.",
+          "ipa": "/truː ðoʊ ðə ruːmz ɑːrnt æz ˈspeɪʃəs æz ðə ˈsiːsaɪd wʌn/",
+          "pt": "Verdade, embora os quartos não sejam tão espaçosos quanto os da beira-mar."
+        },
+        {
+          "speaker": "Ben",
+          "en": "Let's check the reviews and pick the highest-rated option.",
+          "ipa": "/lɛts tʃɛk ðə rɪˈvjuːz ænd pɪk ðə ˈhaɪɪst ˈreɪtɪd ˈɑːpʃən/",
+          "pt": "Vamos conferir as avaliações e escolher a opção mais bem avaliada."
+        }
+      ]
+    }
+  },
+  "32": {
+    "examples": [
+      {
+        "context": "Zero Conditional (regra/hábito)",
+        "en": "If you press this button, the screen locks automatically.",
+        "ipa": "/ɪf juː prɛs ðɪs ˈbʌtən ðə skriːn lɑːks ˌɔːtəˈmætɪkli/",
+        "pt": "Se você apertar este botão, a tela bloqueia automaticamente.",
+        "tokens": ["If you", "press", "this button,", "the screen", "locks automatically."]
+      },
+      {
+        "context": "First Conditional (plano real)",
+        "en": "If the flight is delayed, we'll miss our connection.",
+        "ipa": "/ɪf ðə flaɪt ɪz dɪˈleɪd wiːl mɪs ˈaʊər kəˈnɛkʃən/",
+        "pt": "Se o voo atrasar, vamos perder nossa conexão.",
+        "tokens": ["If", "the flight", "is delayed,", "we'll miss", "our connection."]
+      },
+      {
+        "context": "Condicional com unless",
+        "en": "We won't finish on time unless everyone helps.",
+        "ipa": "/wiː woʊnt ˈfɪnɪʃ ɑːn taɪm ənˈlɛs ˈɛvriwʌn hɛlps/",
+        "pt": "Não vamos terminar a tempo a menos que todos ajudem.",
+        "tokens": ["We won't", "finish", "on time", "unless", "everyone helps."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Planejando um piquenique no parque com previsão de chuva",
+      "lines": [
+        {
+          "speaker": "Julia",
+          "en": "What's our backup plan if it rains tomorrow afternoon?",
+          "ipa": "/wʌts ˈaʊər ˈbækʌp plæn ɪf ɪt reɪnz təˈmɑːroʊ ˌæftərˈnuːn/",
+          "pt": "Qual é o nosso plano B se chover amanhã à tarde?"
+        },
+        {
+          "speaker": "Sam",
+          "en": "If it starts raining, we'll just move the lunch to my apartment.",
+          "ipa": "/ɪf ɪt stɑːrts ˈreɪnɪŋ wiːl dʒʌst muːv ðə lʌntʃ tuː maɪ əˈpɑːrtmənt/",
+          "pt": "Se começar a chover, vamos simplesmente mudar o almoço para o meu apartamento."
+        },
+        {
+          "speaker": "Julia",
+          "en": "Sounds good. I'll bring extra snacks in case more people show up.",
+          "ipa": "/saʊndz ɡʊd aɪl brɪŋ ˈɛkstrə snæks ɪn keɪs mɔːr ˈpiːpəl ʃoʊ ʌp/",
+          "pt": "Parece ótimo. Vou levar lanches extras caso mais pessoas apareçam."
+        },
+        {
+          "speaker": "Sam",
+          "en": "Awesome! Text me as soon as you leave home.",
+          "ipa": "/ˈɔːsəm tɛkst miː æz suːn æz juː liːv hoʊm/",
+          "pt": "Demais! Me manda mensagem assim que sair de casa."
+        }
+      ]
+    }
+  },
+  "33": {
+    "examples": [
+      {
+        "context": "Cenário imaginário no presente",
+        "en": "If I spoke Japanese, I would move to Tokyo.",
+        "ipa": "/ɪf aɪ spoʊk ˌdʒæpəˈniːz aɪ wʊd muːv tuː ˈtoʊkioʊ/",
+        "pt": "Se eu falasse japonês, me mudaria para Tóquio.",
+        "tokens": ["If I", "spoke Japanese,", "I would", "move to", "Tokyo."]
+      },
+      {
+        "context": "Dando conselho educado",
+        "en": "If I were you, I'd ask for a higher salary.",
+        "ipa": "/ɪf aɪ wɜːr juː aɪd æsk fɔːr ə ˈhaɪər ˈsæləri/",
+        "pt": "Se eu fosse você, pediria um salário maior.",
+        "tokens": ["If I", "were you,", "I'd ask for", "a higher", "salary."]
+      },
+      {
+        "context": "Hipótese com could",
+        "en": "We could adopt a dog if we had a bigger yard.",
+        "ipa": "/wiː kʊd əˈdɑːpt ə dɔːɡ ɪf wiː hæd ə ˈbɪɡər jɑːrd/",
+        "pt": "Poderíamos adotar um cachorro se tivéssemos um quintal maior.",
+        "tokens": ["We could", "adopt a dog", "if we had", "a bigger", "yard."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Conversa entre amigos sobre uma proposta de emprego",
+      "lines": [
+        {
+          "speaker": "Mateo",
+          "en": "What would you do if you got a job offer in another country?",
+          "ipa": "/wʌt wʊd juː duː ɪf juː ɡɑːt ə dʒɑːb ˈɔːfər ɪn əˈnʌðər ˈkʌntri/",
+          "pt": "O que você faria se recebesse uma proposta de emprego em outro país?"
+        },
+        {
+          "speaker": "Chloe",
+          "en": "Honestly, if the role were remote, I'd accept it right away.",
+          "ipa": "/ˈɑːnɪstli ɪf ðə roʊl wɜːr rɪˈmoʊt aɪd ækˈsɛpt ɪt raɪt əˈweɪ/",
+          "pt": "Sinceramente, se a vaga fosse remota, eu aceitaria na hora."
+        },
+        {
+          "speaker": "Mateo",
+          "en": "What if you had to relocate by next month?",
+          "ipa": "/wʌt ɪf juː hæd tuː ˌriːloʊˈkeɪt baɪ nɛkst mʌnθ/",
+          "pt": "E se você tivesse que se mudar até o mês que vem?"
+        },
+        {
+          "speaker": "Chloe",
+          "en": "If I were in your shoes, I'd negotiate a bit more time to plan.",
+          "ipa": "/ɪf aɪ wɜːr ɪn jʊər ʃuːz aɪd nɪˈɡoʊʃieɪt ə bɪt mɔːr taɪm tuː plæn/",
+          "pt": "No seu lugar, eu negociaria um pouco mais de tempo para planejar."
+        }
+      ]
+    }
+  },
+  "34": {
+    "examples": [
+      {
+        "context": "Identificando uma pessoa com who",
+        "en": "That's the designer who created our new logo.",
+        "ipa": "/ðæts ðə dɪˈzaɪnər huː kriˈeɪtɪd ˈaʊər nuː ˈloʊɡoʊ/",
+        "pt": "Aquele é o designer que criou nosso novo logotipo.",
+        "tokens": ["That's", "the designer", "who created", "our new", "logo."]
+      },
+      {
+        "context": "Identificando um lugar com where",
+        "en": "I found a quiet cafe where we can study.",
+        "ipa": "/aɪ faʊnd ə ˈkwaɪət kæˈfeɪ wɛər wiː kæn ˈstʌdi/",
+        "pt": "Encontrei um café silencioso onde podemos estudar.",
+        "tokens": ["I found", "a quiet cafe", "where", "we can", "study."]
+      },
+      {
+        "context": "Informação extra entre vírgulas",
+        "en": "My car, which is ten years old, still runs great.",
+        "ipa": "/maɪ kɑːr wɪtʃ ɪz tɛn jɪərz oʊld stɪl rʌnz ɡreɪt/",
+        "pt": "Meu carro, que tem dez anos, ainda funciona muito bem.",
+        "tokens": ["My car,", "which is", "ten years old,", "still", "runs great."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Recomendando um lugar e um aplicativo para um colega",
+      "lines": [
+        {
+          "speaker": "Noah",
+          "en": "Do you remember the bakery that you recommended last week?",
+          "ipa": "/duː juː rɪˈmɛmbər ðə ˈbeɪkəri ðæt juː ˌrɛkəˈmɛndɪd læst wiːk/",
+          "pt": "Você lembra da padaria que recomendou na semana passada?"
+        },
+        {
+          "speaker": "Camila",
+          "en": "Yes! It's the little spot on Oak Street where they bake sourdough.",
+          "ipa": "/jɛs ɪts ðə ˈlɪtəl spɑːt ɑːn oʊk striːt wɛər ðeɪ beɪk ˈsaʊərdoʊ/",
+          "pt": "Sim! É aquele lugarzinho na Oak Street onde eles assam pão de fermentação natural."
+        },
+        {
+          "speaker": "Noah",
+          "en": "I met the owner, who actually lived in Brazil for five years!",
+          "ipa": "/aɪ mɛt ði ˈoʊnər huː ˈæktʃuəli lɪvd ɪn brəˈzɪl fɔːr faɪv jɪərz/",
+          "pt": "Eu conheci o dono, que na verdade morou no Brasil por cinco anos!"
+        }
+      ]
+    }
+  },
+  "35": {
+    "examples": [
+      {
+        "context": "Confirmando informação com question tag",
+        "en": "You've met our new manager, haven't you?",
+        "ipa": "/juːv mɛt ˈaʊər nuː ˈmænɪdʒər ˈhævənt juː/",
+        "pt": "Você já conheceu nosso novo gerente, não conheceu?",
+        "tokens": ["You've met", "our new", "manager,", "haven't", "you?"]
+      },
+      {
+        "context": "Pergunta indireta na rua",
+        "en": "Could you tell me where the nearest pharmacy is?",
+        "ipa": "/kʊd juː tɛl miː wɛər ðə ˈnɪərɪst ˈfɑːrməsi ɪz/",
+        "pt": "Você poderia me dizer onde fica a farmácia mais próxima?",
+        "tokens": ["Could you", "tell me", "where", "the nearest pharmacy", "is?"]
+      },
+      {
+        "context": "Pedido educado com I was wondering",
+        "en": "I was wondering if you know the Wi-Fi password.",
+        "ipa": "/aɪ wʌz ˈwʌndərɪŋ ɪf juː noʊ ðə ˈwaɪfaɪ ˈpæswɜːrd/",
+        "pt": "Eu estava pensando se você sabe a senha do Wi-Fi.",
+        "tokens": ["I was wondering", "if you", "know", "the Wi-Fi", "password."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Um viajante pedindo informação em uma estação de trem",
+      "lines": [
+        {
+          "speaker": "Gabriel",
+          "en": "Excuse me, could you tell me which platform the Oxford train leaves from?",
+          "ipa": "/ɪkˈskjuːz miː kʊd juː tɛl miː wɪtʃ ˈplætfɔːrm ði ˈɑːksfərd treɪn liːvz frʌm/",
+          "pt": "Com licença, poderia me dizer de qual plataforma sai o trem para Oxford?"
+        },
+        {
+          "speaker": "Staff",
+          "en": "Sure, it leaves from platform four. You're taking the 10:15, aren't you?",
+          "ipa": "/ʃʊər ɪt liːvz frʌm ˈplætfɔːrm fɔːr jʊər ˈteɪkɪŋ ðə tɛn fɪfˈtiːn ɑːrnt juː/",
+          "pt": "Claro, sai da plataforma quatro. Você vai pegar o das 10h15, não vai?"
+        },
+        {
+          "speaker": "Gabriel",
+          "en": "Yes, that's right. Do you know if it's running on time?",
+          "ipa": "/jɛs ðæts raɪt duː juː noʊ ɪf ɪts ˈrʌnɪŋ ɑːn taɪm/",
+          "pt": "Sim, isso mesmo. Você sabe se ele está no horário?"
+        },
+        {
+          "speaker": "Staff",
+          "en": "It is! There aren't any delays today, are there?",
+          "ipa": "/ɪt ɪz ðɛər ɑːrnt ˈɛni dɪˈleɪz təˈdeɪ ɑːr ðɛər/",
+          "pt": "Está sim! Não há nenhum atraso hoje, há?"
+        }
+      ]
+    }
+  },
+  "36": {
+    "examples": [
+      {
+        "context": "Concordando com frase negativa",
+        "en": "I haven't seen that series yet. — Neither have I.",
+        "ipa": "/aɪ ˈhævənt siːn ðæt ˈsɪəriːz jɛt ˈniːðər hæv aɪ/",
+        "pt": "Ainda não vi essa série. — Eu também não.",
+        "tokens": ["I haven't", "seen that series", "yet.", "— Neither", "have I."]
+      },
+      {
+        "context": "Discordância diplomática em reunião",
+        "en": "I see what you mean, but we need more data.",
+        "ipa": "/aɪ siː wʌt juː miːn bʌt wiː niːd mɔːr ˈdeɪtə/",
+        "pt": "Entendo o que você quer dizer, mas precisamos de mais dados.",
+        "tokens": ["I see", "what you mean,", "but we", "need", "more data."]
+      },
+      {
+        "context": "Puxando assunto no início da conversa",
+        "en": "How has your week been going so far?",
+        "ipa": "/haʊ hæz jʊər wiːk bɪn ˈɡoʊɪŋ soʊ fɑːr/",
+        "pt": "Como tem ido sua semana até agora?",
+        "tokens": ["How has", "your week", "been going", "so", "far?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Pequeno papo e troca de opiniões antes de uma reunião de trabalho",
+      "lines": [
+        {
+          "speaker": "Liam",
+          "en": "Morning! How was your weekend? Did you do anything fun?",
+          "ipa": "/ˈmɔːrnɪŋ haʊ wʌz jʊər ˈwiːkɛnd dɪd juː duː ˈɛniθɪŋ fʌn/",
+          "pt": "Bom dia! Como foi seu fim de semana? Fez algo divertido?"
+        },
+        {
+          "speaker": "Fernanda",
+          "en": "Pretty quiet, honestly—I just stayed home and caught up on reading.",
+          "ipa": "/ˈprɪti ˈkwaɪət ˈɑːnɪstli aɪ dʒʌst steɪd hoʊm ænd kɔːt ʌp ɑːn ˈriːdɪŋ/",
+          "pt": "Bem tranquilo, sinceramente — só fiquei em casa e coloquei a leitura em dia."
+        },
+        {
+          "speaker": "Liam",
+          "en": "So did I! Speaking of which, I think we should keep today's meeting under thirty minutes.",
+          "ipa": "/soʊ dɪd aɪ ˈspiːkɪŋ əv wɪtʃ aɪ θɪŋk wiː ʃʊd kiːp təˈdeɪz ˈmiːtɪŋ ˈʌndər ˈθɜːrti ˈmɪnɪts/",
+          "pt": "Eu também! Falando nisso, acho que deveríamos manter a reunião de hoje abaixo de trinta minutos."
+        },
+        {
+          "speaker": "Fernanda",
+          "en": "That's a fair point, though we might need a few extra minutes for the budget.",
+          "ipa": "/ðæts ə fɛər pɔɪnt ðoʊ wiː maɪt niːd ə fjuː ˈɛkstrə ˈmɪnɪts fɔːr ðə ˈbʌdʒɪt/",
+          "pt": "É um ponto justo, embora talvez precisemos de alguns minutos extras para o orçamento."
+        }
+      ]
+    }
+  }
+}

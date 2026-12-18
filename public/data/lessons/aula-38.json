@@ -1,0 +1,497 @@
+{
+  "id": 38,
+  "slug": "aula-38",
+  "moduleId": 7,
+  "moduleTitle": "Phrasal Verbs, Voz Passiva e Discurso Indireto",
+  "cefr": "B2",
+  "title": "Voz Passiva em Relatos, Notícias e Processos",
+  "summary": "Nesta aula, você vai aprender a usar a voz passiva em diferentes tempos verbais para descrever processos, noticiar fatos e relatar decisões sem precisar focar em quem executou a ação. Essa estrutura é indispensável em textos jornalísticos, ambientes de trabalho e instruções técnicas.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "announce",
+      "ipa": "/əˈnaʊns/",
+      "pt": "anunciar, divulgar oficialmente"
+    },
+    {
+      "en": "approve",
+      "ipa": "/əˈpruːv/",
+      "pt": "aprovar, autorizar"
+    },
+    {
+      "en": "manufacture",
+      "ipa": "/ˌmænjəˈfæktʃər/",
+      "pt": "fabricar, produzir em escala"
+    },
+    {
+      "en": "schedule",
+      "ipa": "/ˈskɛdʒuːl/",
+      "pt": "agendar, programar"
+    },
+    {
+      "en": "launch",
+      "ipa": "/lɔːntʃ/",
+      "pt": "lançar (produto ou campanha)"
+    },
+    {
+      "en": "postpone",
+      "ipa": "/poʊstˈpoʊn/",
+      "pt": "adiar"
+    },
+    {
+      "en": "release",
+      "ipa": "/rɪˈliːs/",
+      "pt": "liberar, publicar, lançar"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l38-abertura",
+      "kind": "abertura",
+      "title": "Aula 38: Voz Passiva em Relatos, Notícias e Processos",
+      "lead": "Nesta aula, você vai aprender a usar a voz passiva em diferentes tempos verbais para descrever processos, noticiar fatos e relatar decisões sem precisar focar em quem executou a ação. Essa estrutura é indispensável em textos jornalísticos, ambientes de trabalho e instruções técnicas.",
+      "previewItems": [
+        {
+          "en": "announce",
+          "ipa": "/əˈnaʊns/",
+          "pt": "anunciar, divulgar oficialmente"
+        },
+        {
+          "en": "approve",
+          "ipa": "/əˈpruːv/",
+          "pt": "aprovar, autorizar"
+        },
+        {
+          "en": "manufacture",
+          "ipa": "/ˌmænjəˈfæktʃər/",
+          "pt": "fabricar, produzir em escala"
+        },
+        {
+          "en": "schedule",
+          "ipa": "/ˈskɛdʒuːl/",
+          "pt": "agendar, programar"
+        },
+        {
+          "en": "launch",
+          "ipa": "/lɔːntʃ/",
+          "pt": "lançar (produto ou campanha)"
+        },
+        {
+          "en": "postpone",
+          "ipa": "/poʊstˈpoʊn/",
+          "pt": "adiar"
+        }
+      ]
+    },
+    {
+      "id": "l38-sec-1",
+      "kind": "tabela",
+      "title": "Estrutura da Voz Passiva nos Tempos Mais Usados",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na voz passiva, o foco muda de quem faz a ação para o resultado ou o objeto que recebe a ação. A fórmula é sempre o verbo \"to be\" conjugado no tempo desejado seguido do particípio passado do verbo principal (done, sent, built, approved). Quando quiser mencionar quem realizou a ação, basta adicionar \"by\" no final, embora na maioria dos relatos o agente seja omitido por ser óbvio ou irrelevante."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "is processed",
+              "/ɪz ˈprɑːsɛst/",
+              "é processado (rotinas e processos no presente)"
+            ],
+            [
+              "was announced",
+              "/wʌz əˈnaʊnst/",
+              "foi anunciado (notícias e fatos concluídos)"
+            ],
+            [
+              "is being reviewed",
+              "/ɪz ˈbiːɪŋ rɪˈvjuːd/",
+              "está sendo revisado (ação em andamento agora)"
+            ],
+            [
+              "has been updated",
+              "/hæz bɪn ʌpˈdeɪtɪd/",
+              "foi atualizado (resultado recente no presente)"
+            ],
+            [
+              "will be delivered",
+              "/wɪl biː dɪˈlɪvərd/",
+              "será entregue (previsões e prazos futuros)"
+            ],
+            [
+              "must be approved",
+              "/mʌst biː əˈpruːvd/",
+              "precisa ser aprovado (regras com modais)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Para brasileiros, o maior cuidado é com a forma contínua: em português dizemos \"está sendo feito\", e em inglês o equivalente exato pede \"being\" antes do particípio (is being made, was being repaired)."
+        }
+      ]
+    },
+    {
+      "id": "l38-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "announce",
+          "ipa": "/əˈnaʊns/",
+          "pt": "anunciar, divulgar oficialmente"
+        },
+        {
+          "en": "approve",
+          "ipa": "/əˈpruːv/",
+          "pt": "aprovar, autorizar"
+        },
+        {
+          "en": "manufacture",
+          "ipa": "/ˌmænjəˈfæktʃər/",
+          "pt": "fabricar, produzir em escala"
+        },
+        {
+          "en": "schedule",
+          "ipa": "/ˈskɛdʒuːl/",
+          "pt": "agendar, programar"
+        },
+        {
+          "en": "launch",
+          "ipa": "/lɔːntʃ/",
+          "pt": "lançar (produto ou campanha)"
+        },
+        {
+          "en": "postpone",
+          "ipa": "/poʊstˈpoʊn/",
+          "pt": "adiar"
+        },
+        {
+          "en": "release",
+          "ipa": "/rɪˈliːs/",
+          "pt": "liberar, publicar, lançar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "announce (/əˈnaʊns/) = anunciar, divulgar oficialmente",
+            "approve (/əˈpruːv/) = aprovar, autorizar",
+            "manufacture (/ˌmænjəˈfæktʃər/) = fabricar, produzir em escala",
+            "schedule (/ˈskɛdʒuːl/) = agendar, programar",
+            "launch (/lɔːntʃ/) = lançar (produto ou campanha)",
+            "postpone (/poʊstˈpoʊn/) = adiar",
+            "release (/rɪˈliːs/) = liberar, publicar, lançar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l38-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Notícia corporativa",
+          "en": "The new policy was announced during the town hall.",
+          "ipa": "/ðə nuː ˈpɑːləsi wʌz əˈnaʊnst ˈdʊrɪŋ ðə taʊn hɔːl/",
+          "pt": "A nova política foi anunciada durante a reunião geral.",
+          "tokens": [
+            "The new policy",
+            "was announced",
+            "during",
+            "the town hall."
+          ]
+        },
+        {
+          "context": "Acompanhamento de processo",
+          "en": "Your application is being reviewed by the hiring manager.",
+          "ipa": "/jʊr ˌæplɪˈkeɪʃən ɪz ˈbiːɪŋ rɪˈvjuːd baɪ ðə ˈhaɪərɪŋ ˈmænɪdʒər/",
+          "pt": "Sua candidatura está sendo analisada pelo gerente de contratação.",
+          "tokens": [
+            "Your application",
+            "is being reviewed",
+            "by",
+            "the hiring manager."
+          ]
+        },
+        {
+          "context": "Logística e entregas",
+          "en": "All orders will be delivered within three business days.",
+          "ipa": "/ɔːl ˈɔːrdərz wɪl biː dɪˈlɪvərd wɪˈðɪn θriː ˈbɪznəs deɪz/",
+          "pt": "Todos os pedidos serão entregues em até três dias úteis.",
+          "tokens": [
+            "All orders",
+            "will be delivered",
+            "within",
+            "three business",
+            "days."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l38-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Atualização sobre o lançamento de um aplicativo no escritório.",
+        "lines": [
+          {
+            "speaker": "Camila",
+            "en": "Has the final version been approved yet?",
+            "ipa": "/hæz ðə ˈfaɪnəl ˈvɜːrʒən bɪn əˈpruːvd jɛt/",
+            "pt": "A versão final já foi aprovada?"
+          },
+          {
+            "speaker": "David",
+            "en": "Not yet. It is being tested by the security team right now.",
+            "ipa": "/nɑːt jɛt ɪt ɪz ˈbiːɪŋ ˈtɛstɪd baɪ ðə sɪˈkjʊrəti tiːm raɪt naʊ/",
+            "pt": "Ainda não. Ela está sendo testada pela equipe de segurança agora."
+          },
+          {
+            "speaker": "Camila",
+            "en": "Got it. When will the update be released to users?",
+            "ipa": "/ɡɑːt ɪt wɛn wɪl ði ˈʌpdeɪt biː rɪˈliːst tuː ˈjuːzərz/",
+            "pt": "Entendi. Quando a atualização será liberada para os usuários?"
+          },
+          {
+            "speaker": "David",
+            "en": "If everything passes, it will be launched tomorrow morning.",
+            "ipa": "/ɪf ˈɛvriθɪŋ ˈpæsɪz ɪt wɪl biː lɔːntʃt təˈmɑːroʊ ˈmɔːrnɪŋ/",
+            "pt": "Se tudo passar, ela será lançada amanhã de manhã."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l38-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Voz Passiva como Ferramenta de Diplomacia",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No ambiente corporativo anglófono, a voz passiva é muito usada para relatar problemas sem apontar culpados diretamente. Dizer \"A mistake was made in the invoice\" soa muito mais profissional e menos acusatório do que \"You made a mistake in the invoice\". Por outro lado, em e-mails diretos americanos, evita-se exagerar na passiva quando é preciso assumir responsabilidade pessoal por uma entrega."
+        }
+      ]
+    },
+    {
+      "id": "l38-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l38-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "announce",
+        "promptIpa": "/əˈnaʊns/",
+        "options": [
+          "adiar",
+          "agendar, programar",
+          "aprovar, autorizar",
+          "anunciar, divulgar oficialmente"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “announce” (/əˈnaʊns/) significa “anunciar, divulgar oficialmente”.",
+        "feedbackWrong": "A resposta correta é “anunciar, divulgar oficialmente”. Revise “announce” (/əˈnaʊns/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l38-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l38-q2",
+        "mode": "choice",
+        "question": "Como dizer “aprovar, autorizar” em inglês?",
+        "options": [
+          "release",
+          "announce",
+          "approve",
+          "manufacture"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “approve” (/əˈpruːv/) é a forma natural para “aprovar, autorizar”.",
+        "feedbackWrong": "A forma correta é “approve” (/əˈpruːv/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l38-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l38-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "The new policy was announced during the town hall.",
+        "promptIpa": "/ðə nuː ˈpɑːləsi wʌz əˈnaʊnst ˈdʊrɪŋ ðə taʊn hɔːl/",
+        "options": [
+          "Sua candidatura está sendo analisada pelo gerente de contratação.",
+          "A nova política foi anunciada durante a reunião geral.",
+          "fabricar, produzir em escala",
+          "anunciar, divulgar oficialmente"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “The new policy was announced during the town hall.” — “A nova política foi anunciada durante a reunião geral.”.",
+        "feedbackWrong": "O áudio disse “The new policy was announced during the town hall.”, que significa “A nova política foi anunciada durante a reunião geral.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l38-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l38-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "The new policy was announced during the town hall.",
+        "promptIpa": "/ðə nuː ˈpɑːləsi wʌz əˈnaʊnst ˈdʊrɪŋ ðə taʊn hɔːl/",
+        "promptPt": "A nova política foi anunciada durante a reunião geral.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "The new policy",
+          "was announced",
+          "during",
+          "the town hall."
+        ],
+        "builderShuffled": [
+          "The new policy",
+          "during",
+          "the town hall.",
+          "was announced"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “The new policy was announced during the town hall.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “The new policy was announced during the town hall.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l38-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "announce",
+          "ipa": "/əˈnaʊns/",
+          "pt": "anunciar, divulgar oficialmente"
+        },
+        {
+          "en": "approve",
+          "ipa": "/əˈpruːv/",
+          "pt": "aprovar, autorizar"
+        },
+        {
+          "en": "manufacture",
+          "ipa": "/ˌmænjəˈfæktʃər/",
+          "pt": "fabricar, produzir em escala"
+        },
+        {
+          "en": "schedule",
+          "ipa": "/ˈskɛdʒuːl/",
+          "pt": "agendar, programar"
+        },
+        {
+          "en": "launch",
+          "ipa": "/lɔːntʃ/",
+          "pt": "lançar (produto ou campanha)"
+        },
+        {
+          "en": "postpone",
+          "ipa": "/poʊstˈpoʊn/",
+          "pt": "adiar"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Estrutura da Voz Passiva nos Tempos Mais Usados",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na voz passiva, o foco muda de quem faz a ação para o resultado ou o objeto que recebe a ação. A fórmula é sempre o verbo \"to be\" conjugado no tempo desejado seguido do particípio passado do verbo principal (done, sent, built, approved). Quando quiser mencionar quem realizou a ação, basta adicionar \"by\" no final, embora na maioria dos relatos o agente seja omitido por ser óbvio ou irrelevante."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "is processed",
+              "/ɪz ˈprɑːsɛst/",
+              "é processado (rotinas e processos no presente)"
+            ],
+            [
+              "was announced",
+              "/wʌz əˈnaʊnst/",
+              "foi anunciado (notícias e fatos concluídos)"
+            ],
+            [
+              "is being reviewed",
+              "/ɪz ˈbiːɪŋ rɪˈvjuːd/",
+              "está sendo revisado (ação em andamento agora)"
+            ],
+            [
+              "has been updated",
+              "/hæz bɪn ʌpˈdeɪtɪd/",
+              "foi atualizado (resultado recente no presente)"
+            ],
+            [
+              "will be delivered",
+              "/wɪl biː dɪˈlɪvərd/",
+              "será entregue (previsões e prazos futuros)"
+            ],
+            [
+              "must be approved",
+              "/mʌst biː əˈpruːvd/",
+              "precisa ser aprovado (regras com modais)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Para brasileiros, o maior cuidado é com a forma contínua: em português dizemos \"está sendo feito\", e em inglês o equivalente exato pede \"being\" antes do particípio (is being made, was being repaired)."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "announce (/əˈnaʊns/) = anunciar, divulgar oficialmente",
+            "approve (/əˈpruːv/) = aprovar, autorizar",
+            "manufacture (/ˌmænjəˈfæktʃər/) = fabricar, produzir em escala",
+            "schedule (/ˈskɛdʒuːl/) = agendar, programar",
+            "launch (/lɔːntʃ/) = lançar (produto ou campanha)",
+            "postpone (/poʊstˈpoʊn/) = adiar",
+            "release (/rɪˈliːs/) = liberar, publicar, lançar"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Voz Passiva como Ferramenta de Diplomacia",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No ambiente corporativo anglófono, a voz passiva é muito usada para relatar problemas sem apontar culpados diretamente. Dizer \"A mistake was made in the invoice\" soa muito mais profissional e menos acusatório do que \"You made a mistake in the invoice\". Por outro lado, em e-mails diretos americanos, evita-se exagerar na passiva quando é preciso assumir responsabilidade pessoal por uma entrega."
+        }
+      ]
+    }
+  ]
+}

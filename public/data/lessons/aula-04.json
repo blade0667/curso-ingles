@@ -1,0 +1,501 @@
+{
+  "id": 4,
+  "slug": "aula-04",
+  "moduleId": 1,
+  "moduleTitle": "Sons do Inglês, Cumprimentos e Sobrevivência",
+  "cefr": "A1",
+  "title": "Pronomes Demonstrativos e Objetos (This, That, These, Those)",
+  "summary": "Para apontar objetos em uma loja, escolher um prato na vitrine ou mostrar algo na tela durante uma reunião, você precisa dos demonstrativos. Nesta aula, você vai dominar \"this\", \"that\", \"these\" e \"those\" sem confundir singular, plural e distância.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "notebook",
+      "ipa": "/ˈnoʊtbʊk/",
+      "pt": "caderno"
+    },
+    {
+      "en": "laptop",
+      "ipa": "/ˈlæptɑːp/",
+      "pt": "notebook / computador portátil"
+    },
+    {
+      "en": "charger",
+      "ipa": "/ˈtʃɑːrdʒər/",
+      "pt": "carregador"
+    },
+    {
+      "en": "headphones",
+      "ipa": "/ˈhedfoʊnz/",
+      "pt": "fones de ouvido"
+    },
+    {
+      "en": "glasses",
+      "ipa": "/ˈɡlæsɪz/",
+      "pt": "óculos"
+    },
+    {
+      "en": "bottle",
+      "ipa": "/ˈbɑːtl/",
+      "pt": "garrafa"
+    },
+    {
+      "en": "jacket",
+      "ipa": "/ˈdʒækɪt/",
+      "pt": "jaqueta"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l04-abertura",
+      "kind": "abertura",
+      "title": "Aula 04: Pronomes Demonstrativos e Objetos (This, That, These, Those)",
+      "lead": "Para apontar objetos em uma loja, escolher um prato na vitrine ou mostrar algo na tela durante uma reunião, você precisa dos demonstrativos. Nesta aula, você vai dominar \"this\", \"that\", \"these\" e \"those\" sem confundir singular, plural e distância.",
+      "previewItems": [
+        {
+          "en": "notebook",
+          "ipa": "/ˈnoʊtbʊk/",
+          "pt": "caderno"
+        },
+        {
+          "en": "laptop",
+          "ipa": "/ˈlæptɑːp/",
+          "pt": "notebook / computador portátil"
+        },
+        {
+          "en": "charger",
+          "ipa": "/ˈtʃɑːrdʒər/",
+          "pt": "carregador"
+        },
+        {
+          "en": "headphones",
+          "ipa": "/ˈhedfoʊnz/",
+          "pt": "fones de ouvido"
+        },
+        {
+          "en": "glasses",
+          "ipa": "/ˈɡlæsɪz/",
+          "pt": "óculos"
+        },
+        {
+          "en": "bottle",
+          "ipa": "/ˈbɑːtl/",
+          "pt": "garrafa"
+        }
+      ]
+    },
+    {
+      "id": "l04-sec-1",
+      "kind": "tabela",
+      "title": "Perto ou Longe, Um ou Vários",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O sistema de demonstrativos em inglês é mais simples que o do português, pois divide o espaço em apenas duas distâncias: perto de quem fala (here) e longe de quem fala (there). Basta cruzar a distância com a quantidade (singular ou plural)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "This",
+              "/ðɪs/",
+              "Este, esta, isto — um item perto de você"
+            ],
+            [
+              "That",
+              "/ðæt/",
+              "Aquele, aquela, aquilo — um item longe de você"
+            ],
+            [
+              "These",
+              "/ðiːz/",
+              "Estes, estas — dois ou mais itens perto de você"
+            ],
+            [
+              "Those",
+              "/ðoʊz/",
+              "Aqueles, aquelas — dois ou mais itens longe de você"
+            ],
+            [
+              "What is this?",
+              "/wʌt ɪz ðɪs/",
+              "O que é isto? — pergunta para um objeto próximo"
+            ],
+            [
+              "What are those?",
+              "/wʌt ɑːr ðoʊz/",
+              "O que são aqueles? — pergunta para objetos distantes"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção especial à pronúncia de \"this\" e \"these\": em \"this\" (/ðɪs/), o som do I é bem curto e seco, terminando com S surdo; em \"these\" (/ðiːz/), o som do I é alongado e termina com som de Z vibrante."
+        }
+      ]
+    },
+    {
+      "id": "l04-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "notebook",
+          "ipa": "/ˈnoʊtbʊk/",
+          "pt": "caderno"
+        },
+        {
+          "en": "laptop",
+          "ipa": "/ˈlæptɑːp/",
+          "pt": "notebook / computador portátil"
+        },
+        {
+          "en": "charger",
+          "ipa": "/ˈtʃɑːrdʒər/",
+          "pt": "carregador"
+        },
+        {
+          "en": "headphones",
+          "ipa": "/ˈhedfoʊnz/",
+          "pt": "fones de ouvido"
+        },
+        {
+          "en": "glasses",
+          "ipa": "/ˈɡlæsɪz/",
+          "pt": "óculos"
+        },
+        {
+          "en": "bottle",
+          "ipa": "/ˈbɑːtl/",
+          "pt": "garrafa"
+        },
+        {
+          "en": "jacket",
+          "ipa": "/ˈdʒækɪt/",
+          "pt": "jaqueta"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "notebook (/ˈnoʊtbʊk/) = caderno",
+            "laptop (/ˈlæptɑːp/) = notebook / computador portátil",
+            "charger (/ˈtʃɑːrdʒər/) = carregador",
+            "headphones (/ˈhedfoʊnz/) = fones de ouvido",
+            "glasses (/ˈɡlæsɪz/) = óculos",
+            "bottle (/ˈbɑːtl/) = garrafa",
+            "jacket (/ˈdʒækɪt/) = jaqueta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l04-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Na mesa de trabalho",
+          "en": "This is my laptop and that is yours.",
+          "ipa": "/ðɪs ɪz maɪ ˈlæptɑːp ænd ðæt ɪz jʊrz/",
+          "pt": "Este é o meu notebook e aquele é o seu.",
+          "tokens": [
+            "This is",
+            "my laptop",
+            "and",
+            "that is",
+            "yours."
+          ]
+        },
+        {
+          "context": "Experimentando acessórios na loja",
+          "en": "These glasses are really light and comfortable.",
+          "ipa": "/ðiːz ˈɡlæsɪz ɑːr ˈrɪəli laɪt ænd ˈkʌmfərtəbl/",
+          "pt": "Estes óculos são bem leves e confortáveis.",
+          "tokens": [
+            "These",
+            "glasses",
+            "are",
+            "really light",
+            "and comfortable."
+          ]
+        },
+        {
+          "context": "Apontando para a vitrine",
+          "en": "How much are those jackets over there?",
+          "ipa": "/haʊ mʌtʃ ɑːr ðoʊz ˈdʒækɪts ˈoʊvər ðer/",
+          "pt": "Quanto custam aquelas jaquetas ali?",
+          "tokens": [
+            "How much",
+            "are",
+            "those jackets",
+            "over",
+            "there?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l04-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Em uma loja de eletrônicos",
+        "lines": [
+          {
+            "speaker": "Ana",
+            "en": "Excuse me, how much are those headphones on the shelf?",
+            "ipa": "/ɪkˈskjuːz miː haʊ mʌtʃ ɑːr ðoʊz ˈhedfoʊnz ɑːn ðə ʃelf/",
+            "pt": "Com licença, quanto custam aqueles fones de ouvido na prateleira?"
+          },
+          {
+            "speaker": "Clerk",
+            "en": "Those are ninety dollars. This model here is sixty.",
+            "ipa": "/ðoʊz ɑːr ˈnaɪnti ˈdɑːlərz ðɪs ˈmɑːdl hɪr ɪz ˈsɪksti/",
+            "pt": "Aqueles custam noventa dólares. Este modelo aqui custa sessenta."
+          },
+          {
+            "speaker": "Ana",
+            "en": "Are these chargers compatible with my laptop?",
+            "ipa": "/ɑːr ðiːz ˈtʃɑːrdʒərz kəmˈpætəbl wɪð maɪ ˈlæptɑːp/",
+            "pt": "Estes carregadores são compatíveis com o meu notebook?"
+          },
+          {
+            "speaker": "Clerk",
+            "en": "Yes, that blue one works with almost any laptop.",
+            "ipa": "/jes ðæt bluː wʌn wɜːrks wɪð ˈɔːlmoʊst ˈeni ˈlæptɑːp/",
+            "pt": "Sim, aquele azul funciona com quase qualquer notebook."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l04-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"Notebook\" Não É Computador em Inglês",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um falso amigo clássico para brasileiros: em português chamamos o computador portátil de \"notebook\", mas em inglês \"notebook\" significa caderno de papel. Para se referir ao computador, use sempre \"laptop\". Outro detalhe útil é que \"glasses\" (óculos) e \"headphones\" (fones) estão sempre no plural, então dizemos \"these glasses\" e nunca \"this glasses\"."
+        }
+      ]
+    },
+    {
+      "id": "l04-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l04-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "notebook",
+        "promptIpa": "/ˈnoʊtbʊk/",
+        "options": [
+          "óculos",
+          "garrafa",
+          "caderno",
+          "carregador"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! “notebook” (/ˈnoʊtbʊk/) significa “caderno”.",
+        "feedbackWrong": "A resposta correta é “caderno”. Revise “notebook” (/ˈnoʊtbʊk/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l04-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l04-q2",
+        "mode": "choice",
+        "question": "Como dizer “notebook / computador portátil” em inglês?",
+        "options": [
+          "bottle",
+          "notebook",
+          "laptop",
+          "glasses"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “laptop” (/ˈlæptɑːp/) é a forma natural para “notebook / computador portátil”.",
+        "feedbackWrong": "A forma correta é “laptop” (/ˈlæptɑːp/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l04-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l04-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "This is my laptop and that is yours.",
+        "promptIpa": "/ðɪs ɪz maɪ ˈlæptɑːp ænd ðæt ɪz jʊrz/",
+        "options": [
+          "Este é o meu notebook e aquele é o seu.",
+          "jaqueta",
+          "Quanto custam aquelas jaquetas ali?",
+          "fones de ouvido"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “This is my laptop and that is yours.” — “Este é o meu notebook e aquele é o seu.”.",
+        "feedbackWrong": "O áudio disse “This is my laptop and that is yours.”, que significa “Este é o meu notebook e aquele é o seu.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l04-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l04-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "This is my laptop and that is yours.",
+        "promptIpa": "/ðɪs ɪz maɪ ˈlæptɑːp ænd ðæt ɪz jʊrz/",
+        "promptPt": "Este é o meu notebook e aquele é o seu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "This is",
+          "my laptop",
+          "and",
+          "that is",
+          "yours."
+        ],
+        "builderShuffled": [
+          "This is",
+          "yours.",
+          "and",
+          "that is",
+          "my laptop"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “This is my laptop and that is yours.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “This is my laptop and that is yours.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l04-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "notebook",
+          "ipa": "/ˈnoʊtbʊk/",
+          "pt": "caderno"
+        },
+        {
+          "en": "laptop",
+          "ipa": "/ˈlæptɑːp/",
+          "pt": "notebook / computador portátil"
+        },
+        {
+          "en": "charger",
+          "ipa": "/ˈtʃɑːrdʒər/",
+          "pt": "carregador"
+        },
+        {
+          "en": "headphones",
+          "ipa": "/ˈhedfoʊnz/",
+          "pt": "fones de ouvido"
+        },
+        {
+          "en": "glasses",
+          "ipa": "/ˈɡlæsɪz/",
+          "pt": "óculos"
+        },
+        {
+          "en": "bottle",
+          "ipa": "/ˈbɑːtl/",
+          "pt": "garrafa"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Perto ou Longe, Um ou Vários",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O sistema de demonstrativos em inglês é mais simples que o do português, pois divide o espaço em apenas duas distâncias: perto de quem fala (here) e longe de quem fala (there). Basta cruzar a distância com a quantidade (singular ou plural)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "This",
+              "/ðɪs/",
+              "Este, esta, isto — um item perto de você"
+            ],
+            [
+              "That",
+              "/ðæt/",
+              "Aquele, aquela, aquilo — um item longe de você"
+            ],
+            [
+              "These",
+              "/ðiːz/",
+              "Estes, estas — dois ou mais itens perto de você"
+            ],
+            [
+              "Those",
+              "/ðoʊz/",
+              "Aqueles, aquelas — dois ou mais itens longe de você"
+            ],
+            [
+              "What is this?",
+              "/wʌt ɪz ðɪs/",
+              "O que é isto? — pergunta para um objeto próximo"
+            ],
+            [
+              "What are those?",
+              "/wʌt ɑːr ðoʊz/",
+              "O que são aqueles? — pergunta para objetos distantes"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção especial à pronúncia de \"this\" e \"these\": em \"this\" (/ðɪs/), o som do I é bem curto e seco, terminando com S surdo; em \"these\" (/ðiːz/), o som do I é alongado e termina com som de Z vibrante."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "notebook (/ˈnoʊtbʊk/) = caderno",
+            "laptop (/ˈlæptɑːp/) = notebook / computador portátil",
+            "charger (/ˈtʃɑːrdʒər/) = carregador",
+            "headphones (/ˈhedfoʊnz/) = fones de ouvido",
+            "glasses (/ˈɡlæsɪz/) = óculos",
+            "bottle (/ˈbɑːtl/) = garrafa",
+            "jacket (/ˈdʒækɪt/) = jaqueta"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"Notebook\" Não É Computador em Inglês",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um falso amigo clássico para brasileiros: em português chamamos o computador portátil de \"notebook\", mas em inglês \"notebook\" significa caderno de papel. Para se referir ao computador, use sempre \"laptop\". Outro detalhe útil é que \"glasses\" (óculos) e \"headphones\" (fones) estão sempre no plural, então dizemos \"these glasses\" e nunca \"this glasses\"."
+        }
+      ]
+    }
+  ]
+}

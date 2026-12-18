@@ -1,0 +1,504 @@
+{
+  "id": 18,
+  "slug": "aula-18",
+  "moduleId": 3,
+  "moduleTitle": "Passado, Histórias e Experiências",
+  "cefr": "A2",
+  "title": "Conectando Histórias: Sequência e Conectores Temporais",
+  "summary": "Saber os verbos no passado é só metade do caminho para contar uma boa história. Nesta aula, você vai aprender os conectores de tempo e sequência que organizam os fatos, mantêm o interesse de quem ouve e evitam repetir \"and then\" o tempo todo.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "first of all",
+      "ipa": "/fɜːrst əv ɔːl/",
+      "pt": "antes de tudo, primeiro"
+    },
+    {
+      "en": "after that",
+      "ipa": "/ˈæftər ðæt/",
+      "pt": "depois disso"
+    },
+    {
+      "en": "later on",
+      "ipa": "/ˈleɪtər ɑːn/",
+      "pt": "mais tarde"
+    },
+    {
+      "en": "meanwhile",
+      "ipa": "/ˈmiːnwaɪl/",
+      "pt": "enquanto isso"
+    },
+    {
+      "en": "eventually",
+      "ipa": "/ɪˈventʃuəli/",
+      "pt": "por fim, acabou que"
+    },
+    {
+      "en": "in the end",
+      "ipa": "/ɪn ði end/",
+      "pt": "no final"
+    },
+    {
+      "en": "by the time",
+      "ipa": "/baɪ ðə taɪm/",
+      "pt": "quando, na hora em que"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l18-abertura",
+      "kind": "abertura",
+      "title": "Aula 18: Conectando Histórias: Sequência e Conectores Temporais",
+      "lead": "Saber os verbos no passado é só metade do caminho para contar uma boa história. Nesta aula, você vai aprender os conectores de tempo e sequência que organizam os fatos, mantêm o interesse de quem ouve e evitam repetir \"and then\" o tempo todo.",
+      "previewItems": [
+        {
+          "en": "first of all",
+          "ipa": "/fɜːrst əv ɔːl/",
+          "pt": "antes de tudo, primeiro"
+        },
+        {
+          "en": "after that",
+          "ipa": "/ˈæftər ðæt/",
+          "pt": "depois disso"
+        },
+        {
+          "en": "later on",
+          "ipa": "/ˈleɪtər ɑːn/",
+          "pt": "mais tarde"
+        },
+        {
+          "en": "meanwhile",
+          "ipa": "/ˈmiːnwaɪl/",
+          "pt": "enquanto isso"
+        },
+        {
+          "en": "eventually",
+          "ipa": "/ɪˈventʃuəli/",
+          "pt": "por fim, acabou que"
+        },
+        {
+          "en": "in the end",
+          "ipa": "/ɪn ði end/",
+          "pt": "no final"
+        }
+      ]
+    },
+    {
+      "id": "l18-sec-1",
+      "kind": "tabela",
+      "title": "Organizando Começo, Meio e Fim de um Relato",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Conectores temporais funcionam como placas de sinalização para o ouvinte: eles mostram a ordem exata dos eventos, indicam surpresas e amarram a conclusão. Usar um conjunto pequeno e preciso desses marcadores transforma frases soltas em uma narrativa clara e envolvente."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "First / First of all",
+              "/fɜːrst əv ɔːl/",
+              "Primeiro / Antes de tudo (abre a sequência de eventos)"
+            ],
+            [
+              "Then / After that",
+              "/ˈæftər ðæt/",
+              "Então / Depois disso (avança para o próximo passo)"
+            ],
+            [
+              "Later / Later on",
+              "/ˈleɪtər ɑːn/",
+              "Mais tarde (indica passagem de tempo no mesmo dia)"
+            ],
+            [
+              "Meanwhile",
+              "/ˈmiːnwaɪl/",
+              "Enquanto isso (mostra duas ações paralelas em cenas distintas)"
+            ],
+            [
+              "Eventually",
+              "/ɪˈventʃuəli/",
+              "Por fim / Acabou que (resultado após espera ou esforço)"
+            ],
+            [
+              "In the end / Finally",
+              "/ɪn ði end/",
+              "No final / Finalmente (encerra a história)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Falso cognato clássico para brasileiros: eventually NÃO significa \"eventualmente\" (de vez em quando). Em inglês, eventually significa \"no fim das contas\" ou \"por fim\", depois de um tempo ou de várias tentativas. Para dizer \"de vez em quando\", use occasionally ou from time to time."
+        }
+      ]
+    },
+    {
+      "id": "l18-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "first of all",
+          "ipa": "/fɜːrst əv ɔːl/",
+          "pt": "antes de tudo, primeiro"
+        },
+        {
+          "en": "after that",
+          "ipa": "/ˈæftər ðæt/",
+          "pt": "depois disso"
+        },
+        {
+          "en": "later on",
+          "ipa": "/ˈleɪtər ɑːn/",
+          "pt": "mais tarde"
+        },
+        {
+          "en": "meanwhile",
+          "ipa": "/ˈmiːnwaɪl/",
+          "pt": "enquanto isso"
+        },
+        {
+          "en": "eventually",
+          "ipa": "/ɪˈventʃuəli/",
+          "pt": "por fim, acabou que"
+        },
+        {
+          "en": "in the end",
+          "ipa": "/ɪn ði end/",
+          "pt": "no final"
+        },
+        {
+          "en": "by the time",
+          "ipa": "/baɪ ðə taɪm/",
+          "pt": "quando, na hora em que"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "first of all (/fɜːrst əv ɔːl/) = antes de tudo, primeiro",
+            "after that (/ˈæftər ðæt/) = depois disso",
+            "later on (/ˈleɪtər ɑːn/) = mais tarde",
+            "meanwhile (/ˈmiːnwaɪl/) = enquanto isso",
+            "eventually (/ɪˈventʃuəli/) = por fim, acabou que",
+            "in the end (/ɪn ði end/) = no final",
+            "by the time (/baɪ ðə taɪm/) = quando, na hora em que"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l18-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Abrindo uma narrativa em ordem cronológica",
+          "en": "First, we missed the bus; then it started raining.",
+          "ipa": "/fɜːrst wiː mɪst ðə bʌs ðen ɪt ˈstɑːrtɪd ˈreɪnɪŋ/",
+          "pt": "Primeiro, nós perdemos o ônibus; depois começou a chover.",
+          "tokens": [
+            "First,",
+            "we missed",
+            "the bus;",
+            "then",
+            "it started",
+            "raining."
+          ]
+        },
+        {
+          "context": "Duas ações simultâneas com meanwhile",
+          "en": "I looked for a taxi; meanwhile, Ana called the hotel.",
+          "ipa": "/aɪ lʊkt fɔːr ə ˈtæksi ˈmiːnwaɪl ˈɑːnə kɔːld ðə hoʊˈtel/",
+          "pt": "Eu procurei um táxi; enquanto isso, a Ana ligou para o hotel.",
+          "tokens": [
+            "I looked",
+            "for a taxi;",
+            "meanwhile,",
+            "Ana called",
+            "the hotel."
+          ]
+        },
+        {
+          "context": "Desfecho após espera usando eventually",
+          "en": "Eventually, we found a driver and arrived on time.",
+          "ipa": "/ɪˈventʃuəli wiː faʊnd ə ˈdraɪvər ænd əˈraɪvd ɑːn taɪm/",
+          "pt": "Por fim, encontramos um motorista e chegamos na hora.",
+          "tokens": [
+            "Eventually,",
+            "we found",
+            "a driver",
+            "and arrived",
+            "on time."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l18-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Contando um perrengue rápido durante uma viagem de fim de semana.",
+        "lines": [
+          {
+            "speaker": "Diego",
+            "en": "How was the road trip? Did you make it before dark?",
+            "ipa": "/haʊ wʌz ðə roʊd trɪp dɪd juː meɪk ɪt bɪˈfɔːr dɑːrk/",
+            "pt": "Como foi a viagem de carro? Vocês chegaram antes de escurecer?"
+          },
+          {
+            "speaker": "Julia",
+            "en": "First of all, we got a flat tire halfway there.",
+            "ipa": "/fɜːrst əv ɔːl wiː ɡɑːt ə flæt ˈtaɪər ˈhæfweɪ ðer/",
+            "pt": "Antes de tudo, nosso pneu furou no meio do caminho."
+          },
+          {
+            "speaker": "Diego",
+            "en": "Oh no! What happened after that?",
+            "ipa": "/oʊ noʊ wʌt ˈhæpənd ˈæftər ðæt/",
+            "pt": "Ah não! O que aconteceu depois disso?"
+          },
+          {
+            "speaker": "Julia",
+            "en": "Long story short, a kind local helped us, and in the end we had an awesome night.",
+            "ipa": "/lɔːŋ ˈstɔːri ʃɔːrt ə kaɪnd ˈloʊkəl helpt ʌs ænd ɪn ði end wiː hæd ən ˈɔːsəm naɪt/",
+            "pt": "Resumindo a história, um morador gentil nos ajudou e no final tivemos uma noite incrível."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l18-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"Long Story Short\" nas Conversas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, quando alguém percebe que está dando detalhes demais em uma história, é muito comum usar a expressão \"Long story short...\" (Resumindo a história...) para pular direto ao desfecho. Esse marcador pragmático mostra respeito pelo tempo do ouvinte e é amplamente usado tanto entre amigos quanto em reuniões informais de trabalho."
+        }
+      ]
+    },
+    {
+      "id": "l18-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l18-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "first of all",
+        "promptIpa": "/fɜːrst əv ɔːl/",
+        "options": [
+          "depois disso",
+          "antes de tudo, primeiro",
+          "enquanto isso",
+          "quando, na hora em que"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “first of all” (/fɜːrst əv ɔːl/) significa “antes de tudo, primeiro”.",
+        "feedbackWrong": "A resposta correta é “antes de tudo, primeiro”. Revise “first of all” (/fɜːrst əv ɔːl/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l18-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l18-q2",
+        "mode": "choice",
+        "question": "Como dizer “depois disso” em inglês?",
+        "options": [
+          "after that",
+          "eventually",
+          "in the end",
+          "by the time"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “after that” (/ˈæftər ðæt/) é a forma natural para “depois disso”.",
+        "feedbackWrong": "A forma correta é “after that” (/ˈæftər ðæt/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l18-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l18-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "First, we missed the bus; then it started raining.",
+        "promptIpa": "/fɜːrst wiː mɪst ðə bʌs ðen ɪt ˈstɑːrtɪd ˈreɪnɪŋ/",
+        "options": [
+          "quando, na hora em que",
+          "Eu procurei um táxi; enquanto isso, a Ana ligou para o hotel.",
+          "por fim, acabou que",
+          "Primeiro, nós perdemos o ônibus; depois começou a chover."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “First, we missed the bus; then it started raining.” — “Primeiro, nós perdemos o ônibus; depois começou a chover.”.",
+        "feedbackWrong": "O áudio disse “First, we missed the bus; then it started raining.”, que significa “Primeiro, nós perdemos o ônibus; depois começou a chover.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l18-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l18-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "First, we missed the bus; then it started raining.",
+        "promptIpa": "/fɜːrst wiː mɪst ðə bʌs ðen ɪt ˈstɑːrtɪd ˈreɪnɪŋ/",
+        "promptPt": "Primeiro, nós perdemos o ônibus; depois começou a chover.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "First,",
+          "we missed",
+          "the bus;",
+          "then",
+          "it started",
+          "raining."
+        ],
+        "builderShuffled": [
+          "First,",
+          "the bus;",
+          "then",
+          "it started",
+          "we missed",
+          "raining."
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “First, we missed the bus; then it started raining.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “First, we missed the bus; then it started raining.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l18-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "first of all",
+          "ipa": "/fɜːrst əv ɔːl/",
+          "pt": "antes de tudo, primeiro"
+        },
+        {
+          "en": "after that",
+          "ipa": "/ˈæftər ðæt/",
+          "pt": "depois disso"
+        },
+        {
+          "en": "later on",
+          "ipa": "/ˈleɪtər ɑːn/",
+          "pt": "mais tarde"
+        },
+        {
+          "en": "meanwhile",
+          "ipa": "/ˈmiːnwaɪl/",
+          "pt": "enquanto isso"
+        },
+        {
+          "en": "eventually",
+          "ipa": "/ɪˈventʃuəli/",
+          "pt": "por fim, acabou que"
+        },
+        {
+          "en": "in the end",
+          "ipa": "/ɪn ði end/",
+          "pt": "no final"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Organizando Começo, Meio e Fim de um Relato",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Conectores temporais funcionam como placas de sinalização para o ouvinte: eles mostram a ordem exata dos eventos, indicam surpresas e amarram a conclusão. Usar um conjunto pequeno e preciso desses marcadores transforma frases soltas em uma narrativa clara e envolvente."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "First / First of all",
+              "/fɜːrst əv ɔːl/",
+              "Primeiro / Antes de tudo (abre a sequência de eventos)"
+            ],
+            [
+              "Then / After that",
+              "/ˈæftər ðæt/",
+              "Então / Depois disso (avança para o próximo passo)"
+            ],
+            [
+              "Later / Later on",
+              "/ˈleɪtər ɑːn/",
+              "Mais tarde (indica passagem de tempo no mesmo dia)"
+            ],
+            [
+              "Meanwhile",
+              "/ˈmiːnwaɪl/",
+              "Enquanto isso (mostra duas ações paralelas em cenas distintas)"
+            ],
+            [
+              "Eventually",
+              "/ɪˈventʃuəli/",
+              "Por fim / Acabou que (resultado após espera ou esforço)"
+            ],
+            [
+              "In the end / Finally",
+              "/ɪn ði end/",
+              "No final / Finalmente (encerra a história)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Falso cognato clássico para brasileiros: eventually NÃO significa \"eventualmente\" (de vez em quando). Em inglês, eventually significa \"no fim das contas\" ou \"por fim\", depois de um tempo ou de várias tentativas. Para dizer \"de vez em quando\", use occasionally ou from time to time."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "first of all (/fɜːrst əv ɔːl/) = antes de tudo, primeiro",
+            "after that (/ˈæftər ðæt/) = depois disso",
+            "later on (/ˈleɪtər ɑːn/) = mais tarde",
+            "meanwhile (/ˈmiːnwaɪl/) = enquanto isso",
+            "eventually (/ɪˈventʃuəli/) = por fim, acabou que",
+            "in the end (/ɪn ði end/) = no final",
+            "by the time (/baɪ ðə taɪm/) = quando, na hora em que"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"Long Story Short\" nas Conversas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, quando alguém percebe que está dando detalhes demais em uma história, é muito comum usar a expressão \"Long story short...\" (Resumindo a história...) para pular direto ao desfecho. Esse marcador pragmático mostra respeito pelo tempo do ouvinte e é amplamente usado tanto entre amigos quanto em reuniões informais de trabalho."
+        }
+      ]
+    }
+  ]
+}

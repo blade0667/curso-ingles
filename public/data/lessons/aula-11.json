@@ -1,0 +1,510 @@
+{
+  "id": 11,
+  "slug": "aula-11",
+  "moduleId": 2,
+  "moduleTitle": "Rotina, Presente Simples e Vida Cotidiana",
+  "cefr": "A1",
+  "title": "There is / There are e Preposições de Lugar (In, On, At)",
+  "summary": "Para descrever o que existe em um quarto, em um bairro ou em uma cidade — e dizer exatamente onde cada coisa está — você precisa combinar \"there is / there are\" com as três preposições de lugar mais importantes do inglês: \"in\", \"on\" e \"at\".",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "neighborhood",
+      "ipa": "/ˈneɪbərhʊd/",
+      "pt": "bairro / vizinhança"
+    },
+    {
+      "en": "corner",
+      "ipa": "/ˈkɔːrnər/",
+      "pt": "esquina / canto"
+    },
+    {
+      "en": "pharmacy",
+      "ipa": "/ˈfɑːrməsi/",
+      "pt": "farmácia"
+    },
+    {
+      "en": "subway station",
+      "ipa": "/ˈsʌbweɪ ˈsteɪʃən/",
+      "pt": "estação de metrô"
+    },
+    {
+      "en": "desk",
+      "ipa": "/desk/",
+      "pt": "escrivaninha / mesa de trabalho"
+    },
+    {
+      "en": "shelf",
+      "ipa": "/ʃelf/",
+      "pt": "prateleira"
+    },
+    {
+      "en": "nearby",
+      "ipa": "/ˌnɪrˈbaɪ/",
+      "pt": "por perto / próximo"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l11-abertura",
+      "kind": "abertura",
+      "title": "Aula 11: There is / There are e Preposições de Lugar (In, On, At)",
+      "lead": "Para descrever o que existe em um quarto, em um bairro ou em uma cidade — e dizer exatamente onde cada coisa está — você precisa combinar \"there is / there are\" com as três preposições de lugar mais importantes do inglês: \"in\", \"on\" e \"at\".",
+      "previewItems": [
+        {
+          "en": "neighborhood",
+          "ipa": "/ˈneɪbərhʊd/",
+          "pt": "bairro / vizinhança"
+        },
+        {
+          "en": "corner",
+          "ipa": "/ˈkɔːrnər/",
+          "pt": "esquina / canto"
+        },
+        {
+          "en": "pharmacy",
+          "ipa": "/ˈfɑːrməsi/",
+          "pt": "farmácia"
+        },
+        {
+          "en": "subway station",
+          "ipa": "/ˈsʌbweɪ ˈsteɪʃən/",
+          "pt": "estação de metrô"
+        },
+        {
+          "en": "desk",
+          "ipa": "/desk/",
+          "pt": "escrivaninha / mesa de trabalho"
+        },
+        {
+          "en": "shelf",
+          "ipa": "/ʃelf/",
+          "pt": "prateleira"
+        }
+      ]
+    },
+    {
+      "id": "l11-sec-1",
+      "kind": "tabela",
+      "title": "Existência (There is / There are) e Localização (In, On, At)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em português, usamos o verbo \"ter\" para dizer que algo existe (\"Tem um café na esquina\"). Em inglês, nunca use \"have\" nesse sentido: use \"there is\" (singular) e \"there are\" (plural). Já para posicionar objetos e lugares, visualize três níveis: \"in\" (dentro de um espaço fechado), \"on\" (em cima de uma superfície) e \"at\" (um ponto específico)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "There is / There's",
+              "/ðer ɪz/ /ðerz/",
+              "Há / Existe / Tem — usado para um item no singular"
+            ],
+            [
+              "There are",
+              "/ðer ɑːr/",
+              "Há / Existem / Tem — usado para dois ou mais itens"
+            ],
+            [
+              "Is there a bank nearby?",
+              "/ɪz ðer ə bæŋk ˌnɪrˈbaɪ/",
+              "Tem um banco por perto? — pergunta invertendo is/are"
+            ],
+            [
+              "There aren't any chairs",
+              "/ðer ɑːrnt ˈeni tʃerz/",
+              "Não há nenhuma cadeira — negativa no plural com any"
+            ],
+            [
+              "in the bag / in São Paulo",
+              "/ɪn ðə bæɡ/",
+              "dentro da bolsa / em São Paulo — espaços fechados, cidades e países"
+            ],
+            [
+              "on the table / on the wall",
+              "/ɑːn ðə ˈteɪbl/",
+              "sobre a mesa / na parede — superfícies, ruas e andares"
+            ],
+            [
+              "at the station / at home",
+              "/æt ðə ˈsteɪʃən/",
+              "na estação / em casa — pontos exatos e endereços completos"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Para evitar confusão com endereços: usamos \"in\" para a cidade (\"in London\"), \"on\" para o nome da rua (\"on Oxford Street\") e \"at\" quando dizemos o número exato do endereço (\"at 221 Baker Street\")."
+        }
+      ]
+    },
+    {
+      "id": "l11-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "neighborhood",
+          "ipa": "/ˈneɪbərhʊd/",
+          "pt": "bairro / vizinhança"
+        },
+        {
+          "en": "corner",
+          "ipa": "/ˈkɔːrnər/",
+          "pt": "esquina / canto"
+        },
+        {
+          "en": "pharmacy",
+          "ipa": "/ˈfɑːrməsi/",
+          "pt": "farmácia"
+        },
+        {
+          "en": "subway station",
+          "ipa": "/ˈsʌbweɪ ˈsteɪʃən/",
+          "pt": "estação de metrô"
+        },
+        {
+          "en": "desk",
+          "ipa": "/desk/",
+          "pt": "escrivaninha / mesa de trabalho"
+        },
+        {
+          "en": "shelf",
+          "ipa": "/ʃelf/",
+          "pt": "prateleira"
+        },
+        {
+          "en": "nearby",
+          "ipa": "/ˌnɪrˈbaɪ/",
+          "pt": "por perto / próximo"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "neighborhood (/ˈneɪbərhʊd/) = bairro / vizinhança",
+            "corner (/ˈkɔːrnər/) = esquina / canto",
+            "pharmacy (/ˈfɑːrməsi/) = farmácia",
+            "subway station (/ˈsʌbweɪ ˈsteɪʃən/) = estação de metrô",
+            "desk (/desk/) = escrivaninha / mesa de trabalho",
+            "shelf (/ʃelf/) = prateleira",
+            "nearby (/ˌnɪrˈbaɪ/) = por perto / próximo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l11-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Descrevendo o bairro para um visitante",
+          "en": "There is a great bakery on the corner.",
+          "ipa": "/ðer ɪz ə ɡreɪt ˈbeɪkəri ɑːn ðə ˈkɔːrnər/",
+          "pt": "Tem uma padaria ótima na esquina.",
+          "tokens": [
+            "There is",
+            "a great bakery",
+            "on",
+            "the",
+            "corner."
+          ]
+        },
+        {
+          "context": "Procurando um documento no quarto",
+          "en": "Your passport is in the bag on the desk.",
+          "ipa": "/jʊr ˈpæspɔːrt ɪz ɪn ðə bæɡ ɑːn ðə desk/",
+          "pt": "Seu passaporte está dentro da bolsa em cima da mesa.",
+          "tokens": [
+            "Your passport",
+            "is in",
+            "the bag",
+            "on",
+            "the desk."
+          ]
+        },
+        {
+          "context": "Perguntando sobre transporte perto do hotel",
+          "en": "Are there any subway stations nearby?",
+          "ipa": "/ɑːr ðer ˈeni ˈsʌbweɪ ˈsteɪʃənz ˌnɪrˈbaɪ/",
+          "pt": "Há alguma estação de metrô por perto?",
+          "tokens": [
+            "Are there",
+            "any",
+            "subway stations",
+            "nearby?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l11-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Pedindo informações na recepção do hotel",
+        "lines": [
+          {
+            "speaker": "Gabriel",
+            "en": "Excuse me, is there a pharmacy near the hotel?",
+            "ipa": "/ɪkˈskjuːz miː ɪz ðer ə ˈfɑːrməsi nɪr ðə hoʊˈtel/",
+            "pt": "Com licença, tem uma farmácia perto do hotel?"
+          },
+          {
+            "speaker": "Receptionist",
+            "en": "Yes, there's one on Main Street, right at the corner.",
+            "ipa": "/jes ðerz wʌn ɑːn meɪn striːt raɪt æt ðə ˈkɔːrnər/",
+            "pt": "Sim, tem uma na Main Street, bem na esquina."
+          },
+          {
+            "speaker": "Gabriel",
+            "en": "Awesome! And are there good restaurants in this neighborhood?",
+            "ipa": "/ˈɔːsəm ænd ɑːr ðer ɡʊd ˈrestərɑːnts ɪn ðɪs ˈneɪbərhʊd/",
+            "pt": "Incrível! E há bons restaurantes neste bairro?"
+          },
+          {
+            "speaker": "Receptionist",
+            "en": "Plenty! There are three great spots right across the street.",
+            "ipa": "/ˈplenti ðer ɑːr θriː ɡreɪt spɑːts raɪt əˈkrɔːs ðə striːt/",
+            "pt": "Vários! Há três lugares ótimos bem do outro lado da rua."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l11-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"First Floor\" Muda de Andar Entre EUA e Reino Unido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Se você estiver em um prédio nos Estados Unidos, \"the first floor\" é o andar térreo (onde você entra da rua). Já no Reino Unido e na maior parte da Europa, o térreo se chama \"ground floor\", e \"the first floor\" é o andar acima dele — exatamente como o primeiro andar no Brasil. Fique de olho nos botões do elevador ao viajar!"
+        }
+      ]
+    },
+    {
+      "id": "l11-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l11-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "neighborhood",
+        "promptIpa": "/ˈneɪbərhʊd/",
+        "options": [
+          "bairro / vizinhança",
+          "estação de metrô",
+          "farmácia",
+          "escrivaninha / mesa de trabalho"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “neighborhood” (/ˈneɪbərhʊd/) significa “bairro / vizinhança”.",
+        "feedbackWrong": "A resposta correta é “bairro / vizinhança”. Revise “neighborhood” (/ˈneɪbərhʊd/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l11-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l11-q2",
+        "mode": "choice",
+        "question": "Como dizer “esquina / canto” em inglês?",
+        "options": [
+          "neighborhood",
+          "corner",
+          "desk",
+          "shelf"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Exato! “corner” (/ˈkɔːrnər/) é a forma natural para “esquina / canto”.",
+        "feedbackWrong": "A forma correta é “corner” (/ˈkɔːrnər/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l11-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l11-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "There is a great bakery on the corner.",
+        "promptIpa": "/ðer ɪz ə ɡreɪt ˈbeɪkəri ɑːn ðə ˈkɔːrnər/",
+        "options": [
+          "esquina / canto",
+          "escrivaninha / mesa de trabalho",
+          "Tem uma padaria ótima na esquina.",
+          "bairro / vizinhança"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “There is a great bakery on the corner.” — “Tem uma padaria ótima na esquina.”.",
+        "feedbackWrong": "O áudio disse “There is a great bakery on the corner.”, que significa “Tem uma padaria ótima na esquina.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l11-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l11-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "There is a great bakery on the corner.",
+        "promptIpa": "/ðer ɪz ə ɡreɪt ˈbeɪkəri ɑːn ðə ˈkɔːrnər/",
+        "promptPt": "Tem uma padaria ótima na esquina.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "There is",
+          "a great bakery",
+          "on",
+          "the",
+          "corner."
+        ],
+        "builderShuffled": [
+          "There is",
+          "on",
+          "corner.",
+          "a great bakery",
+          "the"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “There is a great bakery on the corner.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “There is a great bakery on the corner.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l11-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "neighborhood",
+          "ipa": "/ˈneɪbərhʊd/",
+          "pt": "bairro / vizinhança"
+        },
+        {
+          "en": "corner",
+          "ipa": "/ˈkɔːrnər/",
+          "pt": "esquina / canto"
+        },
+        {
+          "en": "pharmacy",
+          "ipa": "/ˈfɑːrməsi/",
+          "pt": "farmácia"
+        },
+        {
+          "en": "subway station",
+          "ipa": "/ˈsʌbweɪ ˈsteɪʃən/",
+          "pt": "estação de metrô"
+        },
+        {
+          "en": "desk",
+          "ipa": "/desk/",
+          "pt": "escrivaninha / mesa de trabalho"
+        },
+        {
+          "en": "shelf",
+          "ipa": "/ʃelf/",
+          "pt": "prateleira"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Existência (There is / There are) e Localização (In, On, At)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em português, usamos o verbo \"ter\" para dizer que algo existe (\"Tem um café na esquina\"). Em inglês, nunca use \"have\" nesse sentido: use \"there is\" (singular) e \"there are\" (plural). Já para posicionar objetos e lugares, visualize três níveis: \"in\" (dentro de um espaço fechado), \"on\" (em cima de uma superfície) e \"at\" (um ponto específico)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "There is / There's",
+              "/ðer ɪz/ /ðerz/",
+              "Há / Existe / Tem — usado para um item no singular"
+            ],
+            [
+              "There are",
+              "/ðer ɑːr/",
+              "Há / Existem / Tem — usado para dois ou mais itens"
+            ],
+            [
+              "Is there a bank nearby?",
+              "/ɪz ðer ə bæŋk ˌnɪrˈbaɪ/",
+              "Tem um banco por perto? — pergunta invertendo is/are"
+            ],
+            [
+              "There aren't any chairs",
+              "/ðer ɑːrnt ˈeni tʃerz/",
+              "Não há nenhuma cadeira — negativa no plural com any"
+            ],
+            [
+              "in the bag / in São Paulo",
+              "/ɪn ðə bæɡ/",
+              "dentro da bolsa / em São Paulo — espaços fechados, cidades e países"
+            ],
+            [
+              "on the table / on the wall",
+              "/ɑːn ðə ˈteɪbl/",
+              "sobre a mesa / na parede — superfícies, ruas e andares"
+            ],
+            [
+              "at the station / at home",
+              "/æt ðə ˈsteɪʃən/",
+              "na estação / em casa — pontos exatos e endereços completos"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Para evitar confusão com endereços: usamos \"in\" para a cidade (\"in London\"), \"on\" para o nome da rua (\"on Oxford Street\") e \"at\" quando dizemos o número exato do endereço (\"at 221 Baker Street\")."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "neighborhood (/ˈneɪbərhʊd/) = bairro / vizinhança",
+            "corner (/ˈkɔːrnər/) = esquina / canto",
+            "pharmacy (/ˈfɑːrməsi/) = farmácia",
+            "subway station (/ˈsʌbweɪ ˈsteɪʃən/) = estação de metrô",
+            "desk (/desk/) = escrivaninha / mesa de trabalho",
+            "shelf (/ʃelf/) = prateleira",
+            "nearby (/ˌnɪrˈbaɪ/) = por perto / próximo"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"First Floor\" Muda de Andar Entre EUA e Reino Unido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Se você estiver em um prédio nos Estados Unidos, \"the first floor\" é o andar térreo (onde você entra da rua). Já no Reino Unido e na maior parte da Europa, o térreo se chama \"ground floor\", e \"the first floor\" é o andar acima dele — exatamente como o primeiro andar no Brasil. Fique de olho nos botões do elevador ao viajar!"
+        }
+      ]
+    }
+  ]
+}

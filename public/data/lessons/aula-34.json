@@ -1,0 +1,495 @@
+{
+  "id": 34,
+  "slug": "aula-34",
+  "moduleId": 6,
+  "moduleTitle": "Comparações, Condicionais e Conversa Natural",
+  "cefr": "B1",
+  "title": "Relative Clauses: Who, Which, That e Where",
+  "summary": "Nesta aula, você vai aprender a conectar ideias em frases mais fluidas usando pronomes relativos para identificar pessoas, objetos e lugares sem repetir palavras nem quebrar a fala em frases curtas demais.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "neighborhood",
+      "ipa": "/ˈneɪbərhʊd/",
+      "pt": "bairro, vizinhança"
+    },
+    {
+      "en": "colleague",
+      "ipa": "/ˈkɑːliːɡ/",
+      "pt": "colega de trabalho"
+    },
+    {
+      "en": "gadget",
+      "ipa": "/ˈɡædʒɪt/",
+      "pt": "dispositivo, aparelho eletrônico"
+    },
+    {
+      "en": "recommend",
+      "ipa": "/ˌrɛkəˈmɛnd/",
+      "pt": "recomendar"
+    },
+    {
+      "en": "reliable source",
+      "ipa": "/rɪˈlaɪəbəl sɔːrs/",
+      "pt": "fonte confiável"
+    },
+    {
+      "en": "spot",
+      "ipa": "/spɑːt/",
+      "pt": "lugarzinho, ponto (informal)"
+    },
+    {
+      "en": "feature",
+      "ipa": "/ˈfiːtʃər/",
+      "pt": "recurso, funcionalidade"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l34-abertura",
+      "kind": "abertura",
+      "title": "Aula 34: Relative Clauses: Who, Which, That e Where",
+      "lead": "Nesta aula, você vai aprender a conectar ideias em frases mais fluidas usando pronomes relativos para identificar pessoas, objetos e lugares sem repetir palavras nem quebrar a fala em frases curtas demais.",
+      "previewItems": [
+        {
+          "en": "neighborhood",
+          "ipa": "/ˈneɪbərhʊd/",
+          "pt": "bairro, vizinhança"
+        },
+        {
+          "en": "colleague",
+          "ipa": "/ˈkɑːliːɡ/",
+          "pt": "colega de trabalho"
+        },
+        {
+          "en": "gadget",
+          "ipa": "/ˈɡædʒɪt/",
+          "pt": "dispositivo, aparelho eletrônico"
+        },
+        {
+          "en": "recommend",
+          "ipa": "/ˌrɛkəˈmɛnd/",
+          "pt": "recomendar"
+        },
+        {
+          "en": "reliable source",
+          "ipa": "/rɪˈlaɪəbəl sɔːrs/",
+          "pt": "fonte confiável"
+        },
+        {
+          "en": "spot",
+          "ipa": "/spɑːt/",
+          "pt": "lugarzinho, ponto (informal)"
+        }
+      ]
+    },
+    {
+      "id": "l34-sec-1",
+      "kind": "tabela",
+      "title": "Conectando Informações Essenciais com Pronomes Relativos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "As Relative Clauses (orações relativas) funcionam como etiquetas descritivas ligadas a um substantivo. Usamos who para pessoas, which para coisas ou ideias, where para lugares e that como coringa informal para pessoas ou coisas quando a informação é essencial para identificar de quem ou do que estamos falando."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "She's the engineer who built the app.",
+              "/ʃiːz ði ˌɛndʒɪˈnɪər huː bɪlt ði æp/",
+              "Ela é a engenheira que criou o app. (who para pessoas)"
+            ],
+            [
+              "That's the laptop which crashed yesterday.",
+              "/ðæts ðə ˈlæptɑːp wɪtʃ kræʃt ˈjɛstərdeɪ/",
+              "Aquele é o notebook que travou ontem. (which para coisas)"
+            ],
+            [
+              "Here is the book that I told you about.",
+              "/hɪər ɪz ðə bʊk ðæt aɪ toʊld juː əˈbaʊt/",
+              "Aqui está o livro de que te falei. (that para coisas ou pessoas)"
+            ],
+            [
+              "This is the cafe where we first met.",
+              "/ðɪs ɪz ðə kæˈfeɪ wɛər wiː fɜːrst mɛt/",
+              "Este é o café onde nos conhecemos. (where para lugares)"
+            ],
+            [
+              "The movie we watched was amazing.",
+              "/ðə ˈmuːvi wiː wɑːtʃt wʌz əˈmeɪzɪŋ/",
+              "O filme que assistimos foi incrível. (omissão do pronome quando é objeto)"
+            ],
+            [
+              "My brother, who lives in Toronto, is visiting.",
+              "/maɪ ˈbrʌðər huː lɪvz ɪn təˈrɑːntoʊ ɪz ˈvɪzɪtɪŋ/",
+              "Meu irmão, que mora em Toronto, está visitando. (informação extra entre vírgulas)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: quando a oração relativa traz apenas uma informação extra entre vírgulas (como no último exemplo), você NÃO pode usar that — use obrigatoriamente who (pessoas) ou which (coisas). Já quando a informação é essencial e o pronome é o objeto da frase (\"the movie [that] we watched\"), nativos costumam omitir o that na fala rápida."
+        }
+      ]
+    },
+    {
+      "id": "l34-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "neighborhood",
+          "ipa": "/ˈneɪbərhʊd/",
+          "pt": "bairro, vizinhança"
+        },
+        {
+          "en": "colleague",
+          "ipa": "/ˈkɑːliːɡ/",
+          "pt": "colega de trabalho"
+        },
+        {
+          "en": "gadget",
+          "ipa": "/ˈɡædʒɪt/",
+          "pt": "dispositivo, aparelho eletrônico"
+        },
+        {
+          "en": "recommend",
+          "ipa": "/ˌrɛkəˈmɛnd/",
+          "pt": "recomendar"
+        },
+        {
+          "en": "reliable source",
+          "ipa": "/rɪˈlaɪəbəl sɔːrs/",
+          "pt": "fonte confiável"
+        },
+        {
+          "en": "spot",
+          "ipa": "/spɑːt/",
+          "pt": "lugarzinho, ponto (informal)"
+        },
+        {
+          "en": "feature",
+          "ipa": "/ˈfiːtʃər/",
+          "pt": "recurso, funcionalidade"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "neighborhood (/ˈneɪbərhʊd/) = bairro, vizinhança",
+            "colleague (/ˈkɑːliːɡ/) = colega de trabalho",
+            "gadget (/ˈɡædʒɪt/) = dispositivo, aparelho eletrônico",
+            "recommend (/ˌrɛkəˈmɛnd/) = recomendar",
+            "reliable source (/rɪˈlaɪəbəl sɔːrs/) = fonte confiável",
+            "spot (/spɑːt/) = lugarzinho, ponto (informal)",
+            "feature (/ˈfiːtʃər/) = recurso, funcionalidade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l34-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Identificando uma pessoa com who",
+          "en": "That's the designer who created our new logo.",
+          "ipa": "/ðæts ðə dɪˈzaɪnər huː kriˈeɪtɪd ˈaʊər nuː ˈloʊɡoʊ/",
+          "pt": "Aquele é o designer que criou nosso novo logotipo.",
+          "tokens": [
+            "That's",
+            "the designer",
+            "who created",
+            "our new",
+            "logo."
+          ]
+        },
+        {
+          "context": "Identificando um lugar com where",
+          "en": "I found a quiet cafe where we can study.",
+          "ipa": "/aɪ faʊnd ə ˈkwaɪət kæˈfeɪ wɛər wiː kæn ˈstʌdi/",
+          "pt": "Encontrei um café silencioso onde podemos estudar.",
+          "tokens": [
+            "I found",
+            "a quiet cafe",
+            "where",
+            "we can",
+            "study."
+          ]
+        },
+        {
+          "context": "Informação extra entre vírgulas",
+          "en": "My car, which is ten years old, still runs great.",
+          "ipa": "/maɪ kɑːr wɪtʃ ɪz tɛn jɪərz oʊld stɪl rʌnz ɡreɪt/",
+          "pt": "Meu carro, que tem dez anos, ainda funciona muito bem.",
+          "tokens": [
+            "My car,",
+            "which is",
+            "ten years old,",
+            "still",
+            "runs great."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l34-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Recomendando um lugar e um aplicativo para um colega",
+        "lines": [
+          {
+            "speaker": "Noah",
+            "en": "Do you remember the bakery that you recommended last week?",
+            "ipa": "/duː juː rɪˈmɛmbər ðə ˈbeɪkəri ðæt juː ˌrɛkəˈmɛndɪd læst wiːk/",
+            "pt": "Você lembra da padaria que recomendou na semana passada?"
+          },
+          {
+            "speaker": "Camila",
+            "en": "Yes! It's the little spot on Oak Street where they bake sourdough.",
+            "ipa": "/jɛs ɪts ðə ˈlɪtəl spɑːt ɑːn oʊk striːt wɛər ðeɪ beɪk ˈsaʊərdoʊ/",
+            "pt": "Sim! É aquele lugarzinho na Oak Street onde eles assam pão de fermentação natural."
+          },
+          {
+            "speaker": "Noah",
+            "en": "I met the owner, who actually lived in Brazil for five years!",
+            "ipa": "/aɪ mɛt ði ˈoʊnər huː ˈæktʃuəli lɪvd ɪn brəˈzɪl fɔːr faɪv jɪərz/",
+            "pt": "Eu conheci o dono, que na verdade morou no Brasil por cinco anos!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l34-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Explicando Palavras que Você Esqueceu",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um grande segredo da fluência em nível B1 é nunca travar quando esquecer uma palavra em inglês. Nativos e falantes fluentes usam relative clauses para contornar o branco na hora: \"It's the tool that you use to open cans\" (É a ferramenta que você usa para abrir latas) ou \"The place where you leave your luggage\". Essa técnica mantém a conversa viva sem precisar recorrer ao português."
+        }
+      ]
+    },
+    {
+      "id": "l34-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l34-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "neighborhood",
+        "promptIpa": "/ˈneɪbərhʊd/",
+        "options": [
+          "recomendar",
+          "lugarzinho, ponto (informal)",
+          "colega de trabalho",
+          "bairro, vizinhança"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “neighborhood” (/ˈneɪbərhʊd/) significa “bairro, vizinhança”.",
+        "feedbackWrong": "A resposta correta é “bairro, vizinhança”. Revise “neighborhood” (/ˈneɪbərhʊd/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l34-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l34-q2",
+        "mode": "choice",
+        "question": "Como dizer “colega de trabalho” em inglês?",
+        "options": [
+          "colleague",
+          "neighborhood",
+          "reliable source",
+          "feature"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “colleague” (/ˈkɑːliːɡ/) é a forma natural para “colega de trabalho”.",
+        "feedbackWrong": "A forma correta é “colleague” (/ˈkɑːliːɡ/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l34-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l34-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "That's the designer who created our new logo.",
+        "promptIpa": "/ðæts ðə dɪˈzaɪnər huː kriˈeɪtɪd ˈaʊər nuː ˈloʊɡoʊ/",
+        "options": [
+          "dispositivo, aparelho eletrônico",
+          "Aquele é o designer que criou nosso novo logotipo.",
+          "recurso, funcionalidade",
+          "recomendar"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “That's the designer who created our new logo.” — “Aquele é o designer que criou nosso novo logotipo.”.",
+        "feedbackWrong": "O áudio disse “That's the designer who created our new logo.”, que significa “Aquele é o designer que criou nosso novo logotipo.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l34-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l34-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "That's the designer who created our new logo.",
+        "promptIpa": "/ðæts ðə dɪˈzaɪnər huː kriˈeɪtɪd ˈaʊər nuː ˈloʊɡoʊ/",
+        "promptPt": "Aquele é o designer que criou nosso novo logotipo.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "That's",
+          "the designer",
+          "who created",
+          "our new",
+          "logo."
+        ],
+        "builderShuffled": [
+          "who created",
+          "logo.",
+          "the designer",
+          "That's",
+          "our new"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “That's the designer who created our new logo.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “That's the designer who created our new logo.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l34-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "neighborhood",
+          "ipa": "/ˈneɪbərhʊd/",
+          "pt": "bairro, vizinhança"
+        },
+        {
+          "en": "colleague",
+          "ipa": "/ˈkɑːliːɡ/",
+          "pt": "colega de trabalho"
+        },
+        {
+          "en": "gadget",
+          "ipa": "/ˈɡædʒɪt/",
+          "pt": "dispositivo, aparelho eletrônico"
+        },
+        {
+          "en": "recommend",
+          "ipa": "/ˌrɛkəˈmɛnd/",
+          "pt": "recomendar"
+        },
+        {
+          "en": "reliable source",
+          "ipa": "/rɪˈlaɪəbəl sɔːrs/",
+          "pt": "fonte confiável"
+        },
+        {
+          "en": "spot",
+          "ipa": "/spɑːt/",
+          "pt": "lugarzinho, ponto (informal)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Conectando Informações Essenciais com Pronomes Relativos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "As Relative Clauses (orações relativas) funcionam como etiquetas descritivas ligadas a um substantivo. Usamos who para pessoas, which para coisas ou ideias, where para lugares e that como coringa informal para pessoas ou coisas quando a informação é essencial para identificar de quem ou do que estamos falando."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "She's the engineer who built the app.",
+              "/ʃiːz ði ˌɛndʒɪˈnɪər huː bɪlt ði æp/",
+              "Ela é a engenheira que criou o app. (who para pessoas)"
+            ],
+            [
+              "That's the laptop which crashed yesterday.",
+              "/ðæts ðə ˈlæptɑːp wɪtʃ kræʃt ˈjɛstərdeɪ/",
+              "Aquele é o notebook que travou ontem. (which para coisas)"
+            ],
+            [
+              "Here is the book that I told you about.",
+              "/hɪər ɪz ðə bʊk ðæt aɪ toʊld juː əˈbaʊt/",
+              "Aqui está o livro de que te falei. (that para coisas ou pessoas)"
+            ],
+            [
+              "This is the cafe where we first met.",
+              "/ðɪs ɪz ðə kæˈfeɪ wɛər wiː fɜːrst mɛt/",
+              "Este é o café onde nos conhecemos. (where para lugares)"
+            ],
+            [
+              "The movie we watched was amazing.",
+              "/ðə ˈmuːvi wiː wɑːtʃt wʌz əˈmeɪzɪŋ/",
+              "O filme que assistimos foi incrível. (omissão do pronome quando é objeto)"
+            ],
+            [
+              "My brother, who lives in Toronto, is visiting.",
+              "/maɪ ˈbrʌðər huː lɪvz ɪn təˈrɑːntoʊ ɪz ˈvɪzɪtɪŋ/",
+              "Meu irmão, que mora em Toronto, está visitando. (informação extra entre vírgulas)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: quando a oração relativa traz apenas uma informação extra entre vírgulas (como no último exemplo), você NÃO pode usar that — use obrigatoriamente who (pessoas) ou which (coisas). Já quando a informação é essencial e o pronome é o objeto da frase (\"the movie [that] we watched\"), nativos costumam omitir o that na fala rápida."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "neighborhood (/ˈneɪbərhʊd/) = bairro, vizinhança",
+            "colleague (/ˈkɑːliːɡ/) = colega de trabalho",
+            "gadget (/ˈɡædʒɪt/) = dispositivo, aparelho eletrônico",
+            "recommend (/ˌrɛkəˈmɛnd/) = recomendar",
+            "reliable source (/rɪˈlaɪəbəl sɔːrs/) = fonte confiável",
+            "spot (/spɑːt/) = lugarzinho, ponto (informal)",
+            "feature (/ˈfiːtʃər/) = recurso, funcionalidade"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Explicando Palavras que Você Esqueceu",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um grande segredo da fluência em nível B1 é nunca travar quando esquecer uma palavra em inglês. Nativos e falantes fluentes usam relative clauses para contornar o branco na hora: \"It's the tool that you use to open cans\" (É a ferramenta que você usa para abrir latas) ou \"The place where you leave your luggage\". Essa técnica mantém a conversa viva sem precisar recorrer ao português."
+        }
+      ]
+    }
+  ]
+}

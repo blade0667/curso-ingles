@@ -1,0 +1,550 @@
+{
+  "id": 24,
+  "slug": "aula-24",
+  "moduleId": 4,
+  "moduleTitle": "Futuro, Planos, Viagens e Pedidos",
+  "cefr": "A2",
+  "title": "Inglês de Viagem: Aeroporto, Hotel e Direções",
+  "summary": "Viajar para o exterior coloca seu inglês em ação imediata em situações práticas e com tempo contado. Nesta aula, você vai aprender as frases essenciais para passar pelo aeroporto, fazer check-in no hotel e pedir ou entender direções na rua com segurança.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "boarding pass",
+      "ipa": "/ˈbɔːrdɪŋ pæs/",
+      "pt": "cartão de embarque"
+    },
+    {
+      "en": "gate",
+      "ipa": "/ɡeɪt/",
+      "pt": "portão de embarque"
+    },
+    {
+      "en": "carry-on",
+      "ipa": "/ˈkæri ɑːn/",
+      "pt": "bagagem de mão"
+    },
+    {
+      "en": "reservation",
+      "ipa": "/ˌrezərˈveɪʃən/",
+      "pt": "reserva"
+    },
+    {
+      "en": "key card",
+      "ipa": "/kiː kɑːrd/",
+      "pt": "cartão-chave do quarto"
+    },
+    {
+      "en": "straight ahead",
+      "ipa": "/streɪt əˈhed/",
+      "pt": "reto, em frente"
+    },
+    {
+      "en": "corner",
+      "ipa": "/ˈkɔːrnər/",
+      "pt": "esquina"
+    },
+    {
+      "en": "block",
+      "ipa": "/blɑːk/",
+      "pt": "quarteirão"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l24-abertura",
+      "kind": "abertura",
+      "title": "Aula 24: Inglês de Viagem: Aeroporto, Hotel e Direções",
+      "lead": "Viajar para o exterior coloca seu inglês em ação imediata em situações práticas e com tempo contado. Nesta aula, você vai aprender as frases essenciais para passar pelo aeroporto, fazer check-in no hotel e pedir ou entender direções na rua com segurança.",
+      "previewItems": [
+        {
+          "en": "boarding pass",
+          "ipa": "/ˈbɔːrdɪŋ pæs/",
+          "pt": "cartão de embarque"
+        },
+        {
+          "en": "gate",
+          "ipa": "/ɡeɪt/",
+          "pt": "portão de embarque"
+        },
+        {
+          "en": "carry-on",
+          "ipa": "/ˈkæri ɑːn/",
+          "pt": "bagagem de mão"
+        },
+        {
+          "en": "reservation",
+          "ipa": "/ˌrezərˈveɪʃən/",
+          "pt": "reserva"
+        },
+        {
+          "en": "key card",
+          "ipa": "/kiː kɑːrd/",
+          "pt": "cartão-chave do quarto"
+        },
+        {
+          "en": "straight ahead",
+          "ipa": "/streɪt əˈhed/",
+          "pt": "reto, em frente"
+        }
+      ]
+    },
+    {
+      "id": "l24-vocab",
+      "kind": "vocabulario",
+      "title": "Expressões-Chave do Embarque ao Destino",
+      "vocabItems": [
+        {
+          "en": "boarding pass",
+          "ipa": "/ˈbɔːrdɪŋ pæs/",
+          "pt": "cartão de embarque"
+        },
+        {
+          "en": "gate",
+          "ipa": "/ɡeɪt/",
+          "pt": "portão de embarque"
+        },
+        {
+          "en": "carry-on",
+          "ipa": "/ˈkæri ɑːn/",
+          "pt": "bagagem de mão"
+        },
+        {
+          "en": "reservation",
+          "ipa": "/ˌrezərˈveɪʃən/",
+          "pt": "reserva"
+        },
+        {
+          "en": "key card",
+          "ipa": "/kiː kɑːrd/",
+          "pt": "cartão-chave do quarto"
+        },
+        {
+          "en": "straight ahead",
+          "ipa": "/streɪt əˈhed/",
+          "pt": "reto, em frente"
+        },
+        {
+          "en": "corner",
+          "ipa": "/ˈkɔːrnər/",
+          "pt": "esquina"
+        },
+        {
+          "en": "block",
+          "ipa": "/blɑːk/",
+          "pt": "quarteirão"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em viagens, clareza e educação valem mais do que frases longas. Dominar um repertório enxuto de perguntas diretas com \"Could you...\", \"Where is...\" e \"I'd like to...\" resolve praticamente qualquer imprevisto no balcão de embarque, na recepção do hotel ou ao se localizar em uma cidade nova."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Where is gate 12?",
+              "/wer ɪz ɡeɪt twelv/",
+              "Onde fica o portão 12? (localização no aeroporto)"
+            ],
+            [
+              "I'd like to check in",
+              "/aɪd laɪk tə tʃek ɪn/",
+              "Eu gostaria de fazer o check-in (balcão de companhia aérea ou hotel)"
+            ],
+            [
+              "Is breakfast included?",
+              "/ɪz ˈbrekfəst ɪnˈkluːdɪd/",
+              "O café da manhã está incluído? (pergunta essencial na recepção)"
+            ],
+            [
+              "Could you show me on the map?",
+              "/kʊd juː ʃoʊ miː ɑːn ðə mæp/",
+              "Você poderia me mostrar no mapa? (pedir orientação visual)"
+            ],
+            [
+              "Go straight ahead",
+              "/ɡoʊ streɪt əˈhed/",
+              "Siga em frente (instrução básica de direção)"
+            ],
+            [
+              "Turn left at the corner",
+              "/tɜːrn left æt ðə ˈkɔːrnər/",
+              "Vire à esquerda na esquina (mudança de direção com ponto de referência)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao pedir ajuda na rua ou em aeroportos, comece sempre com \"Excuse me...\" (/ɪkˈskjuːz miː/) antes da pergunta. Esse pequeno hábito chama a atenção com cortesia e aumenta muito a boa vontade de quem responde."
+        }
+      ]
+    },
+    {
+      "id": "l24-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "boarding pass",
+          "ipa": "/ˈbɔːrdɪŋ pæs/",
+          "pt": "cartão de embarque"
+        },
+        {
+          "en": "gate",
+          "ipa": "/ɡeɪt/",
+          "pt": "portão de embarque"
+        },
+        {
+          "en": "carry-on",
+          "ipa": "/ˈkæri ɑːn/",
+          "pt": "bagagem de mão"
+        },
+        {
+          "en": "reservation",
+          "ipa": "/ˌrezərˈveɪʃən/",
+          "pt": "reserva"
+        },
+        {
+          "en": "key card",
+          "ipa": "/kiː kɑːrd/",
+          "pt": "cartão-chave do quarto"
+        },
+        {
+          "en": "straight ahead",
+          "ipa": "/streɪt əˈhed/",
+          "pt": "reto, em frente"
+        },
+        {
+          "en": "corner",
+          "ipa": "/ˈkɔːrnər/",
+          "pt": "esquina"
+        },
+        {
+          "en": "block",
+          "ipa": "/blɑːk/",
+          "pt": "quarteirão"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "boarding pass (/ˈbɔːrdɪŋ pæs/) = cartão de embarque",
+            "gate (/ɡeɪt/) = portão de embarque",
+            "carry-on (/ˈkæri ɑːn/) = bagagem de mão",
+            "reservation (/ˌrezərˈveɪʃən/) = reserva",
+            "key card (/kiː kɑːrd/) = cartão-chave do quarto",
+            "straight ahead (/streɪt əˈhed/) = reto, em frente",
+            "corner (/ˈkɔːrnər/) = esquina",
+            "block (/blɑːk/) = quarteirão"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l24-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Check-in no balcão do hotel",
+          "en": "Hi, I'd like to check in under Silva.",
+          "ipa": "/haɪ aɪd laɪk tə tʃek ɪn ˈʌndər ˈsɪlvə/",
+          "pt": "Oi, eu gostaria de fazer o check-in no nome Silva.",
+          "tokens": [
+            "Hi,",
+            "I'd like",
+            "to check in",
+            "under Silva."
+          ]
+        },
+        {
+          "context": "Pergunta prática no aeroporto",
+          "en": "Excuse me, how do I get to gate fourteen?",
+          "ipa": "/ɪkˈskjuːz miː haʊ duː aɪ ɡet tə ɡeɪt ˌfɔːrˈtiːn/",
+          "pt": "Com licença, como eu chego ao portão quatorze?",
+          "tokens": [
+            "Excuse me,",
+            "how do I",
+            "get to",
+            "gate fourteen?"
+          ]
+        },
+        {
+          "context": "Entendendo direções simples na rua",
+          "en": "Go straight for two blocks and turn right.",
+          "ipa": "/ɡoʊ streɪt fɔːr tuː blɑːks ænd tɜːrn raɪt/",
+          "pt": "Siga reto por dois quarteirões e vire à direita.",
+          "tokens": [
+            "Go straight",
+            "for two blocks",
+            "and",
+            "turn right."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l24-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Fazendo check-in na recepção de um hotel após um voo longo.",
+        "lines": [
+          {
+            "speaker": "Guest",
+            "en": "Good afternoon! I have a reservation under Marina Costa.",
+            "ipa": "/ɡʊd ˌæftərˈnuːn aɪ hæv ə ˌrezərˈveɪʃən ˈʌndər məˈriːnə ˈkɔːstə/",
+            "pt": "Boa tarde! Eu tenho uma reserva no nome de Marina Costa."
+          },
+          {
+            "speaker": "Receptionist",
+            "en": "Welcome, Ms. Costa! Here is your key card for room 408.",
+            "ipa": "/ˈwelkəm mɪz ˈkɔːstə hɪr ɪz jʊr kiː kɑːrd fɔːr ruːm fɔːr oʊ eɪt/",
+            "pt": "Bem-vinda, Sra. Costa! Aqui está o seu cartão-chave para o quarto 408."
+          },
+          {
+            "speaker": "Guest",
+            "en": "Thank you! Is breakfast included, and where are the elevators?",
+            "ipa": "/θæŋk juː ɪz ˈbrekfəst ɪnˈkluːdɪd ænd wer ɑːr ði ˈeləveɪtərz/",
+            "pt": "Obrigada! O café da manhã está incluído, e onde ficam os elevadores?"
+          },
+          {
+            "speaker": "Receptionist",
+            "en": "Yes, it starts at seven. Just go straight ahead and turn left past the lobby.",
+            "ipa": "/jes ɪt stɑːrts æt ˈsevən dʒʌst ɡoʊ streɪt əˈhed ænd tɜːrn left pæst ðə ˈlɑːbi/",
+            "pt": "Sim, começa às sete. Basta seguir em frente e virar à esquerda depois do saguão."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l24-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"Check-in\" vs. \"Check-out\" e Gorjetas em Hotéis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nos Estados Unidos, o horário padrão de check-in costuma ser às 15h e o de check-out às 11h, mas muitos hotéis guardam sua mala gratuitamente (\"luggage storage\") se você chegar antes. Além disso, em hotéis norte-americanos, é costume deixar uma pequena gorjeta (tip) de 2 a 5 dólares para quem carrega as malas ou para a equipe de limpeza do quarto — algo menos esperado na maior parte da Europa."
+        }
+      ]
+    },
+    {
+      "id": "l24-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l24-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "boarding pass",
+        "promptIpa": "/ˈbɔːrdɪŋ pæs/",
+        "options": [
+          "cartão de embarque",
+          "bagagem de mão",
+          "portão de embarque",
+          "reserva"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “boarding pass” (/ˈbɔːrdɪŋ pæs/) significa “cartão de embarque”.",
+        "feedbackWrong": "A resposta correta é “cartão de embarque”. Revise “boarding pass” (/ˈbɔːrdɪŋ pæs/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l24-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l24-q2",
+        "mode": "choice",
+        "question": "Como dizer “portão de embarque” em inglês?",
+        "options": [
+          "corner",
+          "carry-on",
+          "gate",
+          "straight ahead"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “gate” (/ɡeɪt/) é a forma natural para “portão de embarque”.",
+        "feedbackWrong": "A forma correta é “gate” (/ɡeɪt/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l24-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l24-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "Hi, I'd like to check in under Silva.",
+        "promptIpa": "/haɪ aɪd laɪk tə tʃek ɪn ˈʌndər ˈsɪlvə/",
+        "options": [
+          "Oi, eu gostaria de fazer o check-in no nome Silva.",
+          "cartão-chave do quarto",
+          "cartão de embarque",
+          "Com licença, como eu chego ao portão quatorze?"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “Hi, I'd like to check in under Silva.” — “Oi, eu gostaria de fazer o check-in no nome Silva.”.",
+        "feedbackWrong": "O áudio disse “Hi, I'd like to check in under Silva.”, que significa “Oi, eu gostaria de fazer o check-in no nome Silva.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l24-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l24-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "Hi, I'd like to check in under Silva.",
+        "promptIpa": "/haɪ aɪd laɪk tə tʃek ɪn ˈʌndər ˈsɪlvə/",
+        "promptPt": "Oi, eu gostaria de fazer o check-in no nome Silva.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "Hi,",
+          "I'd like",
+          "to check in",
+          "under Silva."
+        ],
+        "builderShuffled": [
+          "under Silva.",
+          "Hi,",
+          "I'd like",
+          "to check in"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “Hi, I'd like to check in under Silva.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “Hi, I'd like to check in under Silva.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l24-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "boarding pass",
+          "ipa": "/ˈbɔːrdɪŋ pæs/",
+          "pt": "cartão de embarque"
+        },
+        {
+          "en": "gate",
+          "ipa": "/ɡeɪt/",
+          "pt": "portão de embarque"
+        },
+        {
+          "en": "carry-on",
+          "ipa": "/ˈkæri ɑːn/",
+          "pt": "bagagem de mão"
+        },
+        {
+          "en": "reservation",
+          "ipa": "/ˌrezərˈveɪʃən/",
+          "pt": "reserva"
+        },
+        {
+          "en": "key card",
+          "ipa": "/kiː kɑːrd/",
+          "pt": "cartão-chave do quarto"
+        },
+        {
+          "en": "straight ahead",
+          "ipa": "/streɪt əˈhed/",
+          "pt": "reto, em frente"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Expressões-Chave do Embarque ao Destino",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em viagens, clareza e educação valem mais do que frases longas. Dominar um repertório enxuto de perguntas diretas com \"Could you...\", \"Where is...\" e \"I'd like to...\" resolve praticamente qualquer imprevisto no balcão de embarque, na recepção do hotel ou ao se localizar em uma cidade nova."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Where is gate 12?",
+              "/wer ɪz ɡeɪt twelv/",
+              "Onde fica o portão 12? (localização no aeroporto)"
+            ],
+            [
+              "I'd like to check in",
+              "/aɪd laɪk tə tʃek ɪn/",
+              "Eu gostaria de fazer o check-in (balcão de companhia aérea ou hotel)"
+            ],
+            [
+              "Is breakfast included?",
+              "/ɪz ˈbrekfəst ɪnˈkluːdɪd/",
+              "O café da manhã está incluído? (pergunta essencial na recepção)"
+            ],
+            [
+              "Could you show me on the map?",
+              "/kʊd juː ʃoʊ miː ɑːn ðə mæp/",
+              "Você poderia me mostrar no mapa? (pedir orientação visual)"
+            ],
+            [
+              "Go straight ahead",
+              "/ɡoʊ streɪt əˈhed/",
+              "Siga em frente (instrução básica de direção)"
+            ],
+            [
+              "Turn left at the corner",
+              "/tɜːrn left æt ðə ˈkɔːrnər/",
+              "Vire à esquerda na esquina (mudança de direção com ponto de referência)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao pedir ajuda na rua ou em aeroportos, comece sempre com \"Excuse me...\" (/ɪkˈskjuːz miː/) antes da pergunta. Esse pequeno hábito chama a atenção com cortesia e aumenta muito a boa vontade de quem responde."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "boarding pass (/ˈbɔːrdɪŋ pæs/) = cartão de embarque",
+            "gate (/ɡeɪt/) = portão de embarque",
+            "carry-on (/ˈkæri ɑːn/) = bagagem de mão",
+            "reservation (/ˌrezərˈveɪʃən/) = reserva",
+            "key card (/kiː kɑːrd/) = cartão-chave do quarto",
+            "straight ahead (/streɪt əˈhed/) = reto, em frente",
+            "corner (/ˈkɔːrnər/) = esquina",
+            "block (/blɑːk/) = quarteirão"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"Check-in\" vs. \"Check-out\" e Gorjetas em Hotéis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nos Estados Unidos, o horário padrão de check-in costuma ser às 15h e o de check-out às 11h, mas muitos hotéis guardam sua mala gratuitamente (\"luggage storage\") se você chegar antes. Além disso, em hotéis norte-americanos, é costume deixar uma pequena gorjeta (tip) de 2 a 5 dólares para quem carrega as malas ou para a equipe de limpeza do quarto — algo menos esperado na maior parte da Europa."
+        }
+      ]
+    }
+  ]
+}

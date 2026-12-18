@@ -1,0 +1,501 @@
+{
+  "id": 33,
+  "slug": "aula-33",
+  "moduleId": 6,
+  "moduleTitle": "Comparações, Condicionais e Conversa Natural",
+  "cefr": "B1",
+  "title": "Second Conditional: Hipóteses e Situações Imaginárias",
+  "summary": "Nesta aula, você vai aprender a falar sobre sonhos, situações improváveis e cenários imaginários no presente ou futuro, além de dar conselhos de forma natural com \"If I were you\".",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "remote work",
+      "ipa": "/rɪˈmoʊt wɜːrk/",
+      "pt": "trabalho remoto"
+    },
+    {
+      "en": "lottery",
+      "ipa": "/ˈlɑːtəri/",
+      "pt": "loteria"
+    },
+    {
+      "en": "turn down",
+      "ipa": "/tɜːrn daʊn/",
+      "pt": "recusar (uma oferta ou convite)"
+    },
+    {
+      "en": "dream job",
+      "ipa": "/driːm dʒɑːb/",
+      "pt": "emprego dos sonhos"
+    },
+    {
+      "en": "start from scratch",
+      "ipa": "/stɑːrt frʌm skrætʃ/",
+      "pt": "começar do zero"
+    },
+    {
+      "en": "take a sabbatical",
+      "ipa": "/teɪk ə səˈbætɪkəl/",
+      "pt": "tirar um período sabático"
+    },
+    {
+      "en": "in your shoes",
+      "ipa": "/ɪn jʊər ʃuːz/",
+      "pt": "no seu lugar"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l33-abertura",
+      "kind": "abertura",
+      "title": "Aula 33: Second Conditional: Hipóteses e Situações Imaginárias",
+      "lead": "Nesta aula, você vai aprender a falar sobre sonhos, situações improváveis e cenários imaginários no presente ou futuro, além de dar conselhos de forma natural com \"If I were you\".",
+      "previewItems": [
+        {
+          "en": "remote work",
+          "ipa": "/rɪˈmoʊt wɜːrk/",
+          "pt": "trabalho remoto"
+        },
+        {
+          "en": "lottery",
+          "ipa": "/ˈlɑːtəri/",
+          "pt": "loteria"
+        },
+        {
+          "en": "turn down",
+          "ipa": "/tɜːrn daʊn/",
+          "pt": "recusar (uma oferta ou convite)"
+        },
+        {
+          "en": "dream job",
+          "ipa": "/driːm dʒɑːb/",
+          "pt": "emprego dos sonhos"
+        },
+        {
+          "en": "start from scratch",
+          "ipa": "/stɑːrt frʌm skrætʃ/",
+          "pt": "começar do zero"
+        },
+        {
+          "en": "take a sabbatical",
+          "ipa": "/teɪk ə səˈbætɪkəl/",
+          "pt": "tirar um período sabático"
+        }
+      ]
+    },
+    {
+      "id": "l33-sec-1",
+      "kind": "tabela",
+      "title": "Imaginando Cenários com If + Past Simple e Would",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na Second Conditional, imaginamos algo que não é real agora ou que é improvável de acontecer. A fórmula é If + Past Simple, would + verbo. Embora o verbo após if apareça no passado simples, o sentido não é passado — ele corresponde ao nosso \"se eu tivesse...\", \"se eu morasse...\", seguido de \"eu faria...\" (would). Também podemos usar could (poderia) ou might (talvez fizesse) no lugar de would."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "If I had more time, I'd learn Italian.",
+              "/ɪf aɪ hæd mɔːr taɪm aɪd lɜːrn ɪˈtæljən/",
+              "Se eu tivesse mais tempo, aprenderia italiano. (situação imaginária agora)"
+            ],
+            [
+              "What would you do if you won?",
+              "/wʌt wʊd juː duː ɪf juː wʌn/",
+              "O que você faria se ganhasse? (pergunta hipotética)"
+            ],
+            [
+              "If I were you, I'd accept the offer.",
+              "/ɪf aɪ wɜːr juː aɪd ækˈsɛpt ði ˈɔːfər/",
+              "Se eu fosse você, aceitaria a oferta. (conselho clássico)"
+            ],
+            [
+              "She could travel more if she worked remotely.",
+              "/ʃiː kʊd ˈtrævəl mɔːr ɪf ʃiː wɜːrkt rɪˈmoʊtli/",
+              "Ela poderia viajar mais se trabalhasse remoto. (habilidade/possibilidade)"
+            ],
+            [
+              "If we lived closer, we'd visit often.",
+              "/ɪf wiː lɪvd ˈkloʊsər wiːd ˈvɪzɪt ˈɔːfən/",
+              "Se morássemos mais perto, visitaríamos sempre. (hipótese com plural)"
+            ],
+            [
+              "I wouldn't buy that car if I were him.",
+              "/aɪ ˈwʊdənt baɪ ðæt kɑːr ɪf aɪ wɜːr hɪm/",
+              "Eu não compraria aquele carro no lugar dele. (forma negativa wouldn't)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: na escrita formal e em expressões fixas como If I were you, usamos were mesmo para I, he, she e it. Na fala informal do dia a dia, você também vai ouvir If I was..., mas usar If I were you é sempre a escolha mais segura e natural para dar conselhos."
+        }
+      ]
+    },
+    {
+      "id": "l33-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "remote work",
+          "ipa": "/rɪˈmoʊt wɜːrk/",
+          "pt": "trabalho remoto"
+        },
+        {
+          "en": "lottery",
+          "ipa": "/ˈlɑːtəri/",
+          "pt": "loteria"
+        },
+        {
+          "en": "turn down",
+          "ipa": "/tɜːrn daʊn/",
+          "pt": "recusar (uma oferta ou convite)"
+        },
+        {
+          "en": "dream job",
+          "ipa": "/driːm dʒɑːb/",
+          "pt": "emprego dos sonhos"
+        },
+        {
+          "en": "start from scratch",
+          "ipa": "/stɑːrt frʌm skrætʃ/",
+          "pt": "começar do zero"
+        },
+        {
+          "en": "take a sabbatical",
+          "ipa": "/teɪk ə səˈbætɪkəl/",
+          "pt": "tirar um período sabático"
+        },
+        {
+          "en": "in your shoes",
+          "ipa": "/ɪn jʊər ʃuːz/",
+          "pt": "no seu lugar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "remote work (/rɪˈmoʊt wɜːrk/) = trabalho remoto",
+            "lottery (/ˈlɑːtəri/) = loteria",
+            "turn down (/tɜːrn daʊn/) = recusar (uma oferta ou convite)",
+            "dream job (/driːm dʒɑːb/) = emprego dos sonhos",
+            "start from scratch (/stɑːrt frʌm skrætʃ/) = começar do zero",
+            "take a sabbatical (/teɪk ə səˈbætɪkəl/) = tirar um período sabático",
+            "in your shoes (/ɪn jʊər ʃuːz/) = no seu lugar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l33-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Cenário imaginário no presente",
+          "en": "If I spoke Japanese, I would move to Tokyo.",
+          "ipa": "/ɪf aɪ spoʊk ˌdʒæpəˈniːz aɪ wʊd muːv tuː ˈtoʊkioʊ/",
+          "pt": "Se eu falasse japonês, me mudaria para Tóquio.",
+          "tokens": [
+            "If I",
+            "spoke Japanese,",
+            "I would",
+            "move to",
+            "Tokyo."
+          ]
+        },
+        {
+          "context": "Dando conselho educado",
+          "en": "If I were you, I'd ask for a higher salary.",
+          "ipa": "/ɪf aɪ wɜːr juː aɪd æsk fɔːr ə ˈhaɪər ˈsæləri/",
+          "pt": "Se eu fosse você, pediria um salário maior.",
+          "tokens": [
+            "If I",
+            "were you,",
+            "I'd ask for",
+            "a higher",
+            "salary."
+          ]
+        },
+        {
+          "context": "Hipótese com could",
+          "en": "We could adopt a dog if we had a bigger yard.",
+          "ipa": "/wiː kʊd əˈdɑːpt ə dɔːɡ ɪf wiː hæd ə ˈbɪɡər jɑːrd/",
+          "pt": "Poderíamos adotar um cachorro se tivéssemos um quintal maior.",
+          "tokens": [
+            "We could",
+            "adopt a dog",
+            "if we had",
+            "a bigger",
+            "yard."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l33-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Conversa entre amigos sobre uma proposta de emprego",
+        "lines": [
+          {
+            "speaker": "Mateo",
+            "en": "What would you do if you got a job offer in another country?",
+            "ipa": "/wʌt wʊd juː duː ɪf juː ɡɑːt ə dʒɑːb ˈɔːfər ɪn əˈnʌðər ˈkʌntri/",
+            "pt": "O que você faria se recebesse uma proposta de emprego em outro país?"
+          },
+          {
+            "speaker": "Chloe",
+            "en": "Honestly, if the role were remote, I'd accept it right away.",
+            "ipa": "/ˈɑːnɪstli ɪf ðə roʊl wɜːr rɪˈmoʊt aɪd ækˈsɛpt ɪt raɪt əˈweɪ/",
+            "pt": "Sinceramente, se a vaga fosse remota, eu aceitaria na hora."
+          },
+          {
+            "speaker": "Mateo",
+            "en": "What if you had to relocate by next month?",
+            "ipa": "/wʌt ɪf juː hæd tuː ˌriːloʊˈkeɪt baɪ nɛkst mʌnθ/",
+            "pt": "E se você tivesse que se mudar até o mês que vem?"
+          },
+          {
+            "speaker": "Chloe",
+            "en": "If I were in your shoes, I'd negotiate a bit more time to plan.",
+            "ipa": "/ɪf aɪ wɜːr ɪn jʊər ʃuːz aɪd nɪˈɡoʊʃieɪt ə bɪt mɔːr taɪm tuː plæn/",
+            "pt": "No seu lugar, eu negociaria um pouco mais de tempo para planejar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l33-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Dando Conselhos com Diplomacia",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, dizer diretamente \"You should do this\" pode soar mandão dependendo da intimidade. Prefira abrir o conselho com \"If I were you, I'd...\" (Se eu fosse você, eu...) ou \"If I were in your shoes, I might...\" (No seu lugar, eu talvez...), colocando a sugestão como uma perspectiva pessoal em vez de uma ordem."
+        }
+      ]
+    },
+    {
+      "id": "l33-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l33-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "remote work",
+        "promptIpa": "/rɪˈmoʊt wɜːrk/",
+        "options": [
+          "trabalho remoto",
+          "começar do zero",
+          "emprego dos sonhos",
+          "recusar (uma oferta ou convite)"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “remote work” (/rɪˈmoʊt wɜːrk/) significa “trabalho remoto”.",
+        "feedbackWrong": "A resposta correta é “trabalho remoto”. Revise “remote work” (/rɪˈmoʊt wɜːrk/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l33-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l33-q2",
+        "mode": "choice",
+        "question": "Como dizer “loteria” em inglês?",
+        "options": [
+          "in your shoes",
+          "lottery",
+          "remote work",
+          "dream job"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Exato! “lottery” (/ˈlɑːtəri/) é a forma natural para “loteria”.",
+        "feedbackWrong": "A forma correta é “lottery” (/ˈlɑːtəri/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l33-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l33-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "If I spoke Japanese, I would move to Tokyo.",
+        "promptIpa": "/ɪf aɪ spoʊk ˌdʒæpəˈniːz aɪ wʊd muːv tuː ˈtoʊkioʊ/",
+        "options": [
+          "começar do zero",
+          "loteria",
+          "Se eu falasse japonês, me mudaria para Tóquio.",
+          "emprego dos sonhos"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “If I spoke Japanese, I would move to Tokyo.” — “Se eu falasse japonês, me mudaria para Tóquio.”.",
+        "feedbackWrong": "O áudio disse “If I spoke Japanese, I would move to Tokyo.”, que significa “Se eu falasse japonês, me mudaria para Tóquio.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l33-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l33-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "If I spoke Japanese, I would move to Tokyo.",
+        "promptIpa": "/ɪf aɪ spoʊk ˌdʒæpəˈniːz aɪ wʊd muːv tuː ˈtoʊkioʊ/",
+        "promptPt": "Se eu falasse japonês, me mudaria para Tóquio.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "If I",
+          "spoke Japanese,",
+          "I would",
+          "move to",
+          "Tokyo."
+        ],
+        "builderShuffled": [
+          "Tokyo.",
+          "move to",
+          "If I",
+          "spoke Japanese,",
+          "I would"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “If I spoke Japanese, I would move to Tokyo.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “If I spoke Japanese, I would move to Tokyo.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l33-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "remote work",
+          "ipa": "/rɪˈmoʊt wɜːrk/",
+          "pt": "trabalho remoto"
+        },
+        {
+          "en": "lottery",
+          "ipa": "/ˈlɑːtəri/",
+          "pt": "loteria"
+        },
+        {
+          "en": "turn down",
+          "ipa": "/tɜːrn daʊn/",
+          "pt": "recusar (uma oferta ou convite)"
+        },
+        {
+          "en": "dream job",
+          "ipa": "/driːm dʒɑːb/",
+          "pt": "emprego dos sonhos"
+        },
+        {
+          "en": "start from scratch",
+          "ipa": "/stɑːrt frʌm skrætʃ/",
+          "pt": "começar do zero"
+        },
+        {
+          "en": "take a sabbatical",
+          "ipa": "/teɪk ə səˈbætɪkəl/",
+          "pt": "tirar um período sabático"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Imaginando Cenários com If + Past Simple e Would",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na Second Conditional, imaginamos algo que não é real agora ou que é improvável de acontecer. A fórmula é If + Past Simple, would + verbo. Embora o verbo após if apareça no passado simples, o sentido não é passado — ele corresponde ao nosso \"se eu tivesse...\", \"se eu morasse...\", seguido de \"eu faria...\" (would). Também podemos usar could (poderia) ou might (talvez fizesse) no lugar de would."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "If I had more time, I'd learn Italian.",
+              "/ɪf aɪ hæd mɔːr taɪm aɪd lɜːrn ɪˈtæljən/",
+              "Se eu tivesse mais tempo, aprenderia italiano. (situação imaginária agora)"
+            ],
+            [
+              "What would you do if you won?",
+              "/wʌt wʊd juː duː ɪf juː wʌn/",
+              "O que você faria se ganhasse? (pergunta hipotética)"
+            ],
+            [
+              "If I were you, I'd accept the offer.",
+              "/ɪf aɪ wɜːr juː aɪd ækˈsɛpt ði ˈɔːfər/",
+              "Se eu fosse você, aceitaria a oferta. (conselho clássico)"
+            ],
+            [
+              "She could travel more if she worked remotely.",
+              "/ʃiː kʊd ˈtrævəl mɔːr ɪf ʃiː wɜːrkt rɪˈmoʊtli/",
+              "Ela poderia viajar mais se trabalhasse remoto. (habilidade/possibilidade)"
+            ],
+            [
+              "If we lived closer, we'd visit often.",
+              "/ɪf wiː lɪvd ˈkloʊsər wiːd ˈvɪzɪt ˈɔːfən/",
+              "Se morássemos mais perto, visitaríamos sempre. (hipótese com plural)"
+            ],
+            [
+              "I wouldn't buy that car if I were him.",
+              "/aɪ ˈwʊdənt baɪ ðæt kɑːr ɪf aɪ wɜːr hɪm/",
+              "Eu não compraria aquele carro no lugar dele. (forma negativa wouldn't)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: na escrita formal e em expressões fixas como If I were you, usamos were mesmo para I, he, she e it. Na fala informal do dia a dia, você também vai ouvir If I was..., mas usar If I were you é sempre a escolha mais segura e natural para dar conselhos."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "remote work (/rɪˈmoʊt wɜːrk/) = trabalho remoto",
+            "lottery (/ˈlɑːtəri/) = loteria",
+            "turn down (/tɜːrn daʊn/) = recusar (uma oferta ou convite)",
+            "dream job (/driːm dʒɑːb/) = emprego dos sonhos",
+            "start from scratch (/stɑːrt frʌm skrætʃ/) = começar do zero",
+            "take a sabbatical (/teɪk ə səˈbætɪkəl/) = tirar um período sabático",
+            "in your shoes (/ɪn jʊər ʃuːz/) = no seu lugar"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Dando Conselhos com Diplomacia",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, dizer diretamente \"You should do this\" pode soar mandão dependendo da intimidade. Prefira abrir o conselho com \"If I were you, I'd...\" (Se eu fosse você, eu...) ou \"If I were in your shoes, I might...\" (No seu lugar, eu talvez...), colocando a sugestão como uma perspectiva pessoal em vez de uma ordem."
+        }
+      ]
+    }
+  ]
+}

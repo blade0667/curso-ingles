@@ -1,0 +1,501 @@
+{
+  "id": 20,
+  "slug": "aula-20",
+  "moduleId": 4,
+  "moduleTitle": "Futuro, Planos, Viagens e Pedidos",
+  "cefr": "A2",
+  "title": "Present Continuous para Compromissos Agendados",
+  "summary": "Você já conhece o Present Continuous para ações acontecendo agora, mas no inglês real ele é a forma mais natural para falar de compromissos com data, hora ou pessoa já marcados na agenda.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "tonight",
+      "ipa": "/təˈnaɪt/",
+      "pt": "hoje à noite"
+    },
+    {
+      "en": "tomorrow",
+      "ipa": "/təˈmɑːroʊ/",
+      "pt": "amanhã"
+    },
+    {
+      "en": "next week",
+      "ipa": "/nekst wiːk/",
+      "pt": "semana que vem"
+    },
+    {
+      "en": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pt": "consulta, horário marcado"
+    },
+    {
+      "en": "schedule",
+      "ipa": "/ˈskedʒuːl/",
+      "pt": "agenda, cronograma"
+    },
+    {
+      "en": "free",
+      "ipa": "/friː/",
+      "pt": "livre, disponível"
+    },
+    {
+      "en": "cancel",
+      "ipa": "/ˈkænsəl/",
+      "pt": "cancelar"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l20-abertura",
+      "kind": "abertura",
+      "title": "Aula 20: Present Continuous para Compromissos Agendados",
+      "lead": "Você já conhece o Present Continuous para ações acontecendo agora, mas no inglês real ele é a forma mais natural para falar de compromissos com data, hora ou pessoa já marcados na agenda.",
+      "previewItems": [
+        {
+          "en": "tonight",
+          "ipa": "/təˈnaɪt/",
+          "pt": "hoje à noite"
+        },
+        {
+          "en": "tomorrow",
+          "ipa": "/təˈmɑːroʊ/",
+          "pt": "amanhã"
+        },
+        {
+          "en": "next week",
+          "ipa": "/nekst wiːk/",
+          "pt": "semana que vem"
+        },
+        {
+          "en": "appointment",
+          "ipa": "/əˈpɔɪntmənt/",
+          "pt": "consulta, horário marcado"
+        },
+        {
+          "en": "schedule",
+          "ipa": "/ˈskedʒuːl/",
+          "pt": "agenda, cronograma"
+        },
+        {
+          "en": "free",
+          "ipa": "/friː/",
+          "pt": "livre, disponível"
+        }
+      ]
+    },
+    {
+      "id": "l20-sec-1",
+      "kind": "tabela",
+      "title": "Agenda Confirmada com Be + Verbo-ing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando um plano deixou de ser apenas uma intenção e já está acertado — passagem comprada, consulta marcada, jantar combinado com amigos —, nativos preferem usar o Present Continuous junto com uma expressão de tempo futuro (tonight, tomorrow, next Friday). Isso transmite clareza de que o compromisso está firme."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I'm meeting Sarah tonight",
+              "/aɪm ˈmiːtɪŋ ˈserə təˈnaɪt/",
+              "Vou encontrar a Sarah hoje à noite (encontro já combinado)"
+            ],
+            [
+              "We're flying to Madrid",
+              "/wɪr ˈflaɪɪŋ tə məˈdrɪd/",
+              "Vamos voar para Madri (passagem já comprada)"
+            ],
+            [
+              "She's seeing the doctor",
+              "/ʃiːz ˈsiːɪŋ ðə ˈdɑːktər/",
+              "Ela vai ao médico (consulta agendada)"
+            ],
+            [
+              "Are you working tomorrow?",
+              "/ɑːr juː ˈwɜːrkɪŋ təˈmɑːroʊ/",
+              "Você vai trabalhar amanhã? (pergunta sobre escala/agenda)"
+            ],
+            [
+              "I'm not doing anything",
+              "/aɪm nɑːt ˈduːɪŋ ˈeniθɪŋ/",
+              "Não vou fazer nada (agenda livre)"
+            ],
+            [
+              "What are you doing later?",
+              "/wʌt ɑːr juː ˈduːɪŋ ˈleɪtər/",
+              "O que você vai fazer mais tarde? (convite indireto muito comum)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Para evitar ambiguidade entre \"agora\" e \"futuro\", quase sempre incluímos um marcador de tempo (tomorrow, at 7, next week) — ou o contexto da conversa já deixa claro que se trata de um plano futuro."
+        }
+      ]
+    },
+    {
+      "id": "l20-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "tonight",
+          "ipa": "/təˈnaɪt/",
+          "pt": "hoje à noite"
+        },
+        {
+          "en": "tomorrow",
+          "ipa": "/təˈmɑːroʊ/",
+          "pt": "amanhã"
+        },
+        {
+          "en": "next week",
+          "ipa": "/nekst wiːk/",
+          "pt": "semana que vem"
+        },
+        {
+          "en": "appointment",
+          "ipa": "/əˈpɔɪntmənt/",
+          "pt": "consulta, horário marcado"
+        },
+        {
+          "en": "schedule",
+          "ipa": "/ˈskedʒuːl/",
+          "pt": "agenda, cronograma"
+        },
+        {
+          "en": "free",
+          "ipa": "/friː/",
+          "pt": "livre, disponível"
+        },
+        {
+          "en": "cancel",
+          "ipa": "/ˈkænsəl/",
+          "pt": "cancelar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "tonight (/təˈnaɪt/) = hoje à noite",
+            "tomorrow (/təˈmɑːroʊ/) = amanhã",
+            "next week (/nekst wiːk/) = semana que vem",
+            "appointment (/əˈpɔɪntmənt/) = consulta, horário marcado",
+            "schedule (/ˈskedʒuːl/) = agenda, cronograma",
+            "free (/friː/) = livre, disponível",
+            "cancel (/ˈkænsəl/) = cancelar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l20-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Encontro já marcado com horário definido",
+          "en": "I'm meeting the designer at three tomorrow.",
+          "ipa": "/aɪm ˈmiːtɪŋ ðə dɪˈzaɪnər æt θriː təˈmɑːroʊ/",
+          "pt": "Vou me reunir com a designer às três amanhã.",
+          "tokens": [
+            "I'm",
+            "meeting",
+            "the designer",
+            "at three",
+            "tomorrow."
+          ]
+        },
+        {
+          "context": "Viagem com passagens já compradas",
+          "en": "We're flying to Lisbon early next Friday.",
+          "ipa": "/wɪr ˈflaɪɪŋ tə ˈlɪzbən ˈɜːrli nekst ˈfraɪdeɪ/",
+          "pt": "Vamos voar para Lisboa cedo na próxima sexta.",
+          "tokens": [
+            "We're",
+            "flying",
+            "to Lisbon",
+            "early",
+            "next Friday."
+          ]
+        },
+        {
+          "context": "Pergunta sobre a agenda de alguém",
+          "en": "Are you doing anything special this weekend?",
+          "ipa": "/ɑːr juː ˈduːɪŋ ˈeniθɪŋ ˈspeʃəl ðɪs ˈwiːkend/",
+          "pt": "Você vai fazer algo especial neste fim de semana?",
+          "tokens": [
+            "Are",
+            "you",
+            "doing",
+            "anything special",
+            "this weekend?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l20-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Tentando marcar um jantar entre dois amigos ocupados.",
+        "lines": [
+          {
+            "speaker": "Sofia",
+            "en": "What are you doing tonight? Want to grab dinner?",
+            "ipa": "/wʌt ɑːr juː ˈduːɪŋ təˈnaɪt wɑːnt tə ɡræb ˈdɪnər/",
+            "pt": "O que você vai fazer hoje à noite? Quer jantar?"
+          },
+          {
+            "speaker": "Daniel",
+            "en": "I can't tonight, I'm seeing my dentist at six.",
+            "ipa": "/aɪ kænt təˈnaɪt aɪm ˈsiːɪŋ maɪ ˈdentɪst æt sɪks/",
+            "pt": "Hoje não consigo, vou ao meu dentista às seis."
+          },
+          {
+            "speaker": "Sofia",
+            "en": "How about tomorrow? Are you working late?",
+            "ipa": "/haʊ əˈbaʊt təˈmɑːroʊ ɑːr juː ˈwɜːrkɪŋ leɪt/",
+            "pt": "E amanhã? Você vai trabalhar até tarde?"
+          },
+          {
+            "speaker": "Daniel",
+            "en": "No, I'm not doing anything tomorrow evening. Let's go!",
+            "ipa": "/noʊ aɪm nɑːt ˈduːɪŋ ˈeniθɪŋ təˈmɑːroʊ ˈiːvnɪŋ lets ɡoʊ/",
+            "pt": "Não, não vou fazer nada amanhã à noite. Vamos!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l20-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"What Are You Doing This Weekend?\" como Convite",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, perguntar \"What are you doing tonight?\" ou \"Are you doing anything on Saturday?\" raramente é só curiosidade: na maioria das vezes é a abertura educada para fazer um convite. Se você estiver livre, responder \"Nothing much, why?\" (Nada demais, por quê?) abre espaço natural para a pessoa propor o programa."
+        }
+      ]
+    },
+    {
+      "id": "l20-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l20-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "tonight",
+        "promptIpa": "/təˈnaɪt/",
+        "options": [
+          "hoje à noite",
+          "consulta, horário marcado",
+          "semana que vem",
+          "agenda, cronograma"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “tonight” (/təˈnaɪt/) significa “hoje à noite”.",
+        "feedbackWrong": "A resposta correta é “hoje à noite”. Revise “tonight” (/təˈnaɪt/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l20-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l20-q2",
+        "mode": "choice",
+        "question": "Como dizer “amanhã” em inglês?",
+        "options": [
+          "appointment",
+          "tomorrow",
+          "tonight",
+          "schedule"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Exato! “tomorrow” (/təˈmɑːroʊ/) é a forma natural para “amanhã”.",
+        "feedbackWrong": "A forma correta é “tomorrow” (/təˈmɑːroʊ/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l20-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l20-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I'm meeting the designer at three tomorrow.",
+        "promptIpa": "/aɪm ˈmiːtɪŋ ðə dɪˈzaɪnər æt θriː təˈmɑːroʊ/",
+        "options": [
+          "Vou me reunir com a designer às três amanhã.",
+          "hoje à noite",
+          "amanhã",
+          "livre, disponível"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I'm meeting the designer at three tomorrow.” — “Vou me reunir com a designer às três amanhã.”.",
+        "feedbackWrong": "O áudio disse “I'm meeting the designer at three tomorrow.”, que significa “Vou me reunir com a designer às três amanhã.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l20-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l20-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I'm meeting the designer at three tomorrow.",
+        "promptIpa": "/aɪm ˈmiːtɪŋ ðə dɪˈzaɪnər æt θriː təˈmɑːroʊ/",
+        "promptPt": "Vou me reunir com a designer às três amanhã.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I'm",
+          "meeting",
+          "the designer",
+          "at three",
+          "tomorrow."
+        ],
+        "builderShuffled": [
+          "the designer",
+          "at three",
+          "I'm",
+          "meeting",
+          "tomorrow."
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I'm meeting the designer at three tomorrow.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I'm meeting the designer at three tomorrow.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l20-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "tonight",
+          "ipa": "/təˈnaɪt/",
+          "pt": "hoje à noite"
+        },
+        {
+          "en": "tomorrow",
+          "ipa": "/təˈmɑːroʊ/",
+          "pt": "amanhã"
+        },
+        {
+          "en": "next week",
+          "ipa": "/nekst wiːk/",
+          "pt": "semana que vem"
+        },
+        {
+          "en": "appointment",
+          "ipa": "/əˈpɔɪntmənt/",
+          "pt": "consulta, horário marcado"
+        },
+        {
+          "en": "schedule",
+          "ipa": "/ˈskedʒuːl/",
+          "pt": "agenda, cronograma"
+        },
+        {
+          "en": "free",
+          "ipa": "/friː/",
+          "pt": "livre, disponível"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Agenda Confirmada com Be + Verbo-ing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando um plano deixou de ser apenas uma intenção e já está acertado — passagem comprada, consulta marcada, jantar combinado com amigos —, nativos preferem usar o Present Continuous junto com uma expressão de tempo futuro (tonight, tomorrow, next Friday). Isso transmite clareza de que o compromisso está firme."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I'm meeting Sarah tonight",
+              "/aɪm ˈmiːtɪŋ ˈserə təˈnaɪt/",
+              "Vou encontrar a Sarah hoje à noite (encontro já combinado)"
+            ],
+            [
+              "We're flying to Madrid",
+              "/wɪr ˈflaɪɪŋ tə məˈdrɪd/",
+              "Vamos voar para Madri (passagem já comprada)"
+            ],
+            [
+              "She's seeing the doctor",
+              "/ʃiːz ˈsiːɪŋ ðə ˈdɑːktər/",
+              "Ela vai ao médico (consulta agendada)"
+            ],
+            [
+              "Are you working tomorrow?",
+              "/ɑːr juː ˈwɜːrkɪŋ təˈmɑːroʊ/",
+              "Você vai trabalhar amanhã? (pergunta sobre escala/agenda)"
+            ],
+            [
+              "I'm not doing anything",
+              "/aɪm nɑːt ˈduːɪŋ ˈeniθɪŋ/",
+              "Não vou fazer nada (agenda livre)"
+            ],
+            [
+              "What are you doing later?",
+              "/wʌt ɑːr juː ˈduːɪŋ ˈleɪtər/",
+              "O que você vai fazer mais tarde? (convite indireto muito comum)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Para evitar ambiguidade entre \"agora\" e \"futuro\", quase sempre incluímos um marcador de tempo (tomorrow, at 7, next week) — ou o contexto da conversa já deixa claro que se trata de um plano futuro."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "tonight (/təˈnaɪt/) = hoje à noite",
+            "tomorrow (/təˈmɑːroʊ/) = amanhã",
+            "next week (/nekst wiːk/) = semana que vem",
+            "appointment (/əˈpɔɪntmənt/) = consulta, horário marcado",
+            "schedule (/ˈskedʒuːl/) = agenda, cronograma",
+            "free (/friː/) = livre, disponível",
+            "cancel (/ˈkænsəl/) = cancelar"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"What Are You Doing This Weekend?\" como Convite",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, perguntar \"What are you doing tonight?\" ou \"Are you doing anything on Saturday?\" raramente é só curiosidade: na maioria das vezes é a abertura educada para fazer um convite. Se você estiver livre, responder \"Nothing much, why?\" (Nada demais, por quê?) abre espaço natural para a pessoa propor o programa."
+        }
+      ]
+    }
+  ]
+}

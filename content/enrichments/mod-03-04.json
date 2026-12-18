@@ -1,0 +1,632 @@
+{
+  "13": {
+    "examples": [
+      {
+        "context": "Som de /t/ no -ed após consoante surda",
+        "en": "I worked late at the office yesterday.",
+        "ipa": "/aɪ wɜːrkt leɪt æt ði ˈɔːfɪs ˈjestərdeɪ/",
+        "pt": "Eu trabalhei até tarde no escritório ontem.",
+        "tokens": ["I", "worked", "late", "at the office", "yesterday."]
+      },
+      {
+        "context": "Som de /d/ no -ed após vogal ou consoante sonora",
+        "en": "We played soccer and talked for hours.",
+        "ipa": "/wiː pleɪd ˈsɑːkər ænd tɔːkt fɔːr ˈaʊərz/",
+        "pt": "Nós jogamos futebol e conversamos por horas.",
+        "tokens": ["We", "played", "soccer", "and talked", "for hours."]
+      },
+      {
+        "context": "Som de /ɪd/ com sílaba extra após /t/ ou /d/",
+        "en": "She wanted to leave, so we decided quickly.",
+        "ipa": "/ʃiː ˈwɑːntɪd tə liːv soʊ wiː dɪˈsaɪdɪd ˈkwɪkli/",
+        "pt": "Ela quis sair, então decidimos rapidamente.",
+        "tokens": ["She", "wanted", "to leave,", "so we", "decided", "quickly."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois colegas conversando na segunda-feira de manhã sobre o fim de semana.",
+      "lines": [
+        {
+          "speaker": "Lucas",
+          "en": "Hey Maya, how was your weekend?",
+          "ipa": "/heɪ ˈmaɪə haʊ wʌz jʊr ˈwiːkend/",
+          "pt": "Oi Maya, como foi o seu fim de semana?"
+        },
+        {
+          "speaker": "Maya",
+          "en": "Pretty quiet. I cleaned my apartment and studied all Saturday.",
+          "ipa": "/ˈprɪti ˈkwaɪət aɪ kliːnd maɪ əˈpɑːrtmənt ænd ˈstʌdid ɔːl ˈsætərdeɪ/",
+          "pt": "Bem tranquilo. Eu limpei meu apartamento e estudei o sábado inteiro."
+        },
+        {
+          "speaker": "Lucas",
+          "en": "Nice! I watched a great documentary and cooked dinner for my parents.",
+          "ipa": "/naɪs aɪ wɑːtʃt ə ɡreɪt ˌdɑːkjəˈmentəri ænd kʊkt ˈdɪnər fɔːr maɪ ˈperənts/",
+          "pt": "Legal! Eu assisti a um ótimo documentário e fiz o jantar para os meus pais."
+        },
+        {
+          "speaker": "Maya",
+          "en": "That sounds lovely. I needed a relaxing weekend like that.",
+          "ipa": "/ðæt saʊndz ˈlʌvli aɪ ˈniːdɪd ə rɪˈlæksɪŋ ˈwiːkend laɪk ðæt/",
+          "pt": "Parece ótimo. Eu precisava de um fim de semana relaxante assim."
+        }
+      ]
+    }
+  },
+  "14": {
+    "examples": [
+      {
+        "context": "Verbos irregulares de rotina e deslocamento",
+        "en": "We went downtown and bought fresh bread.",
+        "ipa": "/wiː went ˌdaʊnˈtaʊn ænd bɔːt freʃ bred/",
+        "pt": "Nós fomos ao centro e compramos pão fresco.",
+        "tokens": ["We", "went", "downtown", "and bought", "fresh bread."]
+      },
+      {
+        "context": "Uso de had e made no passado",
+        "en": "He made coffee and had a quick breakfast.",
+        "ipa": "/hiː meɪd ˈkɔːfi ænd hæd ə kwɪk ˈbrekfəst/",
+        "pt": "Ele fez café e tomou um café da manhã rápido.",
+        "tokens": ["He", "made", "coffee", "and had", "a quick breakfast."]
+      },
+      {
+        "context": "Uso de took e saw em uma viagem",
+        "en": "I took the early train and saw my old friend.",
+        "ipa": "/aɪ tʊk ði ˈɜːrli treɪn ænd sɔː maɪ oʊld frend/",
+        "pt": "Eu peguei o trem cedo e vi meu velho amigo.",
+        "tokens": ["I", "took", "the early train", "and saw", "my old friend."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Duas amigas comentando o que fizeram no dia anterior.",
+      "lines": [
+        {
+          "speaker": "Carla",
+          "en": "I saw your photo from the new bakery!",
+          "ipa": "/aɪ sɔː jʊr ˈfoʊtoʊ frʌm ðə nuː ˈbeɪkəri/",
+          "pt": "Eu vi sua foto na padaria nova!"
+        },
+        {
+          "speaker": "Elena",
+          "en": "Oh, yes! I went there right after work and got two croissants.",
+          "ipa": "/oʊ jes aɪ went ðer raɪt ˈæftər wɜːrk ænd ɡɑːt tuː krəˈsɑːnts/",
+          "pt": "Ah, sim! Eu fui lá logo depois do trabalho e comprei dois croissants."
+        },
+        {
+          "speaker": "Carla",
+          "en": "I heard their espresso is amazing too.",
+          "ipa": "/aɪ hɜːrd ðer eˈspresoʊ ɪz əˈmeɪzɪŋ tuː/",
+          "pt": "Eu ouvi dizer que o espresso deles é incrível também."
+        },
+        {
+          "speaker": "Elena",
+          "en": "It really is. We had a great time there.",
+          "ipa": "/ɪt ˈrɪəli ɪz wiː hæd ə ɡreɪt taɪm ðer/",
+          "pt": "É mesmo. A gente se divertiu muito lá."
+        }
+      ]
+    }
+  },
+  "15": {
+    "examples": [
+      {
+        "context": "Pergunta com did e verbo na forma base",
+        "en": "Did you call the client before lunch?",
+        "ipa": "/dɪd juː kɔːl ðə ˈklaɪənt bɪˈfɔːr lʌntʃ/",
+        "pt": "Você ligou para o cliente antes do almoço?",
+        "tokens": ["Did", "you", "call", "the client", "before lunch?"]
+      },
+      {
+        "context": "Negativa com didn't mantendo o verbo na forma base",
+        "en": "We didn't have enough time to finish.",
+        "ipa": "/wiː ˈdɪdənt hæv ɪˈnʌf taɪm tə ˈfɪnɪʃ/",
+        "pt": "Nós não tivemos tempo suficiente para terminar.",
+        "tokens": ["We", "didn't", "have", "enough time", "to finish."]
+      },
+      {
+        "context": "Pergunta e negativa com was/were (verbo to be)",
+        "en": "Were you tired, or was the flight smooth?",
+        "ipa": "/wɜːr juː ˈtaɪərd ɔːr wʌz ðə flaɪt smuːð/",
+        "pt": "Você estava cansado ou o voo foi tranquilo?",
+        "tokens": ["Were", "you", "tired,", "or was", "the flight", "smooth?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Um amigo perguntando sobre um show que aconteceu ontem à noite.",
+      "lines": [
+        {
+          "speaker": "Pedro",
+          "en": "Did you go to the concert last night?",
+          "ipa": "/dɪd juː ɡoʊ tə ðə ˈkɑːnsərt læst naɪt/",
+          "pt": "Você foi ao show ontem à noite?"
+        },
+        {
+          "speaker": "Sam",
+          "en": "No, I didn't go. I wasn't feeling well after work.",
+          "ipa": "/noʊ aɪ ˈdɪdənt ɡoʊ aɪ ˈwʌzənt ˈfiːlɪŋ wel ˈæftər wɜːrk/",
+          "pt": "Não, eu não fui. Eu não estava me sentindo bem depois do trabalho."
+        },
+        {
+          "speaker": "Pedro",
+          "en": "Oh, sorry to hear that. Were you able to rest?",
+          "ipa": "/oʊ ˈsɑːri tə hɪr ðæt wɜːr juː ˈeɪbəl tə rest/",
+          "pt": "Poxa, sinto muito. Você conseguiu descansar?"
+        },
+        {
+          "speaker": "Sam",
+          "en": "Yeah, I slept ten hours and feel much better today.",
+          "ipa": "/jeə aɪ slept ten ˈaʊərz ænd fiːl mʌtʃ ˈbetər təˈdeɪ/",
+          "pt": "Sim, dormi dez horas e me sinto muito melhor hoje."
+        }
+      ]
+    }
+  },
+  "16": {
+    "examples": [
+      {
+        "context": "Ação em andamento interrompida por evento pontual",
+        "en": "I was cooking dinner when the lights went out.",
+        "ipa": "/aɪ wʌz ˈkʊkɪŋ ˈdɪnər wen ðə laɪts went aʊt/",
+        "pt": "Eu estava fazendo o jantar quando a luz acabou.",
+        "tokens": ["I", "was cooking", "dinner", "when", "the lights", "went out."]
+      },
+      {
+        "context": "Uso de while para introduzir ação longa",
+        "en": "She met an old friend while she was jogging.",
+        "ipa": "/ʃiː met ən oʊld frend waɪl ʃiː wʌz ˈdʒɑːɡɪŋ/",
+        "pt": "Ela encontrou um velho amigo enquanto estava correndo.",
+        "tokens": ["She", "met", "an old friend", "while", "she was jogging."]
+      },
+      {
+        "context": "Pergunta sobre o que alguém fazia em um momento exato",
+        "en": "What were you doing at nine last night?",
+        "ipa": "/wʌt wɜːr juː ˈduːɪŋ æt naɪn læst naɪt/",
+        "pt": "O que você estava fazendo às nove ontem à noite?",
+        "tokens": ["What", "were", "you", "doing", "at nine", "last night?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Explicando por que não atendeu uma ligação importante.",
+      "lines": [
+        {
+          "speaker": "Nina",
+          "en": "Hey, I called you twice this morning!",
+          "ipa": "/heɪ aɪ kɔːld juː twaɪs ðɪs ˈmɔːrnɪŋ/",
+          "pt": "Ei, eu te liguei duas vezes hoje de manhã!"
+        },
+        {
+          "speaker": "Rafael",
+          "en": "Sorry! I was driving in heavy rain when you called.",
+          "ipa": "/ˈsɑːri aɪ wʌz ˈdraɪvɪŋ ɪn ˈhevi reɪn wen juː kɔːld/",
+          "pt": "Desculpa! Eu estava dirigindo na chuva forte quando você ligou."
+        },
+        {
+          "speaker": "Nina",
+          "en": "No problem at all. I was just checking if you needed a ride.",
+          "ipa": "/noʊ ˈprɑːbləm æt ɔːl aɪ wʌz dʒʌst ˈtʃekɪŋ ɪf juː ˈniːdɪd ə raɪd/",
+          "pt": "Sem problema nenhum. Eu só estava checando se você precisava de carona."
+        }
+      ]
+    }
+  },
+  "17": {
+    "examples": [
+      {
+        "context": "Estado antigo que mudou com o tempo",
+        "en": "I used to live near the beach.",
+        "ipa": "/aɪ ˈjuːst tə lɪv nɪr ðə biːtʃ/",
+        "pt": "Eu costumava morar perto da praia.",
+        "tokens": ["I", "used to", "live", "near", "the beach."]
+      },
+      {
+        "context": "Negativa com didn't use to (sem o -d final)",
+        "en": "He didn't use to drink coffee in the morning.",
+        "ipa": "/hiː ˈdɪdənt ˈjuːs tə drɪŋk ˈkɔːfi ɪn ðə ˈmɔːrnɪŋ/",
+        "pt": "Ele não costumava tomar café de manhã.",
+        "tokens": ["He", "didn't", "use to", "drink coffee", "in the morning."]
+      },
+      {
+        "context": "Pergunta sobre hábitos antigos",
+        "en": "Did you use to play any sports as a kid?",
+        "ipa": "/dɪd juː ˈjuːs tə pleɪ ˈeni spɔːrts æz ə kɪd/",
+        "pt": "Você costumava praticar algum esporte quando criança?",
+        "tokens": ["Did", "you", "use to", "play", "any sports", "as a kid?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Dois amigos caminhando por um bairro que mudou bastante.",
+      "lines": [
+        {
+          "speaker": "Bruno",
+          "en": "Look at that new cafe. There used to be a bookstore here.",
+          "ipa": "/lʊk æt ðæt nuː kæˈfeɪ ðer ˈjuːst tə biː ə ˈbʊkstɔːr hɪr/",
+          "pt": "Olha aquele café novo. Costumava haver uma livraria aqui."
+        },
+        {
+          "speaker": "Claire",
+          "en": "Really? Did you use to come here often?",
+          "ipa": "/ˈrɪəli dɪd juː ˈjuːs tə kʌm hɪr ˈɔːfən/",
+          "pt": "Sério? Você costumava vir aqui com frequência?"
+        },
+        {
+          "speaker": "Bruno",
+          "en": "Every Friday! I used to spend hours reading there.",
+          "ipa": "/ˈevri ˈfraɪdeɪ aɪ ˈjuːst tə spend ˈaʊərz ˈriːdɪŋ ðer/",
+          "pt": "Toda sexta! Eu costumava passar horas lendo lá."
+        },
+        {
+          "speaker": "Claire",
+          "en": "This whole neighborhood doesn't look the same anymore.",
+          "ipa": "/ðɪs hoʊl ˈneɪbərhʊd ˈdʌzənt lʊk ðə seɪm ˌeniˈmɔːr/",
+          "pt": "Esse bairro inteiro não parece mais o mesmo."
+        }
+      ]
+    }
+  },
+  "18": {
+    "examples": [
+      {
+        "context": "Abrindo uma narrativa em ordem cronológica",
+        "en": "First, we missed the bus; then it started raining.",
+        "ipa": "/fɜːrst wiː mɪst ðə bʌs ðen ɪt ˈstɑːrtɪd ˈreɪnɪŋ/",
+        "pt": "Primeiro, nós perdemos o ônibus; depois começou a chover.",
+        "tokens": ["First,", "we missed", "the bus;", "then", "it started", "raining."]
+      },
+      {
+        "context": "Duas ações simultâneas com meanwhile",
+        "en": "I looked for a taxi; meanwhile, Ana called the hotel.",
+        "ipa": "/aɪ lʊkt fɔːr ə ˈtæksi ˈmiːnwaɪl ˈɑːnə kɔːld ðə hoʊˈtel/",
+        "pt": "Eu procurei um táxi; enquanto isso, a Ana ligou para o hotel.",
+        "tokens": ["I looked", "for a taxi;", "meanwhile,", "Ana called", "the hotel."]
+      },
+      {
+        "context": "Desfecho após espera usando eventually",
+        "en": "Eventually, we found a driver and arrived on time.",
+        "ipa": "/ɪˈventʃuəli wiː faʊnd ə ˈdraɪvər ænd əˈraɪvd ɑːn taɪm/",
+        "pt": "Por fim, encontramos um motorista e chegamos na hora.",
+        "tokens": ["Eventually,", "we found", "a driver", "and arrived", "on time."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Contando um perrengue rápido durante uma viagem de fim de semana.",
+      "lines": [
+        {
+          "speaker": "Diego",
+          "en": "How was the road trip? Did you make it before dark?",
+          "ipa": "/haʊ wʌz ðə roʊd trɪp dɪd juː meɪk ɪt bɪˈfɔːr dɑːrk/",
+          "pt": "Como foi a viagem de carro? Vocês chegaram antes de escurecer?"
+        },
+        {
+          "speaker": "Julia",
+          "en": "First of all, we got a flat tire halfway there.",
+          "ipa": "/fɜːrst əv ɔːl wiː ɡɑːt ə flæt ˈtaɪər ˈhæfweɪ ðer/",
+          "pt": "Antes de tudo, nosso pneu furou no meio do caminho."
+        },
+        {
+          "speaker": "Diego",
+          "en": "Oh no! What happened after that?",
+          "ipa": "/oʊ noʊ wʌt ˈhæpənd ˈæftər ðæt/",
+          "pt": "Ah não! O que aconteceu depois disso?"
+        },
+        {
+          "speaker": "Julia",
+          "en": "Long story short, a kind local helped us, and in the end we had an awesome night.",
+          "ipa": "/lɔːŋ ˈstɔːri ʃɔːrt ə kaɪnd ˈloʊkəl helpt ʌs ænd ɪn ði end wiː hæd ən ˈɔːsəm naɪt/",
+          "pt": "Resumindo a história, um morador gentil nos ajudou e no final tivemos uma noite incrível."
+        }
+      ]
+    }
+  },
+  "19": {
+    "examples": [
+      {
+        "context": "Plano ou intenção já decidida com going to",
+        "en": "I'm going to take a Spanish course next semester.",
+        "ipa": "/aɪm ˈɡoʊɪŋ tə teɪk ə ˈspænɪʃ kɔːrs nekst səˈmestər/",
+        "pt": "Eu vou fazer um curso de espanhol no próximo semestre.",
+        "tokens": ["I'm", "going to", "take", "a Spanish course", "next semester."]
+      },
+      {
+        "context": "Decisão espontânea ou oferta na hora com will",
+        "en": "Those bags look heavy; I'll carry one for you.",
+        "ipa": "/ðoʊz bæɡz lʊk ˈhevi aɪl ˈkæri wʌn fɔːr juː/",
+        "pt": "Essas sacolas parecem pesadas; eu carrego uma para você.",
+        "tokens": ["Those bags", "look heavy;", "I'll", "carry one", "for you."]
+      },
+      {
+        "context": "Promessa negativa usando won't",
+        "en": "Don't worry, I won't forget to send the file.",
+        "ipa": "/doʊnt ˈwɜːri aɪ woʊnt fərˈɡet tə send ðə faɪl/",
+        "pt": "Não se preocupe, eu não vou esquecer de enviar o arquivo.",
+        "tokens": ["Don't worry,", "I", "won't", "forget", "to send", "the file."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Combinando detalhes de um churrasco no sábado.",
+      "lines": [
+        {
+          "speaker": "Mark",
+          "en": "Are you going to bring your guitar on Saturday?",
+          "ipa": "/ɑːr juː ˈɡoʊɪŋ tə brɪŋ jʊr ɡɪˈtɑːr ɑːn ˈsætərdeɪ/",
+          "pt": "Você vai levar seu violão no sábado?"
+        },
+        {
+          "speaker": "Thiago",
+          "en": "Yes, I'm going to bring it and some drinks too.",
+          "ipa": "/jes aɪm ˈɡoʊɪŋ tə brɪŋ ɪt ænd sʌm drɪŋks tuː/",
+          "pt": "Sim, vou levar o violão e algumas bebidas também."
+        },
+        {
+          "speaker": "Mark",
+          "en": "Wait, we're out of ice! I'll stop by the store on my way.",
+          "ipa": "/weɪt wɪr aʊt əv aɪs aɪl stɑːp baɪ ðə stɔːr ɑːn maɪ weɪ/",
+          "pt": "Espera, estamos sem gelo! Eu passo no mercado no caminho."
+        }
+      ]
+    }
+  },
+  "20": {
+    "examples": [
+      {
+        "context": "Encontro já marcado com horário definido",
+        "en": "I'm meeting the designer at three tomorrow.",
+        "ipa": "/aɪm ˈmiːtɪŋ ðə dɪˈzaɪnər æt θriː təˈmɑːroʊ/",
+        "pt": "Vou me reunir com a designer às três amanhã.",
+        "tokens": ["I'm", "meeting", "the designer", "at three", "tomorrow."]
+      },
+      {
+        "context": "Viagem com passagens já compradas",
+        "en": "We're flying to Lisbon early next Friday.",
+        "ipa": "/wɪr ˈflaɪɪŋ tə ˈlɪzbən ˈɜːrli nekst ˈfraɪdeɪ/",
+        "pt": "Vamos voar para Lisboa cedo na próxima sexta.",
+        "tokens": ["We're", "flying", "to Lisbon", "early", "next Friday."]
+      },
+      {
+        "context": "Pergunta sobre a agenda de alguém",
+        "en": "Are you doing anything special this weekend?",
+        "ipa": "/ɑːr juː ˈduːɪŋ ˈeniθɪŋ ˈspeʃəl ðɪs ˈwiːkend/",
+        "pt": "Você vai fazer algo especial neste fim de semana?",
+        "tokens": ["Are", "you", "doing", "anything special", "this weekend?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Tentando marcar um jantar entre dois amigos ocupados.",
+      "lines": [
+        {
+          "speaker": "Sofia",
+          "en": "What are you doing tonight? Want to grab dinner?",
+          "ipa": "/wʌt ɑːr juː ˈduːɪŋ təˈnaɪt wɑːnt tə ɡræb ˈdɪnər/",
+          "pt": "O que você vai fazer hoje à noite? Quer jantar?"
+        },
+        {
+          "speaker": "Daniel",
+          "en": "I can't tonight, I'm seeing my dentist at six.",
+          "ipa": "/aɪ kænt təˈnaɪt aɪm ˈsiːɪŋ maɪ ˈdentɪst æt sɪks/",
+          "pt": "Hoje não consigo, vou ao meu dentista às seis."
+        },
+        {
+          "speaker": "Sofia",
+          "en": "How about tomorrow? Are you working late?",
+          "ipa": "/haʊ əˈbaʊt təˈmɑːroʊ ɑːr juː ˈwɜːrkɪŋ leɪt/",
+          "pt": "E amanhã? Você vai trabalhar até tarde?"
+        },
+        {
+          "speaker": "Daniel",
+          "en": "No, I'm not doing anything tomorrow evening. Let's go!",
+          "ipa": "/noʊ aɪm nɑːt ˈduːɪŋ ˈeniθɪŋ təˈmɑːroʊ ˈiːvnɪŋ lets ɡoʊ/",
+          "pt": "Não, não vou fazer nada amanhã à noite. Vamos!"
+        }
+      ]
+    }
+  },
+  "21": {
+    "examples": [
+      {
+        "context": "Habilidade no presente com can",
+        "en": "She can speak three languages very clearly.",
+        "ipa": "/ʃiː kæn spiːk θriː ˈlæŋɡwɪdʒɪz ˈveri ˈklɪrli/",
+        "pt": "Ela sabe falar três idiomas com muita clareza.",
+        "tokens": ["She", "can", "speak", "three languages", "very clearly."]
+      },
+      {
+        "context": "Pedido educado usando could",
+        "en": "Could you send me the link by email?",
+        "ipa": "/kʊd juː send miː ðə lɪŋk baɪ ˈiːmeɪl/",
+        "pt": "Você poderia me enviar o link por e-mail?",
+        "tokens": ["Could", "you", "send me", "the link", "by email?"]
+      },
+      {
+        "context": "Capacidade no futuro com will be able to",
+        "en": "I won't be able to join the morning call.",
+        "ipa": "/aɪ woʊnt biː ˈeɪbəl tə dʒɔɪn ðə ˈmɔːrnɪŋ kɔːl/",
+        "pt": "Eu não vou conseguir participar da reunião da manhã.",
+        "tokens": ["I", "won't", "be able to", "join", "the morning call."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Resolvendo um problema técnico rápido em uma chamada de vídeo.",
+      "lines": [
+        {
+          "speaker": "Hannah",
+          "en": "Can you hear me okay? My microphone was acting up.",
+          "ipa": "/kæn juː hɪr miː oʊˈkeɪ maɪ ˈmaɪkrəfoʊn wʌz ˈæktɪŋ ʌp/",
+          "pt": "Você consegue me ouvir bem? Meu microfone estava dando problema."
+        },
+        {
+          "speaker": "Leo",
+          "en": "Yes, loud and clear! Could you share your screen?",
+          "ipa": "/jes laʊd ænd klɪr kʊd juː ʃer jʊr skriːn/",
+          "pt": "Sim, alto e claro! Você poderia compartilhar sua tela?"
+        },
+        {
+          "speaker": "Hannah",
+          "en": "Sure. Give me a second, I wasn't able to open the slides earlier.",
+          "ipa": "/ʃʊr ɡɪv miː ə ˈsekənd aɪ ˈwʌzənt ˈeɪbəl tə ˈoʊpən ðə slaɪdz ˈɜːrliər/",
+          "pt": "Claro. Só um segundo, eu não tinha conseguido abrir os slides mais cedo."
+        },
+        {
+          "speaker": "Leo",
+          "en": "No rush, I can see it now!",
+          "ipa": "/noʊ rʌʃ aɪ kæn siː ɪt naʊ/",
+          "pt": "Sem pressa, agora eu consigo ver!"
+        }
+      ]
+    }
+  },
+  "22": {
+    "examples": [
+      {
+        "context": "Obrigação prática do dia a dia com have to",
+        "en": "I have to finish this report before five.",
+        "ipa": "/aɪ hæf tə ˈfɪnɪʃ ðɪs rɪˈpɔːrt bɪˈfɔːr faɪv/",
+        "pt": "Eu tenho que terminar este relatório antes das cinco.",
+        "tokens": ["I", "have to", "finish", "this report", "before five."]
+      },
+      {
+        "context": "Ausência de obrigação com don't have to",
+        "en": "You don't have to wear a suit on Fridays.",
+        "ipa": "/juː doʊnt hæf tə wer ə suːt ɑːn ˈfraɪdeɪz/",
+        "pt": "Você não precisa usar terno às sextas-feiras.",
+        "tokens": ["You", "don't have to", "wear", "a suit", "on Fridays."]
+      },
+      {
+        "context": "Conselho amigável usando should",
+        "en": "You should back up your photos every month.",
+        "ipa": "/juː ʃʊd bæk ʌp jʊr ˈfoʊtoʊz ˈevri mʌnθ/",
+        "pt": "Você deveria fazer backup das suas fotos todo mês.",
+        "tokens": ["You", "should", "back up", "your photos", "every month."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Primeiro dia de um novo funcionário recebendo orientações do colega.",
+      "lines": [
+        {
+          "speaker": "Gabriel",
+          "en": "Do I have to bring my own laptop to meetings?",
+          "ipa": "/duː aɪ hæf tə brɪŋ maɪ oʊn ˈlæptɑːp tə ˈmiːtɪŋz/",
+          "pt": "Eu tenho que levar meu próprio notebook para as reuniões?"
+        },
+        {
+          "speaker": "Rachel",
+          "en": "No, you don't have to, unless you're presenting.",
+          "ipa": "/noʊ juː doʊnt hæf tə ənˈles jʊr prɪˈzentɪŋ/",
+          "pt": "Não, você não precisa, a menos que vá apresentar."
+        },
+        {
+          "speaker": "Gabriel",
+          "en": "Got it. Anything else I should know about the office?",
+          "ipa": "/ˈɡɑːt ɪt ˈeniθɪŋ els aɪ ʃʊd noʊ əˈbaʊt ði ˈɔːfɪs/",
+          "pt": "Entendi. Mais alguma coisa que eu deveria saber sobre o escritório?"
+        },
+        {
+          "speaker": "Rachel",
+          "en": "You must scan your badge at the front door, and you should try the coffee on the third floor!",
+          "ipa": "/juː mʌst skæn jʊr bædʒ æt ðə frʌnt dɔːr ænd juː ʃʊd traɪ ðə ˈkɔːfi ɑːn ðə θɜːrd flɔːr/",
+          "pt": "Você deve passar seu crachá na porta da frente, e deveria provar o café do terceiro andar!"
+        }
+      ]
+    }
+  },
+  "23": {
+    "examples": [
+      {
+        "context": "Pergunta com substantivo contável no plural (how many)",
+        "en": "How many checked bags are included in this ticket?",
+        "ipa": "/haʊ ˈmeni tʃekt bæɡz ɑːr ɪnˈkluːdɪd ɪn ðɪs ˈtɪkɪt/",
+        "pt": "Quantas malas despachadas estão incluídas nesta passagem?",
+        "tokens": ["How many", "checked bags", "are included", "in this ticket?"]
+      },
+      {
+        "context": "Substantivo incontável na negativa com much",
+        "en": "We don't have much time before the train leaves.",
+        "ipa": "/wiː doʊnt hæv mʌtʃ taɪm bɪˈfɔːr ðə treɪn liːvz/",
+        "pt": "Nós não temos muito tempo antes de o trem partir.",
+        "tokens": ["We", "don't have", "much time", "before", "the train leaves."]
+      },
+      {
+        "context": "Uso de some em oferta educada e a little com incontável",
+        "en": "Would you like some tea with a little honey?",
+        "ipa": "/wʊd juː laɪk sʌm tiː wɪð ə ˈlɪtəl ˈhʌni/",
+        "pt": "Você gostaria de um pouco de chá com um pouquinho de mel?",
+        "tokens": ["Would", "you like", "some tea", "with", "a little honey?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Conferindo a lista de compras na cozinha antes de ir ao mercado.",
+      "lines": [
+        {
+          "speaker": "Laura",
+          "en": "Do we have any milk left for breakfast?",
+          "ipa": "/duː wiː hæv ˈeni mɪlk left fɔːr ˈbrekfəst/",
+          "pt": "Ainda temos algum leite para o café da manhã?"
+        },
+        {
+          "speaker": "Tom",
+          "en": "Only a little, and we don't have any eggs.",
+          "ipa": "/ˈoʊnli ə ˈlɪtəl ænd wiː doʊnt hæv ˈeni eɡz/",
+          "pt": "Só um pouquinho, e não temos nenhum ovo."
+        },
+        {
+          "speaker": "Laura",
+          "en": "Okay, I'll buy some milk, a few apples, and a lot of coffee.",
+          "ipa": "/oʊˈkeɪ aɪl baɪ sʌm mɪlk ə fjuː ˈæpəlz ænd ə lɑːt əv ˈkɔːfi/",
+          "pt": "Certo, vou comprar um pouco de leite, algumas maçãs e bastante café."
+        }
+      ]
+    }
+  },
+  "24": {
+    "examples": [
+      {
+        "context": "Check-in no balcão do hotel",
+        "en": "Hi, I'd like to check in under Silva.",
+        "ipa": "/haɪ aɪd laɪk tə tʃek ɪn ˈʌndər ˈsɪlvə/",
+        "pt": "Oi, eu gostaria de fazer o check-in no nome Silva.",
+        "tokens": ["Hi,", "I'd like", "to check in", "under Silva."]
+      },
+      {
+        "context": "Pergunta prática no aeroporto",
+        "en": "Excuse me, how do I get to gate fourteen?",
+        "ipa": "/ɪkˈskjuːz miː haʊ duː aɪ ɡet tə ɡeɪt ˌfɔːrˈtiːn/",
+        "pt": "Com licença, como eu chego ao portão quatorze?",
+        "tokens": ["Excuse me,", "how do I", "get to", "gate fourteen?"]
+      },
+      {
+        "context": "Entendendo direções simples na rua",
+        "en": "Go straight for two blocks and turn right.",
+        "ipa": "/ɡoʊ streɪt fɔːr tuː blɑːks ænd tɜːrn raɪt/",
+        "pt": "Siga reto por dois quarteirões e vire à direita.",
+        "tokens": ["Go straight", "for two blocks", "and", "turn right."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Fazendo check-in na recepção de um hotel após um voo longo.",
+      "lines": [
+        {
+          "speaker": "Guest",
+          "en": "Good afternoon! I have a reservation under Marina Costa.",
+          "ipa": "/ɡʊd ˌæftərˈnuːn aɪ hæv ə ˌrezərˈveɪʃən ˈʌndər məˈriːnə ˈkɔːstə/",
+          "pt": "Boa tarde! Eu tenho uma reserva no nome de Marina Costa."
+        },
+        {
+          "speaker": "Receptionist",
+          "en": "Welcome, Ms. Costa! Here is your key card for room 408.",
+          "ipa": "/ˈwelkəm mɪz ˈkɔːstə hɪr ɪz jʊr kiː kɑːrd fɔːr ruːm fɔːr oʊ eɪt/",
+          "pt": "Bem-vinda, Sra. Costa! Aqui está o seu cartão-chave para o quarto 408."
+        },
+        {
+          "speaker": "Guest",
+          "en": "Thank you! Is breakfast included, and where are the elevators?",
+          "ipa": "/θæŋk juː ɪz ˈbrekfəst ɪnˈkluːdɪd ænd wer ɑːr ði ˈeləveɪtərz/",
+          "pt": "Obrigada! O café da manhã está incluído, e onde ficam os elevadores?"
+        },
+        {
+          "speaker": "Receptionist",
+          "en": "Yes, it starts at seven. Just go straight ahead and turn left past the lobby.",
+          "ipa": "/jes ɪt stɑːrts æt ˈsevən dʒʌst ɡoʊ streɪt əˈhed ænd tɜːrn left pæst ðə ˈlɑːbi/",
+          "pt": "Sim, começa às sete. Basta seguir em frente e virar à esquerda depois do saguão."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "id": 8,
+  "slug": "aula-08",
+  "moduleId": 2,
+  "moduleTitle": "Rotina, Presente Simples e Vida Cotidiana",
+  "cefr": "A1",
+  "title": "Perguntas e Negativas com Do e Does",
+  "summary": "Para negar uma afirmação ou fazer uma pergunta no Present Simple (sem o verbo \"to be\"), o inglês usa dois auxiliares: \"do\" e \"does\". Entender essa engrenagem libera você para conversar sobre qualquer assunto do dia a dia.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "live",
+      "ipa": "/lɪv/",
+      "pt": "morar / viver"
+    },
+    {
+      "en": "speak",
+      "ipa": "/spiːk/",
+      "pt": "falar (idiomas)"
+    },
+    {
+      "en": "understand",
+      "ipa": "/ˌʌndərˈstænd/",
+      "pt": "entender"
+    },
+    {
+      "en": "need",
+      "ipa": "/niːd/",
+      "pt": "precisar"
+    },
+    {
+      "en": "drive",
+      "ipa": "/draɪv/",
+      "pt": "dirigir"
+    },
+    {
+      "en": "travel",
+      "ipa": "/ˈtrævəl/",
+      "pt": "viajar"
+    },
+    {
+      "en": "free time",
+      "ipa": "/friː taɪm/",
+      "pt": "tempo livre"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l08-abertura",
+      "kind": "abertura",
+      "title": "Aula 08: Perguntas e Negativas com Do e Does",
+      "lead": "Para negar uma afirmação ou fazer uma pergunta no Present Simple (sem o verbo \"to be\"), o inglês usa dois auxiliares: \"do\" e \"does\". Entender essa engrenagem libera você para conversar sobre qualquer assunto do dia a dia.",
+      "previewItems": [
+        {
+          "en": "live",
+          "ipa": "/lɪv/",
+          "pt": "morar / viver"
+        },
+        {
+          "en": "speak",
+          "ipa": "/spiːk/",
+          "pt": "falar (idiomas)"
+        },
+        {
+          "en": "understand",
+          "ipa": "/ˌʌndərˈstænd/",
+          "pt": "entender"
+        },
+        {
+          "en": "need",
+          "ipa": "/niːd/",
+          "pt": "precisar"
+        },
+        {
+          "en": "drive",
+          "ipa": "/draɪv/",
+          "pt": "dirigir"
+        },
+        {
+          "en": "travel",
+          "ipa": "/ˈtrævəl/",
+          "pt": "viajar"
+        }
+      ]
+    },
+    {
+      "id": "l08-sec-1",
+      "kind": "tabela",
+      "title": "A Regra de Ouro de Do e Does",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pense em \"do\" e \"does\" como etiquetas gramaticais que avisam que a frase é uma pergunta ou uma negativa. Usamos \"do\" (e \"don't\") com I, you, we e they, e \"does\" (e \"doesn't\") com he, she e it. O segredo: quando \"does\" ou \"doesn't\" entra na frase, o verbo principal volta à forma base, sem o -s!"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Do you like coffee?",
+              "/duː juː laɪk ˈkɔːfi/",
+              "Você gosta de café? — pergunta com do + sujeito + verbo base"
+            ],
+            [
+              "Does he live here?",
+              "/dʌz hiː lɪv hɪr/",
+              "Ele mora aqui? — com does, o verbo \"live\" não leva -s"
+            ],
+            [
+              "I don't drink soda",
+              "/aɪ doʊnt drɪŋk ˈsoʊdə/",
+              "Eu não bebo refrigerante — negativa com don't (do not)"
+            ],
+            [
+              "She doesn't drive",
+              "/ʃiː ˈdʌzənt draɪv/",
+              "Ela não dirige — negativa com doesn't (does not), sem -s em drive"
+            ],
+            [
+              "Yes, I do / No, I don't",
+              "/jes aɪ duː/ /noʊ aɪ doʊnt/",
+              "Sim / Não — resposta curta natural em inglês"
+            ],
+            [
+              "Where do you work?",
+              "/wer duː juː wɜːrk/",
+              "Onde você trabalha? — palavra interrogativa antes de do/does"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Evite responder perguntas fechadas apenas com um \"Yes\" ou \"No\" seco: acrescentar o auxiliar (\"Yes, I do\", \"No, she doesn't\") soa muito mais educado e natural aos ouvidos de um nativo."
+        }
+      ]
+    },
+    {
+      "id": "l08-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "live",
+          "ipa": "/lɪv/",
+          "pt": "morar / viver"
+        },
+        {
+          "en": "speak",
+          "ipa": "/spiːk/",
+          "pt": "falar (idiomas)"
+        },
+        {
+          "en": "understand",
+          "ipa": "/ˌʌndərˈstænd/",
+          "pt": "entender"
+        },
+        {
+          "en": "need",
+          "ipa": "/niːd/",
+          "pt": "precisar"
+        },
+        {
+          "en": "drive",
+          "ipa": "/draɪv/",
+          "pt": "dirigir"
+        },
+        {
+          "en": "travel",
+          "ipa": "/ˈtrævəl/",
+          "pt": "viajar"
+        },
+        {
+          "en": "free time",
+          "ipa": "/friː taɪm/",
+          "pt": "tempo livre"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "live (/lɪv/) = morar / viver",
+            "speak (/spiːk/) = falar (idiomas)",
+            "understand (/ˌʌndərˈstænd/) = entender",
+            "need (/niːd/) = precisar",
+            "drive (/draɪv/) = dirigir",
+            "travel (/ˈtrævəl/) = viajar",
+            "free time (/friː taɪm/) = tempo livre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l08-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Conhecendo um colega novo",
+          "en": "Do you live near the office or far away?",
+          "ipa": "/duː juː lɪv nɪr ði ˈɔːfɪs ɔːr fɑːr əˈweɪ/",
+          "pt": "Você mora perto do escritório ou longe?",
+          "tokens": [
+            "Do you",
+            "live",
+            "near the office",
+            "or",
+            "far away?"
+          ]
+        },
+        {
+          "context": "Falando sobre hábitos de transporte",
+          "en": "She doesn't drive, so she takes the train.",
+          "ipa": "/ʃiː ˈdʌzənt draɪv soʊ ʃiː teɪks ðə treɪn/",
+          "pt": "Ela não dirige, então pega o trem.",
+          "tokens": [
+            "She doesn't",
+            "drive,",
+            "so",
+            "she takes",
+            "the train."
+          ]
+        },
+        {
+          "context": "Em uma entrevista informal",
+          "en": "Does he speak Spanish or only Portuguese?",
+          "ipa": "/dʌz hiː spiːk ˈspænɪʃ ɔːr ˈoʊnli ˌpɔːrtʃəˈɡiːz/",
+          "pt": "Ele fala espanhol ou apenas português?",
+          "tokens": [
+            "Does he",
+            "speak",
+            "Spanish",
+            "or",
+            "only Portuguese?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l08-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Bate-papo no intervalo do café",
+        "lines": [
+          {
+            "speaker": "Chloe",
+            "en": "Do you drink coffee in the afternoon, Rafael?",
+            "ipa": "/duː juː drɪŋk ˈkɔːfi ɪn ði ˌæftərˈnuːn ˌrɑːfɑːˈel/",
+            "pt": "Você toma café à tarde, Rafael?"
+          },
+          {
+            "speaker": "Rafael",
+            "en": "No, I don't. I only drink tea after lunch.",
+            "ipa": "/noʊ aɪ doʊnt aɪ ˈoʊnli drɪŋk tiː ˈæftər lʌntʃ/",
+            "pt": "Não, eu não tomo. Só tomo chá depois do almoço."
+          },
+          {
+            "speaker": "Chloe",
+            "en": "What do you usually do in your free time?",
+            "ipa": "/wʌt duː juː ˈjuːʒuəli duː ɪn jʊr friː taɪm/",
+            "pt": "O que você geralmente faz no seu tempo livre?"
+          },
+          {
+            "speaker": "Rafael",
+            "en": "I play guitar, and I travel when I have time.",
+            "ipa": "/aɪ pleɪ ɡɪˈtɑːr ænd aɪ ˈtrævəl wen aɪ hæv taɪm/",
+            "pt": "Eu toco violão e viajo quando tenho tempo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l08-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"Do you...\" vs. \"Are you...\" na Conversa Real",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um tropeço clássico de brasileiros é dizer \"Are you like music?\" em vez de \"Do you like music?\". Lembre-se da divisão prática: use \"Are/Is\" quando estiver falando de estado, identidade ou adjetivo (\"Are you ready?\", \"Is he tired?\"), e use \"Do/Does\" sempre que houver um verbo de ação (\"Do you work?\", \"Does it rain?\")."
+        }
+      ]
+    },
+    {
+      "id": "l08-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l08-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "live",
+        "promptIpa": "/lɪv/",
+        "options": [
+          "viajar",
+          "entender",
+          "morar / viver",
+          "dirigir"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! “live” (/lɪv/) significa “morar / viver”.",
+        "feedbackWrong": "A resposta correta é “morar / viver”. Revise “live” (/lɪv/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l08-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l08-q2",
+        "mode": "choice",
+        "question": "Como dizer “falar (idiomas)” em inglês?",
+        "options": [
+          "need",
+          "live",
+          "speak",
+          "drive"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “speak” (/spiːk/) é a forma natural para “falar (idiomas)”.",
+        "feedbackWrong": "A forma correta é “speak” (/spiːk/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l08-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l08-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "Do you live near the office or far away?",
+        "promptIpa": "/duː juː lɪv nɪr ði ˈɔːfɪs ɔːr fɑːr əˈweɪ/",
+        "options": [
+          "Você mora perto do escritório ou longe?",
+          "falar (idiomas)",
+          "precisar",
+          "tempo livre"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “Do you live near the office or far away?” — “Você mora perto do escritório ou longe?”.",
+        "feedbackWrong": "O áudio disse “Do you live near the office or far away?”, que significa “Você mora perto do escritório ou longe?”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l08-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l08-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "Do you live near the office or far away?",
+        "promptIpa": "/duː juː lɪv nɪr ði ˈɔːfɪs ɔːr fɑːr əˈweɪ/",
+        "promptPt": "Você mora perto do escritório ou longe?",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "Do you",
+          "live",
+          "near the office",
+          "or",
+          "far away?"
+        ],
+        "builderShuffled": [
+          "Do you",
+          "far away?",
+          "near the office",
+          "or",
+          "live"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “Do you live near the office or far away?”.",
+        "feedbackWrong": "A ordem natural em inglês é: “Do you live near the office or far away?”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l08-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "live",
+          "ipa": "/lɪv/",
+          "pt": "morar / viver"
+        },
+        {
+          "en": "speak",
+          "ipa": "/spiːk/",
+          "pt": "falar (idiomas)"
+        },
+        {
+          "en": "understand",
+          "ipa": "/ˌʌndərˈstænd/",
+          "pt": "entender"
+        },
+        {
+          "en": "need",
+          "ipa": "/niːd/",
+          "pt": "precisar"
+        },
+        {
+          "en": "drive",
+          "ipa": "/draɪv/",
+          "pt": "dirigir"
+        },
+        {
+          "en": "travel",
+          "ipa": "/ˈtrævəl/",
+          "pt": "viajar"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "A Regra de Ouro de Do e Does",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pense em \"do\" e \"does\" como etiquetas gramaticais que avisam que a frase é uma pergunta ou uma negativa. Usamos \"do\" (e \"don't\") com I, you, we e they, e \"does\" (e \"doesn't\") com he, she e it. O segredo: quando \"does\" ou \"doesn't\" entra na frase, o verbo principal volta à forma base, sem o -s!"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Do you like coffee?",
+              "/duː juː laɪk ˈkɔːfi/",
+              "Você gosta de café? — pergunta com do + sujeito + verbo base"
+            ],
+            [
+              "Does he live here?",
+              "/dʌz hiː lɪv hɪr/",
+              "Ele mora aqui? — com does, o verbo \"live\" não leva -s"
+            ],
+            [
+              "I don't drink soda",
+              "/aɪ doʊnt drɪŋk ˈsoʊdə/",
+              "Eu não bebo refrigerante — negativa com don't (do not)"
+            ],
+            [
+              "She doesn't drive",
+              "/ʃiː ˈdʌzənt draɪv/",
+              "Ela não dirige — negativa com doesn't (does not), sem -s em drive"
+            ],
+            [
+              "Yes, I do / No, I don't",
+              "/jes aɪ duː/ /noʊ aɪ doʊnt/",
+              "Sim / Não — resposta curta natural em inglês"
+            ],
+            [
+              "Where do you work?",
+              "/wer duː juː wɜːrk/",
+              "Onde você trabalha? — palavra interrogativa antes de do/does"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Evite responder perguntas fechadas apenas com um \"Yes\" ou \"No\" seco: acrescentar o auxiliar (\"Yes, I do\", \"No, she doesn't\") soa muito mais educado e natural aos ouvidos de um nativo."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "live (/lɪv/) = morar / viver",
+            "speak (/spiːk/) = falar (idiomas)",
+            "understand (/ˌʌndərˈstænd/) = entender",
+            "need (/niːd/) = precisar",
+            "drive (/draɪv/) = dirigir",
+            "travel (/ˈtrævəl/) = viajar",
+            "free time (/friː taɪm/) = tempo livre"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"Do you...\" vs. \"Are you...\" na Conversa Real",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um tropeço clássico de brasileiros é dizer \"Are you like music?\" em vez de \"Do you like music?\". Lembre-se da divisão prática: use \"Are/Is\" quando estiver falando de estado, identidade ou adjetivo (\"Are you ready?\", \"Is he tired?\"), e use \"Do/Does\" sempre que houver um verbo de ação (\"Do you work?\", \"Does it rain?\")."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "id": 23,
+  "slug": "aula-23",
+  "moduleId": 4,
+  "moduleTitle": "Futuro, Planos, Viagens e Pedidos",
+  "cefr": "A2",
+  "title": "Contáveis, Incontáveis e Quantificadores (Much, Many, Some, Any)",
+  "summary": "Por que em inglês dizemos \"how much money\" e \"how many dollars\", e por que \"information\" nunca vai para o plural? Nesta aula, você vai entender a lógica de substantivos contáveis e incontáveis para escolher sempre o quantificador certo.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "many",
+      "ipa": "/ˈmeni/",
+      "pt": "muitos, muitas (contáveis)"
+    },
+    {
+      "en": "much",
+      "ipa": "/mʌtʃ/",
+      "pt": "muito, muita (incontáveis)"
+    },
+    {
+      "en": "a lot of",
+      "ipa": "/ə lɑːt əv/",
+      "pt": "muito, muitos (ambos)"
+    },
+    {
+      "en": "some",
+      "ipa": "/sʌm/",
+      "pt": "algum, um pouco de"
+    },
+    {
+      "en": "any",
+      "ipa": "/ˈeni/",
+      "pt": "algum, nenhum (perguntas e negativas)"
+    },
+    {
+      "en": "a few",
+      "ipa": "/ə fjuː/",
+      "pt": "alguns, poucos (contáveis)"
+    },
+    {
+      "en": "a little",
+      "ipa": "/ə ˈlɪtəl/",
+      "pt": "um pouco de (incontáveis)"
+    },
+    {
+      "en": "luggage",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "pt": "bagagem (incontável)"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l23-abertura",
+      "kind": "abertura",
+      "title": "Aula 23: Contáveis, Incontáveis e Quantificadores (Much, Many, Some, Any)",
+      "lead": "Por que em inglês dizemos \"how much money\" e \"how many dollars\", e por que \"information\" nunca vai para o plural? Nesta aula, você vai entender a lógica de substantivos contáveis e incontáveis para escolher sempre o quantificador certo.",
+      "previewItems": [
+        {
+          "en": "many",
+          "ipa": "/ˈmeni/",
+          "pt": "muitos, muitas (contáveis)"
+        },
+        {
+          "en": "much",
+          "ipa": "/mʌtʃ/",
+          "pt": "muito, muita (incontáveis)"
+        },
+        {
+          "en": "a lot of",
+          "ipa": "/ə lɑːt əv/",
+          "pt": "muito, muitos (ambos)"
+        },
+        {
+          "en": "some",
+          "ipa": "/sʌm/",
+          "pt": "algum, um pouco de"
+        },
+        {
+          "en": "any",
+          "ipa": "/ˈeni/",
+          "pt": "algum, nenhum (perguntas e negativas)"
+        },
+        {
+          "en": "a few",
+          "ipa": "/ə fjuː/",
+          "pt": "alguns, poucos (contáveis)"
+        }
+      ]
+    },
+    {
+      "id": "l23-sec-1",
+      "kind": "tabela",
+      "title": "Contáveis vs. Incontáveis e Escolha do Quantificador",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Substantivos contáveis podem ser contados em unidades e têm plural (one apple, two apples). Incontáveis representam líquidos, massas ou conceitos abstratos tratados como um bloco único, sem plural (water, time, money, advice, information). Use many e a few com contáveis; much e a little com incontáveis; a lot of funciona com ambos. Já some é usado em afirmações e ofertas educadas, enquanto any domina perguntas abertas e negativas."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "How many bags?",
+              "/haʊ ˈmeni bæɡz/",
+              "Quantas malas? (perguntas com substantivos contáveis no plural)"
+            ],
+            [
+              "How much time?",
+              "/haʊ mʌtʃ taɪm/",
+              "Quanto tempo? (perguntas com substantivos incontáveis)"
+            ],
+            [
+              "some coffee",
+              "/sʌm ˈkɔːfi/",
+              "um pouco de café (afirmações e ofertas como \"Would you like some?\")"
+            ],
+            [
+              "any questions",
+              "/ˈeni ˈkwestʃənz/",
+              "alguma pergunta (perguntas e negativas: \"Do you have any...?\")"
+            ],
+            [
+              "a lot of traffic",
+              "/ə lɑːt əv ˈtræfɪk/",
+              "muito trânsito (coringa natural em afirmações para contáveis e incontáveis)"
+            ],
+            [
+              "a few emails",
+              "/ə fjuː ˈiːmeɪlz/",
+              "alguns e-mails (pequena quantidade de itens contáveis)"
+            ],
+            [
+              "a little sugar",
+              "/ə ˈlɪtəl ˈʃʊɡər/",
+              "um pouco de açúcar (pequena quantidade de incontáveis)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção a quatro incontáveis que enganam brasileiros porque têm plural em português: information, advice (conselho), luggage (bagagem) e news (notícia). Nunca diga \"informations\" ou \"an advice\" — use \"some information\" ou \"a piece of advice\"."
+        }
+      ]
+    },
+    {
+      "id": "l23-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "many",
+          "ipa": "/ˈmeni/",
+          "pt": "muitos, muitas (contáveis)"
+        },
+        {
+          "en": "much",
+          "ipa": "/mʌtʃ/",
+          "pt": "muito, muita (incontáveis)"
+        },
+        {
+          "en": "a lot of",
+          "ipa": "/ə lɑːt əv/",
+          "pt": "muito, muitos (ambos)"
+        },
+        {
+          "en": "some",
+          "ipa": "/sʌm/",
+          "pt": "algum, um pouco de"
+        },
+        {
+          "en": "any",
+          "ipa": "/ˈeni/",
+          "pt": "algum, nenhum (perguntas e negativas)"
+        },
+        {
+          "en": "a few",
+          "ipa": "/ə fjuː/",
+          "pt": "alguns, poucos (contáveis)"
+        },
+        {
+          "en": "a little",
+          "ipa": "/ə ˈlɪtəl/",
+          "pt": "um pouco de (incontáveis)"
+        },
+        {
+          "en": "luggage",
+          "ipa": "/ˈlʌɡɪdʒ/",
+          "pt": "bagagem (incontável)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "many (/ˈmeni/) = muitos, muitas (contáveis)",
+            "much (/mʌtʃ/) = muito, muita (incontáveis)",
+            "a lot of (/ə lɑːt əv/) = muito, muitos (ambos)",
+            "some (/sʌm/) = algum, um pouco de",
+            "any (/ˈeni/) = algum, nenhum (perguntas e negativas)",
+            "a few (/ə fjuː/) = alguns, poucos (contáveis)",
+            "a little (/ə ˈlɪtəl/) = um pouco de (incontáveis)",
+            "luggage (/ˈlʌɡɪdʒ/) = bagagem (incontável)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l23-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Pergunta com substantivo contável no plural (how many)",
+          "en": "How many checked bags are included in this ticket?",
+          "ipa": "/haʊ ˈmeni tʃekt bæɡz ɑːr ɪnˈkluːdɪd ɪn ðɪs ˈtɪkɪt/",
+          "pt": "Quantas malas despachadas estão incluídas nesta passagem?",
+          "tokens": [
+            "How many",
+            "checked bags",
+            "are included",
+            "in this ticket?"
+          ]
+        },
+        {
+          "context": "Substantivo incontável na negativa com much",
+          "en": "We don't have much time before the train leaves.",
+          "ipa": "/wiː doʊnt hæv mʌtʃ taɪm bɪˈfɔːr ðə treɪn liːvz/",
+          "pt": "Nós não temos muito tempo antes de o trem partir.",
+          "tokens": [
+            "We",
+            "don't have",
+            "much time",
+            "before",
+            "the train leaves."
+          ]
+        },
+        {
+          "context": "Uso de some em oferta educada e a little com incontável",
+          "en": "Would you like some tea with a little honey?",
+          "ipa": "/wʊd juː laɪk sʌm tiː wɪð ə ˈlɪtəl ˈhʌni/",
+          "pt": "Você gostaria de um pouco de chá com um pouquinho de mel?",
+          "tokens": [
+            "Would",
+            "you like",
+            "some tea",
+            "with",
+            "a little honey?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l23-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Conferindo a lista de compras na cozinha antes de ir ao mercado.",
+        "lines": [
+          {
+            "speaker": "Laura",
+            "en": "Do we have any milk left for breakfast?",
+            "ipa": "/duː wiː hæv ˈeni mɪlk left fɔːr ˈbrekfəst/",
+            "pt": "Ainda temos algum leite para o café da manhã?"
+          },
+          {
+            "speaker": "Tom",
+            "en": "Only a little, and we don't have any eggs.",
+            "ipa": "/ˈoʊnli ə ˈlɪtəl ænd wiː doʊnt hæv ˈeni eɡz/",
+            "pt": "Só um pouquinho, e não temos nenhum ovo."
+          },
+          {
+            "speaker": "Laura",
+            "en": "Okay, I'll buy some milk, a few apples, and a lot of coffee.",
+            "ipa": "/oʊˈkeɪ aɪl baɪ sʌm mɪlk ə fjuː ˈæpəlz ænd ə lɑːt əv ˈkɔːfi/",
+            "pt": "Certo, vou comprar um pouco de leite, algumas maçãs e bastante café."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l23-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Por Que Nativos Evitam \"Much\" em Afirmações",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Embora seja gramaticalmente correto, quase nenhum nativo diz \"I have much money\" ou \"We have much time\" em frases afirmativas — soa artificial ou antiquado. No inglês natural, usa-se \"a lot of\" nas afirmações (\"We have a lot of time\") e reserva-se \"much\" para negativas (\"We don't have much time\") e perguntas (\"How much time do we have?\")."
+        }
+      ]
+    },
+    {
+      "id": "l23-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l23-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "many",
+        "promptIpa": "/ˈmeni/",
+        "options": [
+          "alguns, poucos (contáveis)",
+          "muito, muitos (ambos)",
+          "bagagem (incontável)",
+          "muitos, muitas (contáveis)"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “many” (/ˈmeni/) significa “muitos, muitas (contáveis)”.",
+        "feedbackWrong": "A resposta correta é “muitos, muitas (contáveis)”. Revise “many” (/ˈmeni/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l23-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l23-q2",
+        "mode": "choice",
+        "question": "Como dizer “muito, muita (incontáveis)” em inglês?",
+        "options": [
+          "much",
+          "a little",
+          "many",
+          "a few"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “much” (/mʌtʃ/) é a forma natural para “muito, muita (incontáveis)”.",
+        "feedbackWrong": "A forma correta é “much” (/mʌtʃ/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l23-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l23-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "How many checked bags are included in this ticket?",
+        "promptIpa": "/haʊ ˈmeni tʃekt bæɡz ɑːr ɪnˈkluːdɪd ɪn ðɪs ˈtɪkɪt/",
+        "options": [
+          "muitos, muitas (contáveis)",
+          "algum, um pouco de",
+          "Quantas malas despachadas estão incluídas nesta passagem?",
+          "algum, nenhum (perguntas e negativas)"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “How many checked bags are included in this ticket?” — “Quantas malas despachadas estão incluídas nesta passagem?”.",
+        "feedbackWrong": "O áudio disse “How many checked bags are included in this ticket?”, que significa “Quantas malas despachadas estão incluídas nesta passagem?”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l23-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l23-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "How many checked bags are included in this ticket?",
+        "promptIpa": "/haʊ ˈmeni tʃekt bæɡz ɑːr ɪnˈkluːdɪd ɪn ðɪs ˈtɪkɪt/",
+        "promptPt": "Quantas malas despachadas estão incluídas nesta passagem?",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "How many",
+          "checked bags",
+          "are included",
+          "in this ticket?"
+        ],
+        "builderShuffled": [
+          "How many",
+          "in this ticket?",
+          "are included",
+          "checked bags"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “How many checked bags are included in this ticket?”.",
+        "feedbackWrong": "A ordem natural em inglês é: “How many checked bags are included in this ticket?”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l23-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "many",
+          "ipa": "/ˈmeni/",
+          "pt": "muitos, muitas (contáveis)"
+        },
+        {
+          "en": "much",
+          "ipa": "/mʌtʃ/",
+          "pt": "muito, muita (incontáveis)"
+        },
+        {
+          "en": "a lot of",
+          "ipa": "/ə lɑːt əv/",
+          "pt": "muito, muitos (ambos)"
+        },
+        {
+          "en": "some",
+          "ipa": "/sʌm/",
+          "pt": "algum, um pouco de"
+        },
+        {
+          "en": "any",
+          "ipa": "/ˈeni/",
+          "pt": "algum, nenhum (perguntas e negativas)"
+        },
+        {
+          "en": "a few",
+          "ipa": "/ə fjuː/",
+          "pt": "alguns, poucos (contáveis)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Contáveis vs. Incontáveis e Escolha do Quantificador",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Substantivos contáveis podem ser contados em unidades e têm plural (one apple, two apples). Incontáveis representam líquidos, massas ou conceitos abstratos tratados como um bloco único, sem plural (water, time, money, advice, information). Use many e a few com contáveis; much e a little com incontáveis; a lot of funciona com ambos. Já some é usado em afirmações e ofertas educadas, enquanto any domina perguntas abertas e negativas."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "How many bags?",
+              "/haʊ ˈmeni bæɡz/",
+              "Quantas malas? (perguntas com substantivos contáveis no plural)"
+            ],
+            [
+              "How much time?",
+              "/haʊ mʌtʃ taɪm/",
+              "Quanto tempo? (perguntas com substantivos incontáveis)"
+            ],
+            [
+              "some coffee",
+              "/sʌm ˈkɔːfi/",
+              "um pouco de café (afirmações e ofertas como \"Would you like some?\")"
+            ],
+            [
+              "any questions",
+              "/ˈeni ˈkwestʃənz/",
+              "alguma pergunta (perguntas e negativas: \"Do you have any...?\")"
+            ],
+            [
+              "a lot of traffic",
+              "/ə lɑːt əv ˈtræfɪk/",
+              "muito trânsito (coringa natural em afirmações para contáveis e incontáveis)"
+            ],
+            [
+              "a few emails",
+              "/ə fjuː ˈiːmeɪlz/",
+              "alguns e-mails (pequena quantidade de itens contáveis)"
+            ],
+            [
+              "a little sugar",
+              "/ə ˈlɪtəl ˈʃʊɡər/",
+              "um pouco de açúcar (pequena quantidade de incontáveis)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção a quatro incontáveis que enganam brasileiros porque têm plural em português: information, advice (conselho), luggage (bagagem) e news (notícia). Nunca diga \"informations\" ou \"an advice\" — use \"some information\" ou \"a piece of advice\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "many (/ˈmeni/) = muitos, muitas (contáveis)",
+            "much (/mʌtʃ/) = muito, muita (incontáveis)",
+            "a lot of (/ə lɑːt əv/) = muito, muitos (ambos)",
+            "some (/sʌm/) = algum, um pouco de",
+            "any (/ˈeni/) = algum, nenhum (perguntas e negativas)",
+            "a few (/ə fjuː/) = alguns, poucos (contáveis)",
+            "a little (/ə ˈlɪtəl/) = um pouco de (incontáveis)",
+            "luggage (/ˈlʌɡɪdʒ/) = bagagem (incontável)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Por Que Nativos Evitam \"Much\" em Afirmações",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Embora seja gramaticalmente correto, quase nenhum nativo diz \"I have much money\" ou \"We have much time\" em frases afirmativas — soa artificial ou antiquado. No inglês natural, usa-se \"a lot of\" nas afirmações (\"We have a lot of time\") e reserva-se \"much\" para negativas (\"We don't have much time\") e perguntas (\"How much time do we have?\")."
+        }
+      ]
+    }
+  ]
+}

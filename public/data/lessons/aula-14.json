@@ -1,0 +1,511 @@
+{
+  "id": 14,
+  "slug": "aula-14",
+  "moduleId": 3,
+  "moduleTitle": "Passado, Histórias e Experiências",
+  "cefr": "A2",
+  "title": "Past Simple: Verbos Irregulares Essenciais",
+  "summary": "Os verbos mais frequentes do inglês não seguem a regra do -ed no passado: eles mudam de forma e são chamados de verbos irregulares. Dominar os verbos mais usados do dia a dia permite contar praticamente qualquer acontecimento recente com fluidez.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "went",
+      "ipa": "/went/",
+      "pt": "foi, foram"
+    },
+    {
+      "en": "had",
+      "ipa": "/hæd/",
+      "pt": "teve, comeu, bebeu"
+    },
+    {
+      "en": "made",
+      "ipa": "/meɪd/",
+      "pt": "fez, preparou"
+    },
+    {
+      "en": "saw",
+      "ipa": "/sɔː/",
+      "pt": "viu"
+    },
+    {
+      "en": "bought",
+      "ipa": "/bɔːt/",
+      "pt": "comprou"
+    },
+    {
+      "en": "took",
+      "ipa": "/tʊk/",
+      "pt": "pegou, levou"
+    },
+    {
+      "en": "got",
+      "ipa": "/ɡɑːt/",
+      "pt": "conseguiu, recebeu, chegou"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l14-abertura",
+      "kind": "abertura",
+      "title": "Aula 14: Past Simple: Verbos Irregulares Essenciais",
+      "lead": "Os verbos mais frequentes do inglês não seguem a regra do -ed no passado: eles mudam de forma e são chamados de verbos irregulares. Dominar os verbos mais usados do dia a dia permite contar praticamente qualquer acontecimento recente com fluidez.",
+      "previewItems": [
+        {
+          "en": "went",
+          "ipa": "/went/",
+          "pt": "foi, foram"
+        },
+        {
+          "en": "had",
+          "ipa": "/hæd/",
+          "pt": "teve, comeu, bebeu"
+        },
+        {
+          "en": "made",
+          "ipa": "/meɪd/",
+          "pt": "fez, preparou"
+        },
+        {
+          "en": "saw",
+          "ipa": "/sɔː/",
+          "pt": "viu"
+        },
+        {
+          "en": "bought",
+          "ipa": "/bɔːt/",
+          "pt": "comprou"
+        },
+        {
+          "en": "took",
+          "ipa": "/tʊk/",
+          "pt": "pegou, levou"
+        }
+      ]
+    },
+    {
+      "id": "l14-sec-1",
+      "kind": "tabela",
+      "title": "Os Verbos Irregulares de Alta Frequência",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Diferente do português, em que cada pessoa verbal exige uma conjugação diferente (fui, foi, fomos, foram), o passado irregular em inglês usa uma única forma para todos os sujeitos. O jeito mais eficiente de memorizá-los não é decorar tabelas enormes em ordem alfabética, mas sim aprender em blocos de uso real e prestar atenção às mudanças de som."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "go -> went",
+              "/went/",
+              "foi, foram (ação de ir a um lugar)"
+            ],
+            [
+              "have -> had",
+              "/hæd/",
+              "teve, comeu, bebeu (posse, refeições e experiências)"
+            ],
+            [
+              "make -> made",
+              "/meɪd/",
+              "fez, preparou (criar, produzir ou tomar decisões)"
+            ],
+            [
+              "do -> did",
+              "/dɪd/",
+              "fez (realizar tarefas ou atividades)"
+            ],
+            [
+              "see -> saw",
+              "/sɔː/",
+              "viu (percepção visual ou encontrar alguém)"
+            ],
+            [
+              "buy -> bought",
+              "/bɔːt/",
+              "comprou (o grupo -ought soa como /ɔːt/, sem pronunciar o gh)"
+            ],
+            [
+              "take -> took",
+              "/tʊk/",
+              "pegou, levou ou tomou (transporte, tempo ou objetos)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Um detalhe que gera confusão em brasileiros é o verbo read: ele se escreve igual no presente e no passado, mas a pronúncia muda de /riːd/ (presente) para /red/ (passado, igual à cor vermelha)."
+        }
+      ]
+    },
+    {
+      "id": "l14-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "went",
+          "ipa": "/went/",
+          "pt": "foi, foram"
+        },
+        {
+          "en": "had",
+          "ipa": "/hæd/",
+          "pt": "teve, comeu, bebeu"
+        },
+        {
+          "en": "made",
+          "ipa": "/meɪd/",
+          "pt": "fez, preparou"
+        },
+        {
+          "en": "saw",
+          "ipa": "/sɔː/",
+          "pt": "viu"
+        },
+        {
+          "en": "bought",
+          "ipa": "/bɔːt/",
+          "pt": "comprou"
+        },
+        {
+          "en": "took",
+          "ipa": "/tʊk/",
+          "pt": "pegou, levou"
+        },
+        {
+          "en": "got",
+          "ipa": "/ɡɑːt/",
+          "pt": "conseguiu, recebeu, chegou"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "went (/went/) = foi, foram",
+            "had (/hæd/) = teve, comeu, bebeu",
+            "made (/meɪd/) = fez, preparou",
+            "saw (/sɔː/) = viu",
+            "bought (/bɔːt/) = comprou",
+            "took (/tʊk/) = pegou, levou",
+            "got (/ɡɑːt/) = conseguiu, recebeu, chegou"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l14-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Verbos irregulares de rotina e deslocamento",
+          "en": "We went downtown and bought fresh bread.",
+          "ipa": "/wiː went ˌdaʊnˈtaʊn ænd bɔːt freʃ bred/",
+          "pt": "Nós fomos ao centro e compramos pão fresco.",
+          "tokens": [
+            "We",
+            "went",
+            "downtown",
+            "and bought",
+            "fresh bread."
+          ]
+        },
+        {
+          "context": "Uso de had e made no passado",
+          "en": "He made coffee and had a quick breakfast.",
+          "ipa": "/hiː meɪd ˈkɔːfi ænd hæd ə kwɪk ˈbrekfəst/",
+          "pt": "Ele fez café e tomou um café da manhã rápido.",
+          "tokens": [
+            "He",
+            "made",
+            "coffee",
+            "and had",
+            "a quick breakfast."
+          ]
+        },
+        {
+          "context": "Uso de took e saw em uma viagem",
+          "en": "I took the early train and saw my old friend.",
+          "ipa": "/aɪ tʊk ði ˈɜːrli treɪn ænd sɔː maɪ oʊld frend/",
+          "pt": "Eu peguei o trem cedo e vi meu velho amigo.",
+          "tokens": [
+            "I",
+            "took",
+            "the early train",
+            "and saw",
+            "my old friend."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l14-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Duas amigas comentando o que fizeram no dia anterior.",
+        "lines": [
+          {
+            "speaker": "Carla",
+            "en": "I saw your photo from the new bakery!",
+            "ipa": "/aɪ sɔː jʊr ˈfoʊtoʊ frʌm ðə nuː ˈbeɪkəri/",
+            "pt": "Eu vi sua foto na padaria nova!"
+          },
+          {
+            "speaker": "Elena",
+            "en": "Oh, yes! I went there right after work and got two croissants.",
+            "ipa": "/oʊ jes aɪ went ðer raɪt ˈæftər wɜːrk ænd ɡɑːt tuː krəˈsɑːnts/",
+            "pt": "Ah, sim! Eu fui lá logo depois do trabalho e comprei dois croissants."
+          },
+          {
+            "speaker": "Carla",
+            "en": "I heard their espresso is amazing too.",
+            "ipa": "/aɪ hɜːrd ðer eˈspresoʊ ɪz əˈmeɪzɪŋ tuː/",
+            "pt": "Eu ouvi dizer que o espresso deles é incrível também."
+          },
+          {
+            "speaker": "Elena",
+            "en": "It really is. We had a great time there.",
+            "ipa": "/ɪt ˈrɪəli ɪz wiː hæd ə ɡreɪt taɪm ðer/",
+            "pt": "É mesmo. A gente se divertiu muito lá."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l14-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: O Versátil \"Got\" no Inglês Falado",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No inglês falado moderno, especialmente nos Estados Unidos e no Reino Unido, o verbo got (passado de get) substitui dezenas de verbos mais formais no dia a dia. É perfeitamente natural dizer \"I got home late\" (cheguei em casa tarde), \"I got a coffee\" (comprei/peguei um café) ou \"I got your message\" (recebi sua mensagem), soando muito mais autêntico do que traduções literais do português."
+        }
+      ]
+    },
+    {
+      "id": "l14-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l14-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "went",
+        "promptIpa": "/went/",
+        "options": [
+          "teve, comeu, bebeu",
+          "foi, foram",
+          "viu",
+          "comprou"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “went” (/went/) significa “foi, foram”.",
+        "feedbackWrong": "A resposta correta é “foi, foram”. Revise “went” (/went/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l14-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l14-q2",
+        "mode": "choice",
+        "question": "Como dizer “teve, comeu, bebeu” em inglês?",
+        "options": [
+          "had",
+          "bought",
+          "saw",
+          "made"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “had” (/hæd/) é a forma natural para “teve, comeu, bebeu”.",
+        "feedbackWrong": "A forma correta é “had” (/hæd/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l14-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l14-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "We went downtown and bought fresh bread.",
+        "promptIpa": "/wiː went ˌdaʊnˈtaʊn ænd bɔːt freʃ bred/",
+        "options": [
+          "Eu peguei o trem cedo e vi meu velho amigo.",
+          "fez, preparou",
+          "foi, foram",
+          "Nós fomos ao centro e compramos pão fresco."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “We went downtown and bought fresh bread.” — “Nós fomos ao centro e compramos pão fresco.”.",
+        "feedbackWrong": "O áudio disse “We went downtown and bought fresh bread.”, que significa “Nós fomos ao centro e compramos pão fresco.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l14-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l14-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "We went downtown and bought fresh bread.",
+        "promptIpa": "/wiː went ˌdaʊnˈtaʊn ænd bɔːt freʃ bred/",
+        "promptPt": "Nós fomos ao centro e compramos pão fresco.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "We",
+          "went",
+          "downtown",
+          "and bought",
+          "fresh bread."
+        ],
+        "builderShuffled": [
+          "went",
+          "We",
+          "and bought",
+          "fresh bread.",
+          "downtown"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “We went downtown and bought fresh bread.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “We went downtown and bought fresh bread.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l14-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "went",
+          "ipa": "/went/",
+          "pt": "foi, foram"
+        },
+        {
+          "en": "had",
+          "ipa": "/hæd/",
+          "pt": "teve, comeu, bebeu"
+        },
+        {
+          "en": "made",
+          "ipa": "/meɪd/",
+          "pt": "fez, preparou"
+        },
+        {
+          "en": "saw",
+          "ipa": "/sɔː/",
+          "pt": "viu"
+        },
+        {
+          "en": "bought",
+          "ipa": "/bɔːt/",
+          "pt": "comprou"
+        },
+        {
+          "en": "took",
+          "ipa": "/tʊk/",
+          "pt": "pegou, levou"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os Verbos Irregulares de Alta Frequência",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Diferente do português, em que cada pessoa verbal exige uma conjugação diferente (fui, foi, fomos, foram), o passado irregular em inglês usa uma única forma para todos os sujeitos. O jeito mais eficiente de memorizá-los não é decorar tabelas enormes em ordem alfabética, mas sim aprender em blocos de uso real e prestar atenção às mudanças de som."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "go -> went",
+              "/went/",
+              "foi, foram (ação de ir a um lugar)"
+            ],
+            [
+              "have -> had",
+              "/hæd/",
+              "teve, comeu, bebeu (posse, refeições e experiências)"
+            ],
+            [
+              "make -> made",
+              "/meɪd/",
+              "fez, preparou (criar, produzir ou tomar decisões)"
+            ],
+            [
+              "do -> did",
+              "/dɪd/",
+              "fez (realizar tarefas ou atividades)"
+            ],
+            [
+              "see -> saw",
+              "/sɔː/",
+              "viu (percepção visual ou encontrar alguém)"
+            ],
+            [
+              "buy -> bought",
+              "/bɔːt/",
+              "comprou (o grupo -ought soa como /ɔːt/, sem pronunciar o gh)"
+            ],
+            [
+              "take -> took",
+              "/tʊk/",
+              "pegou, levou ou tomou (transporte, tempo ou objetos)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Um detalhe que gera confusão em brasileiros é o verbo read: ele se escreve igual no presente e no passado, mas a pronúncia muda de /riːd/ (presente) para /red/ (passado, igual à cor vermelha)."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "went (/went/) = foi, foram",
+            "had (/hæd/) = teve, comeu, bebeu",
+            "made (/meɪd/) = fez, preparou",
+            "saw (/sɔː/) = viu",
+            "bought (/bɔːt/) = comprou",
+            "took (/tʊk/) = pegou, levou",
+            "got (/ɡɑːt/) = conseguiu, recebeu, chegou"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: O Versátil \"Got\" no Inglês Falado",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No inglês falado moderno, especialmente nos Estados Unidos e no Reino Unido, o verbo got (passado de get) substitui dezenas de verbos mais formais no dia a dia. É perfeitamente natural dizer \"I got home late\" (cheguei em casa tarde), \"I got a coffee\" (comprei/peguei um café) ou \"I got your message\" (recebi sua mensagem), soando muito mais autêntico do que traduções literais do português."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "id": 25,
+  "slug": "aula-25",
+  "moduleId": 5,
+  "moduleTitle": "Present Perfect, Conexão Passado–Presente e Modais",
+  "cefr": "B1",
+  "title": "Present Perfect: Experiências de Vida (Ever, Never)",
+  "summary": "Nesta aula, você vai aprender a falar sobre experiências que já viveu (ou nunca viveu) ao longo da vida, sem precisar dizer exatamente quando aconteceram. Esse é um dos usos mais frequentes do Present Perfect em conversas naturais em inglês.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "abroad",
+      "ipa": "/əˈbrɔːd/",
+      "pt": "no exterior"
+    },
+    {
+      "en": "bucket list",
+      "ipa": "/ˈbʌkɪt lɪst/",
+      "pt": "lista de desejos para realizar na vida"
+    },
+    {
+      "en": "memorable",
+      "ipa": "/ˈmɛmərəbəl/",
+      "pt": "memorável, inesquecível"
+    },
+    {
+      "en": "once in a lifetime",
+      "ipa": "/wʌns ɪn ə ˈlaɪftaɪm/",
+      "pt": "único na vida"
+    },
+    {
+      "en": "skydiving",
+      "ipa": "/ˈskaɪˌdaɪvɪŋ/",
+      "pt": "paraquedismo"
+    },
+    {
+      "en": "local cuisine",
+      "ipa": "/ˈloʊkəl kwɪˈziːn/",
+      "pt": "culinária local"
+    },
+    {
+      "en": "breathtaking",
+      "ipa": "/ˈbrɛθˌteɪkɪŋ/",
+      "pt": "de tirar o fôlego"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l25-abertura",
+      "kind": "abertura",
+      "title": "Aula 25: Present Perfect: Experiências de Vida (Ever, Never)",
+      "lead": "Nesta aula, você vai aprender a falar sobre experiências que já viveu (ou nunca viveu) ao longo da vida, sem precisar dizer exatamente quando aconteceram. Esse é um dos usos mais frequentes do Present Perfect em conversas naturais em inglês.",
+      "previewItems": [
+        {
+          "en": "abroad",
+          "ipa": "/əˈbrɔːd/",
+          "pt": "no exterior"
+        },
+        {
+          "en": "bucket list",
+          "ipa": "/ˈbʌkɪt lɪst/",
+          "pt": "lista de desejos para realizar na vida"
+        },
+        {
+          "en": "memorable",
+          "ipa": "/ˈmɛmərəbəl/",
+          "pt": "memorável, inesquecível"
+        },
+        {
+          "en": "once in a lifetime",
+          "ipa": "/wʌns ɪn ə ˈlaɪftaɪm/",
+          "pt": "único na vida"
+        },
+        {
+          "en": "skydiving",
+          "ipa": "/ˈskaɪˌdaɪvɪŋ/",
+          "pt": "paraquedismo"
+        },
+        {
+          "en": "local cuisine",
+          "ipa": "/ˈloʊkəl kwɪˈziːn/",
+          "pt": "culinária local"
+        }
+      ]
+    },
+    {
+      "id": "l25-sec-1",
+      "kind": "tabela",
+      "title": "Falando de Experiências com Have/Has + Particípio",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Present Perfect (formado por have ou has + o verbo no particípio passado, a famosa terceira coluna) conecta o passado ao presente. Quando falamos de experiências de vida, o foco é se o fato faz parte da sua história até hoje, e não a data exata. Para brasileiros, o segredo é evitar traduzir ao pé da letra como \"eu tenho ido\": pense simplesmente em \"eu já fui\" ou \"eu nunca fui\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Have you ever been to...?",
+              "/hæv juː ˈɛvər bɪn tuː/",
+              "Você já foi a...? (pergunta sobre experiência de vida)"
+            ],
+            [
+              "I've never tried...",
+              "/aɪv ˈnɛvər traɪd/",
+              "Eu nunca experimentei... (afirmação negativa com never)"
+            ],
+            [
+              "She has visited...",
+              "/ʃiː hæz ˈvɪzɪtɪd/",
+              "Ela já visitou... (terceira pessoa do singular usa has)"
+            ],
+            [
+              "We've seen that movie.",
+              "/wiːv siːn ðæt ˈmuːvi/",
+              "Nós já vimos esse filme. (experiência concluída até hoje)"
+            ],
+            [
+              "Has he ever worked abroad?",
+              "/hæz hiː ˈɛvər wɜːrkt əˈbrɔːd/",
+              "Ele já trabalhou no exterior? (pergunta com he/she/it)"
+            ],
+            [
+              "I haven't been there yet.",
+              "/aɪ ˈhævənt bɪn ðɛər jɛt/",
+              "Eu ainda não fui lá. (experiência que ainda não ocorreu)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: em inglês, não usamos dupla negativa. Se você usar never, o verbo auxiliar fica na forma afirmativa (I have never been, nunca I haven't never been). Além disso, use been to (e não gone to) quando a pessoa foi a um lugar e já voltou."
+        }
+      ]
+    },
+    {
+      "id": "l25-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "abroad",
+          "ipa": "/əˈbrɔːd/",
+          "pt": "no exterior"
+        },
+        {
+          "en": "bucket list",
+          "ipa": "/ˈbʌkɪt lɪst/",
+          "pt": "lista de desejos para realizar na vida"
+        },
+        {
+          "en": "memorable",
+          "ipa": "/ˈmɛmərəbəl/",
+          "pt": "memorável, inesquecível"
+        },
+        {
+          "en": "once in a lifetime",
+          "ipa": "/wʌns ɪn ə ˈlaɪftaɪm/",
+          "pt": "único na vida"
+        },
+        {
+          "en": "skydiving",
+          "ipa": "/ˈskaɪˌdaɪvɪŋ/",
+          "pt": "paraquedismo"
+        },
+        {
+          "en": "local cuisine",
+          "ipa": "/ˈloʊkəl kwɪˈziːn/",
+          "pt": "culinária local"
+        },
+        {
+          "en": "breathtaking",
+          "ipa": "/ˈbrɛθˌteɪkɪŋ/",
+          "pt": "de tirar o fôlego"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "abroad (/əˈbrɔːd/) = no exterior",
+            "bucket list (/ˈbʌkɪt lɪst/) = lista de desejos para realizar na vida",
+            "memorable (/ˈmɛmərəbəl/) = memorável, inesquecível",
+            "once in a lifetime (/wʌns ɪn ə ˈlaɪftaɪm/) = único na vida",
+            "skydiving (/ˈskaɪˌdaɪvɪŋ/) = paraquedismo",
+            "local cuisine (/ˈloʊkəl kwɪˈziːn/) = culinária local",
+            "breathtaking (/ˈbrɛθˌteɪkɪŋ/) = de tirar o fôlego"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l25-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Pergunta em conversa casual",
+          "en": "Have you ever been to Japan?",
+          "ipa": "/hæv juː ˈɛvər bɪn tuː dʒəˈpæn/",
+          "pt": "Você já foi ao Japão?",
+          "tokens": [
+            "Have",
+            "you",
+            "ever",
+            "been to",
+            "Japan?"
+          ]
+        },
+        {
+          "context": "Falando de comida nova",
+          "en": "I have never tried authentic Thai curry.",
+          "ipa": "/aɪ hæv ˈnɛvər traɪd ɔːˈθɛntɪk taɪ ˈkɜːri/",
+          "pt": "Eu nunca experimentei curry tailandês autêntico.",
+          "tokens": [
+            "I",
+            "have never",
+            "tried",
+            "authentic",
+            "Thai curry."
+          ]
+        },
+        {
+          "context": "Compartilhando conquistas",
+          "en": "She has run two marathons in her life.",
+          "ipa": "/ʃiː hæz rʌn tuː ˈmærəθɑːnz ɪn hɜːr laɪf/",
+          "pt": "Ela já correu duas maratonas na vida.",
+          "tokens": [
+            "She",
+            "has run",
+            "two marathons",
+            "in her",
+            "life."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l25-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Dois colegas conversando sobre viagens durante o intervalo do café",
+        "lines": [
+          {
+            "speaker": "Lucas",
+            "en": "Have you ever traveled solo abroad?",
+            "ipa": "/hæv juː ˈɛvər ˈtrævəld ˈsoʊloʊ əˈbrɔːd/",
+            "pt": "Você já viajou sozinha para o exterior?"
+          },
+          {
+            "speaker": "Claire",
+            "en": "Yes, I have! I've been to Portugal and Ireland on my own.",
+            "ipa": "/jɛs aɪ hæv aɪv bɪn tuː ˈpɔːrtʃəɡəl ænd ˈaɪərlənd ɑːn maɪ oʊn/",
+            "pt": "Sim, já viajei! Já fui para Portugal e Irlanda por conta própria."
+          },
+          {
+            "speaker": "Lucas",
+            "en": "That's awesome. I've never done that, but it's on my bucket list.",
+            "ipa": "/ðæts ˈɔːsəm aɪv ˈnɛvər dʌn ðæt bʌt ɪts ɑːn maɪ ˈbʌkɪt lɪst/",
+            "pt": "Que demais. Eu nunca fiz isso, mas está na minha lista de desejos."
+          },
+          {
+            "speaker": "Claire",
+            "en": "You should try it once! It's a truly memorable experience.",
+            "ipa": "/juː ʃʊd traɪ ɪt wʌns ɪts ə ˈtruːli ˈmɛmərəbəl ɪkˈspɪəriəns/",
+            "pt": "Você deveria tentar uma vez! É uma experiência realmente memorável."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l25-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: O \"Have you ever...?\" no Quebra-Gelo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em países de língua inglesa, perguntas com \"Have you ever...?\" são uma das formas mais comuns de puxar assunto com colegas novos ou em eventos sociais, sem parecer invasivo. Nos Estados Unidos e no Reino Unido, é muito natural responder de forma curta com \"Yes, I have\" ou \"No, I haven't\" e logo emendar um pequeno detalhe no passado simples para manter a conversa fluindo."
+        }
+      ]
+    },
+    {
+      "id": "l25-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l25-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "abroad",
+        "promptIpa": "/əˈbrɔːd/",
+        "options": [
+          "culinária local",
+          "no exterior",
+          "lista de desejos para realizar na vida",
+          "paraquedismo"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “abroad” (/əˈbrɔːd/) significa “no exterior”.",
+        "feedbackWrong": "A resposta correta é “no exterior”. Revise “abroad” (/əˈbrɔːd/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l25-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l25-q2",
+        "mode": "choice",
+        "question": "Como dizer “lista de desejos para realizar na vida” em inglês?",
+        "options": [
+          "skydiving",
+          "memorable",
+          "bucket list",
+          "once in a lifetime"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “bucket list” (/ˈbʌkɪt lɪst/) é a forma natural para “lista de desejos para realizar na vida”.",
+        "feedbackWrong": "A forma correta é “bucket list” (/ˈbʌkɪt lɪst/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l25-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l25-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "Have you ever been to Japan?",
+        "promptIpa": "/hæv juː ˈɛvər bɪn tuː dʒəˈpæn/",
+        "options": [
+          "de tirar o fôlego",
+          "Ela já correu duas maratonas na vida.",
+          "paraquedismo",
+          "Você já foi ao Japão?"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “Have you ever been to Japan?” — “Você já foi ao Japão?”.",
+        "feedbackWrong": "O áudio disse “Have you ever been to Japan?”, que significa “Você já foi ao Japão?”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l25-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l25-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "Have you ever been to Japan?",
+        "promptIpa": "/hæv juː ˈɛvər bɪn tuː dʒəˈpæn/",
+        "promptPt": "Você já foi ao Japão?",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "Have",
+          "you",
+          "ever",
+          "been to",
+          "Japan?"
+        ],
+        "builderShuffled": [
+          "been to",
+          "Have",
+          "you",
+          "Japan?",
+          "ever"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “Have you ever been to Japan?”.",
+        "feedbackWrong": "A ordem natural em inglês é: “Have you ever been to Japan?”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l25-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "abroad",
+          "ipa": "/əˈbrɔːd/",
+          "pt": "no exterior"
+        },
+        {
+          "en": "bucket list",
+          "ipa": "/ˈbʌkɪt lɪst/",
+          "pt": "lista de desejos para realizar na vida"
+        },
+        {
+          "en": "memorable",
+          "ipa": "/ˈmɛmərəbəl/",
+          "pt": "memorável, inesquecível"
+        },
+        {
+          "en": "once in a lifetime",
+          "ipa": "/wʌns ɪn ə ˈlaɪftaɪm/",
+          "pt": "único na vida"
+        },
+        {
+          "en": "skydiving",
+          "ipa": "/ˈskaɪˌdaɪvɪŋ/",
+          "pt": "paraquedismo"
+        },
+        {
+          "en": "local cuisine",
+          "ipa": "/ˈloʊkəl kwɪˈziːn/",
+          "pt": "culinária local"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Falando de Experiências com Have/Has + Particípio",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Present Perfect (formado por have ou has + o verbo no particípio passado, a famosa terceira coluna) conecta o passado ao presente. Quando falamos de experiências de vida, o foco é se o fato faz parte da sua história até hoje, e não a data exata. Para brasileiros, o segredo é evitar traduzir ao pé da letra como \"eu tenho ido\": pense simplesmente em \"eu já fui\" ou \"eu nunca fui\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Have you ever been to...?",
+              "/hæv juː ˈɛvər bɪn tuː/",
+              "Você já foi a...? (pergunta sobre experiência de vida)"
+            ],
+            [
+              "I've never tried...",
+              "/aɪv ˈnɛvər traɪd/",
+              "Eu nunca experimentei... (afirmação negativa com never)"
+            ],
+            [
+              "She has visited...",
+              "/ʃiː hæz ˈvɪzɪtɪd/",
+              "Ela já visitou... (terceira pessoa do singular usa has)"
+            ],
+            [
+              "We've seen that movie.",
+              "/wiːv siːn ðæt ˈmuːvi/",
+              "Nós já vimos esse filme. (experiência concluída até hoje)"
+            ],
+            [
+              "Has he ever worked abroad?",
+              "/hæz hiː ˈɛvər wɜːrkt əˈbrɔːd/",
+              "Ele já trabalhou no exterior? (pergunta com he/she/it)"
+            ],
+            [
+              "I haven't been there yet.",
+              "/aɪ ˈhævənt bɪn ðɛər jɛt/",
+              "Eu ainda não fui lá. (experiência que ainda não ocorreu)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: em inglês, não usamos dupla negativa. Se você usar never, o verbo auxiliar fica na forma afirmativa (I have never been, nunca I haven't never been). Além disso, use been to (e não gone to) quando a pessoa foi a um lugar e já voltou."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "abroad (/əˈbrɔːd/) = no exterior",
+            "bucket list (/ˈbʌkɪt lɪst/) = lista de desejos para realizar na vida",
+            "memorable (/ˈmɛmərəbəl/) = memorável, inesquecível",
+            "once in a lifetime (/wʌns ɪn ə ˈlaɪftaɪm/) = único na vida",
+            "skydiving (/ˈskaɪˌdaɪvɪŋ/) = paraquedismo",
+            "local cuisine (/ˈloʊkəl kwɪˈziːn/) = culinária local",
+            "breathtaking (/ˈbrɛθˌteɪkɪŋ/) = de tirar o fôlego"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: O \"Have you ever...?\" no Quebra-Gelo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em países de língua inglesa, perguntas com \"Have you ever...?\" são uma das formas mais comuns de puxar assunto com colegas novos ou em eventos sociais, sem parecer invasivo. Nos Estados Unidos e no Reino Unido, é muito natural responder de forma curta com \"Yes, I have\" ou \"No, I haven't\" e logo emendar um pequeno detalhe no passado simples para manter a conversa fluindo."
+        }
+      ]
+    }
+  ]
+}

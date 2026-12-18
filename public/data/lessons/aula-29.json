@@ -1,0 +1,501 @@
+{
+  "id": 29,
+  "slug": "aula-29",
+  "moduleId": 5,
+  "moduleTitle": "Present Perfect, Conexão Passado–Presente e Modais",
+  "cefr": "B1",
+  "title": "Modais de Dedução e Probabilidade (Might, May, Must, Can't)",
+  "summary": "Nesta aula, você vai aprender a expressar diferentes graus de certeza ao tirar conclusões sobre o presente. Em vez de dizer sempre \"maybe\" ou \"I'm sure\", você vai usar verbos modais exatamente como falantes nativos fazem ao analisar pistas.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "clue",
+      "ipa": "/kluː/",
+      "pt": "pista, indício"
+    },
+    {
+      "en": "stuck in traffic",
+      "ipa": "/stʌk ɪn ˈtræfɪk/",
+      "pt": "preso no trânsito"
+    },
+    {
+      "en": "make sense",
+      "ipa": "/meɪk sɛns/",
+      "pt": "fazer sentido"
+    },
+    {
+      "en": "unlikely",
+      "ipa": "/ʌnˈlaɪkli/",
+      "pt": "improvável"
+    },
+    {
+      "en": "definitely",
+      "ipa": "/ˈdɛfɪnətli/",
+      "pt": "com certeza, definitivamente"
+    },
+    {
+      "en": "guess",
+      "ipa": "/ɡɛs/",
+      "pt": "palpite, supor"
+    },
+    {
+      "en": "misunderstand",
+      "ipa": "/ˌmɪsʌndərˈstænd/",
+      "pt": "entender mal"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l29-abertura",
+      "kind": "abertura",
+      "title": "Aula 29: Modais de Dedução e Probabilidade (Might, May, Must, Can't)",
+      "lead": "Nesta aula, você vai aprender a expressar diferentes graus de certeza ao tirar conclusões sobre o presente. Em vez de dizer sempre \"maybe\" ou \"I'm sure\", você vai usar verbos modais exatamente como falantes nativos fazem ao analisar pistas.",
+      "previewItems": [
+        {
+          "en": "clue",
+          "ipa": "/kluː/",
+          "pt": "pista, indício"
+        },
+        {
+          "en": "stuck in traffic",
+          "ipa": "/stʌk ɪn ˈtræfɪk/",
+          "pt": "preso no trânsito"
+        },
+        {
+          "en": "make sense",
+          "ipa": "/meɪk sɛns/",
+          "pt": "fazer sentido"
+        },
+        {
+          "en": "unlikely",
+          "ipa": "/ʌnˈlaɪkli/",
+          "pt": "improvável"
+        },
+        {
+          "en": "definitely",
+          "ipa": "/ˈdɛfɪnətli/",
+          "pt": "com certeza, definitivamente"
+        },
+        {
+          "en": "guess",
+          "ipa": "/ɡɛs/",
+          "pt": "palpite, supor"
+        }
+      ]
+    },
+    {
+      "id": "l29-sec-1",
+      "kind": "tabela",
+      "title": "Da Certeza Absoluta à Possibilidade",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, os verbos modais (must, might, may, could, can't) não mudam na terceira pessoa e são seguidos diretamente pelo verbo principal sem to. Quando usados para dedução, eles funcionam como um termômetro de certeza: must indica quase 100% de certeza afirmativa; can't indica quase 100% de certeza de que algo é impossível; might, may e could indicam possibilidade (cerca de 50%)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "She must be at home.",
+              "/ʃiː mʌst biː æt hoʊm/",
+              "Ela deve estar em casa. (dedução lógica com alta certeza)"
+            ],
+            [
+              "That can't be true!",
+              "/ðæt kænt biː truː/",
+              "Isso não pode ser verdade! (certeza de que é impossível)"
+            ],
+            [
+              "He might be stuck in traffic.",
+              "/hiː maɪt biː stʌk ɪn ˈtræfɪk/",
+              "Ele pode estar preso no trânsito. (possibilidade aberta)"
+            ],
+            [
+              "It may rain later.",
+              "/ɪt meɪ reɪn ˈleɪtər/",
+              "Pode chover mais tarde. (possibilidade, tom levemente mais formal)"
+            ],
+            [
+              "They could be on vacation.",
+              "/ðeɪ kʊd biː ɑːn veɪˈkeɪʃən/",
+              "Eles podem estar de férias. (uma hipótese plausível)"
+            ],
+            [
+              "She might not know the password.",
+              "/ʃiː maɪt nɑːt noʊ ðə ˈpæswɜːrd/",
+              "Ela pode não saber a senha. (possibilidade negativa)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: um erro muito comum para brasileiros é usar mustn't como oposto de must em deduções. Lembre-se: para deduzir que algo NÃO é verdade, o oposto de must é sempre can't (He can't be 50, he looks 30!, nunca He mustn't be 50)."
+        }
+      ]
+    },
+    {
+      "id": "l29-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "clue",
+          "ipa": "/kluː/",
+          "pt": "pista, indício"
+        },
+        {
+          "en": "stuck in traffic",
+          "ipa": "/stʌk ɪn ˈtræfɪk/",
+          "pt": "preso no trânsito"
+        },
+        {
+          "en": "make sense",
+          "ipa": "/meɪk sɛns/",
+          "pt": "fazer sentido"
+        },
+        {
+          "en": "unlikely",
+          "ipa": "/ʌnˈlaɪkli/",
+          "pt": "improvável"
+        },
+        {
+          "en": "definitely",
+          "ipa": "/ˈdɛfɪnətli/",
+          "pt": "com certeza, definitivamente"
+        },
+        {
+          "en": "guess",
+          "ipa": "/ɡɛs/",
+          "pt": "palpite, supor"
+        },
+        {
+          "en": "misunderstand",
+          "ipa": "/ˌmɪsʌndərˈstænd/",
+          "pt": "entender mal"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "clue (/kluː/) = pista, indício",
+            "stuck in traffic (/stʌk ɪn ˈtræfɪk/) = preso no trânsito",
+            "make sense (/meɪk sɛns/) = fazer sentido",
+            "unlikely (/ʌnˈlaɪkli/) = improvável",
+            "definitely (/ˈdɛfɪnətli/) = com certeza, definitivamente",
+            "guess (/ɡɛs/) = palpite, supor",
+            "misunderstand (/ˌmɪsʌndərˈstænd/) = entender mal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l29-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Dedução lógica com alta certeza",
+          "en": "The lights are on, so they must be home.",
+          "ipa": "/ðə laɪts ɑːr ɑːn soʊ ðeɪ mʌst biː hoʊm/",
+          "pt": "As luzes estão acesas, então eles devem estar em casa.",
+          "tokens": [
+            "The lights",
+            "are on,",
+            "so they",
+            "must be",
+            "home."
+          ]
+        },
+        {
+          "context": "Impossibilidade lógica",
+          "en": "That can't be Sarah—she is in Canada today.",
+          "ipa": "/ðæt kænt biː ˈsɛərə ʃiː ɪz ɪn ˈkænədə təˈdeɪ/",
+          "pt": "Aquela não pode ser a Sarah — ela está no Canadá hoje.",
+          "tokens": [
+            "That",
+            "can't be",
+            "Sarah—she",
+            "is in",
+            "Canada today."
+          ]
+        },
+        {
+          "context": "Hipótese aberta",
+          "en": "He might be running late because of the rain.",
+          "ipa": "/hiː maɪt biː ˈrʌnɪŋ leɪt bɪˈkɔːz əv ðə reɪn/",
+          "pt": "Ele pode estar atrasado por causa da chuva.",
+          "tokens": [
+            "He",
+            "might be",
+            "running late",
+            "because of",
+            "the rain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l29-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Colegas tentando descobrir por que um convidado ainda não chegou",
+        "lines": [
+          {
+            "speaker": "Olivia",
+            "en": "David isn't answering his phone. Where could he be?",
+            "ipa": "/ˈdeɪvɪd ˈɪzənt ˈænsərɪŋ hɪz foʊn wɛər kʊd hiː biː/",
+            "pt": "O David não está atendendo o telefone. Onde ele poderia estar?"
+          },
+          {
+            "speaker": "Tom",
+            "en": "He might be stuck in traffic on the highway.",
+            "ipa": "/hiː maɪt biː stʌk ɪn ˈtræfɪk ɑːn ðə ˈhaɪweɪ/",
+            "pt": "Ele pode estar preso no trânsito na rodovia."
+          },
+          {
+            "speaker": "Olivia",
+            "en": "Wait, his laptop is still on his desk, so he can't have gone far.",
+            "ipa": "/weɪt hɪz ˈlæptɑːp ɪz stɪl ɑːn hɪz dɛsk soʊ hiː kænt hæv ɡɔːn fɑːr/",
+            "pt": "Espera, o notebook dele ainda está na mesa, então ele não pode ter ido longe."
+          },
+          {
+            "speaker": "Tom",
+            "en": "True! He must be grabbing a coffee downstairs.",
+            "ipa": "/truː hiː mʌst biː ˈɡræbɪŋ ə ˈkɔːfi ˌdaʊnˈstɛərz/",
+            "pt": "Verdade! Ele deve estar pegando um café lá embaixo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l29-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Suavizando Opiniões com \"Might\" e \"Could\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na comunicação em inglês — especialmente no Reino Unido e em ambientes corporativos internacionais — fazer afirmações categóricas demais pode soar agressivo. Usar might ou could (como \"That might be a bit expensive\" ou \"We could have a problem here\") é uma estratégia polida chamada \"hedging\", muito valorizada para apresentar críticas ou hipóteses com diplomacia."
+        }
+      ]
+    },
+    {
+      "id": "l29-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l29-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "clue",
+        "promptIpa": "/kluː/",
+        "options": [
+          "preso no trânsito",
+          "pista, indício",
+          "com certeza, definitivamente",
+          "palpite, supor"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “clue” (/kluː/) significa “pista, indício”.",
+        "feedbackWrong": "A resposta correta é “pista, indício”. Revise “clue” (/kluː/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l29-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l29-q2",
+        "mode": "choice",
+        "question": "Como dizer “preso no trânsito” em inglês?",
+        "options": [
+          "definitely",
+          "make sense",
+          "stuck in traffic",
+          "misunderstand"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “stuck in traffic” (/stʌk ɪn ˈtræfɪk/) é a forma natural para “preso no trânsito”.",
+        "feedbackWrong": "A forma correta é “stuck in traffic” (/stʌk ɪn ˈtræfɪk/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l29-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l29-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "The lights are on, so they must be home.",
+        "promptIpa": "/ðə laɪts ɑːr ɑːn soʊ ðeɪ mʌst biː hoʊm/",
+        "options": [
+          "Ele pode estar atrasado por causa da chuva.",
+          "pista, indício",
+          "Aquela não pode ser a Sarah — ela está no Canadá hoje.",
+          "As luzes estão acesas, então eles devem estar em casa."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “The lights are on, so they must be home.” — “As luzes estão acesas, então eles devem estar em casa.”.",
+        "feedbackWrong": "O áudio disse “The lights are on, so they must be home.”, que significa “As luzes estão acesas, então eles devem estar em casa.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l29-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l29-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "The lights are on, so they must be home.",
+        "promptIpa": "/ðə laɪts ɑːr ɑːn soʊ ðeɪ mʌst biː hoʊm/",
+        "promptPt": "As luzes estão acesas, então eles devem estar em casa.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "The lights",
+          "are on,",
+          "so they",
+          "must be",
+          "home."
+        ],
+        "builderShuffled": [
+          "must be",
+          "home.",
+          "are on,",
+          "so they",
+          "The lights"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “The lights are on, so they must be home.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “The lights are on, so they must be home.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l29-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "clue",
+          "ipa": "/kluː/",
+          "pt": "pista, indício"
+        },
+        {
+          "en": "stuck in traffic",
+          "ipa": "/stʌk ɪn ˈtræfɪk/",
+          "pt": "preso no trânsito"
+        },
+        {
+          "en": "make sense",
+          "ipa": "/meɪk sɛns/",
+          "pt": "fazer sentido"
+        },
+        {
+          "en": "unlikely",
+          "ipa": "/ʌnˈlaɪkli/",
+          "pt": "improvável"
+        },
+        {
+          "en": "definitely",
+          "ipa": "/ˈdɛfɪnətli/",
+          "pt": "com certeza, definitivamente"
+        },
+        {
+          "en": "guess",
+          "ipa": "/ɡɛs/",
+          "pt": "palpite, supor"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Da Certeza Absoluta à Possibilidade",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, os verbos modais (must, might, may, could, can't) não mudam na terceira pessoa e são seguidos diretamente pelo verbo principal sem to. Quando usados para dedução, eles funcionam como um termômetro de certeza: must indica quase 100% de certeza afirmativa; can't indica quase 100% de certeza de que algo é impossível; might, may e could indicam possibilidade (cerca de 50%)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "She must be at home.",
+              "/ʃiː mʌst biː æt hoʊm/",
+              "Ela deve estar em casa. (dedução lógica com alta certeza)"
+            ],
+            [
+              "That can't be true!",
+              "/ðæt kænt biː truː/",
+              "Isso não pode ser verdade! (certeza de que é impossível)"
+            ],
+            [
+              "He might be stuck in traffic.",
+              "/hiː maɪt biː stʌk ɪn ˈtræfɪk/",
+              "Ele pode estar preso no trânsito. (possibilidade aberta)"
+            ],
+            [
+              "It may rain later.",
+              "/ɪt meɪ reɪn ˈleɪtər/",
+              "Pode chover mais tarde. (possibilidade, tom levemente mais formal)"
+            ],
+            [
+              "They could be on vacation.",
+              "/ðeɪ kʊd biː ɑːn veɪˈkeɪʃən/",
+              "Eles podem estar de férias. (uma hipótese plausível)"
+            ],
+            [
+              "She might not know the password.",
+              "/ʃiː maɪt nɑːt noʊ ðə ˈpæswɜːrd/",
+              "Ela pode não saber a senha. (possibilidade negativa)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: um erro muito comum para brasileiros é usar mustn't como oposto de must em deduções. Lembre-se: para deduzir que algo NÃO é verdade, o oposto de must é sempre can't (He can't be 50, he looks 30!, nunca He mustn't be 50)."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "clue (/kluː/) = pista, indício",
+            "stuck in traffic (/stʌk ɪn ˈtræfɪk/) = preso no trânsito",
+            "make sense (/meɪk sɛns/) = fazer sentido",
+            "unlikely (/ʌnˈlaɪkli/) = improvável",
+            "definitely (/ˈdɛfɪnətli/) = com certeza, definitivamente",
+            "guess (/ɡɛs/) = palpite, supor",
+            "misunderstand (/ˌmɪsʌndərˈstænd/) = entender mal"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Suavizando Opiniões com \"Might\" e \"Could\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na comunicação em inglês — especialmente no Reino Unido e em ambientes corporativos internacionais — fazer afirmações categóricas demais pode soar agressivo. Usar might ou could (como \"That might be a bit expensive\" ou \"We could have a problem here\") é uma estratégia polida chamada \"hedging\", muito valorizada para apresentar críticas ou hipóteses com diplomacia."
+        }
+      ]
+    }
+  ]
+}

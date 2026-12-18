@@ -1,0 +1,490 @@
+{
+  "id": 58,
+  "slug": "aula-58",
+  "moduleId": 10,
+  "moduleTitle": "Idioms, Connected Speech e Fluência Autêntica",
+  "cefr": "C1",
+  "title": "Humor, Ironia, Understatement e Nuances Culturais (US vs. UK)",
+  "summary": "Nesta aula, você vai decodificar camadas sutis de significado que vão além da gramática: humor seco, ironia, eufemismos de moderação (understatement) e diferenças pragmáticas marcantes entre o inglês americano e o britânico.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "understatement",
+      "ipa": "/ˌʌndərˈsteɪtmənt/",
+      "pt": "minimização intencional, eufemismo contido"
+    },
+    {
+      "en": "dry humor",
+      "ipa": "/draɪ ˈhjuːmər/",
+      "pt": "humor seco, entregue com expressão séria"
+    },
+    {
+      "en": "deadpan",
+      "ipa": "/ˈdɛdpæn/",
+      "pt": "inexpressivo, cara séria ao fazer piada"
+    },
+    {
+      "en": "self-deprecating",
+      "ipa": "/ˌsɛlfˈdɛprəkeɪtɪŋ/",
+      "pt": "autodepreciativo (rir de si mesmo com leveza)"
+    },
+    {
+      "en": "subtle",
+      "ipa": "/ˈsʌtəl/",
+      "pt": "sutil, discreto (note que o \"b\" é mudo)"
+    },
+    {
+      "en": "tongue-in-cheek",
+      "ipa": "/ˌtʌŋ ɪn ˈtʃiːk/",
+      "pt": "irônico em tom de brincadeira, sem seriedade literal"
+    },
+    {
+      "en": "read between the lines",
+      "ipa": "/riːd bɪˈtwiːn ðə laɪnz/",
+      "pt": "ler nas entrelinhas"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l58-abertura",
+      "kind": "abertura",
+      "title": "Aula 58: Humor, Ironia, Understatement e Nuances Culturais (US vs. UK)",
+      "lead": "Nesta aula, você vai decodificar camadas sutis de significado que vão além da gramática: humor seco, ironia, eufemismos de moderação (understatement) e diferenças pragmáticas marcantes entre o inglês americano e o britânico.",
+      "previewItems": [
+        {
+          "en": "understatement",
+          "ipa": "/ˌʌndərˈsteɪtmənt/",
+          "pt": "minimização intencional, eufemismo contido"
+        },
+        {
+          "en": "dry humor",
+          "ipa": "/draɪ ˈhjuːmər/",
+          "pt": "humor seco, entregue com expressão séria"
+        },
+        {
+          "en": "deadpan",
+          "ipa": "/ˈdɛdpæn/",
+          "pt": "inexpressivo, cara séria ao fazer piada"
+        },
+        {
+          "en": "self-deprecating",
+          "ipa": "/ˌsɛlfˈdɛprəkeɪtɪŋ/",
+          "pt": "autodepreciativo (rir de si mesmo com leveza)"
+        },
+        {
+          "en": "subtle",
+          "ipa": "/ˈsʌtəl/",
+          "pt": "sutil, discreto (note que o \"b\" é mudo)"
+        },
+        {
+          "en": "tongue-in-cheek",
+          "ipa": "/ˌtʌŋ ɪn ˈtʃiːk/",
+          "pt": "irônico em tom de brincadeira, sem seriedade literal"
+        }
+      ]
+    },
+    {
+      "id": "l58-sec-1",
+      "kind": "tabela",
+      "title": "Lendo nas Entrelinhas: Understatement e Ironia",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Understatement é o hábito de descrever algo muito grande, difícil ou impressionante com palavras deliberadamente pequenas ou contidas — um traço clássico da comunicação britânica. Quando um britânico diz \"It's a bit chilly\" em um dia de neve, ou \"That wasn't my finest hour\" após um grande erro, o sentido real é bem mais intenso do que a frase literal. Já o inglês americano tende a ser mais expressivo e entusiasmado no elogio (\"Awesome!\", \"Love this!\"), o que pode criar mal-entendidos divertidos entre culturas."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "That's not bad at all.",
+              "/ðæts nɑːt bæd æt ɔːl/",
+              "Nada mal mesmo (no UK, frequentemente significa \"excelente\")"
+            ],
+            [
+              "We have a bit of a situation.",
+              "/wi hæv ə bɪt əv ə ˌsɪtʃuˈeɪʃən/",
+              "Temos um problema sério (understatement corporativo clássico)"
+            ],
+            [
+              "With all due respect, I disagree.",
+              "/wɪð ɔːl duː rɪˈspɛkt, aɪ ˌdɪsəˈɡriː/",
+              "Com todo respeito, discordo (sinal de desacordo firme e polido)"
+            ],
+            [
+              "That's an interesting approach.",
+              "/ðæts ən ˈɪntrəstɪŋ əˈproʊtʃ/",
+              "Abordagem interessante (dependendo do tom, significa \"não concordo\")"
+            ],
+            [
+              "I couldn't agree more.",
+              "/aɪ ˈkʊdənt əˈɡriː mɔːr/",
+              "Concordo plenamente (uso enfático comum tanto nos EUA quanto no UK)"
+            ],
+            [
+              "Tell me about it!",
+              "/tɛl mi əˈbaʊt ɪt/",
+              "Nem me fale! (concordância empática e irônica sobre algo cansativo)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: na ironia em inglês, a entonação costuma ser mais plana (deadpan) do que no português. Observe o contexto e o contraste entre o que aconteceu e as palavras escolhidas antes de levar uma frase ao pé da letra."
+        }
+      ]
+    },
+    {
+      "id": "l58-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "understatement",
+          "ipa": "/ˌʌndərˈsteɪtmənt/",
+          "pt": "minimização intencional, eufemismo contido"
+        },
+        {
+          "en": "dry humor",
+          "ipa": "/draɪ ˈhjuːmər/",
+          "pt": "humor seco, entregue com expressão séria"
+        },
+        {
+          "en": "deadpan",
+          "ipa": "/ˈdɛdpæn/",
+          "pt": "inexpressivo, cara séria ao fazer piada"
+        },
+        {
+          "en": "self-deprecating",
+          "ipa": "/ˌsɛlfˈdɛprəkeɪtɪŋ/",
+          "pt": "autodepreciativo (rir de si mesmo com leveza)"
+        },
+        {
+          "en": "subtle",
+          "ipa": "/ˈsʌtəl/",
+          "pt": "sutil, discreto (note que o \"b\" é mudo)"
+        },
+        {
+          "en": "tongue-in-cheek",
+          "ipa": "/ˌtʌŋ ɪn ˈtʃiːk/",
+          "pt": "irônico em tom de brincadeira, sem seriedade literal"
+        },
+        {
+          "en": "read between the lines",
+          "ipa": "/riːd bɪˈtwiːn ðə laɪnz/",
+          "pt": "ler nas entrelinhas"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "understatement (/ˌʌndərˈsteɪtmənt/) = minimização intencional, eufemismo contido",
+            "dry humor (/draɪ ˈhjuːmər/) = humor seco, entregue com expressão séria",
+            "deadpan (/ˈdɛdpæn/) = inexpressivo, cara séria ao fazer piada",
+            "self-deprecating (/ˌsɛlfˈdɛprəkeɪtɪŋ/) = autodepreciativo (rir de si mesmo com leveza)",
+            "subtle (/ˈsʌtəl/) = sutil, discreto (note que o \"b\" é mudo)",
+            "tongue-in-cheek (/ˌtʌŋ ɪn ˈtʃiːk/) = irônico em tom de brincadeira, sem seriedade literal",
+            "read between the lines (/riːd bɪˈtwiːn ðə laɪnz/) = ler nas entrelinhas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l58-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Understatement britânico clássico",
+          "en": "That presentation wasn't half bad—in fact, the board loved it.",
+          "ipa": "/ðæt ˌprɛzənˈteɪʃən ˈwʌzənt hæf bæd ɪn fækt, ðə bɔːrd lʌvd ɪt/",
+          "pt": "Aquela apresentação não foi nada mal — na verdade, a diretoria adorou.",
+          "tokens": [
+            "That presentation",
+            "wasn't half bad—in fact,",
+            "the board",
+            "loved it."
+          ]
+        },
+        {
+          "context": "Leitura nas entrelinhas em reunião",
+          "en": "When a British colleague says it's a bold idea, read between the lines.",
+          "ipa": "/wɛn ə ˈbrɪɾɪʃ ˈkɑːliːɡ sɛz ɪts ə boʊld aɪˈdiːə, riːd bɪˈtwiːn ðə laɪnz/",
+          "pt": "Quando um colega britânico diz que é uma ideia ousada, leia nas entrelinhas.",
+          "tokens": [
+            "When a British colleague",
+            "says it's a bold idea,",
+            "read",
+            "between the lines."
+          ]
+        },
+        {
+          "context": "Ironia leve e empática",
+          "en": "Another three-hour budget meeting? Tell me about it!",
+          "ipa": "/əˈnʌðər θriː ˈaʊər ˈbʌdʒɪt ˈmiːɾɪŋ? tɛl mi əˈbaʊɾ ɪt/",
+          "pt": "Mais uma reunião de orçamento de três horas? Nem me fale!",
+          "tokens": [
+            "Another",
+            "three-hour budget meeting?",
+            "Tell me",
+            "about it!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l58-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Um colega britânico e uma colega americana comentam uma chuva torrencial em Londres.",
+        "lines": [
+          {
+            "speaker": "Oliver",
+            "en": "Bit damp out there today, isn't it? Glad I brought my umbrella.",
+            "ipa": "/bɪt dæmp aʊt ðɛr təˈdeɪ, ˈɪzənt ɪt? ɡlæd aɪ brɔːt maɪ ʌmˈbrɛlə/",
+            "pt": "Meio úmido lá fora hoje, não é? Ainda bem que trouxe meu guarda-chuva."
+          },
+          {
+            "speaker": "Hannah",
+            "en": "A bit damp? It's practically a hurricane! I'm completely soaked.",
+            "ipa": "/ə bɪt dæmp? ɪts ˈpræktɪkli ə ˈhɜːrəkeɪn! aɪm kəmˈpliːtli soʊkt/",
+            "pt": "Meio úmido? Está praticamente um furacão! Estou completamente encharcada."
+          },
+          {
+            "speaker": "Oliver",
+            "en": "Fair enough. Let's grab some tea—not my finest hour leaving the office without a coat either.",
+            "ipa": "/fɛr ɪˈnʌf. lɛts ɡræb sʌm tiː nɑːt maɪ ˈfaɪnɪst ˈaʊər ˈliːvɪŋ ði ˈɔːfɪs wɪˈðaʊt ə koʊt ˈiːðər/",
+            "pt": "Justo. Vamos pegar um chá — também não foi meu momento mais brilhante sair do escritório sem casaco."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l58-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: O \"Polite Feedback\" Britânico vs. o Entusiasmo Americano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Existe uma piada famosa no mundo corporativo sobre a diferença entre os dois estilos: se um chefe britânico diz \"I hear what you say\" ou \"You might want to reconsider\", ele normalmente quer dizer \"eu discordo totalmente e mude isso\". Já um colega americano tende a usar o \"feedback sandwich\" (elogio, crítica direta, incentivo) e expressar entusiasmo aberto. Conhecer os dois códigos evita que você interprete a reserva britânica como frieza ou o entusiasmo americano como promessa garantida."
+        }
+      ]
+    },
+    {
+      "id": "l58-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l58-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "understatement",
+        "promptIpa": "/ˌʌndərˈsteɪtmənt/",
+        "options": [
+          "autodepreciativo (rir de si mesmo com leveza)",
+          "minimização intencional, eufemismo contido",
+          "humor seco, entregue com expressão séria",
+          "sutil, discreto (note que o \"b\" é mudo)"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “understatement” (/ˌʌndərˈsteɪtmənt/) significa “minimização intencional, eufemismo contido”.",
+        "feedbackWrong": "A resposta correta é “minimização intencional, eufemismo contido”. Revise “understatement” (/ˌʌndərˈsteɪtmənt/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l58-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l58-q2",
+        "mode": "choice",
+        "question": "Como dizer “humor seco, entregue com expressão séria” em inglês?",
+        "options": [
+          "dry humor",
+          "tongue-in-cheek",
+          "read between the lines",
+          "deadpan"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “dry humor” (/draɪ ˈhjuːmər/) é a forma natural para “humor seco, entregue com expressão séria”.",
+        "feedbackWrong": "A forma correta é “dry humor” (/draɪ ˈhjuːmər/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l58-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l58-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "That presentation wasn't half bad—in fact, the board loved it.",
+        "promptIpa": "/ðæt ˌprɛzənˈteɪʃən ˈwʌzənt hæf bæd ɪn fækt, ðə bɔːrd lʌvd ɪt/",
+        "options": [
+          "inexpressivo, cara séria ao fazer piada",
+          "Quando um colega britânico diz que é uma ideia ousada, leia nas entrelinhas.",
+          "sutil, discreto (note que o \"b\" é mudo)",
+          "Aquela apresentação não foi nada mal — na verdade, a diretoria adorou."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “That presentation wasn't half bad—in fact, the board loved it.” — “Aquela apresentação não foi nada mal — na verdade, a diretoria adorou.”.",
+        "feedbackWrong": "O áudio disse “That presentation wasn't half bad—in fact, the board loved it.”, que significa “Aquela apresentação não foi nada mal — na verdade, a diretoria adorou.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l58-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l58-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "That presentation wasn't half bad—in fact, the board loved it.",
+        "promptIpa": "/ðæt ˌprɛzənˈteɪʃən ˈwʌzənt hæf bæd ɪn fækt, ðə bɔːrd lʌvd ɪt/",
+        "promptPt": "Aquela apresentação não foi nada mal — na verdade, a diretoria adorou.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "That presentation",
+          "wasn't half bad—in fact,",
+          "the board",
+          "loved it."
+        ],
+        "builderShuffled": [
+          "wasn't half bad—in fact,",
+          "loved it.",
+          "That presentation",
+          "the board"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “That presentation wasn't half bad—in fact, the board loved it.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “That presentation wasn't half bad—in fact, the board loved it.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l58-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "understatement",
+          "ipa": "/ˌʌndərˈsteɪtmənt/",
+          "pt": "minimização intencional, eufemismo contido"
+        },
+        {
+          "en": "dry humor",
+          "ipa": "/draɪ ˈhjuːmər/",
+          "pt": "humor seco, entregue com expressão séria"
+        },
+        {
+          "en": "deadpan",
+          "ipa": "/ˈdɛdpæn/",
+          "pt": "inexpressivo, cara séria ao fazer piada"
+        },
+        {
+          "en": "self-deprecating",
+          "ipa": "/ˌsɛlfˈdɛprəkeɪtɪŋ/",
+          "pt": "autodepreciativo (rir de si mesmo com leveza)"
+        },
+        {
+          "en": "subtle",
+          "ipa": "/ˈsʌtəl/",
+          "pt": "sutil, discreto (note que o \"b\" é mudo)"
+        },
+        {
+          "en": "tongue-in-cheek",
+          "ipa": "/ˌtʌŋ ɪn ˈtʃiːk/",
+          "pt": "irônico em tom de brincadeira, sem seriedade literal"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Lendo nas Entrelinhas: Understatement e Ironia",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Understatement é o hábito de descrever algo muito grande, difícil ou impressionante com palavras deliberadamente pequenas ou contidas — um traço clássico da comunicação britânica. Quando um britânico diz \"It's a bit chilly\" em um dia de neve, ou \"That wasn't my finest hour\" após um grande erro, o sentido real é bem mais intenso do que a frase literal. Já o inglês americano tende a ser mais expressivo e entusiasmado no elogio (\"Awesome!\", \"Love this!\"), o que pode criar mal-entendidos divertidos entre culturas."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "That's not bad at all.",
+              "/ðæts nɑːt bæd æt ɔːl/",
+              "Nada mal mesmo (no UK, frequentemente significa \"excelente\")"
+            ],
+            [
+              "We have a bit of a situation.",
+              "/wi hæv ə bɪt əv ə ˌsɪtʃuˈeɪʃən/",
+              "Temos um problema sério (understatement corporativo clássico)"
+            ],
+            [
+              "With all due respect, I disagree.",
+              "/wɪð ɔːl duː rɪˈspɛkt, aɪ ˌdɪsəˈɡriː/",
+              "Com todo respeito, discordo (sinal de desacordo firme e polido)"
+            ],
+            [
+              "That's an interesting approach.",
+              "/ðæts ən ˈɪntrəstɪŋ əˈproʊtʃ/",
+              "Abordagem interessante (dependendo do tom, significa \"não concordo\")"
+            ],
+            [
+              "I couldn't agree more.",
+              "/aɪ ˈkʊdənt əˈɡriː mɔːr/",
+              "Concordo plenamente (uso enfático comum tanto nos EUA quanto no UK)"
+            ],
+            [
+              "Tell me about it!",
+              "/tɛl mi əˈbaʊt ɪt/",
+              "Nem me fale! (concordância empática e irônica sobre algo cansativo)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: na ironia em inglês, a entonação costuma ser mais plana (deadpan) do que no português. Observe o contexto e o contraste entre o que aconteceu e as palavras escolhidas antes de levar uma frase ao pé da letra."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "understatement (/ˌʌndərˈsteɪtmənt/) = minimização intencional, eufemismo contido",
+            "dry humor (/draɪ ˈhjuːmər/) = humor seco, entregue com expressão séria",
+            "deadpan (/ˈdɛdpæn/) = inexpressivo, cara séria ao fazer piada",
+            "self-deprecating (/ˌsɛlfˈdɛprəkeɪtɪŋ/) = autodepreciativo (rir de si mesmo com leveza)",
+            "subtle (/ˈsʌtəl/) = sutil, discreto (note que o \"b\" é mudo)",
+            "tongue-in-cheek (/ˌtʌŋ ɪn ˈtʃiːk/) = irônico em tom de brincadeira, sem seriedade literal",
+            "read between the lines (/riːd bɪˈtwiːn ðə laɪnz/) = ler nas entrelinhas"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: O \"Polite Feedback\" Britânico vs. o Entusiasmo Americano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Existe uma piada famosa no mundo corporativo sobre a diferença entre os dois estilos: se um chefe britânico diz \"I hear what you say\" ou \"You might want to reconsider\", ele normalmente quer dizer \"eu discordo totalmente e mude isso\". Já um colega americano tende a usar o \"feedback sandwich\" (elogio, crítica direta, incentivo) e expressar entusiasmo aberto. Conhecer os dois códigos evita que você interprete a reserva britânica como frieza ou o entusiasmo americano como promessa garantida."
+        }
+      ]
+    }
+  ]
+}

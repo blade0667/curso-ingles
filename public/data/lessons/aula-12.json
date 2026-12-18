@@ -1,0 +1,511 @@
+{
+  "id": 12,
+  "slug": "aula-12",
+  "moduleId": 2,
+  "moduleTitle": "Rotina, Presente Simples e Vida Cotidiana",
+  "cefr": "A1",
+  "title": "Possessivos, Família e Descrição de Pessoas",
+  "summary": "Para fechar o módulo A1 falando de quem realmente importa na sua vida, esta aula reúne os adjetivos possessivos (my, your, his, her...), o famoso apóstrofo + s ('s) para indicar posse, o vocabulário de família e descrições simples de aparência e personalidade.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "parents",
+      "ipa": "/ˈperənts/",
+      "pt": "pais (pai e mãe)"
+    },
+    {
+      "en": "siblings",
+      "ipa": "/ˈsɪblɪŋz/",
+      "pt": "irmãos e irmãs"
+    },
+    {
+      "en": "cousin",
+      "ipa": "/ˈkʌzən/",
+      "pt": "primo / prima"
+    },
+    {
+      "en": "husband",
+      "ipa": "/ˈhʌzbənd/",
+      "pt": "marido"
+    },
+    {
+      "en": "wife",
+      "ipa": "/waɪf/",
+      "pt": "esposa"
+    },
+    {
+      "en": "curly hair",
+      "ipa": "/ˈkɜːrli her/",
+      "pt": "cabelo cacheado"
+    },
+    {
+      "en": "funny",
+      "ipa": "/ˈfʌni/",
+      "pt": "engraçado / divertido"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l12-abertura",
+      "kind": "abertura",
+      "title": "Aula 12: Possessivos, Família e Descrição de Pessoas",
+      "lead": "Para fechar o módulo A1 falando de quem realmente importa na sua vida, esta aula reúne os adjetivos possessivos (my, your, his, her...), o famoso apóstrofo + s ('s) para indicar posse, o vocabulário de família e descrições simples de aparência e personalidade.",
+      "previewItems": [
+        {
+          "en": "parents",
+          "ipa": "/ˈperənts/",
+          "pt": "pais (pai e mãe)"
+        },
+        {
+          "en": "siblings",
+          "ipa": "/ˈsɪblɪŋz/",
+          "pt": "irmãos e irmãs"
+        },
+        {
+          "en": "cousin",
+          "ipa": "/ˈkʌzən/",
+          "pt": "primo / prima"
+        },
+        {
+          "en": "husband",
+          "ipa": "/ˈhʌzbənd/",
+          "pt": "marido"
+        },
+        {
+          "en": "wife",
+          "ipa": "/waɪf/",
+          "pt": "esposa"
+        },
+        {
+          "en": "curly hair",
+          "ipa": "/ˈkɜːrli her/",
+          "pt": "cabelo cacheado"
+        }
+      ]
+    },
+    {
+      "id": "l12-sec-1",
+      "kind": "tabela",
+      "title": "Adjetivos Possessivos e o Genitivo ('s)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, os possessivos concordam com quem possui, e não com o objeto possuído: \"his sister\" é a irmã dele e \"her brother\" é o irmão dela. Quando queremos ligar uma pessoa a algo ou alguém, colocamos 's logo depois do dono (\"Ana's car\" = o carro da Ana), invertendo a ordem que usamos em português."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "my / your",
+              "/maɪ/ /jʊr/",
+              "meu(s), minha(s) / seu(s), sua(s) — sempre antes do substantivo"
+            ],
+            [
+              "his / her",
+              "/hɪz/ /hɜːr/",
+              "dele / dela — nunca troque o gênero do dono"
+            ],
+            [
+              "its / our / their",
+              "/ɪts/ /aʊər/ /ðer/",
+              "dele(a) para coisas / nosso(a) / deles(as)"
+            ],
+            [
+              "Maria's brother",
+              "/məˈriːəz ˈbrʌðər/",
+              "o irmão da Maria — dono + 's + pessoa ou objeto"
+            ],
+            [
+              "my parents' house",
+              "/maɪ ˈperənts haʊs/",
+              "a casa dos meus pais — plural terminado em -s leva só apóstrofo"
+            ],
+            [
+              "She has brown eyes",
+              "/ʃiː hæz braʊn aɪz/",
+              "Ela tem olhos castanhos — adjetivo sempre antes do substantivo"
+            ],
+            [
+              "He is tall and friendly",
+              "/hiː ɪz tɔːl ænd ˈfrendli/",
+              "Ele é alto e simpático — verbo to be para altura e personalidade"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Repare na regra dos adjetivos: em inglês, a característica vem sempre antes do substantivo e não tem plural. Dizemos \"short hair\" (cabelo curto) e \"blue eyes\" (olhos azuis), sem jamais acrescentar -s em \"blue\"."
+        }
+      ]
+    },
+    {
+      "id": "l12-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "parents",
+          "ipa": "/ˈperənts/",
+          "pt": "pais (pai e mãe)"
+        },
+        {
+          "en": "siblings",
+          "ipa": "/ˈsɪblɪŋz/",
+          "pt": "irmãos e irmãs"
+        },
+        {
+          "en": "cousin",
+          "ipa": "/ˈkʌzən/",
+          "pt": "primo / prima"
+        },
+        {
+          "en": "husband",
+          "ipa": "/ˈhʌzbənd/",
+          "pt": "marido"
+        },
+        {
+          "en": "wife",
+          "ipa": "/waɪf/",
+          "pt": "esposa"
+        },
+        {
+          "en": "curly hair",
+          "ipa": "/ˈkɜːrli her/",
+          "pt": "cabelo cacheado"
+        },
+        {
+          "en": "funny",
+          "ipa": "/ˈfʌni/",
+          "pt": "engraçado / divertido"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "parents (/ˈperənts/) = pais (pai e mãe)",
+            "siblings (/ˈsɪblɪŋz/) = irmãos e irmãs",
+            "cousin (/ˈkʌzən/) = primo / prima",
+            "husband (/ˈhʌzbənd/) = marido",
+            "wife (/waɪf/) = esposa",
+            "curly hair (/ˈkɜːrli her/) = cabelo cacheado",
+            "funny (/ˈfʌni/) = engraçado / divertido"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l12-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Mostrando uma foto da família",
+          "en": "My sister's husband is tall and very funny.",
+          "ipa": "/maɪ ˈsɪstərz ˈhʌzbənd ɪz tɔːl ænd ˈveri ˈfʌni/",
+          "pt": "O marido da minha irmã é alto e muito engraçado.",
+          "tokens": [
+            "My sister's",
+            "husband",
+            "is tall",
+            "and",
+            "very funny."
+          ]
+        },
+        {
+          "context": "Descrevendo uma pessoa no aeroporto",
+          "en": "She has short curly hair and brown eyes.",
+          "ipa": "/ʃiː hæz ʃɔːrt ˈkɜːrli her ænd braʊn aɪz/",
+          "pt": "Ela tem cabelo curto cacheado e olhos castanhos.",
+          "tokens": [
+            "She has",
+            "short curly hair",
+            "and",
+            "brown",
+            "eyes."
+          ]
+        },
+        {
+          "context": "Falando sobre o fim de semana",
+          "en": "We are visiting my parents' house on Sunday.",
+          "ipa": "/wiː ɑːr ˈvɪzɪtɪŋ maɪ ˈperənts haʊs ɑːn ˈsʌndeɪ/",
+          "pt": "Vamos visitar a casa dos meus pais no domingo.",
+          "tokens": [
+            "We are",
+            "visiting",
+            "my parents' house",
+            "on",
+            "Sunday."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l12-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Mostrando fotos da família para uma amiga",
+        "lines": [
+          {
+            "speaker": "Hannah",
+            "en": "Is that your family in the photo? Do you have siblings?",
+            "ipa": "/ɪz ðæt jʊr ˈfæməli ɪn ðə ˈfoʊtoʊ duː juː hæv ˈsɪblɪŋz/",
+            "pt": "Essa é a sua família na foto? Você tem irmãos?"
+          },
+          {
+            "speaker": "Beatriz",
+            "en": "Yes! That's my older brother, and the woman next to him is his wife.",
+            "ipa": "/jes ðæts maɪ ˈoʊldər ˈbrʌðər ænd ðə ˈwʊmən nekst tə hɪm ɪz hɪz waɪf/",
+            "pt": "Sim! Aquele é meu irmão mais velho, e a mulher ao lado dele é a esposa dele."
+          },
+          {
+            "speaker": "Hannah",
+            "en": "She has a great smile! And who is the boy with curly hair?",
+            "ipa": "/ʃiː hæz ə ɡreɪt smaɪl ænd huː ɪz ðə bɔɪ wɪð ˈkɜːrli her/",
+            "pt": "Ela tem um sorriso lindo! E quem é o menino de cabelo cacheado?"
+          },
+          {
+            "speaker": "Beatriz",
+            "en": "That's my brother's son. He's four and super funny.",
+            "ipa": "/ðæts maɪ ˈbrʌðərz sʌn hiːz fɔːr ænd ˈsuːpər ˈfʌni/",
+            "pt": "Aquele é o filho do meu irmão. Ele tem quatro anos e é super engraçado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l12-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"Parents\" Não São \"Parentes\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mais um falso amigo que pega quase todo brasileiro de surpresa: \"parents\" em inglês significa exclusivamente pai e mãe. Se você quiser falar de tios, primos e avós (os seus parentes), a palavra certa é \"relatives\" (/ˈrelətɪvz/). Da mesma forma, \"siblings\" é uma palavra super prática que engloba irmãos e irmãs de uma só vez."
+        }
+      ]
+    },
+    {
+      "id": "l12-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l12-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "parents",
+        "promptIpa": "/ˈperənts/",
+        "options": [
+          "irmãos e irmãs",
+          "marido",
+          "primo / prima",
+          "pais (pai e mãe)"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! “parents” (/ˈperənts/) significa “pais (pai e mãe)”.",
+        "feedbackWrong": "A resposta correta é “pais (pai e mãe)”. Revise “parents” (/ˈperənts/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l12-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l12-q2",
+        "mode": "choice",
+        "question": "Como dizer “irmãos e irmãs” em inglês?",
+        "options": [
+          "curly hair",
+          "funny",
+          "siblings",
+          "cousin"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Exato! “siblings” (/ˈsɪblɪŋz/) é a forma natural para “irmãos e irmãs”.",
+        "feedbackWrong": "A forma correta é “siblings” (/ˈsɪblɪŋz/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l12-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l12-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "My sister's husband is tall and very funny.",
+        "promptIpa": "/maɪ ˈsɪstərz ˈhʌzbənd ɪz tɔːl ænd ˈveri ˈfʌni/",
+        "options": [
+          "Ela tem cabelo curto cacheado e olhos castanhos.",
+          "O marido da minha irmã é alto e muito engraçado.",
+          "engraçado / divertido",
+          "pais (pai e mãe)"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “My sister's husband is tall and very funny.” — “O marido da minha irmã é alto e muito engraçado.”.",
+        "feedbackWrong": "O áudio disse “My sister's husband is tall and very funny.”, que significa “O marido da minha irmã é alto e muito engraçado.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l12-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l12-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "My sister's husband is tall and very funny.",
+        "promptIpa": "/maɪ ˈsɪstərz ˈhʌzbənd ɪz tɔːl ænd ˈveri ˈfʌni/",
+        "promptPt": "O marido da minha irmã é alto e muito engraçado.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "My sister's",
+          "husband",
+          "is tall",
+          "and",
+          "very funny."
+        ],
+        "builderShuffled": [
+          "very funny.",
+          "and",
+          "is tall",
+          "My sister's",
+          "husband"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “My sister's husband is tall and very funny.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “My sister's husband is tall and very funny.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l12-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "parents",
+          "ipa": "/ˈperənts/",
+          "pt": "pais (pai e mãe)"
+        },
+        {
+          "en": "siblings",
+          "ipa": "/ˈsɪblɪŋz/",
+          "pt": "irmãos e irmãs"
+        },
+        {
+          "en": "cousin",
+          "ipa": "/ˈkʌzən/",
+          "pt": "primo / prima"
+        },
+        {
+          "en": "husband",
+          "ipa": "/ˈhʌzbənd/",
+          "pt": "marido"
+        },
+        {
+          "en": "wife",
+          "ipa": "/waɪf/",
+          "pt": "esposa"
+        },
+        {
+          "en": "curly hair",
+          "ipa": "/ˈkɜːrli her/",
+          "pt": "cabelo cacheado"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Adjetivos Possessivos e o Genitivo ('s)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, os possessivos concordam com quem possui, e não com o objeto possuído: \"his sister\" é a irmã dele e \"her brother\" é o irmão dela. Quando queremos ligar uma pessoa a algo ou alguém, colocamos 's logo depois do dono (\"Ana's car\" = o carro da Ana), invertendo a ordem que usamos em português."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "my / your",
+              "/maɪ/ /jʊr/",
+              "meu(s), minha(s) / seu(s), sua(s) — sempre antes do substantivo"
+            ],
+            [
+              "his / her",
+              "/hɪz/ /hɜːr/",
+              "dele / dela — nunca troque o gênero do dono"
+            ],
+            [
+              "its / our / their",
+              "/ɪts/ /aʊər/ /ðer/",
+              "dele(a) para coisas / nosso(a) / deles(as)"
+            ],
+            [
+              "Maria's brother",
+              "/məˈriːəz ˈbrʌðər/",
+              "o irmão da Maria — dono + 's + pessoa ou objeto"
+            ],
+            [
+              "my parents' house",
+              "/maɪ ˈperənts haʊs/",
+              "a casa dos meus pais — plural terminado em -s leva só apóstrofo"
+            ],
+            [
+              "She has brown eyes",
+              "/ʃiː hæz braʊn aɪz/",
+              "Ela tem olhos castanhos — adjetivo sempre antes do substantivo"
+            ],
+            [
+              "He is tall and friendly",
+              "/hiː ɪz tɔːl ænd ˈfrendli/",
+              "Ele é alto e simpático — verbo to be para altura e personalidade"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Repare na regra dos adjetivos: em inglês, a característica vem sempre antes do substantivo e não tem plural. Dizemos \"short hair\" (cabelo curto) e \"blue eyes\" (olhos azuis), sem jamais acrescentar -s em \"blue\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "parents (/ˈperənts/) = pais (pai e mãe)",
+            "siblings (/ˈsɪblɪŋz/) = irmãos e irmãs",
+            "cousin (/ˈkʌzən/) = primo / prima",
+            "husband (/ˈhʌzbənd/) = marido",
+            "wife (/waɪf/) = esposa",
+            "curly hair (/ˈkɜːrli her/) = cabelo cacheado",
+            "funny (/ˈfʌni/) = engraçado / divertido"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"Parents\" Não São \"Parentes\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mais um falso amigo que pega quase todo brasileiro de surpresa: \"parents\" em inglês significa exclusivamente pai e mãe. Se você quiser falar de tios, primos e avós (os seus parentes), a palavra certa é \"relatives\" (/ˈrelətɪvz/). Da mesma forma, \"siblings\" é uma palavra super prática que engloba irmãos e irmãs de uma só vez."
+        }
+      ]
+    }
+  ]
+}

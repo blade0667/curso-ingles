@@ -1,0 +1,512 @@
+{
+  "id": 15,
+  "slug": "aula-15",
+  "moduleId": 3,
+  "moduleTitle": "Passado, Histórias e Experiências",
+  "cefr": "A2",
+  "title": "Perguntas e Negativas no Passado (Did e Was/Were)",
+  "summary": "Para perguntar o que alguém fez ou dizer o que você não fez no passado, o inglês usa uma lógica muito econômica com o auxiliar did. Nesta aula, você vai dominar essa estrutura e entender exatamente quando usar was/were no lugar de did.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "did",
+      "ipa": "/dɪd/",
+      "pt": "auxiliar de passado para perguntas"
+    },
+    {
+      "en": "didn't",
+      "ipa": "/ˈdɪdənt/",
+      "pt": "não (auxiliar de passado para negativas)"
+    },
+    {
+      "en": "was",
+      "ipa": "/wʌz/",
+      "pt": "era, estava, foi (singular)"
+    },
+    {
+      "en": "were",
+      "ipa": "/wɜːr/",
+      "pt": "eram, estavam, foram (plural e you)"
+    },
+    {
+      "en": "wasn't",
+      "ipa": "/ˈwʌzənt/",
+      "pt": "não era, não estava"
+    },
+    {
+      "en": "weren't",
+      "ipa": "/wɜːrnt/",
+      "pt": "não eram, não estavam"
+    },
+    {
+      "en": "last night",
+      "ipa": "/læst naɪt/",
+      "pt": "ontem à noite"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l15-abertura",
+      "kind": "abertura",
+      "title": "Aula 15: Perguntas e Negativas no Passado (Did e Was/Were)",
+      "lead": "Para perguntar o que alguém fez ou dizer o que você não fez no passado, o inglês usa uma lógica muito econômica com o auxiliar did. Nesta aula, você vai dominar essa estrutura e entender exatamente quando usar was/were no lugar de did.",
+      "previewItems": [
+        {
+          "en": "did",
+          "ipa": "/dɪd/",
+          "pt": "auxiliar de passado para perguntas"
+        },
+        {
+          "en": "didn't",
+          "ipa": "/ˈdɪdənt/",
+          "pt": "não (auxiliar de passado para negativas)"
+        },
+        {
+          "en": "was",
+          "ipa": "/wʌz/",
+          "pt": "era, estava, foi (singular)"
+        },
+        {
+          "en": "were",
+          "ipa": "/wɜːr/",
+          "pt": "eram, estavam, foram (plural e you)"
+        },
+        {
+          "en": "wasn't",
+          "ipa": "/ˈwʌzənt/",
+          "pt": "não era, não estava"
+        },
+        {
+          "en": "weren't",
+          "ipa": "/wɜːrnt/",
+          "pt": "não eram, não estavam"
+        }
+      ]
+    },
+    {
+      "id": "l15-sec-1",
+      "kind": "tabela",
+      "title": "A Regra do Auxiliar Did vs. O Verbo To Be no Passado",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Com quase todos os verbos, usamos did para perguntas e didn't para negativas. Quando did ou didn't entra na frase, ele já carrega a marca do passado — por isso, o verbo principal volta imediatamente à sua forma base (ex.: \"I didn't go\", e nunca \"I didn't went\"). A única grande exceção é o verbo to be (ser/estar), que não usa did: ele se transforma em was (para I, he, she, it) ou were (para you, we, they)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Did you see...?",
+              "/dɪd juː siː/",
+              "Você viu...? (pergunta com verbo de ação na forma base)"
+            ],
+            [
+              "I didn't go",
+              "/aɪ ˈdɪdənt ɡoʊ/",
+              "Eu não fui (negativa com didn't + verbo na forma base)"
+            ],
+            [
+              "Where did they stay?",
+              "/wer dɪd ðeɪ steɪ/",
+              "Onde eles ficaram? (pergunta aberta com Wh- + did)"
+            ],
+            [
+              "Was it good?",
+              "/wʌz ɪt ɡʊd/",
+              "Foi bom? ou Estava bom? (pergunta com to be no singular)"
+            ],
+            [
+              "Were you busy?",
+              "/wɜːr juː ˈbɪzi/",
+              "Você estava ocupado? (pergunta com to be para you/we/they)"
+            ],
+            [
+              "It wasn't expensive",
+              "/ɪt ˈwʌzənt ɪkˈspensɪv/",
+              "Não era caro ou Não foi caro (negativa de was)"
+            ],
+            [
+              "They weren't ready",
+              "/ðeɪ wɜːrnt ˈredi/",
+              "Eles não estavam prontos (negativa de were)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sempre que for falar de estados, lugares, profissões ou adjetivos no passado (cansado, em casa, atrasado, caro), use was ou were — jamais misture did com adjetivos ou com was/were."
+        }
+      ]
+    },
+    {
+      "id": "l15-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "did",
+          "ipa": "/dɪd/",
+          "pt": "auxiliar de passado para perguntas"
+        },
+        {
+          "en": "didn't",
+          "ipa": "/ˈdɪdənt/",
+          "pt": "não (auxiliar de passado para negativas)"
+        },
+        {
+          "en": "was",
+          "ipa": "/wʌz/",
+          "pt": "era, estava, foi (singular)"
+        },
+        {
+          "en": "were",
+          "ipa": "/wɜːr/",
+          "pt": "eram, estavam, foram (plural e you)"
+        },
+        {
+          "en": "wasn't",
+          "ipa": "/ˈwʌzənt/",
+          "pt": "não era, não estava"
+        },
+        {
+          "en": "weren't",
+          "ipa": "/wɜːrnt/",
+          "pt": "não eram, não estavam"
+        },
+        {
+          "en": "last night",
+          "ipa": "/læst naɪt/",
+          "pt": "ontem à noite"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "did (/dɪd/) = auxiliar de passado para perguntas",
+            "didn't (/ˈdɪdənt/) = não (auxiliar de passado para negativas)",
+            "was (/wʌz/) = era, estava, foi (singular)",
+            "were (/wɜːr/) = eram, estavam, foram (plural e you)",
+            "wasn't (/ˈwʌzənt/) = não era, não estava",
+            "weren't (/wɜːrnt/) = não eram, não estavam",
+            "last night (/læst naɪt/) = ontem à noite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l15-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Pergunta com did e verbo na forma base",
+          "en": "Did you call the client before lunch?",
+          "ipa": "/dɪd juː kɔːl ðə ˈklaɪənt bɪˈfɔːr lʌntʃ/",
+          "pt": "Você ligou para o cliente antes do almoço?",
+          "tokens": [
+            "Did",
+            "you",
+            "call",
+            "the client",
+            "before lunch?"
+          ]
+        },
+        {
+          "context": "Negativa com didn't mantendo o verbo na forma base",
+          "en": "We didn't have enough time to finish.",
+          "ipa": "/wiː ˈdɪdənt hæv ɪˈnʌf taɪm tə ˈfɪnɪʃ/",
+          "pt": "Nós não tivemos tempo suficiente para terminar.",
+          "tokens": [
+            "We",
+            "didn't",
+            "have",
+            "enough time",
+            "to finish."
+          ]
+        },
+        {
+          "context": "Pergunta e negativa com was/were (verbo to be)",
+          "en": "Were you tired, or was the flight smooth?",
+          "ipa": "/wɜːr juː ˈtaɪərd ɔːr wʌz ðə flaɪt smuːð/",
+          "pt": "Você estava cansado ou o voo foi tranquilo?",
+          "tokens": [
+            "Were",
+            "you",
+            "tired,",
+            "or was",
+            "the flight",
+            "smooth?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l15-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Um amigo perguntando sobre um show que aconteceu ontem à noite.",
+        "lines": [
+          {
+            "speaker": "Pedro",
+            "en": "Did you go to the concert last night?",
+            "ipa": "/dɪd juː ɡoʊ tə ðə ˈkɑːnsərt læst naɪt/",
+            "pt": "Você foi ao show ontem à noite?"
+          },
+          {
+            "speaker": "Sam",
+            "en": "No, I didn't go. I wasn't feeling well after work.",
+            "ipa": "/noʊ aɪ ˈdɪdənt ɡoʊ aɪ ˈwʌzənt ˈfiːlɪŋ wel ˈæftər wɜːrk/",
+            "pt": "Não, eu não fui. Eu não estava me sentindo bem depois do trabalho."
+          },
+          {
+            "speaker": "Pedro",
+            "en": "Oh, sorry to hear that. Were you able to rest?",
+            "ipa": "/oʊ ˈsɑːri tə hɪr ðæt wɜːr juː ˈeɪbəl tə rest/",
+            "pt": "Poxa, sinto muito. Você conseguiu descansar?"
+          },
+          {
+            "speaker": "Sam",
+            "en": "Yeah, I slept ten hours and feel much better today.",
+            "ipa": "/jeə aɪ slept ten ˈaʊərz ænd fiːl mʌtʃ ˈbetər təˈdeɪ/",
+            "pt": "Sim, dormi dez horas e me sinto muito melhor hoje."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l15-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"Didja\" na Conversa Real",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na fala rápida do inglês americano, a combinação \"Did you\" quase sempre se funde em um som próximo de /ˈdɪdʒə/ (\"didja\"), como em \"Didja see that?\" ou \"Didja eat yet?\". Você não precisa forçar essa pronúncia ao falar, mas reconhecê-la ao ouvir séries, filmes e colegas de trabalho faz uma diferença enorme na compreensão auditiva."
+        }
+      ]
+    },
+    {
+      "id": "l15-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l15-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "did",
+        "promptIpa": "/dɪd/",
+        "options": [
+          "auxiliar de passado para perguntas",
+          "eram, estavam, foram (plural e you)",
+          "era, estava, foi (singular)",
+          "não era, não estava"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “did” (/dɪd/) significa “auxiliar de passado para perguntas”.",
+        "feedbackWrong": "A resposta correta é “auxiliar de passado para perguntas”. Revise “did” (/dɪd/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l15-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l15-q2",
+        "mode": "choice",
+        "question": "Como dizer “não (auxiliar de passado para negativas)” em inglês?",
+        "options": [
+          "were",
+          "didn't",
+          "did",
+          "weren't"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Exato! “didn't” (/ˈdɪdənt/) é a forma natural para “não (auxiliar de passado para negativas)”.",
+        "feedbackWrong": "A forma correta é “didn't” (/ˈdɪdənt/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l15-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l15-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "Did you call the client before lunch?",
+        "promptIpa": "/dɪd juː kɔːl ðə ˈklaɪənt bɪˈfɔːr lʌntʃ/",
+        "options": [
+          "auxiliar de passado para perguntas",
+          "eram, estavam, foram (plural e you)",
+          "Você ligou para o cliente antes do almoço?",
+          "Você estava cansado ou o voo foi tranquilo?"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “Did you call the client before lunch?” — “Você ligou para o cliente antes do almoço?”.",
+        "feedbackWrong": "O áudio disse “Did you call the client before lunch?”, que significa “Você ligou para o cliente antes do almoço?”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l15-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l15-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "Did you call the client before lunch?",
+        "promptIpa": "/dɪd juː kɔːl ðə ˈklaɪənt bɪˈfɔːr lʌntʃ/",
+        "promptPt": "Você ligou para o cliente antes do almoço?",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "Did",
+          "you",
+          "call",
+          "the client",
+          "before lunch?"
+        ],
+        "builderShuffled": [
+          "before lunch?",
+          "call",
+          "the client",
+          "you",
+          "Did"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “Did you call the client before lunch?”.",
+        "feedbackWrong": "A ordem natural em inglês é: “Did you call the client before lunch?”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l15-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "did",
+          "ipa": "/dɪd/",
+          "pt": "auxiliar de passado para perguntas"
+        },
+        {
+          "en": "didn't",
+          "ipa": "/ˈdɪdənt/",
+          "pt": "não (auxiliar de passado para negativas)"
+        },
+        {
+          "en": "was",
+          "ipa": "/wʌz/",
+          "pt": "era, estava, foi (singular)"
+        },
+        {
+          "en": "were",
+          "ipa": "/wɜːr/",
+          "pt": "eram, estavam, foram (plural e you)"
+        },
+        {
+          "en": "wasn't",
+          "ipa": "/ˈwʌzənt/",
+          "pt": "não era, não estava"
+        },
+        {
+          "en": "weren't",
+          "ipa": "/wɜːrnt/",
+          "pt": "não eram, não estavam"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "A Regra do Auxiliar Did vs. O Verbo To Be no Passado",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Com quase todos os verbos, usamos did para perguntas e didn't para negativas. Quando did ou didn't entra na frase, ele já carrega a marca do passado — por isso, o verbo principal volta imediatamente à sua forma base (ex.: \"I didn't go\", e nunca \"I didn't went\"). A única grande exceção é o verbo to be (ser/estar), que não usa did: ele se transforma em was (para I, he, she, it) ou were (para you, we, they)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Did you see...?",
+              "/dɪd juː siː/",
+              "Você viu...? (pergunta com verbo de ação na forma base)"
+            ],
+            [
+              "I didn't go",
+              "/aɪ ˈdɪdənt ɡoʊ/",
+              "Eu não fui (negativa com didn't + verbo na forma base)"
+            ],
+            [
+              "Where did they stay?",
+              "/wer dɪd ðeɪ steɪ/",
+              "Onde eles ficaram? (pergunta aberta com Wh- + did)"
+            ],
+            [
+              "Was it good?",
+              "/wʌz ɪt ɡʊd/",
+              "Foi bom? ou Estava bom? (pergunta com to be no singular)"
+            ],
+            [
+              "Were you busy?",
+              "/wɜːr juː ˈbɪzi/",
+              "Você estava ocupado? (pergunta com to be para you/we/they)"
+            ],
+            [
+              "It wasn't expensive",
+              "/ɪt ˈwʌzənt ɪkˈspensɪv/",
+              "Não era caro ou Não foi caro (negativa de was)"
+            ],
+            [
+              "They weren't ready",
+              "/ðeɪ wɜːrnt ˈredi/",
+              "Eles não estavam prontos (negativa de were)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sempre que for falar de estados, lugares, profissões ou adjetivos no passado (cansado, em casa, atrasado, caro), use was ou were — jamais misture did com adjetivos ou com was/were."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "did (/dɪd/) = auxiliar de passado para perguntas",
+            "didn't (/ˈdɪdənt/) = não (auxiliar de passado para negativas)",
+            "was (/wʌz/) = era, estava, foi (singular)",
+            "were (/wɜːr/) = eram, estavam, foram (plural e you)",
+            "wasn't (/ˈwʌzənt/) = não era, não estava",
+            "weren't (/wɜːrnt/) = não eram, não estavam",
+            "last night (/læst naɪt/) = ontem à noite"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"Didja\" na Conversa Real",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na fala rápida do inglês americano, a combinação \"Did you\" quase sempre se funde em um som próximo de /ˈdɪdʒə/ (\"didja\"), como em \"Didja see that?\" ou \"Didja eat yet?\". Você não precisa forçar essa pronúncia ao falar, mas reconhecê-la ao ouvir séries, filmes e colegas de trabalho faz uma diferença enorme na compreensão auditiva."
+        }
+      ]
+    }
+  ]
+}

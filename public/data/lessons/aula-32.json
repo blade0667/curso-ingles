@@ -1,0 +1,501 @@
+{
+  "id": 32,
+  "slug": "aula-32",
+  "moduleId": 6,
+  "moduleTitle": "Comparações, Condicionais e Conversa Natural",
+  "cefr": "B1",
+  "title": "Zero e First Conditional: Regras e Planos Reais",
+  "summary": "Nesta aula, você vai aprender a construir frases condicionais com if (se) para falar tanto de fatos gerais e regras quanto de planos reais e consequências prováveis no futuro.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "unless",
+      "ipa": "/ənˈlɛs/",
+      "pt": "a menos que, a não ser que"
+    },
+    {
+      "en": "as soon as",
+      "ipa": "/æz suːn æz/",
+      "pt": "assim que"
+    },
+    {
+      "en": "in case",
+      "ipa": "/ɪn keɪs/",
+      "pt": "caso, por precaução"
+    },
+    {
+      "en": "miss the flight",
+      "ipa": "/mɪs ðə flaɪt/",
+      "pt": "perder o voo"
+    },
+    {
+      "en": "reschedule",
+      "ipa": "/ˌriːˈskɛdʒuːl/",
+      "pt": "reagendar"
+    },
+    {
+      "en": "backup plan",
+      "ipa": "/ˈbækʌp plæn/",
+      "pt": "plano B, plano reserva"
+    },
+    {
+      "en": "run out of",
+      "ipa": "/rʌn aʊt əv/",
+      "pt": "ficar sem, acabar o estoque de"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l32-abertura",
+      "kind": "abertura",
+      "title": "Aula 32: Zero e First Conditional: Regras e Planos Reais",
+      "lead": "Nesta aula, você vai aprender a construir frases condicionais com if (se) para falar tanto de fatos gerais e regras quanto de planos reais e consequências prováveis no futuro.",
+      "previewItems": [
+        {
+          "en": "unless",
+          "ipa": "/ənˈlɛs/",
+          "pt": "a menos que, a não ser que"
+        },
+        {
+          "en": "as soon as",
+          "ipa": "/æz suːn æz/",
+          "pt": "assim que"
+        },
+        {
+          "en": "in case",
+          "ipa": "/ɪn keɪs/",
+          "pt": "caso, por precaução"
+        },
+        {
+          "en": "miss the flight",
+          "ipa": "/mɪs ðə flaɪt/",
+          "pt": "perder o voo"
+        },
+        {
+          "en": "reschedule",
+          "ipa": "/ˌriːˈskɛdʒuːl/",
+          "pt": "reagendar"
+        },
+        {
+          "en": "backup plan",
+          "ipa": "/ˈbækʌp plæn/",
+          "pt": "plano B, plano reserva"
+        }
+      ]
+    },
+    {
+      "id": "l32-sec-1",
+      "kind": "tabela",
+      "title": "Fatos Sempre Verdadeiros (Zero) vs. Planos Futuros Reais (First)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Zero Conditional descreve causas e efeitos que são sempre verdadeiros (regras, hábitos, leis da natureza): usamos presente simples nos dois lados (If + Present Simple, Present Simple). Já a First Conditional fala de uma possibilidade real no futuro: usamos presente simples na parte do if e will (ou can / might) no resultado (If + Present Simple, will + verbo)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "If you heat water, it boils.",
+              "/ɪf juː hiːt ˈwɔːtər ɪt bɔɪlz/",
+              "Se você aquecer água, ela ferve. (Zero: fato científico/regra)"
+            ],
+            [
+              "If I drink coffee late, I can't sleep.",
+              "/ɪf aɪ drɪŋk ˈkɔːfi leɪt aɪ kænt sliːp/",
+              "Se eu tomo café tarde, não consigo dormir. (Zero: hábito pessoal)"
+            ],
+            [
+              "If it rains, we'll stay inside.",
+              "/ɪf ɪt reɪnz wiːl steɪ ɪnˈsaɪd/",
+              "Se chover, vamos ficar dentro de casa. (First: plano futuro real)"
+            ],
+            [
+              "I'll call you if I get stuck.",
+              "/aɪl kɔːl juː ɪf aɪ ɡɛt stʌk/",
+              "Eu te ligo se eu ficar preso. (First: sem vírgula quando if vem no meio)"
+            ],
+            [
+              "Unless we leave now, we'll be late.",
+              "/ənˈlɛs wiː liːv naʊ wiːl biː leɪt/",
+              "A menos que saiamos agora, vamos atrasar. (unless = if... not)"
+            ],
+            [
+              "If you see Ana, tell her I said hi.",
+              "/ɪf juː siː ˈænə tɛl hɜːr aɪ sɛd haɪ/",
+              "Se você vir a Ana, diga que mandei oi. (First com imperativo)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: o maior erro dos brasileiros na First Conditional é traduzir o nosso futuro do subjuntivo (\"se chover\", \"se eu tiver tempo\") usando will depois de if. Em inglês, nunca coloque will logo após if nessa estrutura: diga If I have time, I will go (e nunca If I will have time)."
+        }
+      ]
+    },
+    {
+      "id": "l32-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "unless",
+          "ipa": "/ənˈlɛs/",
+          "pt": "a menos que, a não ser que"
+        },
+        {
+          "en": "as soon as",
+          "ipa": "/æz suːn æz/",
+          "pt": "assim que"
+        },
+        {
+          "en": "in case",
+          "ipa": "/ɪn keɪs/",
+          "pt": "caso, por precaução"
+        },
+        {
+          "en": "miss the flight",
+          "ipa": "/mɪs ðə flaɪt/",
+          "pt": "perder o voo"
+        },
+        {
+          "en": "reschedule",
+          "ipa": "/ˌriːˈskɛdʒuːl/",
+          "pt": "reagendar"
+        },
+        {
+          "en": "backup plan",
+          "ipa": "/ˈbækʌp plæn/",
+          "pt": "plano B, plano reserva"
+        },
+        {
+          "en": "run out of",
+          "ipa": "/rʌn aʊt əv/",
+          "pt": "ficar sem, acabar o estoque de"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "unless (/ənˈlɛs/) = a menos que, a não ser que",
+            "as soon as (/æz suːn æz/) = assim que",
+            "in case (/ɪn keɪs/) = caso, por precaução",
+            "miss the flight (/mɪs ðə flaɪt/) = perder o voo",
+            "reschedule (/ˌriːˈskɛdʒuːl/) = reagendar",
+            "backup plan (/ˈbækʌp plæn/) = plano B, plano reserva",
+            "run out of (/rʌn aʊt əv/) = ficar sem, acabar o estoque de"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l32-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Zero Conditional (regra/hábito)",
+          "en": "If you press this button, the screen locks automatically.",
+          "ipa": "/ɪf juː prɛs ðɪs ˈbʌtən ðə skriːn lɑːks ˌɔːtəˈmætɪkli/",
+          "pt": "Se você apertar este botão, a tela bloqueia automaticamente.",
+          "tokens": [
+            "If you",
+            "press",
+            "this button,",
+            "the screen",
+            "locks automatically."
+          ]
+        },
+        {
+          "context": "First Conditional (plano real)",
+          "en": "If the flight is delayed, we'll miss our connection.",
+          "ipa": "/ɪf ðə flaɪt ɪz dɪˈleɪd wiːl mɪs ˈaʊər kəˈnɛkʃən/",
+          "pt": "Se o voo atrasar, vamos perder nossa conexão.",
+          "tokens": [
+            "If",
+            "the flight",
+            "is delayed,",
+            "we'll miss",
+            "our connection."
+          ]
+        },
+        {
+          "context": "Condicional com unless",
+          "en": "We won't finish on time unless everyone helps.",
+          "ipa": "/wiː woʊnt ˈfɪnɪʃ ɑːn taɪm ənˈlɛs ˈɛvriwʌn hɛlps/",
+          "pt": "Não vamos terminar a tempo a menos que todos ajudem.",
+          "tokens": [
+            "We won't",
+            "finish",
+            "on time",
+            "unless",
+            "everyone helps."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l32-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Planejando um piquenique no parque com previsão de chuva",
+        "lines": [
+          {
+            "speaker": "Julia",
+            "en": "What's our backup plan if it rains tomorrow afternoon?",
+            "ipa": "/wʌts ˈaʊər ˈbækʌp plæn ɪf ɪt reɪnz təˈmɑːroʊ ˌæftərˈnuːn/",
+            "pt": "Qual é o nosso plano B se chover amanhã à tarde?"
+          },
+          {
+            "speaker": "Sam",
+            "en": "If it starts raining, we'll just move the lunch to my apartment.",
+            "ipa": "/ɪf ɪt stɑːrts ˈreɪnɪŋ wiːl dʒʌst muːv ðə lʌntʃ tuː maɪ əˈpɑːrtmənt/",
+            "pt": "Se começar a chover, vamos simplesmente mudar o almoço para o meu apartamento."
+          },
+          {
+            "speaker": "Julia",
+            "en": "Sounds good. I'll bring extra snacks in case more people show up.",
+            "ipa": "/saʊndz ɡʊd aɪl brɪŋ ˈɛkstrə snæks ɪn keɪs mɔːr ˈpiːpəl ʃoʊ ʌp/",
+            "pt": "Parece ótimo. Vou levar lanches extras caso mais pessoas apareçam."
+          },
+          {
+            "speaker": "Sam",
+            "en": "Awesome! Text me as soon as you leave home.",
+            "ipa": "/ˈɔːsəm tɛkst miː æz suːn æz juː liːv hoʊm/",
+            "pt": "Demais! Me manda mensagem assim que sair de casa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l32-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"If\" vs. \"When\" em Compromissos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No inglês do dia a dia, escolher entre if (se) e when (quando) envia um sinal social claro sobre confiança. Dizer \"When you come to London, let's grab coffee\" transmite entusiasmo e certeza de que o encontro vai acontecer, enquanto \"If you ever come to London...\" soa mais aberto e menos comprometido."
+        }
+      ]
+    },
+    {
+      "id": "l32-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l32-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "unless",
+        "promptIpa": "/ənˈlɛs/",
+        "options": [
+          "perder o voo",
+          "a menos que, a não ser que",
+          "assim que",
+          "reagendar"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “unless” (/ənˈlɛs/) significa “a menos que, a não ser que”.",
+        "feedbackWrong": "A resposta correta é “a menos que, a não ser que”. Revise “unless” (/ənˈlɛs/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l32-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l32-q2",
+        "mode": "choice",
+        "question": "Como dizer “assim que” em inglês?",
+        "options": [
+          "as soon as",
+          "run out of",
+          "in case",
+          "reschedule"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “as soon as” (/æz suːn æz/) é a forma natural para “assim que”.",
+        "feedbackWrong": "A forma correta é “as soon as” (/æz suːn æz/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l32-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l32-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "If you press this button, the screen locks automatically.",
+        "promptIpa": "/ɪf juː prɛs ðɪs ˈbʌtən ðə skriːn lɑːks ˌɔːtəˈmætɪkli/",
+        "options": [
+          "Não vamos terminar a tempo a menos que todos ajudem.",
+          "ficar sem, acabar o estoque de",
+          "reagendar",
+          "Se você apertar este botão, a tela bloqueia automaticamente."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “If you press this button, the screen locks automatically.” — “Se você apertar este botão, a tela bloqueia automaticamente.”.",
+        "feedbackWrong": "O áudio disse “If you press this button, the screen locks automatically.”, que significa “Se você apertar este botão, a tela bloqueia automaticamente.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l32-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l32-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "If you press this button, the screen locks automatically.",
+        "promptIpa": "/ɪf juː prɛs ðɪs ˈbʌtən ðə skriːn lɑːks ˌɔːtəˈmætɪkli/",
+        "promptPt": "Se você apertar este botão, a tela bloqueia automaticamente.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "If you",
+          "press",
+          "this button,",
+          "the screen",
+          "locks automatically."
+        ],
+        "builderShuffled": [
+          "the screen",
+          "locks automatically.",
+          "press",
+          "this button,",
+          "If you"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “If you press this button, the screen locks automatically.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “If you press this button, the screen locks automatically.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l32-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "unless",
+          "ipa": "/ənˈlɛs/",
+          "pt": "a menos que, a não ser que"
+        },
+        {
+          "en": "as soon as",
+          "ipa": "/æz suːn æz/",
+          "pt": "assim que"
+        },
+        {
+          "en": "in case",
+          "ipa": "/ɪn keɪs/",
+          "pt": "caso, por precaução"
+        },
+        {
+          "en": "miss the flight",
+          "ipa": "/mɪs ðə flaɪt/",
+          "pt": "perder o voo"
+        },
+        {
+          "en": "reschedule",
+          "ipa": "/ˌriːˈskɛdʒuːl/",
+          "pt": "reagendar"
+        },
+        {
+          "en": "backup plan",
+          "ipa": "/ˈbækʌp plæn/",
+          "pt": "plano B, plano reserva"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Fatos Sempre Verdadeiros (Zero) vs. Planos Futuros Reais (First)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Zero Conditional descreve causas e efeitos que são sempre verdadeiros (regras, hábitos, leis da natureza): usamos presente simples nos dois lados (If + Present Simple, Present Simple). Já a First Conditional fala de uma possibilidade real no futuro: usamos presente simples na parte do if e will (ou can / might) no resultado (If + Present Simple, will + verbo)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "If you heat water, it boils.",
+              "/ɪf juː hiːt ˈwɔːtər ɪt bɔɪlz/",
+              "Se você aquecer água, ela ferve. (Zero: fato científico/regra)"
+            ],
+            [
+              "If I drink coffee late, I can't sleep.",
+              "/ɪf aɪ drɪŋk ˈkɔːfi leɪt aɪ kænt sliːp/",
+              "Se eu tomo café tarde, não consigo dormir. (Zero: hábito pessoal)"
+            ],
+            [
+              "If it rains, we'll stay inside.",
+              "/ɪf ɪt reɪnz wiːl steɪ ɪnˈsaɪd/",
+              "Se chover, vamos ficar dentro de casa. (First: plano futuro real)"
+            ],
+            [
+              "I'll call you if I get stuck.",
+              "/aɪl kɔːl juː ɪf aɪ ɡɛt stʌk/",
+              "Eu te ligo se eu ficar preso. (First: sem vírgula quando if vem no meio)"
+            ],
+            [
+              "Unless we leave now, we'll be late.",
+              "/ənˈlɛs wiː liːv naʊ wiːl biː leɪt/",
+              "A menos que saiamos agora, vamos atrasar. (unless = if... not)"
+            ],
+            [
+              "If you see Ana, tell her I said hi.",
+              "/ɪf juː siː ˈænə tɛl hɜːr aɪ sɛd haɪ/",
+              "Se você vir a Ana, diga que mandei oi. (First com imperativo)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: o maior erro dos brasileiros na First Conditional é traduzir o nosso futuro do subjuntivo (\"se chover\", \"se eu tiver tempo\") usando will depois de if. Em inglês, nunca coloque will logo após if nessa estrutura: diga If I have time, I will go (e nunca If I will have time)."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "unless (/ənˈlɛs/) = a menos que, a não ser que",
+            "as soon as (/æz suːn æz/) = assim que",
+            "in case (/ɪn keɪs/) = caso, por precaução",
+            "miss the flight (/mɪs ðə flaɪt/) = perder o voo",
+            "reschedule (/ˌriːˈskɛdʒuːl/) = reagendar",
+            "backup plan (/ˈbækʌp plæn/) = plano B, plano reserva",
+            "run out of (/rʌn aʊt əv/) = ficar sem, acabar o estoque de"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"If\" vs. \"When\" em Compromissos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No inglês do dia a dia, escolher entre if (se) e when (quando) envia um sinal social claro sobre confiança. Dizer \"When you come to London, let's grab coffee\" transmite entusiasmo e certeza de que o encontro vai acontecer, enquanto \"If you ever come to London...\" soa mais aberto e menos comprometido."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+{
+  "1": {
+    "examples": [
+      {
+        "context": "Na cafeteria pela manhã",
+        "en": "Good morning! How are you doing today?",
+        "ipa": "/ɡʊd ˈmɔːrnɪŋ haʊ ɑːr juː ˈduːɪŋ təˈdeɪ/",
+        "pt": "Bom dia! Como você está hoje?",
+        "tokens": ["Good morning!", "How", "are", "you", "doing", "today?"]
+      },
+      {
+        "context": "Soletrando o nome na recepção",
+        "en": "How do you spell your last name?",
+        "ipa": "/haʊ duː juː spel jʊr læst neɪm/",
+        "pt": "Como se soletra o seu sobrenome?",
+        "tokens": ["How", "do", "you", "spell", "your", "last name?"]
+      },
+      {
+        "context": "Despedida no fim do expediente",
+        "en": "Have a great evening, see you tomorrow!",
+        "ipa": "/hæv ə ɡreɪt ˈiːvnɪŋ siː juː təˈmɑːroʊ/",
+        "pt": "Tenha uma ótima noite, até amanhã!",
+        "tokens": ["Have a", "great evening,", "see", "you", "tomorrow!"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Primeiro encontro no trabalho",
+      "lines": [
+        {
+          "speaker": "Emma",
+          "en": "Good morning! Welcome to the team. I'm Emma.",
+          "ipa": "/ɡʊd ˈmɔːrnɪŋ ˈwelkəm tə ðə tiːm aɪm ˈemə/",
+          "pt": "Bom dia! Bem-vindo à equipe. Eu sou a Emma."
+        },
+        {
+          "speaker": "Lucas",
+          "en": "Hi Emma! Nice to meet you. My name is Lucas.",
+          "ipa": "/haɪ ˈemə naɪs tə miːt juː maɪ neɪm ɪz ˈluːkəs/",
+          "pt": "Oi Emma! Prazer em conhecer você. Meu nome é Lucas."
+        },
+        {
+          "speaker": "Emma",
+          "en": "How do you spell your last name for your badge?",
+          "ipa": "/haʊ duː juː spel jʊr læst neɪm fɔːr jʊr bædʒ/",
+          "pt": "Como se soletra o seu sobrenome para o crachá?"
+        },
+        {
+          "speaker": "Lucas",
+          "en": "It's S-I-L-V-A. Thank you very much!",
+          "ipa": "/ɪts es aɪ el viː eɪ θæŋk juː ˈveri mʌtʃ/",
+          "pt": "É S-I-L-V-A. Muito obrigado!"
+        }
+      ]
+    }
+  },
+  "2": {
+    "examples": [
+      {
+        "context": "Apresentando-se em um evento",
+        "en": "I'm from Brazil and I'm a designer.",
+        "ipa": "/aɪm frʌm brəˈzɪl ænd aɪm ə dɪˈzaɪnər/",
+        "pt": "Eu sou do Brasil e sou designer.",
+        "tokens": ["I'm", "from Brazil", "and", "I'm", "a designer."]
+      },
+      {
+        "context": "Perguntando sobre uma colega",
+        "en": "Is she an engineer at your company?",
+        "ipa": "/ɪz ʃiː ən ˌendʒɪˈnɪr æt jʊr ˈkʌmpəni/",
+        "pt": "Ela é engenheira na sua empresa?",
+        "tokens": ["Is", "she", "an engineer", "at", "your company?"]
+      },
+      {
+        "context": "Depois de um voo longo",
+        "en": "We're not tired, we're just really hungry.",
+        "ipa": "/wɪr nɑːt ˈtaɪərd wɪr dʒʌst ˈrɪəli ˈhʌŋɡri/",
+        "pt": "Nós não estamos cansados, só estamos com muita fome.",
+        "tokens": ["We're", "not tired,", "we're", "just", "really hungry."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Conversa em um curso internacional",
+      "lines": [
+        {
+          "speaker": "Noah",
+          "en": "Hey! Are you a student in this class?",
+          "ipa": "/heɪ ɑːr juː ə ˈstuːdənt ɪn ðɪs klæs/",
+          "pt": "Ei! Você é estudante nesta turma?"
+        },
+        {
+          "speaker": "Carla",
+          "en": "Yes, I am! I'm Carla. I'm from Curitiba.",
+          "ipa": "/jes aɪ æm aɪm ˈkɑːrlə aɪm frʌm ˌkʊrɪˈtiːbə/",
+          "pt": "Sim, eu sou! Eu sou a Carla. Sou de Curitiba."
+        },
+        {
+          "speaker": "Noah",
+          "en": "Cool! What do you do in Brazil?",
+          "ipa": "/kuːl wʌt duː juː duː ɪn brəˈzɪl/",
+          "pt": "Legal! O que você faz no Brasil?"
+        },
+        {
+          "speaker": "Carla",
+          "en": "I'm a software engineer, and my husband is a teacher.",
+          "ipa": "/aɪm ə ˈsɔːftwer ˌendʒɪˈnɪr ænd maɪ ˈhʌzbənd ɪz ə ˈtiːtʃər/",
+          "pt": "Eu sou engenheira de software e meu marido é professor."
+        }
+      ]
+    }
+  },
+  "3": {
+    "examples": [
+      {
+        "context": "Saindo de casa em dia nublado",
+        "en": "Take an umbrella because the sky is dark.",
+        "ipa": "/teɪk ən ʌmˈbrelə bɪˈkɔːz ðə skaɪ ɪz dɑːrk/",
+        "pt": "Leve um guarda-chuva porque o céu está escuro.",
+        "tokens": ["Take", "an umbrella", "because", "the sky", "is dark."]
+      },
+      {
+        "context": "No aeroporto esperando o embarque",
+        "en": "The flight leaves in about an hour.",
+        "ipa": "/ðə flaɪt liːvz ɪn əˈbaʊt ən ˈaʊər/",
+        "pt": "O voo parte em cerca de uma hora.",
+        "tokens": ["The flight", "leaves", "in", "about", "an hour."]
+      },
+      {
+        "context": "Organizando a sala de aula",
+        "en": "There are ten people and two boxes here.",
+        "ipa": "/ðer ɑːr ten ˈpiːpl ænd tuː ˈbɑːksɪz hɪr/",
+        "pt": "Há dez pessoas e duas caixas aqui.",
+        "tokens": ["There are", "ten people", "and", "two boxes", "here."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Procurando coisas antes de sair",
+      "lines": [
+        {
+          "speaker": "Maya",
+          "en": "Did you see my wallet and the house keys?",
+          "ipa": "/dɪd juː siː maɪ ˈwɑːlɪt ænd ðə haʊs kiːz/",
+          "pt": "Você viu minha carteira e as chaves de casa?"
+        },
+        {
+          "speaker": "Leo",
+          "en": "The keys are on the table next to your backpack.",
+          "ipa": "/ðə kiːz ɑːr ɑːn ðə ˈteɪbl nekst tə jʊr ˈbækpæk/",
+          "pt": "As chaves estão na mesa ao lado da sua mochila."
+        },
+        {
+          "speaker": "Maya",
+          "en": "Thanks! Do we have an umbrella in the car?",
+          "ipa": "/θæŋks duː wiː hæv ən ʌmˈbrelə ɪn ðə kɑːr/",
+          "pt": "Obrigada! Nós temos um guarda-chuva no carro?"
+        },
+        {
+          "speaker": "Leo",
+          "en": "Yes, there are two umbrellas in the trunk.",
+          "ipa": "/jes ðer ɑːr tuː ʌmˈbreləz ɪn ðə trʌŋk/",
+          "pt": "Sim, há dois guarda-chuvas no porta-malas."
+        }
+      ]
+    }
+  },
+  "4": {
+    "examples": [
+      {
+        "context": "Na mesa de trabalho",
+        "en": "This is my laptop and that is yours.",
+        "ipa": "/ðɪs ɪz maɪ ˈlæptɑːp ænd ðæt ɪz jʊrz/",
+        "pt": "Este é o meu notebook e aquele é o seu.",
+        "tokens": ["This is", "my laptop", "and", "that is", "yours."]
+      },
+      {
+        "context": "Experimentando acessórios na loja",
+        "en": "These glasses are really light and comfortable.",
+        "ipa": "/ðiːz ˈɡlæsɪz ɑːr ˈrɪəli laɪt ænd ˈkʌmfərtəbl/",
+        "pt": "Estes óculos são bem leves e confortáveis.",
+        "tokens": ["These", "glasses", "are", "really light", "and comfortable."]
+      },
+      {
+        "context": "Apontando para a vitrine",
+        "en": "How much are those jackets over there?",
+        "ipa": "/haʊ mʌtʃ ɑːr ðoʊz ˈdʒækɪts ˈoʊvər ðer/",
+        "pt": "Quanto custam aquelas jaquetas ali?",
+        "tokens": ["How much", "are", "those jackets", "over", "there?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Em uma loja de eletrônicos",
+      "lines": [
+        {
+          "speaker": "Ana",
+          "en": "Excuse me, how much are those headphones on the shelf?",
+          "ipa": "/ɪkˈskjuːz miː haʊ mʌtʃ ɑːr ðoʊz ˈhedfoʊnz ɑːn ðə ʃelf/",
+          "pt": "Com licença, quanto custam aqueles fones de ouvido na prateleira?"
+        },
+        {
+          "speaker": "Clerk",
+          "en": "Those are ninety dollars. This model here is sixty.",
+          "ipa": "/ðoʊz ɑːr ˈnaɪnti ˈdɑːlərz ðɪs ˈmɑːdl hɪr ɪz ˈsɪksti/",
+          "pt": "Aqueles custam noventa dólares. Este modelo aqui custa sessenta."
+        },
+        {
+          "speaker": "Ana",
+          "en": "Are these chargers compatible with my laptop?",
+          "ipa": "/ɑːr ðiːz ˈtʃɑːrdʒərz kəmˈpætəbl wɪð maɪ ˈlæptɑːp/",
+          "pt": "Estes carregadores são compatíveis com o meu notebook?"
+        },
+        {
+          "speaker": "Clerk",
+          "en": "Yes, that blue one works with almost any laptop.",
+          "ipa": "/jes ðæt bluː wʌn wɜːrks wɪð ˈɔːlmoʊst ˈeni ˈlæptɑːp/",
+          "pt": "Sim, aquele azul funciona com quase qualquer notebook."
+        }
+      ]
+    }
+  },
+  "5": {
+    "examples": [
+      {
+        "context": "Confirmando o horário de uma reunião",
+        "en": "Our meeting starts at half past two.",
+        "ipa": "/aʊər ˈmiːtɪŋ stɑːrts æt hæf pæst tuː/",
+        "pt": "Nossa reunião começa às duas e meia.",
+        "tokens": ["Our meeting", "starts", "at", "half past", "two."]
+      },
+      {
+        "context": "Pagando no caixa",
+        "en": "The total is fifteen fifty, receipt included.",
+        "ipa": "/ðə ˈtoʊtl ɪz ˌfɪfˈtiːn ˈfɪfti rɪˈsiːt ɪnˈkluːdɪd/",
+        "pt": "O total é quinze e cinquenta, com recibo incluso.",
+        "tokens": ["The total", "is", "fifteen fifty,", "receipt", "included."]
+      },
+      {
+        "context": "Marcando uma consulta médica",
+        "en": "My appointment is on May third at noon.",
+        "ipa": "/maɪ əˈpɔɪntmənt ɪz ɑːn meɪ θɜːrd æt nuːn/",
+        "pt": "Minha consulta é em 3 de maio ao meio-dia.",
+        "tokens": ["My appointment", "is on", "May third", "at", "noon."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Comprando ingresso de museu",
+      "lines": [
+        {
+          "speaker": "Pedro",
+          "en": "Hi! What time does the museum close today?",
+          "ipa": "/haɪ wʌt taɪm dʌz ðə mjuˈziːəm kloʊz təˈdeɪ/",
+          "pt": "Oi! Que horas o museu fecha hoje?"
+        },
+        {
+          "speaker": "Staff",
+          "en": "We close at six o'clock, and last entry is five thirty.",
+          "ipa": "/wiː kloʊz æt sɪks əˈklɑːk ænd læst ˈentri ɪz faɪv ˈθɜːrti/",
+          "pt": "Fechamos às seis em ponto, e a última entrada é às cinco e meia."
+        },
+        {
+          "speaker": "Pedro",
+          "en": "Great. How much is one adult ticket?",
+          "ipa": "/ɡreɪt haʊ mʌtʃ ɪz wʌn əˈdʌlt ˈtɪkɪt/",
+          "pt": "Ótimo. Quanto custa um ingresso adulto?"
+        },
+        {
+          "speaker": "Staff",
+          "en": "It's eighteen dollars. Here is your ticket and receipt.",
+          "ipa": "/ɪts ˌeɪˈtiːn ˈdɑːlərz hɪr ɪz jʊr ˈtɪkɪt ænd rɪˈsiːt/",
+          "pt": "Custa dezoito dólares. Aqui estão o seu ingresso e o recibo."
+        }
+      ]
+    }
+  },
+  "6": {
+    "examples": [
+      {
+        "context": "No balcão de uma cafeteria",
+        "en": "I'd like an iced latte to go, please.",
+        "ipa": "/aɪd laɪk ən aɪst ˈlɑːteɪ tə ɡoʊ pliːz/",
+        "pt": "Eu gostaria de um latte gelado para viagem, por favor.",
+        "tokens": ["I'd like", "an iced latte", "to go,", "please."]
+      },
+      {
+        "context": "Pedindo bebida no restaurante",
+        "en": "Can I have a glass of sparkling water?",
+        "ipa": "/kæn aɪ hæv ə ɡlæs əv ˈspɑːrklɪŋ ˈwɔːtər/",
+        "pt": "Posso pedir um copo de água com gás?",
+        "tokens": ["Can I", "have", "a glass of", "sparkling", "water?"]
+      },
+      {
+        "context": "Encerrando o almoço",
+        "en": "Excuse me, could we have the check, please?",
+        "ipa": "/ɪkˈskjuːz miː kʊd wiː hæv ðə tʃek pliːz/",
+        "pt": "Com licença, podemos pedir a conta, por favor?",
+        "tokens": ["Excuse me,", "could we", "have", "the check,", "please?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Fazendo um pedido em uma cafeteria",
+      "lines": [
+        {
+          "speaker": "Barista",
+          "en": "Hi there! What can I get for you today?",
+          "ipa": "/haɪ ðer wʌt kæn aɪ ɡet fɔːr juː təˈdeɪ/",
+          "pt": "Oi! O que posso preparar para você hoje?"
+        },
+        {
+          "speaker": "Sofia",
+          "en": "Hi! I'd like a medium cappuccino and a croissant, please.",
+          "ipa": "/haɪ aɪd laɪk ə ˈmiːdiəm ˌkæpʊˈtʃiːnoʊ ænd ə kwɑːˈsɑːnt pliːz/",
+          "pt": "Oi! Eu gostaria de um cappuccino médio e um croissant, por favor."
+        },
+        {
+          "speaker": "Barista",
+          "en": "Sure! Is that for here or to go?",
+          "ipa": "/ʃʊr ɪz ðæt fɔːr hɪr ɔːr tə ɡoʊ/",
+          "pt": "Claro! É para consumir aqui ou para viagem?"
+        },
+        {
+          "speaker": "Sofia",
+          "en": "To go, please. That's all, thank you!",
+          "ipa": "/tə ɡoʊ pliːz ðæts ɔːl θæŋk juː/",
+          "pt": "Para viagem, por favor. É só isso, obrigada!"
+        }
+      ]
+    }
+  },
+  "7": {
+    "examples": [
+      {
+        "context": "Falando sobre a rotina matinal",
+        "en": "I wake up early and have breakfast at seven.",
+        "ipa": "/aɪ weɪk ʌp ˈɜːrli ænd hæv ˈbrekfəst æt ˈsevən/",
+        "pt": "Eu acordo cedo e tomo café da manhã às sete.",
+        "tokens": ["I wake up", "early", "and", "have breakfast", "at seven."]
+      },
+      {
+        "context": "Descrevendo o trabalho de uma amiga",
+        "en": "She works from home and studies English at night.",
+        "ipa": "/ʃiː wɜːrks frʌm hoʊm ænd ˈstʌdiz ˈɪŋɡlɪʃ æt naɪt/",
+        "pt": "Ela trabalha de casa e estuda inglês à noite.",
+        "tokens": ["She works", "from home", "and", "studies English", "at night."]
+      },
+      {
+        "context": "Sobre a rotina do fim do dia",
+        "en": "He goes to the gym and cooks dinner.",
+        "ipa": "/hiː ɡoʊz tə ðə dʒɪm ænd kʊks ˈdɪnər/",
+        "pt": "Ele vai à academia e faz o jantar.",
+        "tokens": ["He goes", "to the gym", "and", "cooks", "dinner."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Conversando sobre a rotina da semana",
+      "lines": [
+        {
+          "speaker": "Liam",
+          "en": "You look energized! What is your morning routine like?",
+          "ipa": "/juː lʊk ˈenərdʒaɪzd wʌt ɪz jʊr ˈmɔːrnɪŋ ruːˈtiːn laɪk/",
+          "pt": "Você parece cheio de energia! Como é a sua rotina matinal?"
+        },
+        {
+          "speaker": "Bruno",
+          "en": "I wake up at six thirty and work out before work.",
+          "ipa": "/aɪ weɪk ʌp æt sɪks ˈθɜːrti ænd wɜːrk aʊt bɪˈfɔːr wɜːrk/",
+          "pt": "Eu acordo às seis e meia e treino antes do trabalho."
+        },
+        {
+          "speaker": "Liam",
+          "en": "Nice! My sister does the same thing every morning.",
+          "ipa": "/naɪs maɪ ˈsɪstər dʌz ðə seɪm θɪŋ ˈevri ˈmɔːrnɪŋ/",
+          "pt": "Legal! Minha irmã faz a mesma coisa todas as manhãs."
+        },
+        {
+          "speaker": "Bruno",
+          "en": "Then I commute by subway and start work at nine.",
+          "ipa": "/ðen aɪ kəˈmjuːt baɪ ˈsʌbweɪ ænd stɑːrt wɜːrk æt naɪn/",
+          "pt": "Depois eu vou de metrô e começo a trabalhar às nove."
+        }
+      ]
+    }
+  },
+  "8": {
+    "examples": [
+      {
+        "context": "Conhecendo um colega novo",
+        "en": "Do you live near the office or far away?",
+        "ipa": "/duː juː lɪv nɪr ði ˈɔːfɪs ɔːr fɑːr əˈweɪ/",
+        "pt": "Você mora perto do escritório ou longe?",
+        "tokens": ["Do you", "live", "near the office", "or", "far away?"]
+      },
+      {
+        "context": "Falando sobre hábitos de transporte",
+        "en": "She doesn't drive, so she takes the train.",
+        "ipa": "/ʃiː ˈdʌzənt draɪv soʊ ʃiː teɪks ðə treɪn/",
+        "pt": "Ela não dirige, então pega o trem.",
+        "tokens": ["She doesn't", "drive,", "so", "she takes", "the train."]
+      },
+      {
+        "context": "Em uma entrevista informal",
+        "en": "Does he speak Spanish or only Portuguese?",
+        "ipa": "/dʌz hiː spiːk ˈspænɪʃ ɔːr ˈoʊnli ˌpɔːrtʃəˈɡiːz/",
+        "pt": "Ele fala espanhol ou apenas português?",
+        "tokens": ["Does he", "speak", "Spanish", "or", "only Portuguese?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Bate-papo no intervalo do café",
+      "lines": [
+        {
+          "speaker": "Chloe",
+          "en": "Do you drink coffee in the afternoon, Rafael?",
+          "ipa": "/duː juː drɪŋk ˈkɔːfi ɪn ði ˌæftərˈnuːn ˌrɑːfɑːˈel/",
+          "pt": "Você toma café à tarde, Rafael?"
+        },
+        {
+          "speaker": "Rafael",
+          "en": "No, I don't. I only drink tea after lunch.",
+          "ipa": "/noʊ aɪ doʊnt aɪ ˈoʊnli drɪŋk tiː ˈæftər lʌntʃ/",
+          "pt": "Não, eu não tomo. Só tomo chá depois do almoço."
+        },
+        {
+          "speaker": "Chloe",
+          "en": "What do you usually do in your free time?",
+          "ipa": "/wʌt duː juː ˈjuːʒuəli duː ɪn jʊr friː taɪm/",
+          "pt": "O que você geralmente faz no seu tempo livre?"
+        },
+        {
+          "speaker": "Rafael",
+          "en": "I play guitar, and I travel when I have time.",
+          "ipa": "/aɪ pleɪ ɡɪˈtɑːr ænd aɪ ˈtrævəl wen aɪ hæv taɪm/",
+          "pt": "Eu toco violão e viajo quando tenho tempo."
+        }
+      ]
+    }
+  },
+  "9": {
+    "examples": [
+      {
+        "context": "Falando sobre pontualidade",
+        "en": "She is always on time for our meetings.",
+        "ipa": "/ʃiː ɪz ˈɔːlweɪz ɑːn taɪm fɔːr aʊər ˈmiːtɪŋz/",
+        "pt": "Ela é sempre pontual para as nossas reuniões.",
+        "tokens": ["She is", "always", "on time", "for", "our meetings."]
+      },
+      {
+        "context": "Sobre hábitos de exercício",
+        "en": "I usually go running twice a week.",
+        "ipa": "/aɪ ˈjuːʒuəli ɡoʊ ˈrʌnɪŋ twaɪs ə wiːk/",
+        "pt": "Eu geralmente vou correr duas vezes por semana.",
+        "tokens": ["I usually", "go running", "twice", "a", "week."]
+      },
+      {
+        "context": "Falando de alimentação",
+        "en": "We rarely eat fast food on weekdays.",
+        "ipa": "/wiː ˈrerli iːt fæst fuːd ɑːn ˈwiːkdeɪz/",
+        "pt": "Nós raramente comemos fast food em dias úteis.",
+        "tokens": ["We rarely", "eat", "fast food", "on", "weekdays."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Conversando sobre hábitos saudáveis",
+      "lines": [
+        {
+          "speaker": "Daniel",
+          "en": "How often do you cook at home during the week?",
+          "ipa": "/haʊ ˈɔːfən duː juː kʊk æt hoʊm ˈdʊrɪŋ ðə wiːk/",
+          "pt": "Com que frequência você cozinha em casa durante a semana?"
+        },
+        {
+          "speaker": "Julia",
+          "en": "I almost always cook on weekdays, and sometimes on Sundays.",
+          "ipa": "/aɪ ˈɔːlmoʊst ˈɔːlweɪz kʊk ɑːn ˈwiːkdeɪz ænd ˈsʌmtaɪmz ɑːn ˈsʌndeɪz/",
+          "pt": "Eu quase sempre cozinho nos dias úteis e às vezes aos domingos."
+        },
+        {
+          "speaker": "Daniel",
+          "en": "Do you ever order pizza late at night?",
+          "ipa": "/duː juː ˈevər ˈɔːrdər ˈpiːtsə leɪt æt naɪt/",
+          "pt": "Você alguma vez pede pizza tarde da noite?"
+        },
+        {
+          "speaker": "Julia",
+          "en": "Hardly ever! Maybe once a month on a Friday.",
+          "ipa": "/ˈhɑːrdli ˈevər ˈmeɪbi wʌns ə mʌnθ ɑːn ə ˈfraɪdeɪ/",
+          "pt": "Quase nunca! Talvez uma vez por mês numa sexta-feira."
+        }
+      ]
+    }
+  },
+  "10": {
+    "examples": [
+      {
+        "context": "Respondendo a uma mensagem no trabalho",
+        "en": "I'm working on the presentation right now.",
+        "ipa": "/aɪm ˈwɜːrkɪŋ ɑːn ðə ˌprezənˈteɪʃən raɪt naʊ/",
+        "pt": "Estou trabalhando na apresentação agora mesmo.",
+        "tokens": ["I'm working", "on", "the presentation", "right", "now."]
+      },
+      {
+        "context": "Olhando pela janela",
+        "en": "Take a jacket because it's raining outside.",
+        "ipa": "/teɪk ə ˈdʒækɪt bɪˈkɔːz ɪts ˈreɪnɪŋ ˌaʊtˈsaɪd/",
+        "pt": "Pegue uma jaqueta porque está chovendo lá fora.",
+        "tokens": ["Take a jacket", "because", "it's", "raining", "outside."]
+      },
+      {
+        "context": "Em uma ligação por vídeo",
+        "en": "Are you waiting for the bus at the moment?",
+        "ipa": "/ɑːr juː ˈweɪtɪŋ fɔːr ðə bʌs æt ðə ˈmoʊmənt/",
+        "pt": "Você está esperando o ônibus no momento?",
+        "tokens": ["Are you", "waiting for", "the bus", "at the", "moment?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Ligação rápida no meio da tarde",
+      "lines": [
+        {
+          "speaker": "Mateus",
+          "en": "Hey Clara, are you busy right now?",
+          "ipa": "/heɪ ˈklɑːrə ɑːr juː ˈbɪzi raɪt naʊ/",
+          "pt": "Oi Clara, você está ocupada agora?"
+        },
+        {
+          "speaker": "Clara",
+          "en": "A little bit! I'm preparing slides for tomorrow's meeting.",
+          "ipa": "/ə ˈlɪtl bɪt aɪm prɪˈperɪŋ slaɪdz fɔːr təˈmɑːroʊz ˈmiːtɪŋ/",
+          "pt": "Um pouco! Estou preparando slides para a reunião de amanhã."
+        },
+        {
+          "speaker": "Mateus",
+          "en": "No problem. I'm walking to the coffee shop. Want anything?",
+          "ipa": "/noʊ ˈprɑːbləm aɪm ˈwɔːkɪŋ tə ðə ˈkɔːfi ʃɑːp wɑːnt ˈeniθɪŋ/",
+          "pt": "Sem problema. Estou indo a pé até a cafeteria. Quer alguma coisa?"
+        },
+        {
+          "speaker": "Clara",
+          "en": "Yes, please! An iced coffee would help me focus.",
+          "ipa": "/jes pliːz ən aɪst ˈkɔːfi wʊd help miː ˈfoʊkəs/",
+          "pt": "Sim, por favor! Um café gelado me ajudaria a focar."
+        }
+      ]
+    }
+  },
+  "11": {
+    "examples": [
+      {
+        "context": "Descrevendo o bairro para um visitante",
+        "en": "There is a great bakery on the corner.",
+        "ipa": "/ðer ɪz ə ɡreɪt ˈbeɪkəri ɑːn ðə ˈkɔːrnər/",
+        "pt": "Tem uma padaria ótima na esquina.",
+        "tokens": ["There is", "a great bakery", "on", "the", "corner."]
+      },
+      {
+        "context": "Procurando um documento no quarto",
+        "en": "Your passport is in the bag on the desk.",
+        "ipa": "/jʊr ˈpæspɔːrt ɪz ɪn ðə bæɡ ɑːn ðə desk/",
+        "pt": "Seu passaporte está dentro da bolsa em cima da mesa.",
+        "tokens": ["Your passport", "is in", "the bag", "on", "the desk."]
+      },
+      {
+        "context": "Perguntando sobre transporte perto do hotel",
+        "en": "Are there any subway stations nearby?",
+        "ipa": "/ɑːr ðer ˈeni ˈsʌbweɪ ˈsteɪʃənz ˌnɪrˈbaɪ/",
+        "pt": "Há alguma estação de metrô por perto?",
+        "tokens": ["Are there", "any", "subway stations", "nearby?"]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Pedindo informações na recepção do hotel",
+      "lines": [
+        {
+          "speaker": "Gabriel",
+          "en": "Excuse me, is there a pharmacy near the hotel?",
+          "ipa": "/ɪkˈskjuːz miː ɪz ðer ə ˈfɑːrməsi nɪr ðə hoʊˈtel/",
+          "pt": "Com licença, tem uma farmácia perto do hotel?"
+        },
+        {
+          "speaker": "Receptionist",
+          "en": "Yes, there's one on Main Street, right at the corner.",
+          "ipa": "/jes ðerz wʌn ɑːn meɪn striːt raɪt æt ðə ˈkɔːrnər/",
+          "pt": "Sim, tem uma na Main Street, bem na esquina."
+        },
+        {
+          "speaker": "Gabriel",
+          "en": "Awesome! And are there good restaurants in this neighborhood?",
+          "ipa": "/ˈɔːsəm ænd ɑːr ðer ɡʊd ˈrestərɑːnts ɪn ðɪs ˈneɪbərhʊd/",
+          "pt": "Incrível! E há bons restaurantes neste bairro?"
+        },
+        {
+          "speaker": "Receptionist",
+          "en": "Plenty! There are three great spots right across the street.",
+          "ipa": "/ˈplenti ðer ɑːr θriː ɡreɪt spɑːts raɪt əˈkrɔːs ðə striːt/",
+          "pt": "Vários! Há três lugares ótimos bem do outro lado da rua."
+        }
+      ]
+    }
+  },
+  "12": {
+    "examples": [
+      {
+        "context": "Mostrando uma foto da família",
+        "en": "My sister's husband is tall and very funny.",
+        "ipa": "/maɪ ˈsɪstərz ˈhʌzbənd ɪz tɔːl ænd ˈveri ˈfʌni/",
+        "pt": "O marido da minha irmã é alto e muito engraçado.",
+        "tokens": ["My sister's", "husband", "is tall", "and", "very funny."]
+      },
+      {
+        "context": "Descrevendo uma pessoa no aeroporto",
+        "en": "She has short curly hair and brown eyes.",
+        "ipa": "/ʃiː hæz ʃɔːrt ˈkɜːrli her ænd braʊn aɪz/",
+        "pt": "Ela tem cabelo curto cacheado e olhos castanhos.",
+        "tokens": ["She has", "short curly hair", "and", "brown", "eyes."]
+      },
+      {
+        "context": "Falando sobre o fim de semana",
+        "en": "We are visiting my parents' house on Sunday.",
+        "ipa": "/wiː ɑːr ˈvɪzɪtɪŋ maɪ ˈperənts haʊs ɑːn ˈsʌndeɪ/",
+        "pt": "Vamos visitar a casa dos meus pais no domingo.",
+        "tokens": ["We are", "visiting", "my parents' house", "on", "Sunday."]
+      }
+    ],
+    "dialogue": {
+      "scenario": "Mostrando fotos da família para uma amiga",
+      "lines": [
+        {
+          "speaker": "Hannah",
+          "en": "Is that your family in the photo? Do you have siblings?",
+          "ipa": "/ɪz ðæt jʊr ˈfæməli ɪn ðə ˈfoʊtoʊ duː juː hæv ˈsɪblɪŋz/",
+          "pt": "Essa é a sua família na foto? Você tem irmãos?"
+        },
+        {
+          "speaker": "Beatriz",
+          "en": "Yes! That's my older brother, and the woman next to him is his wife.",
+          "ipa": "/jes ðæts maɪ ˈoʊldər ˈbrʌðər ænd ðə ˈwʊmən nekst tə hɪm ɪz hɪz waɪf/",
+          "pt": "Sim! Aquele é meu irmão mais velho, e a mulher ao lado dele é a esposa dele."
+        },
+        {
+          "speaker": "Hannah",
+          "en": "She has a great smile! And who is the boy with curly hair?",
+          "ipa": "/ʃiː hæz ə ɡreɪt smaɪl ænd huː ɪz ðə bɔɪ wɪð ˈkɜːrli her/",
+          "pt": "Ela tem um sorriso lindo! E quem é o menino de cabelo cacheado?"
+        },
+        {
+          "speaker": "Beatriz",
+          "en": "That's my brother's son. He's four and super funny.",
+          "ipa": "/ðæts maɪ ˈbrʌðərz sʌn hiːz fɔːr ænd ˈsuːpər ˈfʌni/",
+          "pt": "Aquele é o filho do meu irmão. Ele tem quatro anos e é super engraçado."
+        }
+      ]
+    }
+  }
+}

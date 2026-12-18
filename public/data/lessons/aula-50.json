@@ -1,0 +1,501 @@
+{
+  "id": 50,
+  "slug": "aula-50",
+  "moduleId": 9,
+  "moduleTitle": "Nuances, Inversões e Conectores Avançados",
+  "cefr": "C1",
+  "title": "Inversão Enfática (Never have I, Not only... but also)",
+  "summary": "Nesta aula, você vai aprender a usar a inversão negativa e restritiva para dar ênfase, ritmo e sofisticação à sua fala e escrita em inglês. Dominar esse recurso eleva apresentações, ensaios e argumentos formais ao padrão C1.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "seldom",
+      "ipa": "/ˈsɛldəm/",
+      "pt": "raramente, poucas vezes"
+    },
+    {
+      "en": "under no circumstances",
+      "ipa": "/ˈʌndər noʊ ˈsɜːrkəmstænsɪz/",
+      "pt": "sob nenhuma circunstância, em hipótese alguma"
+    },
+    {
+      "en": "no sooner... than",
+      "ipa": "/noʊ ˈsuːnər ðæn/",
+      "pt": "mal... e logo, assim que"
+    },
+    {
+      "en": "scarcely",
+      "ipa": "/ˈskɛrsli/",
+      "pt": "mal, quase não"
+    },
+    {
+      "en": "on no account",
+      "ipa": "/ɑːn noʊ əˈkaʊnt/",
+      "pt": "de maneira alguma"
+    },
+    {
+      "en": "not until",
+      "ipa": "/nɑːt ʌnˈtɪl/",
+      "pt": "somente quando, não antes de"
+    },
+    {
+      "en": "compelling",
+      "ipa": "/kəmˈpɛlɪŋ/",
+      "pt": "convincente, envolvente"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l50-abertura",
+      "kind": "abertura",
+      "title": "Aula 50: Inversão Enfática (Never have I, Not only... but also)",
+      "lead": "Nesta aula, você vai aprender a usar a inversão negativa e restritiva para dar ênfase, ritmo e sofisticação à sua fala e escrita em inglês. Dominar esse recurso eleva apresentações, ensaios e argumentos formais ao padrão C1.",
+      "previewItems": [
+        {
+          "en": "seldom",
+          "ipa": "/ˈsɛldəm/",
+          "pt": "raramente, poucas vezes"
+        },
+        {
+          "en": "under no circumstances",
+          "ipa": "/ˈʌndər noʊ ˈsɜːrkəmstænsɪz/",
+          "pt": "sob nenhuma circunstância, em hipótese alguma"
+        },
+        {
+          "en": "no sooner... than",
+          "ipa": "/noʊ ˈsuːnər ðæn/",
+          "pt": "mal... e logo, assim que"
+        },
+        {
+          "en": "scarcely",
+          "ipa": "/ˈskɛrsli/",
+          "pt": "mal, quase não"
+        },
+        {
+          "en": "on no account",
+          "ipa": "/ɑːn noʊ əˈkaʊnt/",
+          "pt": "de maneira alguma"
+        },
+        {
+          "en": "not until",
+          "ipa": "/nɑːt ʌnˈtɪl/",
+          "pt": "somente quando, não antes de"
+        }
+      ]
+    },
+    {
+      "id": "l50-sec-1",
+      "kind": "tabela",
+      "title": "Como Funciona a Inversão Enfática",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A inversão enfática acontece quando colocamos uma expressão negativa ou restritiva no início da frase para destacá-la. Nesse momento, a ordem do sujeito e do verbo auxiliar muda e passa a seguir o mesmo padrão de uma pergunta: \"advérbio negativo + auxiliar + sujeito + verbo principal\". Quando não há auxiliar visível no presente ou passado simples, inserimos \"do\", \"does\" ou \"did\" — um detalhe que brasileiros costumam esquecer ao traduzir literalmente."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Never have I seen such a thorough report.",
+              "/ˈnɛvər hæv aɪ siːn sʌtʃ ə ˈθɜːroʊ rɪˈpɔːrt/",
+              "Nunca vi um relatório tão minucioso (ênfase forte em experiência)"
+            ],
+            [
+              "Not only did she finish early, but she also helped the team.",
+              "/nɑːt ˈoʊnli dɪd ʃi ˈfɪnɪʃ ˈɜːrli, bʌt ʃi ˈɔːlsoʊ hɛlpt ðə tiːm/",
+              "Não só terminou cedo, como também ajudou a equipe"
+            ],
+            [
+              "Rarely do we encounter a problem this complex.",
+              "/ˈrɛrli duː wi ɪnˈkaʊntər ə ˈprɑːbləm ðɪs ˈkɑːmplɛks/",
+              "Raramente encontramos um problema tão complexo"
+            ],
+            [
+              "Seldom have the markets reacted so quickly.",
+              "/ˈsɛldəm hæv ðə ˈmɑːrkɪts riˈæktɪd soʊ ˈkwɪkli/",
+              "Poucas vezes os mercados reagiram tão rápido"
+            ],
+            [
+              "Little did they know that the policy had changed.",
+              "/ˈlɪtəl dɪd ðeɪ noʊ ðæt ðə ˈpɑːləsi hæd tʃeɪndʒd/",
+              "Mal sabiam eles que a política havia mudado"
+            ],
+            [
+              "Under no circumstances should you share this password.",
+              "/ˈʌndər noʊ ˈsɜːrkəmstænsɪz ʃʊd ju ʃɛr ðɪs ˈpæswɜːrd/",
+              "Em hipótese alguma você deve compartilhar esta senha"
+            ],
+            [
+              "Only after the audit did the flaw become clear.",
+              "/ˈoʊnli ˈæftər ði ˈɔːdɪt dɪd ðə flɔː bɪˈkʌm klɪr/",
+              "Somente após a auditoria a falha ficou clara (inversão na oração principal)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: em estruturas com \"Only after\", \"Only when\" e \"Not until\", a inversão nunca acontece na primeira parte, e sim na oração principal que vem logo depois."
+        }
+      ]
+    },
+    {
+      "id": "l50-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "seldom",
+          "ipa": "/ˈsɛldəm/",
+          "pt": "raramente, poucas vezes"
+        },
+        {
+          "en": "under no circumstances",
+          "ipa": "/ˈʌndər noʊ ˈsɜːrkəmstænsɪz/",
+          "pt": "sob nenhuma circunstância, em hipótese alguma"
+        },
+        {
+          "en": "no sooner... than",
+          "ipa": "/noʊ ˈsuːnər ðæn/",
+          "pt": "mal... e logo, assim que"
+        },
+        {
+          "en": "scarcely",
+          "ipa": "/ˈskɛrsli/",
+          "pt": "mal, quase não"
+        },
+        {
+          "en": "on no account",
+          "ipa": "/ɑːn noʊ əˈkaʊnt/",
+          "pt": "de maneira alguma"
+        },
+        {
+          "en": "not until",
+          "ipa": "/nɑːt ʌnˈtɪl/",
+          "pt": "somente quando, não antes de"
+        },
+        {
+          "en": "compelling",
+          "ipa": "/kəmˈpɛlɪŋ/",
+          "pt": "convincente, envolvente"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "seldom (/ˈsɛldəm/) = raramente, poucas vezes",
+            "under no circumstances (/ˈʌndər noʊ ˈsɜːrkəmstænsɪz/) = sob nenhuma circunstância, em hipótese alguma",
+            "no sooner... than (/noʊ ˈsuːnər ðæn/) = mal... e logo, assim que",
+            "scarcely (/ˈskɛrsli/) = mal, quase não",
+            "on no account (/ɑːn noʊ əˈkaʊnt/) = de maneira alguma",
+            "not until (/nɑːt ʌnˈtɪl/) = somente quando, não antes de",
+            "compelling (/kəmˈpɛlɪŋ/) = convincente, envolvente"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l50-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Elogio enfático em apresentação",
+          "en": "Never have I witnessed such remarkable teamwork under pressure.",
+          "ipa": "/ˈnɛvər hæv aɪ ˈwɪtnɪst sʌtʃ rɪˈmɑːrkəbəl ˈtiːmwɜːrk ˈʌndər ˈprɛʃər/",
+          "pt": "Nunca testemunhei um trabalho em equipe tão notável sob pressão.",
+          "tokens": [
+            "Never have I",
+            "witnessed",
+            "such remarkable teamwork",
+            "under pressure."
+          ]
+        },
+        {
+          "context": "Destaque de dupla conquista",
+          "en": "Not only did they cut costs, but they also doubled customer satisfaction.",
+          "ipa": "/nɑːt ˈoʊnli dɪd ðeɪ kʌt kɔːsts, bʌt ðeɪ ˈɔːlsoʊ ˈdʌbəld ˈkʌstəmər ˌsætɪsˈfækʃən/",
+          "pt": "Eles não só reduziram custos, como também dobraram a satisfação dos clientes.",
+          "tokens": [
+            "Not only did they",
+            "cut costs,",
+            "but they also",
+            "doubled",
+            "customer satisfaction."
+          ]
+        },
+        {
+          "context": "Regra rígida de segurança",
+          "en": "Under no circumstances should confidential data leave the internal network.",
+          "ipa": "/ˈʌndər noʊ ˈsɜːrkəmstænsɪz ʃʊd ˌkɑːnfɪˈdɛnʃəl ˈdeɪɾə liːv ði ɪnˈtɜːrnəl ˈnɛtwɜːrk/",
+          "pt": "Em hipótese alguma dados confidenciais devem sair da rede interna.",
+          "tokens": [
+            "Under no circumstances",
+            "should confidential data",
+            "leave",
+            "the internal network."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l50-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Uma diretora e um analista comentam os resultados inesperados de uma auditoria.",
+        "lines": [
+          {
+            "speaker": "Claire",
+            "en": "Rarely do we see numbers recover this fast after a restructuring.",
+            "ipa": "/ˈrɛrli duː wi siː ˈnʌmbərz rɪˈkʌvər ðɪs fæst ˈæftər ə ˌriːˈstrʌktʃərɪŋ/",
+            "pt": "Raramente vemos os números se recuperarem tão rápido após uma reestruturação."
+          },
+          {
+            "speaker": "Lucas",
+            "en": "Only after we reviewed the regional data did the pattern become obvious.",
+            "ipa": "/ˈoʊnli ˈæftər wi rɪˈvjuːd ðə ˈriːdʒənəl ˈdeɪɾə dɪd ðə ˈpæɾərn bɪˈkʌm ˈɑːbviəs/",
+            "pt": "Somente depois que revisamos os dados regionais é que o padrão ficou óbvio."
+          },
+          {
+            "speaker": "Claire",
+            "en": "Not only is the report thorough, but it also gives us a clear path forward.",
+            "ipa": "/nɑːt ˈoʊnli ɪz ðə rɪˈpɔːrt ˈθɜːroʊ, bʌt ɪt ˈɔːlsoʊ ɡɪvz ʌs ə klɪr pæθ ˈfɔːrwərd/",
+            "pt": "O relatório não é apenas minucioso, como também nos dá um caminho claro à frente."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l50-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Onde a Inversão Brilha (e Onde Evitá-la)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A inversão enfática é muito valorizada em discursos públicos, apresentações executivas, editoriais de jornais como The Economist ou The New York Times e redações acadêmicas. Em uma conversa casual tomando café, porém, usar várias inversões seguidas pode soar teatral ou excessivamente formal. Guarde o recurso para momentos em que você realmente quer destacar uma surpresa, uma regra firme ou o clímax de uma história."
+        }
+      ]
+    },
+    {
+      "id": "l50-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l50-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "seldom",
+        "promptIpa": "/ˈsɛldəm/",
+        "options": [
+          "mal, quase não",
+          "raramente, poucas vezes",
+          "sob nenhuma circunstância, em hipótese alguma",
+          "somente quando, não antes de"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! “seldom” (/ˈsɛldəm/) significa “raramente, poucas vezes”.",
+        "feedbackWrong": "A resposta correta é “raramente, poucas vezes”. Revise “seldom” (/ˈsɛldəm/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l50-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l50-q2",
+        "mode": "choice",
+        "question": "Como dizer “sob nenhuma circunstância, em hipótese alguma” em inglês?",
+        "options": [
+          "under no circumstances",
+          "on no account",
+          "scarcely",
+          "no sooner... than"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Exato! “under no circumstances” (/ˈʌndər noʊ ˈsɜːrkəmstænsɪz/) é a forma natural para “sob nenhuma circunstância, em hipótese alguma”.",
+        "feedbackWrong": "A forma correta é “under no circumstances” (/ˈʌndər noʊ ˈsɜːrkəmstænsɪz/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l50-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l50-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "Never have I witnessed such remarkable teamwork under pressure.",
+        "promptIpa": "/ˈnɛvər hæv aɪ ˈwɪtnɪst sʌtʃ rɪˈmɑːrkəbəl ˈtiːmwɜːrk ˈʌndər ˈprɛʃər/",
+        "options": [
+          "convincente, envolvente",
+          "de maneira alguma",
+          "Em hipótese alguma dados confidenciais devem sair da rede interna.",
+          "Nunca testemunhei um trabalho em equipe tão notável sob pressão."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “Never have I witnessed such remarkable teamwork under pressure.” — “Nunca testemunhei um trabalho em equipe tão notável sob pressão.”.",
+        "feedbackWrong": "O áudio disse “Never have I witnessed such remarkable teamwork under pressure.”, que significa “Nunca testemunhei um trabalho em equipe tão notável sob pressão.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l50-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l50-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "Never have I witnessed such remarkable teamwork under pressure.",
+        "promptIpa": "/ˈnɛvər hæv aɪ ˈwɪtnɪst sʌtʃ rɪˈmɑːrkəbəl ˈtiːmwɜːrk ˈʌndər ˈprɛʃər/",
+        "promptPt": "Nunca testemunhei um trabalho em equipe tão notável sob pressão.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "Never have I",
+          "witnessed",
+          "such remarkable teamwork",
+          "under pressure."
+        ],
+        "builderShuffled": [
+          "such remarkable teamwork",
+          "witnessed",
+          "Never have I",
+          "under pressure."
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “Never have I witnessed such remarkable teamwork under pressure.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “Never have I witnessed such remarkable teamwork under pressure.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l50-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "seldom",
+          "ipa": "/ˈsɛldəm/",
+          "pt": "raramente, poucas vezes"
+        },
+        {
+          "en": "under no circumstances",
+          "ipa": "/ˈʌndər noʊ ˈsɜːrkəmstænsɪz/",
+          "pt": "sob nenhuma circunstância, em hipótese alguma"
+        },
+        {
+          "en": "no sooner... than",
+          "ipa": "/noʊ ˈsuːnər ðæn/",
+          "pt": "mal... e logo, assim que"
+        },
+        {
+          "en": "scarcely",
+          "ipa": "/ˈskɛrsli/",
+          "pt": "mal, quase não"
+        },
+        {
+          "en": "on no account",
+          "ipa": "/ɑːn noʊ əˈkaʊnt/",
+          "pt": "de maneira alguma"
+        },
+        {
+          "en": "not until",
+          "ipa": "/nɑːt ʌnˈtɪl/",
+          "pt": "somente quando, não antes de"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Funciona a Inversão Enfática",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A inversão enfática acontece quando colocamos uma expressão negativa ou restritiva no início da frase para destacá-la. Nesse momento, a ordem do sujeito e do verbo auxiliar muda e passa a seguir o mesmo padrão de uma pergunta: \"advérbio negativo + auxiliar + sujeito + verbo principal\". Quando não há auxiliar visível no presente ou passado simples, inserimos \"do\", \"does\" ou \"did\" — um detalhe que brasileiros costumam esquecer ao traduzir literalmente."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Never have I seen such a thorough report.",
+              "/ˈnɛvər hæv aɪ siːn sʌtʃ ə ˈθɜːroʊ rɪˈpɔːrt/",
+              "Nunca vi um relatório tão minucioso (ênfase forte em experiência)"
+            ],
+            [
+              "Not only did she finish early, but she also helped the team.",
+              "/nɑːt ˈoʊnli dɪd ʃi ˈfɪnɪʃ ˈɜːrli, bʌt ʃi ˈɔːlsoʊ hɛlpt ðə tiːm/",
+              "Não só terminou cedo, como também ajudou a equipe"
+            ],
+            [
+              "Rarely do we encounter a problem this complex.",
+              "/ˈrɛrli duː wi ɪnˈkaʊntər ə ˈprɑːbləm ðɪs ˈkɑːmplɛks/",
+              "Raramente encontramos um problema tão complexo"
+            ],
+            [
+              "Seldom have the markets reacted so quickly.",
+              "/ˈsɛldəm hæv ðə ˈmɑːrkɪts riˈæktɪd soʊ ˈkwɪkli/",
+              "Poucas vezes os mercados reagiram tão rápido"
+            ],
+            [
+              "Little did they know that the policy had changed.",
+              "/ˈlɪtəl dɪd ðeɪ noʊ ðæt ðə ˈpɑːləsi hæd tʃeɪndʒd/",
+              "Mal sabiam eles que a política havia mudado"
+            ],
+            [
+              "Under no circumstances should you share this password.",
+              "/ˈʌndər noʊ ˈsɜːrkəmstænsɪz ʃʊd ju ʃɛr ðɪs ˈpæswɜːrd/",
+              "Em hipótese alguma você deve compartilhar esta senha"
+            ],
+            [
+              "Only after the audit did the flaw become clear.",
+              "/ˈoʊnli ˈæftər ði ˈɔːdɪt dɪd ðə flɔː bɪˈkʌm klɪr/",
+              "Somente após a auditoria a falha ficou clara (inversão na oração principal)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: em estruturas com \"Only after\", \"Only when\" e \"Not until\", a inversão nunca acontece na primeira parte, e sim na oração principal que vem logo depois."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "seldom (/ˈsɛldəm/) = raramente, poucas vezes",
+            "under no circumstances (/ˈʌndər noʊ ˈsɜːrkəmstænsɪz/) = sob nenhuma circunstância, em hipótese alguma",
+            "no sooner... than (/noʊ ˈsuːnər ðæn/) = mal... e logo, assim que",
+            "scarcely (/ˈskɛrsli/) = mal, quase não",
+            "on no account (/ɑːn noʊ əˈkaʊnt/) = de maneira alguma",
+            "not until (/nɑːt ʌnˈtɪl/) = somente quando, não antes de",
+            "compelling (/kəmˈpɛlɪŋ/) = convincente, envolvente"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Onde a Inversão Brilha (e Onde Evitá-la)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A inversão enfática é muito valorizada em discursos públicos, apresentações executivas, editoriais de jornais como The Economist ou The New York Times e redações acadêmicas. Em uma conversa casual tomando café, porém, usar várias inversões seguidas pode soar teatral ou excessivamente formal. Guarde o recurso para momentos em que você realmente quer destacar uma surpresa, uma regra firme ou o clímax de uma história."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "id": 35,
+  "slug": "aula-35",
+  "moduleId": 6,
+  "moduleTitle": "Comparações, Condicionais e Conversa Natural",
+  "cefr": "B1",
+  "title": "Question Tags e Perguntas Indiretas Educadas",
+  "summary": "Nesta aula, você vai aprender duas ferramentas essenciais para soar natural e educado em inglês: as Question Tags (o nosso \"né?\" ou \"não é?\") para confirmar informações e as Perguntas Indiretas para abordar desconhecidos ou colegas com polidez.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "polite",
+      "ipa": "/pəˈlaɪt/",
+      "pt": "educado, cortês"
+    },
+    {
+      "en": "excuse me",
+      "ipa": "/ɪkˈskjuːz miː/",
+      "pt": "com licença"
+    },
+    {
+      "en": "directions",
+      "ipa": "/dəˈrɛkʃənz/",
+      "pt": "direções, instruções de caminho"
+    },
+    {
+      "en": "confirm",
+      "ipa": "/kənˈfɜːrm/",
+      "pt": "confirmar"
+    },
+    {
+      "en": "wonder",
+      "ipa": "/ˈwʌndər/",
+      "pt": "perguntar-se, ficar imaginando"
+    },
+    {
+      "en": "straightforward",
+      "ipa": "/ˌstreɪtˈfɔːrwərd/",
+      "pt": "direto ao ponto, simples"
+    },
+    {
+      "en": "double-check",
+      "ipa": "/ˌdʌbəlˈtʃɛk/",
+      "pt": "conferir novamente"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l35-abertura",
+      "kind": "abertura",
+      "title": "Aula 35: Question Tags e Perguntas Indiretas Educadas",
+      "lead": "Nesta aula, você vai aprender duas ferramentas essenciais para soar natural e educado em inglês: as Question Tags (o nosso \"né?\" ou \"não é?\") para confirmar informações e as Perguntas Indiretas para abordar desconhecidos ou colegas com polidez.",
+      "previewItems": [
+        {
+          "en": "polite",
+          "ipa": "/pəˈlaɪt/",
+          "pt": "educado, cortês"
+        },
+        {
+          "en": "excuse me",
+          "ipa": "/ɪkˈskjuːz miː/",
+          "pt": "com licença"
+        },
+        {
+          "en": "directions",
+          "ipa": "/dəˈrɛkʃənz/",
+          "pt": "direções, instruções de caminho"
+        },
+        {
+          "en": "confirm",
+          "ipa": "/kənˈfɜːrm/",
+          "pt": "confirmar"
+        },
+        {
+          "en": "wonder",
+          "ipa": "/ˈwʌndər/",
+          "pt": "perguntar-se, ficar imaginando"
+        },
+        {
+          "en": "straightforward",
+          "ipa": "/ˌstreɪtˈfɔːrwərd/",
+          "pt": "direto ao ponto, simples"
+        }
+      ]
+    },
+    {
+      "id": "l35-sec-1",
+      "kind": "tabela",
+      "title": "Confirmando com Question Tags e Suavizando com Perguntas Indiretas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na Question Tag, usamos o verbo auxiliar da frase principal no sentido oposto: frase afirmativa pede tag negativa (You live here, don't you?), e frase negativa pede tag afirmativa (She isn't ready, is she?). Já nas Perguntas Indiretas, começamos com uma abertura educada (Could you tell me..., Do you know...) e colocamos o resto da pergunta na ordem de frase afirmativa — sem inverter o verbo e sem usar do/does/did."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "It's a nice day, isn't it?",
+              "/ɪts ə naɪs deɪ ˈɪzənt ɪt/",
+              "Está um belo dia, não está? (verbo be afirmativo -> tag negativa)"
+            ],
+            [
+              "You speak Spanish, don't you?",
+              "/juː spiːk ˈspænɪʃ doʊnt juː/",
+              "Você fala espanhol, né? (presente simples -> auxiliar don't)"
+            ],
+            [
+              "They haven't left yet, have they?",
+              "/ðeɪ ˈhævənt lɛft jɛt hæv ðeɪ/",
+              "Eles ainda não saíram, saíram? (frase negativa -> tag afirmativa)"
+            ],
+            [
+              "Could you tell me where the station is?",
+              "/kʊd juː tɛl miː wɛər ðə ˈsteɪʃən ɪz/",
+              "Poderia me dizer onde fica a estação? (ordem direta: the station is)"
+            ],
+            [
+              "Do you know what time it starts?",
+              "/duː juː noʊ wʌt taɪm ɪt stɑːrts/",
+              "Você sabe que horas começa? (sem auxiliar does na segunda parte)"
+            ],
+            [
+              "I was wondering if you could help me.",
+              "/aɪ wʌz ˈwʌndərɪŋ ɪf juː kʊd hɛlp miː/",
+              "Eu estava pensando se você poderia me ajudar. (pedido muito educado)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: nas perguntas indiretas, a tentação de brasileiros é dizer Could you tell me where is the station?. Lembre-se de que a pergunta já foi feita no Could you tell me, então o restante volta à ordem normal sujeito + verbo: where the station is. E para perguntas de sim ou não, conecte com if ou whether (Do you know if he is coming?)."
+        }
+      ]
+    },
+    {
+      "id": "l35-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "polite",
+          "ipa": "/pəˈlaɪt/",
+          "pt": "educado, cortês"
+        },
+        {
+          "en": "excuse me",
+          "ipa": "/ɪkˈskjuːz miː/",
+          "pt": "com licença"
+        },
+        {
+          "en": "directions",
+          "ipa": "/dəˈrɛkʃənz/",
+          "pt": "direções, instruções de caminho"
+        },
+        {
+          "en": "confirm",
+          "ipa": "/kənˈfɜːrm/",
+          "pt": "confirmar"
+        },
+        {
+          "en": "wonder",
+          "ipa": "/ˈwʌndər/",
+          "pt": "perguntar-se, ficar imaginando"
+        },
+        {
+          "en": "straightforward",
+          "ipa": "/ˌstreɪtˈfɔːrwərd/",
+          "pt": "direto ao ponto, simples"
+        },
+        {
+          "en": "double-check",
+          "ipa": "/ˌdʌbəlˈtʃɛk/",
+          "pt": "conferir novamente"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "polite (/pəˈlaɪt/) = educado, cortês",
+            "excuse me (/ɪkˈskjuːz miː/) = com licença",
+            "directions (/dəˈrɛkʃənz/) = direções, instruções de caminho",
+            "confirm (/kənˈfɜːrm/) = confirmar",
+            "wonder (/ˈwʌndər/) = perguntar-se, ficar imaginando",
+            "straightforward (/ˌstreɪtˈfɔːrwərd/) = direto ao ponto, simples",
+            "double-check (/ˌdʌbəlˈtʃɛk/) = conferir novamente"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l35-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Confirmando informação com question tag",
+          "en": "You've met our new manager, haven't you?",
+          "ipa": "/juːv mɛt ˈaʊər nuː ˈmænɪdʒər ˈhævənt juː/",
+          "pt": "Você já conheceu nosso novo gerente, não conheceu?",
+          "tokens": [
+            "You've met",
+            "our new",
+            "manager,",
+            "haven't",
+            "you?"
+          ]
+        },
+        {
+          "context": "Pergunta indireta na rua",
+          "en": "Could you tell me where the nearest pharmacy is?",
+          "ipa": "/kʊd juː tɛl miː wɛər ðə ˈnɪərɪst ˈfɑːrməsi ɪz/",
+          "pt": "Você poderia me dizer onde fica a farmácia mais próxima?",
+          "tokens": [
+            "Could you",
+            "tell me",
+            "where",
+            "the nearest pharmacy",
+            "is?"
+          ]
+        },
+        {
+          "context": "Pedido educado com I was wondering",
+          "en": "I was wondering if you know the Wi-Fi password.",
+          "ipa": "/aɪ wʌz ˈwʌndərɪŋ ɪf juː noʊ ðə ˈwaɪfaɪ ˈpæswɜːrd/",
+          "pt": "Eu estava pensando se você sabe a senha do Wi-Fi.",
+          "tokens": [
+            "I was wondering",
+            "if you",
+            "know",
+            "the Wi-Fi",
+            "password."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l35-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Um viajante pedindo informação em uma estação de trem",
+        "lines": [
+          {
+            "speaker": "Gabriel",
+            "en": "Excuse me, could you tell me which platform the Oxford train leaves from?",
+            "ipa": "/ɪkˈskjuːz miː kʊd juː tɛl miː wɪtʃ ˈplætfɔːrm ði ˈɑːksfərd treɪn liːvz frʌm/",
+            "pt": "Com licença, poderia me dizer de qual plataforma sai o trem para Oxford?"
+          },
+          {
+            "speaker": "Staff",
+            "en": "Sure, it leaves from platform four. You're taking the 10:15, aren't you?",
+            "ipa": "/ʃʊər ɪt liːvz frʌm ˈplætfɔːrm fɔːr jʊər ˈteɪkɪŋ ðə tɛn fɪfˈtiːn ɑːrnt juː/",
+            "pt": "Claro, sai da plataforma quatro. Você vai pegar o das 10h15, não vai?"
+          },
+          {
+            "speaker": "Gabriel",
+            "en": "Yes, that's right. Do you know if it's running on time?",
+            "ipa": "/jɛs ðæts raɪt duː juː noʊ ɪf ɪts ˈrʌnɪŋ ɑːn taɪm/",
+            "pt": "Sim, isso mesmo. Você sabe se ele está no horário?"
+          },
+          {
+            "speaker": "Staff",
+            "en": "It is! There aren't any delays today, are there?",
+            "ipa": "/ɪt ɪz ðɛər ɑːrnt ˈɛni dɪˈleɪz təˈdeɪ ɑːr ðɛər/",
+            "pt": "Está sim! Não há nenhum atraso hoje, há?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l35-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Entonação nas Question Tags",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, a entonação no final da Question Tag muda completamente a intenção. Se a voz sobe no final (\"You're coming, aren't you? ↗\"), você realmente não tem certeza e quer uma confirmação. Se a voz desce (\"It's freezing today, isn't it? ↘\"), você não está fazendo uma pergunta de verdade — está apenas convidando a outra pessoa a concordar e puxar assunto."
+        }
+      ]
+    },
+    {
+      "id": "l35-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l35-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "polite",
+        "promptIpa": "/pəˈlaɪt/",
+        "options": [
+          "conferir novamente",
+          "direto ao ponto, simples",
+          "educado, cortês",
+          "direções, instruções de caminho"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! “polite” (/pəˈlaɪt/) significa “educado, cortês”.",
+        "feedbackWrong": "A resposta correta é “educado, cortês”. Revise “polite” (/pəˈlaɪt/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l35-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l35-q2",
+        "mode": "choice",
+        "question": "Como dizer “com licença” em inglês?",
+        "options": [
+          "polite",
+          "double-check",
+          "confirm",
+          "excuse me"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “excuse me” (/ɪkˈskjuːz miː/) é a forma natural para “com licença”.",
+        "feedbackWrong": "A forma correta é “excuse me” (/ɪkˈskjuːz miː/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l35-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l35-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "You've met our new manager, haven't you?",
+        "promptIpa": "/juːv mɛt ˈaʊər nuː ˈmænɪdʒər ˈhævənt juː/",
+        "options": [
+          "Você já conheceu nosso novo gerente, não conheceu?",
+          "com licença",
+          "Eu estava pensando se você sabe a senha do Wi-Fi.",
+          "direções, instruções de caminho"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “You've met our new manager, haven't you?” — “Você já conheceu nosso novo gerente, não conheceu?”.",
+        "feedbackWrong": "O áudio disse “You've met our new manager, haven't you?”, que significa “Você já conheceu nosso novo gerente, não conheceu?”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l35-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l35-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "You've met our new manager, haven't you?",
+        "promptIpa": "/juːv mɛt ˈaʊər nuː ˈmænɪdʒər ˈhævənt juː/",
+        "promptPt": "Você já conheceu nosso novo gerente, não conheceu?",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "You've met",
+          "our new",
+          "manager,",
+          "haven't",
+          "you?"
+        ],
+        "builderShuffled": [
+          "You've met",
+          "our new",
+          "manager,",
+          "you?",
+          "haven't"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “You've met our new manager, haven't you?”.",
+        "feedbackWrong": "A ordem natural em inglês é: “You've met our new manager, haven't you?”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l35-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "polite",
+          "ipa": "/pəˈlaɪt/",
+          "pt": "educado, cortês"
+        },
+        {
+          "en": "excuse me",
+          "ipa": "/ɪkˈskjuːz miː/",
+          "pt": "com licença"
+        },
+        {
+          "en": "directions",
+          "ipa": "/dəˈrɛkʃənz/",
+          "pt": "direções, instruções de caminho"
+        },
+        {
+          "en": "confirm",
+          "ipa": "/kənˈfɜːrm/",
+          "pt": "confirmar"
+        },
+        {
+          "en": "wonder",
+          "ipa": "/ˈwʌndər/",
+          "pt": "perguntar-se, ficar imaginando"
+        },
+        {
+          "en": "straightforward",
+          "ipa": "/ˌstreɪtˈfɔːrwərd/",
+          "pt": "direto ao ponto, simples"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Confirmando com Question Tags e Suavizando com Perguntas Indiretas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na Question Tag, usamos o verbo auxiliar da frase principal no sentido oposto: frase afirmativa pede tag negativa (You live here, don't you?), e frase negativa pede tag afirmativa (She isn't ready, is she?). Já nas Perguntas Indiretas, começamos com uma abertura educada (Could you tell me..., Do you know...) e colocamos o resto da pergunta na ordem de frase afirmativa — sem inverter o verbo e sem usar do/does/did."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "It's a nice day, isn't it?",
+              "/ɪts ə naɪs deɪ ˈɪzənt ɪt/",
+              "Está um belo dia, não está? (verbo be afirmativo -> tag negativa)"
+            ],
+            [
+              "You speak Spanish, don't you?",
+              "/juː spiːk ˈspænɪʃ doʊnt juː/",
+              "Você fala espanhol, né? (presente simples -> auxiliar don't)"
+            ],
+            [
+              "They haven't left yet, have they?",
+              "/ðeɪ ˈhævənt lɛft jɛt hæv ðeɪ/",
+              "Eles ainda não saíram, saíram? (frase negativa -> tag afirmativa)"
+            ],
+            [
+              "Could you tell me where the station is?",
+              "/kʊd juː tɛl miː wɛər ðə ˈsteɪʃən ɪz/",
+              "Poderia me dizer onde fica a estação? (ordem direta: the station is)"
+            ],
+            [
+              "Do you know what time it starts?",
+              "/duː juː noʊ wʌt taɪm ɪt stɑːrts/",
+              "Você sabe que horas começa? (sem auxiliar does na segunda parte)"
+            ],
+            [
+              "I was wondering if you could help me.",
+              "/aɪ wʌz ˈwʌndərɪŋ ɪf juː kʊd hɛlp miː/",
+              "Eu estava pensando se você poderia me ajudar. (pedido muito educado)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: nas perguntas indiretas, a tentação de brasileiros é dizer Could you tell me where is the station?. Lembre-se de que a pergunta já foi feita no Could you tell me, então o restante volta à ordem normal sujeito + verbo: where the station is. E para perguntas de sim ou não, conecte com if ou whether (Do you know if he is coming?)."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "polite (/pəˈlaɪt/) = educado, cortês",
+            "excuse me (/ɪkˈskjuːz miː/) = com licença",
+            "directions (/dəˈrɛkʃənz/) = direções, instruções de caminho",
+            "confirm (/kənˈfɜːrm/) = confirmar",
+            "wonder (/ˈwʌndər/) = perguntar-se, ficar imaginando",
+            "straightforward (/ˌstreɪtˈfɔːrwərd/) = direto ao ponto, simples",
+            "double-check (/ˌdʌbəlˈtʃɛk/) = conferir novamente"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Entonação nas Question Tags",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em inglês, a entonação no final da Question Tag muda completamente a intenção. Se a voz sobe no final (\"You're coming, aren't you? ↗\"), você realmente não tem certeza e quer uma confirmação. Se a voz desce (\"It's freezing today, isn't it? ↘\"), você não está fazendo uma pergunta de verdade — está apenas convidando a outra pessoa a concordar e puxar assunto."
+        }
+      ]
+    }
+  ]
+}

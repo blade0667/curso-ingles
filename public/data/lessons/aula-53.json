@@ -1,0 +1,505 @@
+{
+  "id": 53,
+  "slug": "aula-53",
+  "moduleId": 9,
+  "moduleTitle": "Nuances, Inversões e Conectores Avançados",
+  "cefr": "C1",
+  "title": "Conectores de Contraste, Causa e Concessão (Albeit, Whereas, Despite)",
+  "summary": "Nesta aula, você vai substituir conectores básicos como \"but\" e \"because\" por marcadores discursivos de nível C1 que dão fluidez, precisão lógica e elegância a textos, relatórios e apresentações orais.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "albeit",
+      "ipa": "/ɔːlˈbiːɪt/",
+      "pt": "embora, ainda que (seguido de frase curta sem verbo)"
+    },
+    {
+      "en": "whereas",
+      "ipa": "/wɛrˈæz/",
+      "pt": "enquanto, ao passo que (para contrastar)"
+    },
+    {
+      "en": "nevertheless",
+      "ipa": "/ˌnɛvərðəˈlɛs/",
+      "pt": "não obstante, ainda assim"
+    },
+    {
+      "en": "nonetheless",
+      "ipa": "/ˌnʌnðəˈlɛs/",
+      "pt": "ainda assim, contudo"
+    },
+    {
+      "en": "owing to",
+      "ipa": "/ˈoʊɪŋ tuː/",
+      "pt": "devido a, em razão de"
+    },
+    {
+      "en": "on the contrary",
+      "ipa": "/ɑːn ðə ˈkɑːntrɛri/",
+      "pt": "pelo contrário (refuta algo dito antes)"
+    },
+    {
+      "en": "conversely",
+      "ipa": "/kənˈvɜːrsli/",
+      "pt": "inversamente, por outro lado"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l53-abertura",
+      "kind": "abertura",
+      "title": "Aula 53: Conectores de Contraste, Causa e Concessão (Albeit, Whereas, Despite)",
+      "lead": "Nesta aula, você vai substituir conectores básicos como \"but\" e \"because\" por marcadores discursivos de nível C1 que dão fluidez, precisão lógica e elegância a textos, relatórios e apresentações orais.",
+      "previewItems": [
+        {
+          "en": "albeit",
+          "ipa": "/ɔːlˈbiːɪt/",
+          "pt": "embora, ainda que (seguido de frase curta sem verbo)"
+        },
+        {
+          "en": "whereas",
+          "ipa": "/wɛrˈæz/",
+          "pt": "enquanto, ao passo que (para contrastar)"
+        },
+        {
+          "en": "nevertheless",
+          "ipa": "/ˌnɛvərðəˈlɛs/",
+          "pt": "não obstante, ainda assim"
+        },
+        {
+          "en": "nonetheless",
+          "ipa": "/ˌnʌnðəˈlɛs/",
+          "pt": "ainda assim, contudo"
+        },
+        {
+          "en": "owing to",
+          "ipa": "/ˈoʊɪŋ tuː/",
+          "pt": "devido a, em razão de"
+        },
+        {
+          "en": "on the contrary",
+          "ipa": "/ɑːn ðə ˈkɑːntrɛri/",
+          "pt": "pelo contrário (refuta algo dito antes)"
+        }
+      ]
+    },
+    {
+      "id": "l53-sec-1",
+      "kind": "tabela",
+      "title": "Conectores Avançados e Suas Estruturas Gramaticais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No nível avançado, saber a tradução de um conector não basta: é fundamental saber o que pode vir logo depois dele. Conectores preposicionais como \"despite\" e \"owing to\" exigem um substantivo, pronome ou verbo com \"-ing\" (nunca sujeito + verbo conjugado diretamente). Já conjunções como \"whereas\" e \"even though\" ligam orações completas com sujeito e verbo. \"Albeit\" é um conector conciso muito usado em textos jornalísticos e executivos para introduzir uma ressalva curta sem precisar de um verbo."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Despite the heavy rain, the event drew a huge crowd.",
+              "/dɪˈspaɪt ðə ˈhɛvi reɪn, ði ɪˈvɛnt druː ə hjuːdʒ kraʊd/",
+              "Apesar da chuva forte (+ substantivo ou -ing; nunca use \"despite of\")"
+            ],
+            [
+              "In spite of having limited funds, they launched on time.",
+              "/ɪn spaɪt əv ˈhævɪŋ ˈlɪmɪtɪd fʌndz, ðeɪ lɔːntʃt ɑːn taɪm/",
+              "Apesar de ter recursos limitados (sinônimo de despite, sempre com \"of\")"
+            ],
+            [
+              "The plan succeeded, albeit at a higher cost.",
+              "/ðə plæn səkˈsiːdɪd, ɔːlˈbiːɪt æt ə ˈhaɪər kɔːst/",
+              "O plano funcionou, embora a um custo mais alto (+ adjetivo ou locução)"
+            ],
+            [
+              "Whereas sales rose in Asia, Europe saw a slight dip.",
+              "/wɛrˈæz seɪlz roʊz ɪn ˈeɪʒə, ˈjʊrəp sɔː ə slaɪt dɪp/",
+              "Enquanto/ao passo que as vendas subiram na Ásia (contraste direto entre dois fatos)"
+            ],
+            [
+              "Owing to supply shortages, deliveries were delayed.",
+              "/ˈoʊɪŋ tə səˈplaɪ ˈʃɔːrtɪdʒɪz, dɪˈlɪvəriz wɜːr dɪˈleɪd/",
+              "Devido à escassez de suprimentos (causa formal, equivalente a \"due to\")"
+            ],
+            [
+              "Nevertheless, the board approved the expansion.",
+              "/ˌnɛvərðəˈlɛs, ðə bɔːrd əˈpruːvd ði ɪkˈspænʃən/",
+              "Ainda assim, não obstante (inicia nova frase após ponto ou ponto e vírgula)"
+            ],
+            [
+              "Notwithstanding the risks, she took the lead.",
+              "/ˌnɑːtwɪθˈstændɪŋ ðə rɪsks, ʃi tʊk ðə liːd/",
+              "Não obstante os riscos (registro jurídico ou executivo elevado)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: um dos erros mais frequentes entre brasileiros é escrever \"despite of\" ou \"despite it rained\". Use \"despite the rain\" ou \"despite the fact that it rained\"."
+        }
+      ]
+    },
+    {
+      "id": "l53-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "albeit",
+          "ipa": "/ɔːlˈbiːɪt/",
+          "pt": "embora, ainda que (seguido de frase curta sem verbo)"
+        },
+        {
+          "en": "whereas",
+          "ipa": "/wɛrˈæz/",
+          "pt": "enquanto, ao passo que (para contrastar)"
+        },
+        {
+          "en": "nevertheless",
+          "ipa": "/ˌnɛvərðəˈlɛs/",
+          "pt": "não obstante, ainda assim"
+        },
+        {
+          "en": "nonetheless",
+          "ipa": "/ˌnʌnðəˈlɛs/",
+          "pt": "ainda assim, contudo"
+        },
+        {
+          "en": "owing to",
+          "ipa": "/ˈoʊɪŋ tuː/",
+          "pt": "devido a, em razão de"
+        },
+        {
+          "en": "on the contrary",
+          "ipa": "/ɑːn ðə ˈkɑːntrɛri/",
+          "pt": "pelo contrário (refuta algo dito antes)"
+        },
+        {
+          "en": "conversely",
+          "ipa": "/kənˈvɜːrsli/",
+          "pt": "inversamente, por outro lado"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "albeit (/ɔːlˈbiːɪt/) = embora, ainda que (seguido de frase curta sem verbo)",
+            "whereas (/wɛrˈæz/) = enquanto, ao passo que (para contrastar)",
+            "nevertheless (/ˌnɛvərðəˈlɛs/) = não obstante, ainda assim",
+            "nonetheless (/ˌnʌnðəˈlɛs/) = ainda assim, contudo",
+            "owing to (/ˈoʊɪŋ tuː/) = devido a, em razão de",
+            "on the contrary (/ɑːn ðə ˈkɑːntrɛri/) = pelo contrário (refuta algo dito antes)",
+            "conversely (/kənˈvɜːrsli/) = inversamente, por outro lado"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l53-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "Ressalva concisa com albeit",
+          "en": "The new policy improved morale, albeit more slowly than expected.",
+          "ipa": "/ðə nuː ˈpɑːləsi ɪmˈpruːvd məˈræl, ɔːlˈbiːɪt mɔːr ˈsloʊli ðæn ɪkˈspɛktɪd/",
+          "pt": "A nova política melhorou o clima da equipe, embora mais devagar do que o esperado.",
+          "tokens": [
+            "The new policy",
+            "improved morale,",
+            "albeit",
+            "more slowly",
+            "than expected."
+          ]
+        },
+        {
+          "context": "Contraste direto com whereas",
+          "en": "Whereas mobile traffic surged, desktop visits remained completely flat.",
+          "ipa": "/wɛrˈæz ˈmoʊbəl ˈtræfɪk sɜːrdʒd, ˈdɛsktɑːp ˈvɪzɪts rɪˈmeɪnd kəmˈpliːtli flæt/",
+          "pt": "Enquanto o tráfego móvel disparou, as visitas no desktop permaneceram totalmente estáveis.",
+          "tokens": [
+            "Whereas",
+            "mobile traffic surged,",
+            "desktop visits",
+            "remained",
+            "completely flat."
+          ]
+        },
+        {
+          "context": "Concessão com despite",
+          "en": "Despite facing tight margins, the startup refused to compromise on quality.",
+          "ipa": "/dɪˈspaɪt ˈfeɪsɪŋ taɪt ˈmɑːrdʒɪnz, ðə ˈstɑːrtʌp rɪˈfjuːzd tə ˈkɑːmprəmaɪz ɑːn ˈkwɑːləɾi/",
+          "pt": "Apesar de enfrentar margens apertadas, a startup se recusou a abrir mão da qualidade.",
+          "tokens": [
+            "Despite facing",
+            "tight margins,",
+            "the startup refused",
+            "to compromise",
+            "on quality."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l53-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Reunião trimestral analisando o desempenho de uma campanha internacional.",
+        "lines": [
+          {
+            "speaker": "Helena",
+            "en": "Owing to local holidays, conversions dipped slightly in April.",
+            "ipa": "/ˈoʊɪŋ tə ˈloʊkəl ˈhɑːlədeɪz, kənˈvɜːrʒənz dɪpt ˈslaɪtli ɪn ˈeɪprəl/",
+            "pt": "Devido aos feriados locais, as conversões caíram levemente em abril."
+          },
+          {
+            "speaker": "David",
+            "en": "Nevertheless, overall retention climbed by eight percent, albeit mostly among existing clients.",
+            "ipa": "/ˌnɛvərðəˈlɛs, ˌoʊvərˈɔːl rɪˈtɛnʃən klaɪmd baɪ eɪt pərˈsɛnt, ɔːlˈbiːɪt ˈmoʊstli əˈmʌŋ ɪɡˈzɪstɪŋ ˈklaɪənts/",
+            "pt": "Ainda assim, a retenção geral subiu oito por cento, embora principalmente entre clientes já existentes."
+          },
+          {
+            "speaker": "Helena",
+            "en": "Right. Whereas paid ads slowed down, organic referrals kept us growing.",
+            "ipa": "/raɪt. wɛrˈæz peɪd ædz sloʊd daʊn, ɔːrˈɡænɪk rɪˈfɜːrəlz kɛpt ʌs ˈɡroʊɪŋ/",
+            "pt": "Certo. Ao passo que os anúncios pagos desaceleraram, as indicações orgânicas nos mantiveram crescendo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l53-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Clareza Direta vs. Excesso de Conectores",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na escrita profissional em inglês, existe uma preferência forte pelo estilo objetivo (\"plain English\"): conectores avançados devem esclarecer relações lógicas, não enfeitar o texto sem necessidade. Ao contrário do português acadêmico, que tolera parágrafos longos cheios de orações subordinadas, leitores americanos e britânicos valorizam frases mais curtas onde um único \"whereas\", \"albeit\" ou \"however\" faz todo o trabalho lógico com precisão."
+        }
+      ]
+    },
+    {
+      "id": "l53-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l53-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "albeit",
+        "promptIpa": "/ɔːlˈbiːɪt/",
+        "options": [
+          "embora, ainda que (seguido de frase curta sem verbo)",
+          "pelo contrário (refuta algo dito antes)",
+          "inversamente, por outro lado",
+          "não obstante, ainda assim"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “albeit” (/ɔːlˈbiːɪt/) significa “embora, ainda que (seguido de frase curta sem verbo)”.",
+        "feedbackWrong": "A resposta correta é “embora, ainda que (seguido de frase curta sem verbo)”. Revise “albeit” (/ɔːlˈbiːɪt/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l53-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l53-q2",
+        "mode": "choice",
+        "question": "Como dizer “enquanto, ao passo que (para contrastar)” em inglês?",
+        "options": [
+          "on the contrary",
+          "nonetheless",
+          "conversely",
+          "whereas"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “whereas” (/wɛrˈæz/) é a forma natural para “enquanto, ao passo que (para contrastar)”.",
+        "feedbackWrong": "A forma correta é “whereas” (/wɛrˈæz/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l53-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l53-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "The new policy improved morale, albeit more slowly than expected.",
+        "promptIpa": "/ðə nuː ˈpɑːləsi ɪmˈpruːvd məˈræl, ɔːlˈbiːɪt mɔːr ˈsloʊli ðæn ɪkˈspɛktɪd/",
+        "options": [
+          "pelo contrário (refuta algo dito antes)",
+          "Apesar de enfrentar margens apertadas, a startup se recusou a abrir mão da qualidade.",
+          "A nova política melhorou o clima da equipe, embora mais devagar do que o esperado.",
+          "ainda assim, contudo"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “The new policy improved morale, albeit more slowly than expected.” — “A nova política melhorou o clima da equipe, embora mais devagar do que o esperado.”.",
+        "feedbackWrong": "O áudio disse “The new policy improved morale, albeit more slowly than expected.”, que significa “A nova política melhorou o clima da equipe, embora mais devagar do que o esperado.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l53-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l53-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "The new policy improved morale, albeit more slowly than expected.",
+        "promptIpa": "/ðə nuː ˈpɑːləsi ɪmˈpruːvd məˈræl, ɔːlˈbiːɪt mɔːr ˈsloʊli ðæn ɪkˈspɛktɪd/",
+        "promptPt": "A nova política melhorou o clima da equipe, embora mais devagar do que o esperado.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "The new policy",
+          "improved morale,",
+          "albeit",
+          "more slowly",
+          "than expected."
+        ],
+        "builderShuffled": [
+          "The new policy",
+          "improved morale,",
+          "albeit",
+          "than expected.",
+          "more slowly"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “The new policy improved morale, albeit more slowly than expected.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “The new policy improved morale, albeit more slowly than expected.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l53-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "albeit",
+          "ipa": "/ɔːlˈbiːɪt/",
+          "pt": "embora, ainda que (seguido de frase curta sem verbo)"
+        },
+        {
+          "en": "whereas",
+          "ipa": "/wɛrˈæz/",
+          "pt": "enquanto, ao passo que (para contrastar)"
+        },
+        {
+          "en": "nevertheless",
+          "ipa": "/ˌnɛvərðəˈlɛs/",
+          "pt": "não obstante, ainda assim"
+        },
+        {
+          "en": "nonetheless",
+          "ipa": "/ˌnʌnðəˈlɛs/",
+          "pt": "ainda assim, contudo"
+        },
+        {
+          "en": "owing to",
+          "ipa": "/ˈoʊɪŋ tuː/",
+          "pt": "devido a, em razão de"
+        },
+        {
+          "en": "on the contrary",
+          "ipa": "/ɑːn ðə ˈkɑːntrɛri/",
+          "pt": "pelo contrário (refuta algo dito antes)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Conectores Avançados e Suas Estruturas Gramaticais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No nível avançado, saber a tradução de um conector não basta: é fundamental saber o que pode vir logo depois dele. Conectores preposicionais como \"despite\" e \"owing to\" exigem um substantivo, pronome ou verbo com \"-ing\" (nunca sujeito + verbo conjugado diretamente). Já conjunções como \"whereas\" e \"even though\" ligam orações completas com sujeito e verbo. \"Albeit\" é um conector conciso muito usado em textos jornalísticos e executivos para introduzir uma ressalva curta sem precisar de um verbo."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "Despite the heavy rain, the event drew a huge crowd.",
+              "/dɪˈspaɪt ðə ˈhɛvi reɪn, ði ɪˈvɛnt druː ə hjuːdʒ kraʊd/",
+              "Apesar da chuva forte (+ substantivo ou -ing; nunca use \"despite of\")"
+            ],
+            [
+              "In spite of having limited funds, they launched on time.",
+              "/ɪn spaɪt əv ˈhævɪŋ ˈlɪmɪtɪd fʌndz, ðeɪ lɔːntʃt ɑːn taɪm/",
+              "Apesar de ter recursos limitados (sinônimo de despite, sempre com \"of\")"
+            ],
+            [
+              "The plan succeeded, albeit at a higher cost.",
+              "/ðə plæn səkˈsiːdɪd, ɔːlˈbiːɪt æt ə ˈhaɪər kɔːst/",
+              "O plano funcionou, embora a um custo mais alto (+ adjetivo ou locução)"
+            ],
+            [
+              "Whereas sales rose in Asia, Europe saw a slight dip.",
+              "/wɛrˈæz seɪlz roʊz ɪn ˈeɪʒə, ˈjʊrəp sɔː ə slaɪt dɪp/",
+              "Enquanto/ao passo que as vendas subiram na Ásia (contraste direto entre dois fatos)"
+            ],
+            [
+              "Owing to supply shortages, deliveries were delayed.",
+              "/ˈoʊɪŋ tə səˈplaɪ ˈʃɔːrtɪdʒɪz, dɪˈlɪvəriz wɜːr dɪˈleɪd/",
+              "Devido à escassez de suprimentos (causa formal, equivalente a \"due to\")"
+            ],
+            [
+              "Nevertheless, the board approved the expansion.",
+              "/ˌnɛvərðəˈlɛs, ðə bɔːrd əˈpruːvd ði ɪkˈspænʃən/",
+              "Ainda assim, não obstante (inicia nova frase após ponto ou ponto e vírgula)"
+            ],
+            [
+              "Notwithstanding the risks, she took the lead.",
+              "/ˌnɑːtwɪθˈstændɪŋ ðə rɪsks, ʃi tʊk ðə liːd/",
+              "Não obstante os riscos (registro jurídico ou executivo elevado)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica prática: um dos erros mais frequentes entre brasileiros é escrever \"despite of\" ou \"despite it rained\". Use \"despite the rain\" ou \"despite the fact that it rained\"."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "albeit (/ɔːlˈbiːɪt/) = embora, ainda que (seguido de frase curta sem verbo)",
+            "whereas (/wɛrˈæz/) = enquanto, ao passo que (para contrastar)",
+            "nevertheless (/ˌnɛvərðəˈlɛs/) = não obstante, ainda assim",
+            "nonetheless (/ˌnʌnðəˈlɛs/) = ainda assim, contudo",
+            "owing to (/ˈoʊɪŋ tuː/) = devido a, em razão de",
+            "on the contrary (/ɑːn ðə ˈkɑːntrɛri/) = pelo contrário (refuta algo dito antes)",
+            "conversely (/kənˈvɜːrsli/) = inversamente, por outro lado"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Clareza Direta vs. Excesso de Conectores",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na escrita profissional em inglês, existe uma preferência forte pelo estilo objetivo (\"plain English\"): conectores avançados devem esclarecer relações lógicas, não enfeitar o texto sem necessidade. Ao contrário do português acadêmico, que tolera parágrafos longos cheios de orações subordinadas, leitores americanos e britânicos valorizam frases mais curtas onde um único \"whereas\", \"albeit\" ou \"however\" faz todo o trabalho lógico com precisão."
+        }
+      ]
+    }
+  ]
+}

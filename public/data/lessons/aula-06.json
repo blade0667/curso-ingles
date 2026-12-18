@@ -1,0 +1,508 @@
+{
+  "id": 6,
+  "slug": "aula-06",
+  "moduleId": 1,
+  "moduleTitle": "Sons do Inglês, Cumprimentos e Sobrevivência",
+  "cefr": "A1",
+  "title": "Sobrevivência em Cafés, Restaurantes e Pedidos Educados",
+  "summary": "Fazer um pedido em inglês vai muito além de traduzir ao pé da letra. Nesta aula, você vai aprender as fórmulas educadas que nativos realmente usam em cafeterias, restaurantes e balcões de atendimento.",
+  "estimatedMinutes": 12,
+  "vocab": [
+    {
+      "en": "menu",
+      "ipa": "/ˈmenjuː/",
+      "pt": "cardápio"
+    },
+    {
+      "en": "waiter",
+      "ipa": "/ˈweɪtər/",
+      "pt": "garçom"
+    },
+    {
+      "en": "sparkling water",
+      "ipa": "/ˈspɑːrklɪŋ ˈwɔːtər/",
+      "pt": "água com gás"
+    },
+    {
+      "en": "still water",
+      "ipa": "/stɪl ˈwɔːtər/",
+      "pt": "água sem gás"
+    },
+    {
+      "en": "napkin",
+      "ipa": "/ˈnæpkɪn/",
+      "pt": "guardanapo"
+    },
+    {
+      "en": "tip",
+      "ipa": "/tɪp/",
+      "pt": "gorjeta"
+    },
+    {
+      "en": "delicious",
+      "ipa": "/dɪˈlɪʃəs/",
+      "pt": "delicioso"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "l06-abertura",
+      "kind": "abertura",
+      "title": "Aula 06: Sobrevivência em Cafés, Restaurantes e Pedidos Educados",
+      "lead": "Fazer um pedido em inglês vai muito além de traduzir ao pé da letra. Nesta aula, você vai aprender as fórmulas educadas que nativos realmente usam em cafeterias, restaurantes e balcões de atendimento.",
+      "previewItems": [
+        {
+          "en": "menu",
+          "ipa": "/ˈmenjuː/",
+          "pt": "cardápio"
+        },
+        {
+          "en": "waiter",
+          "ipa": "/ˈweɪtər/",
+          "pt": "garçom"
+        },
+        {
+          "en": "sparkling water",
+          "ipa": "/ˈspɑːrklɪŋ ˈwɔːtər/",
+          "pt": "água com gás"
+        },
+        {
+          "en": "still water",
+          "ipa": "/stɪl ˈwɔːtər/",
+          "pt": "água sem gás"
+        },
+        {
+          "en": "napkin",
+          "ipa": "/ˈnæpkɪn/",
+          "pt": "guardanapo"
+        },
+        {
+          "en": "tip",
+          "ipa": "/tɪp/",
+          "pt": "gorjeta"
+        }
+      ]
+    },
+    {
+      "id": "l06-sec-1",
+      "kind": "tabela",
+      "title": "Como Pedir com Educação sem Soar Ríspido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em português, é comum dizer \"Eu quero um café\" ou \"Me vê uma água\". Em inglês, traduzir isso diretamente para \"I want a coffee\" soa seco e até mal-educado. A solução é simples: troque \"I want\" por \"I'd like\" (eu gostaria), \"Can I have...?\" ou \"Could I get...?\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I'd like a latte, please",
+              "/aɪd laɪk ə ˈlɑːteɪ pliːz/",
+              "Eu gostaria de um latte, por favor — educado e universal"
+            ],
+            [
+              "Can I have the menu?",
+              "/kæn aɪ hæv ðə ˈmenjuː/",
+              "Posso ver o cardápio? — natural em qualquer restaurante"
+            ],
+            [
+              "Could I get this to go?",
+              "/kʊd aɪ ɡet ðɪs tə ɡoʊ/",
+              "Posso pedir isso para viagem? — muito comum nos EUA"
+            ],
+            [
+              "For here or to go?",
+              "/fɔːr hɪr ɔːr tə ɡoʊ/",
+              "Para comer aqui ou para viagem? — pergunta clássica no balcão"
+            ],
+            [
+              "Could we have the check, please?",
+              "/kʊd wiː hæv ðə tʃek pliːz/",
+              "Podemos pedir a conta, por favor? — no Reino Unido dizem \"the bill\""
+            ],
+            [
+              "Anything else?",
+              "/ˈeniθɪŋ els/",
+              "Mais alguma coisa? — você ouvirá isso o tempo todo"
+            ],
+            [
+              "That's all, thank you",
+              "/ðæts ɔːl θæŋk juː/",
+              "É só isso, obrigado — resposta direta e simpática"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando quiser chamar a atenção de um garçom ou atendente, use \"Excuse me\" (/ɪkˈskjuːz miː/) com tom amigável. Evite estalar os dedos ou assobiar, pois isso é considerado extremamente ofensivo em países de língua inglesa."
+        }
+      ]
+    },
+    {
+      "id": "l06-vocab",
+      "kind": "vocabulario",
+      "title": "Vocabulário Essencial",
+      "vocabItems": [
+        {
+          "en": "menu",
+          "ipa": "/ˈmenjuː/",
+          "pt": "cardápio"
+        },
+        {
+          "en": "waiter",
+          "ipa": "/ˈweɪtər/",
+          "pt": "garçom"
+        },
+        {
+          "en": "sparkling water",
+          "ipa": "/ˈspɑːrklɪŋ ˈwɔːtər/",
+          "pt": "água com gás"
+        },
+        {
+          "en": "still water",
+          "ipa": "/stɪl ˈwɔːtər/",
+          "pt": "água sem gás"
+        },
+        {
+          "en": "napkin",
+          "ipa": "/ˈnæpkɪn/",
+          "pt": "guardanapo"
+        },
+        {
+          "en": "tip",
+          "ipa": "/tɪp/",
+          "pt": "gorjeta"
+        },
+        {
+          "en": "delicious",
+          "ipa": "/dɪˈlɪʃəs/",
+          "pt": "delicioso"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "menu (/ˈmenjuː/) = cardápio",
+            "waiter (/ˈweɪtər/) = garçom",
+            "sparkling water (/ˈspɑːrklɪŋ ˈwɔːtər/) = água com gás",
+            "still water (/stɪl ˈwɔːtər/) = água sem gás",
+            "napkin (/ˈnæpkɪn/) = guardanapo",
+            "tip (/tɪp/) = gorjeta",
+            "delicious (/dɪˈlɪʃəs/) = delicioso"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l06-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do Dia a Dia",
+      "lead": "Ouça cada frase em velocidade normal e lenta para internalizar o ritmo real do inglês.",
+      "examples": [
+        {
+          "context": "No balcão de uma cafeteria",
+          "en": "I'd like an iced latte to go, please.",
+          "ipa": "/aɪd laɪk ən aɪst ˈlɑːteɪ tə ɡoʊ pliːz/",
+          "pt": "Eu gostaria de um latte gelado para viagem, por favor.",
+          "tokens": [
+            "I'd like",
+            "an iced latte",
+            "to go,",
+            "please."
+          ]
+        },
+        {
+          "context": "Pedindo bebida no restaurante",
+          "en": "Can I have a glass of sparkling water?",
+          "ipa": "/kæn aɪ hæv ə ɡlæs əv ˈspɑːrklɪŋ ˈwɔːtər/",
+          "pt": "Posso pedir um copo de água com gás?",
+          "tokens": [
+            "Can I",
+            "have",
+            "a glass of",
+            "sparkling",
+            "water?"
+          ]
+        },
+        {
+          "context": "Encerrando o almoço",
+          "en": "Excuse me, could we have the check, please?",
+          "ipa": "/ɪkˈskjuːz miː kʊd wiː hæv ðə tʃek pliːz/",
+          "pt": "Com licença, podemos pedir a conta, por favor?",
+          "tokens": [
+            "Excuse me,",
+            "could we",
+            "have",
+            "the check,",
+            "please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l06-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação Real",
+      "dialogue": {
+        "scenario": "Fazendo um pedido em uma cafeteria",
+        "lines": [
+          {
+            "speaker": "Barista",
+            "en": "Hi there! What can I get for you today?",
+            "ipa": "/haɪ ðer wʌt kæn aɪ ɡet fɔːr juː təˈdeɪ/",
+            "pt": "Oi! O que posso preparar para você hoje?"
+          },
+          {
+            "speaker": "Sofia",
+            "en": "Hi! I'd like a medium cappuccino and a croissant, please.",
+            "ipa": "/haɪ aɪd laɪk ə ˈmiːdiəm ˌkæpʊˈtʃiːnoʊ ænd ə kwɑːˈsɑːnt pliːz/",
+            "pt": "Oi! Eu gostaria de um cappuccino médio e um croissant, por favor."
+          },
+          {
+            "speaker": "Barista",
+            "en": "Sure! Is that for here or to go?",
+            "ipa": "/ʃʊr ɪz ðæt fɔːr hɪr ɔːr tə ɡoʊ/",
+            "pt": "Claro! É para consumir aqui ou para viagem?"
+          },
+          {
+            "speaker": "Sofia",
+            "en": "To go, please. That's all, thank you!",
+            "ipa": "/tə ɡoʊ pliːz ðæts ɔːl θæŋk juː/",
+            "pt": "Para viagem, por favor. É só isso, obrigada!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l06-cultura",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Gorjeta Obrigatória nos EUA e Água Grátis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nos Estados Unidos, a gorjeta (tip) em restaurantes com serviço de mesa não é opcional na prática: costuma variar entre 18% e 20% do valor da conta, pois compõe grande parte da renda dos garçons. Por outro lado, pedir \"tap water\" (água filtrada da torneira) quase sempre é gratuito e servido com bastante gelo."
+        }
+      ]
+    },
+    {
+      "id": "l06-q1",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l06-q1",
+        "mode": "choice",
+        "question": "Qual é o significado mais natural desta expressão em português?",
+        "promptEn": "menu",
+        "promptIpa": "/ˈmenjuː/",
+        "options": [
+          "cardápio",
+          "água com gás",
+          "gorjeta",
+          "guardanapo"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! “menu” (/ˈmenjuː/) significa “cardápio”.",
+        "feedbackWrong": "A resposta correta é “cardápio”. Revise “menu” (/ˈmenjuː/) com o áudio acima para fixar o sentido."
+      }
+    },
+    {
+      "id": "l06-q2",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l06-q2",
+        "mode": "choice",
+        "question": "Como dizer “garçom” em inglês?",
+        "options": [
+          "sparkling water",
+          "still water",
+          "menu",
+          "waiter"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Exato! “waiter” (/ˈweɪtər/) é a forma natural para “garçom”.",
+        "feedbackWrong": "A forma correta é “waiter” (/ˈweɪtər/). Note a estrutura exata em inglês."
+      }
+    },
+    {
+      "id": "l06-q3",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l06-q3",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em inglês e escolha a tradução correta.",
+        "promptEn": "I'd like an iced latte to go, please.",
+        "promptIpa": "/aɪd laɪk ən aɪst ˈlɑːteɪ tə ɡoʊ pliːz/",
+        "options": [
+          "gorjeta",
+          "guardanapo",
+          "Eu gostaria de um latte gelado para viagem, por favor.",
+          "Com licença, podemos pedir a conta, por favor?"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Ótimo ouvido! A frase era “I'd like an iced latte to go, please.” — “Eu gostaria de um latte gelado para viagem, por favor.”.",
+        "feedbackWrong": "O áudio disse “I'd like an iced latte to go, please.”, que significa “Eu gostaria de um latte gelado para viagem, por favor.”. Ouça em velocidade lenta (0.7x) para captar cada palavra."
+      }
+    },
+    {
+      "id": "l06-q4",
+      "kind": "pratica",
+      "title": "Prática",
+      "quiz": {
+        "id": "l06-q4",
+        "mode": "builder",
+        "question": "Monte a frase em inglês na ordem natural:",
+        "promptEn": "I'd like an iced latte to go, please.",
+        "promptIpa": "/aɪd laɪk ən aɪst ˈlɑːteɪ tə ɡoʊ pliːz/",
+        "promptPt": "Eu gostaria de um latte gelado para viagem, por favor.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "I'd like",
+          "an iced latte",
+          "to go,",
+          "please."
+        ],
+        "builderShuffled": [
+          "an iced latte",
+          "please.",
+          "I'd like",
+          "to go,"
+        ],
+        "feedbackCorrect": "Perfeito! Ordem natural: “I'd like an iced latte to go, please.”.",
+        "feedbackWrong": "A ordem natural em inglês é: “I'd like an iced latte to go, please.”. Observe a posição do sujeito, auxiliar e verbo."
+      }
+    },
+    {
+      "id": "l06-resumo",
+      "kind": "resumo",
+      "title": "Resumo da Aula",
+      "previewItems": [
+        {
+          "en": "menu",
+          "ipa": "/ˈmenjuː/",
+          "pt": "cardápio"
+        },
+        {
+          "en": "waiter",
+          "ipa": "/ˈweɪtər/",
+          "pt": "garçom"
+        },
+        {
+          "en": "sparkling water",
+          "ipa": "/ˈspɑːrklɪŋ ˈwɔːtər/",
+          "pt": "água com gás"
+        },
+        {
+          "en": "still water",
+          "ipa": "/stɪl ˈwɔːtər/",
+          "pt": "água sem gás"
+        },
+        {
+          "en": "napkin",
+          "ipa": "/ˈnæpkɪn/",
+          "pt": "guardanapo"
+        },
+        {
+          "en": "tip",
+          "ipa": "/tɪp/",
+          "pt": "gorjeta"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Pedir com Educação sem Soar Ríspido",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em português, é comum dizer \"Eu quero um café\" ou \"Me vê uma água\". Em inglês, traduzir isso diretamente para \"I want a coffee\" soa seco e até mal-educado. A solução é simples: troque \"I want\" por \"I'd like\" (eu gostaria), \"Can I have...?\" ou \"Could I get...?\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Forma",
+            "IPA",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "I'd like a latte, please",
+              "/aɪd laɪk ə ˈlɑːteɪ pliːz/",
+              "Eu gostaria de um latte, por favor — educado e universal"
+            ],
+            [
+              "Can I have the menu?",
+              "/kæn aɪ hæv ðə ˈmenjuː/",
+              "Posso ver o cardápio? — natural em qualquer restaurante"
+            ],
+            [
+              "Could I get this to go?",
+              "/kʊd aɪ ɡet ðɪs tə ɡoʊ/",
+              "Posso pedir isso para viagem? — muito comum nos EUA"
+            ],
+            [
+              "For here or to go?",
+              "/fɔːr hɪr ɔːr tə ɡoʊ/",
+              "Para comer aqui ou para viagem? — pergunta clássica no balcão"
+            ],
+            [
+              "Could we have the check, please?",
+              "/kʊd wiː hæv ðə tʃek pliːz/",
+              "Podemos pedir a conta, por favor? — no Reino Unido dizem \"the bill\""
+            ],
+            [
+              "Anything else?",
+              "/ˈeniθɪŋ els/",
+              "Mais alguma coisa? — você ouvirá isso o tempo todo"
+            ],
+            [
+              "That's all, thank you",
+              "/ðæts ɔːl θæŋk juː/",
+              "É só isso, obrigado — resposta direta e simpática"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando quiser chamar a atenção de um garçom ou atendente, use \"Excuse me\" (/ɪkˈskjuːz miː/) com tom amigável. Evite estalar os dedos ou assobiar, pois isso é considerado extremamente ofensivo em países de língua inglesa."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Essencial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "menu (/ˈmenjuː/) = cardápio",
+            "waiter (/ˈweɪtər/) = garçom",
+            "sparkling water (/ˈspɑːrklɪŋ ˈwɔːtər/) = água com gás",
+            "still water (/stɪl ˈwɔːtər/) = água sem gás",
+            "napkin (/ˈnæpkɪn/) = guardanapo",
+            "tip (/tɪp/) = gorjeta",
+            "delicious (/dɪˈlɪʃəs/) = delicioso"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Gorjeta Obrigatória nos EUA e Água Grátis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nos Estados Unidos, a gorjeta (tip) em restaurantes com serviço de mesa não é opcional na prática: costuma variar entre 18% e 20% do valor da conta, pois compõe grande parte da renda dos garçons. Por outro lado, pedir \"tap water\" (água filtrada da torneira) quase sempre é gratuito e servido com bastante gelo."
+        }
+      ]
+    }
+  ]
+}
